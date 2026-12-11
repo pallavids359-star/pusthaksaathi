@@ -5,6 +5,7 @@ import { Canvas, useFrame } from '@react-three/fiber'
 import { Html, Line, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 import type { Nav } from '../App'
+import Practice, { PracticeQ, rnd, pick, f2 } from '../components/Practice'
 
 type V3 = [number, number, number]
 const PI = Math.PI, deg = PI / 180
@@ -401,6 +402,40 @@ export default function MathLab({ nav, initialScene }: { nav: Nav; initialScene?
   const tick = (d: number) => { if (kind === 'unit') setUx(v => (v + d) % (2 * PI)); if (kind === 'trig') setTx(v => (v + d > 2 * PI ? -2 * PI : v + d)) }
 
   const [title, fig, intro] = INFO[kind] ?? INFO.unit
+  const practice = useMemo((): (() => PracticeQ) | null => {
+    const ANG: [number, string][] = [[30, 'π/6'], [45, 'π/4'], [60, 'π/3'], [120, '2π/3'], [135, '3π/4'], [150, '5π/6'], [210, '7π/6'], [225, '5π/4'], [240, '4π/3'], [300, '5π/3'], [315, '7π/4'], [330, '11π/6']]
+    if (kind === 'unit' || kind === 'trig') return () => {
+      const [d, lab] = pick(ANG), fn = pick(kind === 'trig' && TRIG[sub] && sub !== 'cot' ? [sub] : ['sin', 'cos', 'tan']), x = d * deg
+      const v = fn === 'sin' ? Math.sin(x) : fn === 'cos' ? Math.cos(x) : fn === 'tan' ? Math.tan(x) : fn === 'sec' ? 1 / Math.cos(x) : 1 / Math.sin(x)
+      const q = d < 90 ? 'I' : d < 180 ? 'II' : d < 270 ? 'III' : 'IV'
+      return { text: `Find ${fn}(${lab}) as a decimal.`, answer: v, tol: 0.01,
+        apply: () => { setAutoU(false); kind === 'unit' ? setUx(x) : setTx(x) },
+        steps: [`${lab} = ${d}°, in quadrant ${q}`, `Reference angle ${d % 180 > 90 ? 180 - (d % 180) : d % 180}°`, `Sign in quadrant ${q}: ${({ I: 'all +', II: 'sin, cosec +', III: 'tan, cot +', IV: 'cos, sec +' } as Record<string, string>)[q]}`, `${fn}(${lab}) = ${f2(v, 4)}`] }
+    }
+    if (kind === 'radian' || kind === 'angle') return () => {
+      if (kind === 'angle' || Math.random() < 0.5) {
+        const d = pick([25, 40, 75, 135, 210, 240, 300, 520, -30, -135]), r = d * Math.PI / 180
+        return { text: `Convert ${d}° to radians (as a decimal).`, answer: r, tol: 0.01, apply: () => kind === 'angle' ? setTh(d) : setRad(+r.toFixed(2)),
+          steps: [`radians = degrees × π/180`, `= ${d} × π/180 = ${f2(d / 180, 4)}π`, `= ${f2(r, 4)}`] }
+      }
+      const r = pick([0.5, 1, 1.5, 2, 2.5, 3]), dg = r * 180 / Math.PI
+      return { text: `Convert ${r} radian to degrees.`, answer: dg, unit: '°', apply: () => setRad(r), steps: [`degrees = radians × 180/π`, `= ${r} × 57.296 = ${f2(dg, 2)}°`] }
+    }
+    if (kind === 'fn' && FNS[sub]) return () => {
+      const F = FNS[sub], lo = Math.ceil(F.xr[0] + 0.5), hi = Math.floor(F.xr[1] - 0.5)
+      let a = rnd(lo, hi, sub === 'floor' || sub === 'signum' ? 0.5 : 1); if (sub === 'reciprocal' && a === 0) a = 2; if (sub === 'relation' && a <= 0) a = 4
+      const v = F.special === 'piece' && a === 0 ? 1 : F.f(a)
+      return { text: `For ${F.name.split(' —')[0]}, find ${F.special === 'relation' ? 'the positive y' : 'f'}(${a}).`, answer: v, tol: 0.01, apply: () => setA(a),
+        steps: [`Substitute x = ${a}`, `${F.special === 'relation' ? 'y' : 'f'}(${a}) = ${f2(v, 4)}`, F.note] }
+    }
+    if (kind === 'cart' || kind === 'arrow') return () => {
+      const p = rnd(1, 4), q = rnd(1, 4), askRel = kind === 'arrow' || Math.random() < 0.4
+      return { text: askRel ? `n(A) = ${p}, n(B) = ${q}. How many relations are there from A to B?` : `n(A) = ${p}, n(B) = ${q}. Find n(A × B).`,
+        answer: askRel ? 2 ** (p * q) : p * q, tol: 0,
+        steps: [`n(A × B) = ${p} × ${q} = ${p * q}`, ...(askRel ? [`Each subset of A × B is a relation: 2^${p * q} = ${2 ** (p * q)}`] : [])] }
+    }
+    return null
+  }, [kind, sub])
   const subChips = (ids: [string, string][]) => <div className="chips">{ids.map(([id, l]) => <button key={id} className={`chip ${kind + (sub ? '-' + sub : '') === id ? 'sel' : ''}`} onClick={() => go(id)}>{l}</button>)}</div>
   const play = <button onClick={() => setPlaying(p => !p)}>{playing ? '⏸ Pause' : '▶ Replay'}</button>
 
@@ -517,6 +552,7 @@ export default function MathLab({ nav, initialScene }: { nav: Nav; initialScene?
       <h3>📐 {title}</h3>
       <p>{intro}</p>
       {panel}
+      {practice && <Practice key={kind + sub} make={practice} />}
       <div className="row gap wrap" style={{ marginTop: 10 }}><button className="primary" onClick={() => nav.go('quiz', { topic: ['cart', 'arrow', 'fn'].includes(kind) ? 'Relations and functions' : 'Trigonometric functions', focus: title })}>✍️ Quiz me on this</button></div>
     </aside>
   </div>

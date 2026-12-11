@@ -1,7 +1,8 @@
 // Screenshot of a page → key points + flowchart (text), 3D view (diagram), or both.
 import { ReactNode, useEffect, useRef, useState } from 'react'
-import { api, Chapter, KnownPage, Understanding, PageDiagram } from '../api'
+import { api, Chapter, KnownPage, Understanding, PageDiagram, apiUrl } from '../api'
 import Flowchart from './Flowchart'
+import { printNotes } from './notes'
 import type { Nav } from '../App'
 
 const MODEL_NAME: Record<string, string> = {
@@ -16,6 +17,10 @@ const TYPE: Record<string, [string, string]> = {
 
 type Props = {
   nav: Nav
+  /** reopen an earlier upload's chapter; n changes on every click */
+  openDoc?: { id: string; n: number }
+  /** reopen an earlier page photo (a prepared page) */
+  openKnown?: { id: string; n: number }
   accept?: string
   dropTitle?: ReactNode
   dropHint?: ReactNode
@@ -27,7 +32,7 @@ type Props = {
   showKnown?: boolean
 }
 
-export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dropHint, onImage, onOtherFile, extraLeft, below, idle, showKnown = false }: Props) {
+export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dropHint, onImage, onOtherFile, extraLeft, below, idle, showKnown = false, openDoc, openKnown }: Props) {
   const [img, setImg] = useState('')
   const [res, setRes] = useState<Understanding | null>(null)
   const [busy, setBusy] = useState(false)
@@ -53,6 +58,17 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
     return () => window.removeEventListener('paste', onPaste)
   }, [])
   useEffect(() => () => clearInterval(timer.current), [])
+  // an earlier upload was picked from the list: reopen its whole chapter
+  useEffect(() => {
+    if (!openDoc) return
+    clearInterval(timer.current); setAuto(null)
+    setChapter(null); setRes(null); setImg(''); setErr(''); setPdfUrl(''); setBusy(true)
+    api.docChapter(openDoc.id).then(ch => { setChapter(ch); setPi(0) }).catch((e: any) => setErr(e.message)).finally(() => setBusy(false))
+  }, [openDoc?.n])
+  useEffect(() => {
+    if (!openKnown) return
+    fetch(apiUrl(`/api/known-pages/${openKnown.id}/image`)).then(r => r.blob()).then(b => run(new File([b], 'page.jpg', { type: b.type || 'image/jpeg' }))).catch(() => {})
+  }, [openKnown?.n])
 
   const open3D = (d: PageDiagram, r: Understanding) =>
     nav.go('explore', { model: d.model!, topic: d.caption || r.title, part: d.scene ?? undefined })
@@ -74,7 +90,7 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
     try {
       const r = await api.understand(f, nav.doc?.id ?? '')
       setRes(r)
-      if (r.source === 'known' && r.known_id) setImg(`/api/known-pages/${r.known_id}/image`)   // boxes line up exactly
+      if (r.source === 'known' && r.known_id) setImg(apiUrl(`/api/known-pages/${r.known_id}/image`))   // boxes line up exactly
       // diagram-only page: go straight to the 3D view (with a moment to cancel)
       const d = r.diagrams.find(d => d.model)
       if (r.content_type === 'diagram' && d) {
@@ -87,7 +103,7 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
     } catch (e: any) { setErr(e.message) } finally { setBusy(false) }
   }
   async function runKnown(p: KnownPage) {
-    const b = await fetch(`/api/known-pages/${p.id}/image`).then(r => r.blob())
+    const b = await fetch(apiUrl(`/api/known-pages/${p.id}/image`)).then(r => r.blob())
     run(b)
   }
 
@@ -130,7 +146,8 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
     </>}
 
     <div className="row gap wrap" style={{ marginTop: 14 }}>
-      <button onClick={() => nav.go('quiz', { topic: res.title })}>✍️ Quiz me on this page</button>
+      <button className="primary" onClick={() => printNotes({ title: res.title, subtitle: [res.subject, res.chapter?.split(' · ')[0]].filter(Boolean).join(' · '), pages: [{ ...res, image: (res as any).image ?? img }] })}>📄 Download notes (PDF)</button>
+      <button onClick={() => nav.go('quiz', { topic: res.chapter ? `${res.title} — ${res.chapter.split(' · ')[0]}` : res.title })}>✍️ Quiz me on this page</button>
       {(res.textbook_links ?? []).map(c => <button key={c.page} className="chip" title={c.snippet} onClick={() => nav.go('library', { page: c.page })}>📄 Textbook p. {c.page}</button>)}
     </div>
   </>
@@ -154,7 +171,10 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
             <span className="pill on">📚 Whole chapter · {chapter.pages.length} pages · {nDiag} diagrams</span>
             {chapter.source === 'known' ? <span className="pill ok">✓ Found in your library</span> : <span className="pill">Analysed by Gemini</span>}
           </div>
-          <button onClick={() => { setChapter(null); setPdfUrl('') }}>✕ Close chapter</button>
+          <div className="row gap">
+            <button className="primary" onClick={() => printNotes({ title: chapter.title, subtitle: [chapter.subject, chapter.name].filter(Boolean).join(' · '), summary: chapter.summary, keyPoints: chapter.key_points, flowchart: chapter.flowchart, pages: chapter.pages })}>📄 Download chapter notes (PDF)</button>
+            <button onClick={() => { setChapter(null); setPdfUrl('') }}>✕ Close chapter</button>
+          </div>
         </div>
         <h2>{chapter.title}</h2>
         {chapter.summary && <p>{chapter.summary}</p>}
@@ -191,7 +211,7 @@ export default function PageUnderstand({ nav, accept = 'image/*', dropTitle, dro
     {showKnown && known.length > 0 && <div className="known">
       <span className="muted">Prepared pages ({known.length}):</span>
       {known.map(p => <button key={p.id} onClick={() => runKnown(p)} title={p.title}>
-        <img src={`/api/known-pages/${p.id}/image`} alt="" /><span>{p.name}</span>
+        <img src={apiUrl(`/api/known-pages/${p.id}/image`)} alt="" /><span>{p.name}</span>
       </button>)}
     </div>}
     <div className="grid2 understand" ref={root}>

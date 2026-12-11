@@ -210,8 +210,9 @@ def _vis_cache():
                 continue
             im = _trim(ImageOps.grayscale(Image.open(img)))
             a0, f0 = _gray_arr(im, _VW), _fine_arr(im, _FW)
-            items.append({"id": rec["id"], "fig": "-fig" in rec["id"], "aspect": im.size[0] / im.size[1], "arr0": a0, "fine0": f0,
-                          "arr": _pad(a0, 0.08), "fine": _pad(f0, 0.08)})
+            items.append({"id": rec["id"], "fig": "-fig" in rec["id"], "aspect": im.size[0] / im.size[1], "arr0": a0,
+                          "fine8": (f0 * 255 + 0.5).astype("uint8"),   # 8-bit to keep memory low (Render free = 512 MB)
+                          "arr": _pad(a0, 0.08)})
         except Exception as e:
             log.info("visual cache skip %s: %s", f.name, e)
     _VIS.update(key=key, items=items)
@@ -294,6 +295,8 @@ def match_visual(data: bytes) -> tuple[dict | None, float]:
     for sc, it, reg in cands[:10]:
         if sc < 0.35:
             break
+        f0 = it["fine8"].astype(np.float32) / 255.0              # expand only the few candidates we compare
+        it = {**it, "fine0": f0, "fine": _pad(f0, 0.08)}
         r = _FW / _VW
         if reg is None:
             H, W = it["fine0"].shape

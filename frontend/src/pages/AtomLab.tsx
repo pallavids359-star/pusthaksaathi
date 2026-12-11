@@ -6,6 +6,7 @@ import { CathodeTube, CrtMode, E_CHARGE, E_OVER_M, Millikan, OIL, RutherfordAtom
 import { BALMER, BlackBody, BohrAtom, C, EMWave, EV, H, NA, Photoelectric, RH_CM, Spectra, bohrE, nmColor, planck, region, tempColor, transition } from '../components/atom/Light'
 import { AufbauView, ORBITALS, ORDER, OrbitalView, SYMBOLS, boxes, cap, configOf, configString, unpaired } from '../components/atom/Orbitals'
 import type { Nav } from '../App'
+import Practice, { PracticeQ, rnd, pick, f2 } from '../components/Practice'
 
 type Scene = { id: string; title: string; fig: string; camera: [number, number, number]; intro: string }
 export const ATOM_SCENES: Scene[] = [
@@ -95,6 +96,28 @@ export default function AtomLab({ nav, initialScene }: { nav: Nav; initialScene?
   const balanced = crt === 'em' && Ef > 0 && Bf > 0 && Math.abs(Ef - crtRes.v * Bf) / Ef < 0.02
   const W0 = METALS[metal][1], nu0 = W0 * EV / H, KE = H * (nu - nu0)
   const tr = transition(ni, nf)
+  const kind = scene.id
+  const practice = useMemo((): (() => PracticeQ) | null => {    if (kind === 'bohr' || kind === 'spectrum') return () => {
+      const lo = pick([1, 2, 2, 3]), hi = lo + rnd(1, 3), askL = Math.random() < 0.5
+      const dE = 13.6 * (1 / lo ** 2 - 1 / hi ** 2), lam = 1 / (1.097e7 * (1 / lo ** 2 - 1 / hi ** 2))
+      return { text: `An electron in a hydrogen atom drops from n = ${hi} to n = ${lo}. Find ${askL ? 'the wavelength of the light emitted (nm)' : 'the energy of the photon (eV)'}.`,
+        answer: askL ? lam * 1e9 : dE, unit: askL ? 'nm' : 'eV', tol: 0.02, apply: kind === 'bohr' ? () => { setNi(hi); setNf(lo); setPlay(p => p + 1) } : undefined,
+        steps: askL ? [`1/λ = R_H (1/n₁² − 1/n₂²), R_H = 1.097 × 10⁷ m⁻¹`, `= 1.097×10⁷ × (1/${lo * lo} − 1/${hi * hi})`, `λ = ${f2(lam * 1e9, 1)} nm (${lo === 1 ? 'Lyman, UV' : lo === 2 ? 'Balmer, visible' : 'Paschen, IR'})`]
+          : [`Eₙ = −13.6/n² eV`, `ΔE = 13.6 (1/${lo * lo} − 1/${hi * hi})`, `= ${f2(dE, 3)} eV`] }
+    }
+    if (kind === 'photoelectric') return () => {
+      const i = rnd(0, 5), W = METALS[i][1], nuv = rnd(Math.ceil((W * EV / H) / 1e13) + 5, 200, 5) * 1e13, KEv = H * nuv / EV - W
+      return { text: `Light of frequency ${f2(nuv / 1e14, 2)} × 10¹⁴ Hz falls on ${METALS[i][0]} (work function ${f2(W)} eV). Find the maximum kinetic energy of the electrons (eV). (h = 6.626 × 10⁻³⁴ J s)`,
+        answer: KEv, unit: 'eV', tol: 0.03, apply: () => { setMetal(i); setNu(nuv) },
+        steps: [`Photon energy hν = 6.626×10⁻³⁴ × ${f2(nuv / 1e14, 2)}×10¹⁴ J = ${f2(H * nuv / EV, 3)} eV`, `KE = hν − W₀ = ${f2(H * nuv / EV, 3)} − ${f2(W)}`, `= ${f2(KEv, 3)} eV`] }
+    }
+    if (kind === 'emwave') return () => {
+      const lamv = rnd(300, 800, 10)
+      return { text: `Find the frequency of light of wavelength ${lamv} nm (c = 3 × 10⁸ m/s), in units of 10¹⁴ Hz.`, answer: 3e8 / (lamv * 1e-9) / 1e14, unit: '× 10¹⁴ Hz', apply: () => setLam(lamv * 1e-9),
+        steps: [`ν = c/λ = 3×10⁸ / (${lamv}×10⁻⁹)`, `= ${f2(3e8 / (lamv * 1e-9) / 1e14, 3)} × 10¹⁴ Hz`] }
+    }
+    return null
+  }, [kind])
   const cfg = configOf(Z)
   const halfFull = Object.entries(cfg).filter(([s, e]) => s[1] !== 's' && (e === cap(s) / 2 || e === cap(s)))
   const exchanges = (() => { // Fig 2.18: exchanges among parallel-spin electrons of the outermost d (or p) subshell
@@ -264,6 +287,7 @@ export default function AtomLab({ nav, initialScene }: { nav: Nav; initialScene?
       <h3>⚛️ {scene.title}</h3>
       <p>{scene.intro}</p>
       {panel}
+      {practice && <Practice key={kind} make={practice} />}
       <div className="row gap wrap" style={{ marginTop: 10 }}>
         <button className="primary" onClick={() => nav.go('quiz', { topic: 'Structure of atom', focus: scene.title })}>✍️ Quiz me on this</button>
       </div>

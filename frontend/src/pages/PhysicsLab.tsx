@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import Practice, { PracticeQ, rnd, pick, f2 } from '../components/Practice'
 import { Canvas } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
@@ -31,6 +32,42 @@ function Slider({ label, value, min, max, step, unit, log, onChange, highlight }
     <b>{unit === 'V' || unit === 'Ω' || unit === 'A' ? fmt(value, unit) : `${+value.toPrecision(4)} ${unit}`}</b>
   </label>
 }
+
+
+// ------------------------------------------------ practice problems (predict, then check)
+type PCtx = { setVariant: (v: string) => void; setParams: (p: Record<string, number>) => void; setRealI: (v: number) => void; setRealA: (v: number) => void }
+const PRACTICE: Record<string, (c: PCtx) => PracticeQ> = {
+  cells: c => {
+    const v = pick(['series', 'opposing', 'parallel']), r1 = rnd(0.5, 3, 0.5), r2 = rnd(0.5, 3, 0.5), R = rnd(2, 12, 1)
+    let e1 = rnd(2, 12, 1), e2 = rnd(1, 9, 1)
+    if (v === 'opposing' && e2 >= e1) [e1, e2] = [Math.max(e1, e2) + 1, Math.min(e1, e2)]
+    const go = () => { c.setVariant(v); c.setParams({ e1, r1, e2, r2, R }) }
+    const askV = Math.random() < 0.35
+    if (v === 'parallel') {
+      const req = r1 * r2 / (r1 + r2), eeq = (e1 * r2 + e2 * r1) / (r1 + r2), I = eeq / (R + req)
+      return { text: `Two cells in PARALLEL: ε₁ = ${e1} V (r₁ = ${r1} Ω), ε₂ = ${e2} V (r₂ = ${r2} Ω), external R = ${R} Ω. Find the ${askV ? 'voltage across R' : 'current through R'}.`,
+        answer: askV ? I * R : I, unit: askV ? 'V' : 'A', apply: go,
+        steps: [`r_eq = r₁r₂/(r₁ + r₂) = ${f2(req, 3)} Ω`, `ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) = ${f2(eeq, 3)} V`, `I = ε_eq/(R + r_eq) = ${f2(I, 3)} A`, ...(askV ? [`V = IR = ${f2(I * R, 3)} V`] : [])] }
+    }
+    const eeq = v === 'series' ? e1 + e2 : e1 - e2, I = eeq / (R + r1 + r2)
+    return { text: `Two cells in SERIES${v === 'opposing' ? ' with ε₂ REVERSED' : ''}: ε₁ = ${e1} V (r₁ = ${r1} Ω), ε₂ = ${e2} V (r₂ = ${r2} Ω), external R = ${R} Ω. Find the ${askV ? 'voltage across R' : 'current'}.`,
+      answer: askV ? I * R : I, unit: askV ? 'V' : 'A', apply: go,
+      steps: [`ε_eq = ε₁ ${v === 'series' ? '+' : '−'} ε₂ = ${eeq} V`, `r_eq = r₁ + r₂ = ${r1 + r2} Ω`, `I = ε_eq/(R + r_eq) = ${eeq}/${R + r1 + r2} = ${f2(I, 3)} A`, ...(askV ? [`V = IR = ${f2(I * R, 3)} V`] : [])] }
+  },
+  cell: c => {
+    const emf = rnd(2, 24, 1), r = rnd(0.5, 5, 0.5), R = rnd(2, 30, 1), I = emf / (R + r), askV = Math.random() < 0.5
+    return { text: `A cell of emf ${emf} V and internal resistance ${r} Ω is connected to R = ${R} Ω. Find the ${askV ? 'terminal voltage V' : 'current I'}.`,
+      answer: askV ? emf - I * r : I, unit: askV ? 'V' : 'A', apply: () => c.setParams({ emf, r, R }),
+      steps: [`I = ε/(R + r) = ${emf}/${R + r} = ${f2(I, 3)} A`, ...(askV ? [`V = ε − Ir = ${emf} − ${f2(I, 3)} × ${r} = ${f2(emf - I * r, 3)} V`] : [])] }
+  },
+  drift: c => {
+    const I = rnd(0.5, 10, 0.5), A = rnd(0.1, 4, 0.1), n = 8.5e28, vd = I / (n * 1.6e-19 * A * 1e-6)
+    return { text: `A copper wire (n = 8.5 × 10²⁸ m⁻³) of cross-section ${f2(A)} mm² carries ${I} A. Find the drift speed in mm/s.`,
+      answer: vd * 1000, unit: 'mm/s', tol: 0.03, apply: () => { c.setRealI(I); c.setRealA(+A.toFixed(2)) },
+      steps: [`v_d = I/(n e A)`, `= ${I}/(8.5×10²⁸ × 1.6×10⁻¹⁹ × ${f2(A)}×10⁻⁶)`, `= ${(vd).toExponential(3)} m/s = ${f2(vd * 1000, 3)} mm/s`] }
+  },
+}
+PRACTICE.ohm = PRACTICE.cell; PRACTICE.slab = PRACTICE.cell
 
 export default function PhysicsLab({ nav, initialScene }: { nav: Nav; initialScene?: string }) {
   const first = (initialScene && SCENES.some(s => s.id === initialScene) ? initialScene : null) ?? sceneFor(nav.topic) ?? 'drift'
@@ -73,6 +110,7 @@ export default function PhysicsLab({ nav, initialScene }: { nav: Nav; initialSce
   useEffect(() => { if (initialScene) choose(initialScene) }, [initialScene])
 
   const set = (k: string, v: number) => setParams(p => ({ ...p, [k]: v }))
+  const practice = useMemo(() => PRACTICE[sid] ? () => PRACTICE[sid]({ setVariant, setParams, setRealI, setRealA }) : null, [sid])
   const showValues = !scene.hideValues || reveal
 
   // ------------------------------------------------ circuit model
@@ -169,6 +207,7 @@ export default function PhysicsLab({ nav, initialScene }: { nav: Nav; initialSce
           {scene.params.filter(p => !(secret && p.id === secret.param)).map(p =>
             <Slider key={p.id} {...p} value={params[p.id]} onChange={v => set(p.id, v)} highlight={selParam?.id === p.id} />)}
         </div>}
+        {practice && <Practice key={sid} make={practice} />}
         {secret && <div className="row gap wrap">
           <button onClick={() => { set(secret.param, Math.round(secret.min + Math.random() * (secret.max - secret.min))); setShowSecret(false) }}>🎲 New unknown R₄</button>
           <button onClick={() => setShowSecret(s => !s)}>{showSecret ? `R₄ = ${fmt(params[secret.param], 'Ω')}` : 'Reveal R₄'}</button>

@@ -8,6 +8,7 @@ import { Canvas, useFrame } from '@react-three/fiber'
 import { Html, Line, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 import type { Nav } from '../App'
+import Practice, { PracticeQ, rnd, pick, f2 } from '../components/Practice'
 
 type V3 = [number, number, number]
 type P2 = [number, number]
@@ -526,6 +527,33 @@ export default function MagnetLab({ nav, initialScene }: { nav: Nav; initialScen
   const [B0, setB0] = useState(0); const [hot, setHot] = useState(false); const [hard, setHard] = useState(false); const [aligned, setAligned] = useState(0)
   useEffect(() => { setPlaying(true); setFix(false); setReleased(false); setPull(false); if (kind === 'gauss') setGauss(true); if (kind === 'lines') setGauss(false) }, [kind, sub])
   const [title, fig, intro] = INFO[kind] ?? INFO.lines
+  const practice = useMemo((): (() => PracticeQ) | null => {
+    if (kind === 'needle') return () => {
+      const m = rnd(0.2, 2, 0.1), Bv = rnd(0.05, 0.5, 0.05), th = pick([30, 45, 60, 90, 120, 150]), askU = Math.random() < 0.4
+      const tau = m * Bv * Math.sin(th * deg), U = -m * Bv * Math.cos(th * deg)
+      return { text: `A bar magnet of moment m = ${f2(m)} J/T is at θ = ${th}° to a uniform field B = ${f2(Bv)} T. Find the ${askU ? 'potential energy U' : 'torque τ'}.`,
+        answer: askU ? U : tau, unit: askU ? 'J' : 'N m', apply: () => { setMm(+m.toFixed(2)); setB(+Bv.toFixed(2)); setTh0(th) },
+        steps: askU ? [`U = −mB cos θ`, `= −${f2(m)} × ${f2(Bv)} × cos ${th}°`, `= ${f2(U, 4)} J`] : [`τ = mB sin θ`, `= ${f2(m)} × ${f2(Bv)} × sin ${th}°`, `= ${f2(tau, 4)} N m`] }
+    }
+    if (kind === 'analogy') return () => {
+      const m = rnd(0.1, 1, 0.02), r = rnd(5, 30, 1), eq = Math.random() < 0.5, Bv = 1e-7 * (eq ? 1 : 2) * m / (r / 100) ** 3
+      return { text: `A short bar magnet has m = ${f2(m)} J/T. Find B at ${r} cm on its ${eq ? 'equatorial line' : 'axis'}, in gauss (1 T = 10⁴ G).`,
+        answer: Bv * 1e4, unit: 'G', tol: 0.03, apply: () => { setAm(+m.toFixed(2)); setAr(r) },
+        steps: [`B = (μ0/4π) ${eq ? 'm' : '2m'}/r³, μ0/4π = 10⁻⁷`, `= 10⁻⁷ × ${eq ? '' : '2 × '}${f2(m)} / (${r / 100})³`, `= ${Bv.toExponential(3)} T = ${f2(Bv * 1e4, 4)} G`] }
+    }
+    if (kind === 'magnetisation') return () => {
+      const mu = pick([200, 400, 800, 1000, 2000]), I = rnd(0.5, 5, 0.5), n = 1000, askB = Math.random() < 0.6, H = n * I, Bv = 4 * Math.PI * 1e-7 * mu * H
+      return { text: `A solenoid (1000 turns/m) carries ${I} A and has a core of μr = ${mu}. Find ${askB ? 'B inside (in tesla)' : 'the magnetisation M (in A/m)'}.`,
+        answer: askB ? Bv : (mu - 1) * H, unit: askB ? 'T' : 'A/m', apply: () => { setMu(mu); setI(I) },
+        steps: [`H = nI = ${H} A/m`, askB ? `B = μ0 μr H = 4π×10⁻⁷ × ${mu} × ${H} = ${f2(Bv, 4)} T` : `M = (μr − 1)H = ${mu - 1} × ${H} = ${((mu - 1) * H).toExponential(3)} A/m`] }
+    }
+    if (kind === 'equiv') return () => {
+      const N = rnd(100, 2000, 100), I = rnd(0.5, 5, 0.5), A = rnd(1, 5, 0.5) * 1e-4, m = N * I * A
+      return { text: `A solenoid has ${N} turns, area ${f2(A * 1e4)} × 10⁻⁴ m² and carries ${I} A. Find its magnetic moment.`, answer: m, unit: 'A m²',
+        steps: [`m = NIA = ${N} × ${I} × ${f2(A * 1e4)}×10⁻⁴`, `= ${f2(m, 4)} A m²`] }
+    }
+    return null
+  }, [kind])
   const subChips = (ids: [string, string][]) => <div className="chips">{ids.map(([id, l]) => <button key={id} className={`chip ${kind + (sub ? '-' + sub : '') === id ? 'sel' : ''}`} onClick={() => go(id)}>{l}</button>)}</div>
   const play = <button onClick={() => setPlaying(p => !p)}>{playing ? '⏸ Pause' : '▶ Play'}</button>
   const gaussLines = useMemo(() => src === 'dipole' ? dipoleLines() : magnetLines(), [src])
@@ -658,6 +686,7 @@ export default function MagnetLab({ nav, initialScene }: { nav: Nav; initialScen
       <h3>🧲 {title}</h3>
       <p>{intro}</p>
       {panel}
+      {practice && <Practice key={kind + sub} make={practice} />}
       <div className="row gap wrap" style={{ marginTop: 10 }}><button className="primary" onClick={() => nav.go('quiz', { topic: 'Magnetism and matter', focus: title })}>✍️ Quiz me on this</button></div>
     </aside>
   </div>

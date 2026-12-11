@@ -1,12 +1,16 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { api, Doc } from './api'
+import { api, Doc, LibItem } from './api'
+import Dashboard from './pages/Dashboard'
+import Icon from './components/Icon'
 import Library from './pages/Library'
 import Scan from './pages/Scan'
 import Explore from './pages/Explore'
 import Quiz from './pages/Quiz'
 import ProgressPage from './pages/Progress'
+import Home from './pages/Home'
+import { User, currentUser, logOut } from './pages/auth'
 
-export type Tab = 'library' | 'scan' | 'explore' | 'quiz' | 'progress'
+export type Tab = 'home' | 'library' | 'scan' | 'explore' | 'quiz' | 'progress'
 export type Nav = {
   back: Tab
   go: (t: Tab, opts?: { topic?: string; focus?: string; page?: number; part?: string; model?: string }) => void
@@ -16,15 +20,23 @@ export type Nav = {
 }
 
 const TABS: { id: Tab; icon: string; label: string; step: string }[] = [
-  { id: 'library', icon: '📘', label: 'Textbook', step: 'Upload, understand & ask' },
-  { id: 'scan', icon: '🔍', label: 'Scan an image', step: 'Describe' },
-  { id: 'explore', icon: '🧬', label: 'Explore in 3D', step: 'Visualise' },
-  { id: 'quiz', icon: '✍️', label: 'Practise', step: 'Check understanding' },
-  { id: 'progress', icon: '📈', label: 'My progress', step: 'Improve' },
+  { id: 'home', icon: 'home', label: 'Home', step: 'Your dashboard' },
+  { id: 'library', icon: 'book', label: 'Textbook', step: 'Upload, understand & ask' },
+  { id: 'scan', icon: 'scan', label: 'Scan an image', step: 'Explain every diagram' },
+  { id: 'explore', icon: 'cube', label: 'Explore in 3D', step: 'Play with the science' },
+  { id: 'quiz', icon: 'pen', label: 'Practise', step: 'Questions by subject' },
+  { id: 'progress', icon: 'chart', label: 'My progress', step: 'See what to revise' },
 ]
 
 export default function App() {
-  const [tab, setTab] = useState<Tab>('library')
+  const [user, setUser] = useState<User | null>(() => currentUser())
+  if (!user) return <Home onLogin={u => { setUser(u); window.scrollTo(0, 0) }} />
+  return <Workspace user={user} onLogout={() => { logOut(); setUser(null); window.scrollTo(0, 0) }} />
+}
+
+function Workspace({ user, onLogout }: { user: User; onLogout: () => void }) {
+  const [tab, setTab] = useState<Tab>('home')
+  const [openItem, setOpenItem] = useState<(LibItem & { n: number }) | undefined>()
   const [doc, setDoc] = useState<Doc | null>(null)
   const [topic, setTopic] = useState('Human heart')
   const [focus, setFocus] = useState('')
@@ -58,7 +70,7 @@ export default function App() {
     doc, setDoc, topic, back,
     go: (t, o = {}) => {
       if (t === 'explore' && tab !== 'explore') setBack(tab)
-      if (o.topic) setTopic(o.topic)
+      if (o.topic !== undefined) setTopic(o.topic)
       setFocus(o.focus ?? '')
       setPage(o.page)
       setPart(o.part)
@@ -70,24 +82,25 @@ export default function App() {
   return (
     <div className="app">
       <aside>
-        <div className="brand"><span>📖</span><div><b>Pustak Sathi</b><small>Textbook → Experience</small><small className="build">Build 11 Dec · Bio 16 · Chem XI-2 · Chem XII-8 · Phy XII-3 · Phy XI-6 · Phy XII-5 · Maths XI-2, 3</small></div></div>
+        <div className="brand" onClick={() => setTab('home')}><img src="/logo-mark.jpg" alt="" /><div><b>Pustak <em>Sathi</em></b><small>Read · Visualize · Learn</small></div></div>
         <nav>
-          {TABS.map((t, i) => (
-            <button key={t.id} className={tab === t.id ? 'active' : ''} onClick={() => { if (t.id === 'explore' && tab !== 'explore') setBack(tab); setTab(t.id) }}>
-              <span className="ico">{t.icon}</span>
-              <span><b>{t.label}</b><small>{i + 1}. {t.step}</small></span>
+          {TABS.map(t => (
+            <button key={t.id} className={tab === t.id ? 'active' : ''} onClick={() => { if (t.id === 'explore' && tab !== 'explore') setBack(tab); if (t.id === 'quiz') { setTopic(''); setFocus('') } setTab(t.id) }}>
+              <span className="ico"><Icon name={t.icon} /></span>
+              <span><b>{t.label}</b><small>{t.step}</small></span>
             </button>
           ))}
         </nav>
         <div className="side-foot">
-          <div className="pill">{doc ? `📘 ${doc.name}` : 'No textbook selected'}</div>
-          <div className={`pill ${gemini ? 'ok' : 'warn'}`}>
-            {gemini === null ? '⚠ Backend offline' : gemini ? '● Gemini connected' : '● Offline demo mode'}
-          </div>
+          <div className="me"><span className="av">{user.name.split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase()}</span>
+            <div><b>{user.name}</b><small>{user.grade}</small></div>
+            <button className="logout" title="Log out" onClick={onLogout}><Icon name="logout" size={14} /> Log out</button></div>
+          {gemini === null && <div className="pill red">⚠ Backend offline — restart it</div>}
         </div>
       </aside>
       <main>
-        <div style={{ display: tab === 'library' ? 'block' : 'none' }}><Library nav={nav} initialPage={page} /></div>
+        {tab === 'home' && <Dashboard nav={nav} user={user} openUpload={it => { setOpenItem({ ...it, n: Date.now() }); setTab('library') }} />}
+        <div style={{ display: tab === 'library' ? 'block' : 'none' }}><Library nav={nav} initialPage={page} openItem={openItem} /></div>
         <div style={{ display: tab === 'scan' ? 'block' : 'none' }}><Scan nav={nav} /></div>
         {tab === 'explore' && <Explore nav={nav} initialPart={part} initialModel={model} key={model ?? 'explore'} />}
         {tab === 'quiz' && <Quiz nav={nav} focus={focus} key={topic + focus} />}

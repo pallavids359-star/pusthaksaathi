@@ -6,6 +6,7 @@ import { Canvas, useFrame } from '@react-three/fiber'
 import { Html, Line, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 import type { Nav } from '../App'
+import Practice, { PracticeQ, rnd, pick, f2 } from '../components/Practice'
 
 const G = 9.8
 const deg = Math.PI / 180
@@ -690,6 +691,38 @@ export default function RotationLab({ nav, initialScene }: { nav: Nav; initialSc
     if (kind === 'decay' || kind === 'binary') setFrame('lab')
   }, [kind, sub])
   const [title, fig, intro] = INFO[kind] ?? INFO.motion
+  const practice = useMemo((): (() => PracticeQ) | null => {
+    if (kind === 'lever') return () => {
+      const F1v = rnd(10, 100, 5), d1v = rnd(0.5, 3, 0.1), d2v = rnd(1, 3.8, 0.1), F2v = d1v * F1v / d2v
+      return { text: `On a lever, a load of ${F1v} N is ${f2(d1v, 1)} m from the fulcrum. What effort is needed ${f2(d2v, 1)} m on the other side to balance it?`,
+        answer: F2v, unit: 'N', apply: () => { setScene(['lever', 'seesaw']); setF1(F1v); setD1(+d1v.toFixed(1)); setD2(+d2v.toFixed(1)); setF2(Math.min(100, Math.max(5, Math.round(F2v / 5) * 5))) },
+        steps: [`Principle of moments: d₁F₁ = d₂F₂`, `F₂ = d₁F₁/d₂ = ${f2(d1v, 1)} × ${F1v} / ${f2(d2v, 1)}`, `= ${f2(F2v, 2)} N (M.A. = d₂/d₁ = ${f2(d2v / d1v)})`] }
+    }
+    if (kind === 'com') return () => {
+      const m1 = rnd(1, 10), m2 = rnd(1, 10), x1 = rnd(0, 4, 0.5), x2 = rnd(0, 4, 0.5), X = (m1 * x1 + m2 * x2) / (m1 + m2)
+      return { text: `Two particles on the x-axis: ${m1} kg at x = ${x1} m and ${m2} kg at x = ${x2} m. Where is their centre of mass?`,
+        answer: X, unit: 'm', apply: () => { setScene(['com', 'two']); setTimeout(() => { setM([m1, m2, 1]); setXs([x1, x2]) }, 50) },
+        steps: [`X = (m₁x₁ + m₂x₂)/(m₁ + m₂)`, `= (${m1}×${x1} + ${m2}×${x2})/${m1 + m2}`, `= ${f2(X, 3)} m`] }
+    }
+    if (kind === 'kinematics') return () => {
+      const w0 = rnd(600, 1800, 60), w = w0 + rnd(600, 2400, 60), t = rnd(4, 20), askA = Math.random() < 0.5
+      const a = (w - w0) * 2 * Math.PI / 60 / t, th = ((w0 + w) / 2) * 2 * Math.PI / 60 * t
+      return { text: `A wheel speeds up uniformly from ${w0} rpm to ${w} rpm in ${t} s. Find ${askA ? 'its angular acceleration (rad/s²)' : 'the number of revolutions made'}.`,
+        answer: askA ? a : th / (2 * Math.PI), unit: askA ? 'rad/s²' : 'rev',
+        steps: [`ω₀ = ${w0} × 2π/60 = ${f2(w0 * Math.PI / 30, 2)} rad/s, ω = ${f2(w * Math.PI / 30, 2)} rad/s`, askA ? `α = (ω − ω₀)/t = ${f2(a, 3)} rad/s²` : `θ = ½(ω₀ + ω)t = ${f2(th, 1)} rad → ${f2(th / (2 * Math.PI), 1)} revolutions`] }
+    }
+    if (kind === 'skater') return () => {
+      const I1 = rnd(2, 6, 0.5), w1 = rnd(1, 4, 0.5), I2 = rnd(0.8, I1 - 0.5, 0.1), w2 = I1 * w1 / I2
+      return { text: `A skater spins at ${w1} rad/s with I = ${I1} kg m². She pulls her arms in so I = ${f2(I2, 1)} kg m². Find her new angular speed.`,
+        answer: w2, unit: 'rad/s', steps: [`No external torque: I₁ω₁ = I₂ω₂`, `ω₂ = ${I1} × ${w1} / ${f2(I2, 1)} = ${f2(w2, 3)} rad/s`] }
+    }
+    if (kind === 'inertia') return () => {
+      const b = pick([['ring (about its axis)', 1], ['disc (about its axis)', 0.5], ['solid sphere', 0.4], ['solid cylinder', 0.5]] as [string, number][]), M = rnd(1, 10), R = rnd(0.1, 1, 0.1), I = b[1] * M * R * R
+      return { text: `Find the moment of inertia of a ${b[0]} of mass ${M} kg and radius ${f2(R, 1)} m.`, answer: I, unit: 'kg m²',
+        steps: [`I = ${b[1] === 1 ? 'MR²' : b[1] === 0.5 ? 'MR²/2' : '2MR²/5'}`, `= ${b[1]} × ${M} × ${f2(R, 1)}² = ${f2(I, 4)} kg m²`] }
+    }
+    return null
+  }, [kind])
   const subChips = (ids: [string, string][]) => <div className="chips">{ids.map(([id, l]) => <button key={id} className={`chip ${kind + (sub ? '-' + sub : '') === id ? 'sel' : ''}`} onClick={() => go(id)}>{l}</button>)}</div>
   const play = <button onClick={() => setPlaying(p => !p)}>{playing ? '⏸ Pause' : '▶ Play'}</button>
 
@@ -817,6 +850,7 @@ export default function RotationLab({ nav, initialScene }: { nav: Nav; initialSc
       <h3>🌀 {title}</h3>
       <p>{intro}</p>
       {panel}
+      {practice && <Practice key={kind} make={practice} />}
       <div className="row gap wrap" style={{ marginTop: 10 }}><button className="primary" onClick={() => nav.go('quiz', { topic: 'Systems of particles and rotational motion', focus: title })}>✍️ Quiz me on this</button></div>
     </aside>
   </div>
