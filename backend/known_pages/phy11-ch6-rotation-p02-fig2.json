@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p02-fig2",
+ "name": "Fig. 6.2 Rolling motion of a cylinder",
+ "fingerprint": {
+  "sha": "030d7e40e90eb1020daab3647972aa6db0c06470863f133011b6c753102b8dc2",
+  "dhash": "02d006c402c8034800748132005a00c3001da0560074202c01c2505a02a100b601a1a246059885960d229b26036c96561c188c96593099165b62b21605c8c816199590160583200e0066401e01bd2016005b203600b3803602480056059086d60b20031e1640032e2c800396db2003d6330000ceca40006e920000b600009012",
+  "aspect": 1.545
+ },
+ "image": "phy11-ch6-rotation-p02-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.2 Rolling motion of a cylinder",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 93",
+  "content_type": "diagram",
+  "summary": "P₁–P₄ have different velocities; the contact point P₃ is at rest.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.2 Rolling motion of a cylinder",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "motion-roll",
+    "description": "P₁–P₄ have different velocities; the contact point P₃ is at rest.",
+    "labels": []
+   }
+  ]
+ }
+}

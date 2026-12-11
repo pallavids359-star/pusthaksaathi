@@ -1,0 +1,80 @@
+{
+ "id": "chem11-unit2-atom-p36",
+ "name": "Structure of Atom p.64",
+ "fingerprint": {
+  "sha": "a22779881d41a5e25b6eedb7f4f65d0b5c66ca7dd134747da53b9fd10ac9c56d",
+  "dhash": "14a488ae2cacc952682ad9d60d2acb499b6ae6c448e6e35629a8c916dba2d14cd590d3555698cab596aae5624a90e5515552e5972caace42356af8e52568f1c4a4d8c65a6ad6ab49c894d132dc5ced224de6cd4856b2cd869a54cea55eccd28919c8d3a28accc815000000000080400000028000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p36.jpg",
+ "result": {
+  "title": "Configurations from Na onwards and stability of half-filled subshells",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.5–2.6.6 · p. 64",
+  "content_type": "text",
+  "summary": "Na to Ar repeat the Li–Ne pattern in the third shell. 4s fills before 3d; Cr and Cu are exceptions because half-filled and full d subshells are more stable.",
+  "key_points": [
+   "Na ([Ne]3s¹) to Ar ([Ne]3s²3p⁶) follow the Li–Ne pattern.",
+   "Electrons in completely filled shells are core electrons; those in the outermost shell are valence electrons.",
+   "K and Ca: 4s (lower than 3d) gets 1 and 2 electrons.",
+   "Sc to Zn: 3d fills. Cr is 3d⁵4s¹ and Cu is 3d¹⁰4s¹ (not 3d⁴4s² and 3d⁹4s²) because half-filled and full subshells are more stable.",
+   "Ga to Kr fill 4p; Rb to Xe repeat with 5s, 4d, 5p; Cs, Ba fill 6s; La to Hg fill 4f and 5d; then 6p, 7s, 5f, 6d.",
+   "Elements after uranium are short-lived and made artificially.",
+   "Electronic configuration explains bonding, metals vs non-metals, and why noble gases are unreactive and halogens reactive."
+  ],
+  "flowchart": {
+   "title": "Fourth period",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "K, Ca: fill 4s",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Sc–Zn: fill 3d",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Cr: 3d⁵4s¹ (half-filled)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Cu: 3d¹⁰4s¹ (full)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Ga–Kr: fill 4p",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 64
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "title": "Human eye",
+ "chapter": "The Human Eye and the Colourful World",
+ "intro": "Light passes through the cornea, pupil and lens and is focused on the retina at the back of the eye. Use View slice to see inside.",
+ "tour": [
+  "cornea",
+  "iris",
+  "lens",
+  "ligament",
+  "vitreous",
+  "choroid",
+  "sclera",
+  "muscles"
+ ],
+ "id": "eye",
+ "parts": [
+  {
+   "id": "cornea",
+   "name": "Cornea",
+   "info": "The clear front window of the eye. Most of the bending (refraction) of light happens here.",
+   "color": "#c8e1f5",
+   "opacity": 0.35,
+   "xray": 0.35,
+   "faces": 4588
+  },
+  {
+   "id": "iris",
+   "name": "Iris and pupil",
+   "info": "The coloured ring that controls the size of the pupil (the hole in its centre), letting in more light in the dark and less in bright light.",
+   "color": "#6e4c2e",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 3248
+  },
+  {
+   "id": "lens",
+   "name": "Eye lens",
+   "info": "A transparent, flexible convex lens. Ciliary muscles change its shape to focus near or far objects (accommodation).",
+   "color": "#e6f0fa",
+   "opacity": 0.55,
+   "xray": 0.55,
+   "faces": 1598
+  },
+  {
+   "id": "ligament",
+   "name": "Suspensory ligaments",
+   "info": "Fine fibres that hold the lens in place and connect it to the ciliary muscles.",
+   "color": "#ecdcbe",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 7372
+  },
+  {
+   "id": "vitreous",
+   "name": "Vitreous humour",
+   "info": "A clear jelly filling the back of the eye. It keeps the eyeball's shape.",
+   "color": "#bedcf0",
+   "opacity": 0.18,
+   "xray": 0.18,
+   "faces": 5436
+  },
+  {
+   "id": "choroid",
+   "name": "Choroid and retina",
+   "info": "The choroid is a dark layer full of blood vessels. The retina, the light-sensitive layer with rods and cones, lines its inner surface and sends signals through the optic nerve.",
+   "color": "#782828",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 35576
+  },
+  {
+   "id": "sclera",
+   "name": "Sclera",
+   "info": "The tough white outer coat that protects the eyeball.",
+   "color": "#f4f0e8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 37500
+  },
+  {
+   "id": "muscles",
+   "name": "Eye muscles",
+   "info": "Six muscles attached to the eyeball that move it up, down and side to side.",
+   "color": "#b03c38",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 18066
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

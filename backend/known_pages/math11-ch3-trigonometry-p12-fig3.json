@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p12-fig3",
+ "name": "Fig 3.10 y = tan x",
+ "fingerprint": {
+  "sha": "1d5ca39a60fc9e35be17ecb4370bb144f183130d52b67aade6e0470014c17bce",
+  "dhash": "000016e300301c110136560005323441033298400336cc8003366c0003363c0003361c000b342c002b364c000a359b1062b5930864b6956069b2256a6f32749a067495006e11ad480295364005912640039716000393160003971600039316000393160003b3168005b354800093020000b004000030120001f81a9001b0bd90",
+  "aspect": 1.106
+ },
+ "image": "math11-ch3-trigonometry-p12-fig3.jpg",
+ "result": {
+  "title": "Fig 3.10 y = tan x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+  "content_type": "diagram",
+  "summary": "Period π; asymptotes at odd multiples of π/2.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.10 y = tan x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-tan",
+    "description": "Period π; asymptotes at odd multiples of π/2.",
+    "labels": []
+   }
+  ]
+ }
+}

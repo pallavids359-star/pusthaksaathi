@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p14-fig2",
+ "name": "Fig. 5.8(b) Aligned domains",
+ "fingerprint": {
+  "sha": "ad29e785005a7c77873997fbfa713b072ef0cfb2df46d191f19221a9a5faad9c",
+  "dhash": "8254887e01a351b7539cee7311adee571956f77779cef77362d129b739dce6731884a6570002f757394e777368cab5f729deb77319cef77304358b4f194e777328ca353329deb77319cef37300b4983f83495c7f0034260000b1a702000461c0003660c0001620600017b0c0000e39c000199c00003246000037100000369000",
+  "aspect": 0.993
+ },
+ "image": "phy12-ch5-magnetism-p14-fig2.jpg",
+ "result": {
+  "title": "Fig. 5.8(b) Aligned domains",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.5.3 · p. 149",
+  "content_type": "diagram",
+  "summary": "In a field B₀ the domains align and merge.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.8(b) Aligned domains",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "domains",
+    "description": "In a field B₀ the domains align and merge.",
+    "labels": []
+   }
+  ]
+ }
+}

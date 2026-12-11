@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p02-fig1",
+ "name": "Fig. 6.1 Translational (sliding) motion of a block down an inclined plane",
+ "fingerprint": {
+  "sha": "eb5c3889703006ca897aed4acc12a27c026099d732cc9e2ac9995eeed2bb7daf",
+  "dhash": "000000040000002c0000802c000200000005902c000b505c001640b0002ca9640059a2cc00b64594016cd32403d9d64405b2590401b4d2040281240400ccc804015590040171200403664004008c80040b3900040e3200041664000400d0000405200004124000042e8000045990000433900005670000054b40000c1080000f",
+  "aspect": 1.619
+ },
+ "image": "phy11-ch6-rotation-p02-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.1 Translational (sliding) motion of a block down an inclined plane",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 93",
+  "content_type": "diagram",
+  "summary": "Points P₁ and P₂ of the block move with the same velocity.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.1 Translational (sliding) motion of a block down an inclined plane",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "motion-translate",
+    "description": "Points P₁ and P₂ of the block move with the same velocity.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "title": "Human respiratory system",
+ "chapter": "Life Processes: Respiration",
+ "intro": "Air enters through the trachea, splits into two bronchi and branches into ever-smaller tubes inside the lungs. The airways and blood vessels are real anatomy; the see-through lobe outlines are drawn around them.",
+ "tour": [
+  "trachea",
+  "bronchi",
+  "r_upper",
+  "l_lower",
+  "pulm_art",
+  "pulm_vein",
+  "diaphragm"
+ ],
+ "id": "lungs",
+ "parts": [
+  {
+   "id": "trachea",
+   "name": "Trachea (windpipe)",
+   "info": "A tube held open by C-shaped rings of cartilage. It carries air from the throat down into the chest.",
+   "color": "#ece2ce",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 4996
+  },
+  {
+   "id": "bronchi",
+   "name": "Bronchi and bronchioles",
+   "info": "The trachea divides into two bronchi, one for each lung. They branch again and again into bronchioles, which end in tiny air sacs called alveoli where gas exchange happens.",
+   "color": "#e2d6be",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "pulm_art",
+   "name": "Pulmonary arteries",
+   "info": "Carry deoxygenated blood from the heart into the lungs. They branch alongside the airways down to the capillaries around each alveolus.",
+   "color": "#4669d7",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "pulm_vein",
+   "name": "Pulmonary veins",
+   "info": "Bring oxygen-rich blood from the lungs back to the left atrium of the heart.",
+   "color": "#cd3737",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 23546
+  },
+  {
+   "id": "r_upper",
+   "name": "Right lung: upper lobe",
+   "info": "The right lung has three lobes (upper, middle and lower). It is slightly larger than the left lung.",
+   "color": "#de9696",
+   "opacity": 0.38,
+   "xray": 0.15,
+   "faces": 16884
+  },
+  {
+   "id": "r_middle",
+   "name": "Right lung: middle lobe",
+   "info": "Only the right lung has a middle lobe. The left lung has two lobes, leaving room for the heart.",
+   "color": "#d68a8c",
+   "opacity": 0.38,
+   "xray": 0.15,
+   "faces": 11950
+  },
+  {
+   "id": "r_lower",
+   "name": "Right lung: lower lobe",
+   "info": "The lower lobes rest on the diaphragm and do most of the breathing work.",
+   "color": "#ce8084",
+   "opacity": 0.38,
+   "xray": 0.15,
+   "faces": 21672
+  },
+  {
+   "id": "l_upper",
+   "name": "Left lung: upper lobe",
+   "info": "The left lung has two lobes. Its upper lobe has a notch (cardiac notch) where the heart sits.",
+   "color": "#de9696",
+   "opacity": 0.38,
+   "xray": 0.15,
+   "faces": 25060
+  },
+  {
+   "id": "l_lower",
+   "name": "Left lung: lower lobe",
+   "info": "Millions of alveoli in each lung give a huge surface area for oxygen to enter the blood and carbon dioxide to leave.",
+   "color": "#ce8084",
+   "opacity": 0.38,
+   "xray": 0.15,
+   "faces": 21216
+  },
+  {
+   "id": "diaphragm",
+   "name": "Diaphragm",
+   "info": "A dome-shaped sheet of muscle under the lungs. When it contracts and flattens, the chest cavity gets bigger and air is drawn in (inhalation).",
+   "color": "#aa463c",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

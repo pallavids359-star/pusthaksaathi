@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p06-fig1",
+ "name": "Fig. 3.4 Current in a metallic conductor",
+ "fingerprint": {
+  "sha": "654361c4b8c97b9a6580ed4aee788f4261ddef6baf6ce514ea9c6900a25fb193",
+  "dhash": "d0594034c059d0b4e025a04090084052920000199408803994833039830f00b994adc8b9949330b88b0800b8948800b89000005a90000053c00000010000000380000003000208846d4c000966574a9873564a9000602481f326a932e13799369a2a26c9bb74a58ba954a7139ba55936fba15c24d2131124018e920115aca201",
+  "aspect": 1.406
+ },
+ "image": "phy12-ch3-current-electricity-p06-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.4 Current in a metallic conductor",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5 · p. 86",
+  "content_type": "diagram",
+  "summary": "Charge in a cylinder of unit area and length v_d crosses the area each second.",
+  "key_points": [
+   "Δx = v_dΔt: Distance drifted",
+   "E: Field direction",
+   "A: Area"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.4 Current in a metallic conductor",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "drift",
+    "description": "Charge in a cylinder of unit area and length v_d crosses the area each second.",
+    "labels": [
+     {
+      "name": "Δx = v_dΔt",
+      "description": "Distance drifted"
+     },
+     {
+      "name": "E",
+      "description": "Field direction"
+     },
+     {
+      "name": "A",
+      "description": "Area"
+     }
+    ]
+   }
+  ]
+ }
+}

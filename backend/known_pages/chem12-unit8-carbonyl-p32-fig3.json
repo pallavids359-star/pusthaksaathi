@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p32-fig3",
+ "name": "Answers 8.7: routes to benzoic acid",
+ "fingerprint": {
+  "sha": "5e9bbb285b768a74a89f037090df96fc5cb5943870c40a1472f7227f92c09999",
+  "dhash": "272b8e40068b2d0026d36c00a5cd6a002e0f0c8006151c4027179e000edb6c00a6d96600242bba000ed32c0020c1240700638427268a1404664d1b262c45c3200e18305e216832040051320027c02000667b67200d1955002e4060000708b20006802000030032001900200018006400340150002801641050002000c0000058",
+  "aspect": 1.463
+ },
+ "image": "chem12-unit8-carbonyl-p32-fig3.jpg",
+ "result": {
+  "title": "Answers 8.7: routes to benzoic acid",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Answers · p. 258",
+  "content_type": "diagram",
+  "summary": "Ethylbenzene, acetophenone, bromobenzene and styrene to benzoic acid.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Answers 8.7: routes to benzoic acid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-in87-i",
+    "description": "Ethylbenzene, acetophenone, bromobenzene and styrene to benzoic acid.",
+    "labels": []
+   }
+  ]
+ }
+}

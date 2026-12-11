@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p02-fig1",
+ "name": "Fig. 5.1 Iron filings around a bar magnet",
+ "fingerprint": {
+  "sha": "acc3c280829635e9395a7957e83508e291d21a744fc66497b15f54af028c6f97",
+  "dhash": "aea474e6acad155aac6a369a9a5896ba8d271196a187a1e6aaab51b6b9cb98f6a4491332b19b88e49d56c662aa64d362a15dcc36a55a662ab2f985669b58893a966c8176995b0b7a855b1895a27271adab6a93a58a8b5339aa25174eab29548484563122a753369029b64a9468315194685a0d5122526e4be45232c222d93200",
+  "aspect": 0.54
+ },
+ "image": "phy12-ch5-magnetism-p02-fig1.jpg",
+ "result": {
+  "title": "Fig. 5.1 Iron filings around a bar magnet",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.1–5.2.1 · p. 137",
+  "content_type": "diagram",
+  "summary": "Filings align along the field; the pattern shows the bar magnet is a magnetic dipole.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.1 Iron filings around a bar magnet",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "filings",
+    "description": "Filings align along the field; the pattern shows the bar magnet is a magnetic dipole.",
+    "labels": []
+   }
+  ]
+ }
+}

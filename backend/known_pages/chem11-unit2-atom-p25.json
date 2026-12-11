@@ -1,0 +1,79 @@
+{
+ "id": "chem11-unit2-atom-p25",
+ "name": "Structure of Atom p.53",
+ "fingerprint": {
+  "sha": "ff0dca98d96a20d789b14e4d596c00ab0c90658db11223e2e6c33adbba906844",
+  "dhash": "48029155b1e0e52a89ccc5358bccca15af88e3299598d56da9f898deca48e58cacacd9bca328c938aa2acce334d4cc8d6a4ccb453354ca1286a8b9063888a54a65908b4b458c8a543718b4844a58a50a95a4808d35acc9ad464cb6ab5c4c922d5aa8e876ad14ea533554ca495d50b57700000000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p25.jpg",
+ "result": {
+  "title": "Quantum mechanical model; Schrödinger equation",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6 · p. 53",
+  "content_type": "text",
+  "summary": "Quantum mechanics, developed by Heisenberg and Schrödinger in 1926, describes microscopic particles with wave and particle properties. Solving Schrödinger's equation for hydrogen gives quantised energies and wave functions.",
+  "key_points": [
+   "Classical (Newtonian) mechanics works for macroscopic objects but fails for electrons, atoms and molecules.",
+   "Quantum mechanics deals with microscopic objects that have both wave-like and particle-like properties; for large objects it gives classical results.",
+   "Developed in 1926 by Werner Heisenberg and Erwin Schrödinger; Schrödinger won the 1933 Nobel Prize.",
+   "Schrödinger equation: Ĥψ = Eψ, where Ĥ (Hamiltonian) includes kinetic energies and attractive and repulsive potentials.",
+   "Solving it gives the energies E and the wave functions ψ.",
+   "For hydrogen, the solutions are described by three quantum numbers: n, l and mₗ."
+  ],
+  "flowchart": {
+   "title": "From Schrödinger equation to orbitals",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Write total energy (Hamiltonian Ĥ)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Solve Ĥψ = Eψ",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Allowed energies E",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Wave functions ψ",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Labelled by n, l, mₗ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 53
+ }
+}

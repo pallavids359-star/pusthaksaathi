@@ -1,0 +1,60 @@
+{
+ "id": "phy12-ch3-current-electricity-p05-fig1",
+ "name": "Fig. 3.3 Electron moving from A to B through repeated collisions",
+ "fingerprint": {
+  "sha": "e6327cc7bfcf81860a61be9c18bab78800dc68687d74b609df8cb5b38710de16",
+  "dhash": "8f80148076d4a1f0626ac03800358000205b0109000f2000000e8f4b005948437fb1a000e160d0211ec06800013c34001607f8002c80180059040000b2000000600d0000c01e000024164512000000008cab2992b4aa5121b32755adc8c69cdae13b722ab0a3569292e454563297a92294a4a922d94db524c973159cccc9b568",
+  "aspect": 0.653
+ },
+ "image": "phy12-ch3-current-electricity-p05-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.3 Electron moving from A to B through repeated collisions",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.4–3.5 · p. 85",
+  "content_type": "diagram",
+  "summary": "Full lines: random path A → B; dotted: with a field the electron ends at B′, a slight drift opposite to E.",
+  "key_points": [
+   "A: Start",
+   "B: End without field",
+   "B′: End with field",
+   "E: Applied field"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.3 Electron moving from A to B through repeated collisions",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "drift",
+    "description": "Full lines: random path A → B; dotted: with a field the electron ends at B′, a slight drift opposite to E.",
+    "labels": [
+     {
+      "name": "A",
+      "description": "Start"
+     },
+     {
+      "name": "B",
+      "description": "End without field"
+     },
+     {
+      "name": "B′",
+      "description": "End with field"
+     },
+     {
+      "name": "E",
+      "description": "Applied field"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p20-fig1",
+ "name": "Fig. 6.21(b) Couple on a compass needle",
+ "fingerprint": {
+  "sha": "164d2d6432b2e5e78854bb9d40dfd587d834a125d471568e042b6ac1540d683e",
+  "dhash": "000001600006016400601172030e00d93078e00407803f03780501c988c32c4e080f41c0be011e01c1f16018640f0180b44718005c0680007c8680000406800000068000040680000006800000068000000680000006800000068000000680000006800000068000000e800000169000000cc0000052a00000533200005cc000",
+  "aspect": 1.221
+ },
+ "image": "phy11-ch6-rotation-p20-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.21(b) Couple on a compass needle",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8–6.8.1 · p. 111",
+  "content_type": "diagram",
+  "summary": "Earth's magnetic field exerts equal and opposite forces on the poles.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.21(b) Couple on a compass needle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "couple-compass",
+    "description": "Earth's magnetic field exerts equal and opposite forces on the poles.",
+    "labels": []
+   }
+  ]
+ }
+}

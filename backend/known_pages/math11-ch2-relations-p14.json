@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch2-relations-p14",
+ "name": "Relations and Functions p.37",
+ "fingerprint": {
+  "sha": "3115f530bbd23e2d868329f51ded6c8bac18c23c4dde75f897da28a596e3b66d",
+  "dhash": "0000000500000000000000000000d4900000d49049cb14201541716074c65650649553904120895055519ad03b44006041a05a80c5432600a5ce1c60931c30009134e200ddc3c20003474000331a60009470280019a390801b9111a0dd4c9160b8b35c0031b2d40039594000295325000c8f23000002000000000000001a0000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch2-relations-p14.jpg",
+ "result": {
+  "title": "Algebra of real functions; Examples 16–17",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.2 · p. 37",
+  "content_type": "text",
+  "summary": "Subtraction, scalar multiple, product and quotient of functions are defined pointwise (quotient needs g(x) ≠ 0). Example 16: f = x², g = 2x + 1. Example 17: f = g = √x.",
+  "key_points": [
+   "(f − g)(x) = f(x) − g(x); (αf)(x) = αf(x); (fg)(x) = f(x)g(x).",
+   "(f/g)(x) = f(x)/g(x), provided g(x) ≠ 0.",
+   "Ex 16: (f + g) = x² + 2x + 1; (f − g) = x² − 2x − 1; fg = 2x³ + x²; f/g = x²/(2x + 1), x ≠ −1/2.",
+   "Ex 17 (x ≥ 0): f + g = 2√x; f − g = 0; fg = x; f/g = 1 (x ≠ 0)."
+  ],
+  "flowchart": {
+   "title": "Combining two functions",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Same domain X",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Add / subtract / multiply values at each x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Divide only where g(x) ≠ 0",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "New function on X",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 37
+ }
+}

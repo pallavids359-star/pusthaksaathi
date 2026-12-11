@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p28-fig1",
+ "name": "Ring substitution in benzoic acid",
+ "fingerprint": {
+  "sha": "f580f23bf692fbcd17a8f03c411df39fb6ee975ba37f5b5614592985c73e83d1",
+  "dhash": "c8b00000c830b02cc830b02ec030302e8020300ea0202008a020200ca020200da4a0200d8964a02d9474602dd651651c52515794525056964051529a7111535a751150a2c0d15de281705034966d505cba2d641e9a2c64291e1ca02900060003000000880000002800000295002005d1010205e9078481e90be480000bb480a8",
+  "aspect": 5.374
+ },
+ "image": "chem12-unit8-carbonyl-p28-fig1.jpg",
+ "result": {
+  "title": "Ring substitution in benzoic acid",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.4–8.10 · p. 254",
+  "content_type": "diagram",
+  "summary": "Nitration and bromination at the meta position.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Ring substitution in benzoic acid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ring-nitration",
+    "description": "Nitration and bromination at the meta position.",
+    "labels": []
+   }
+  ]
+ }
+}

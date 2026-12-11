@@ -1,0 +1,65 @@
+{
+ "id": "chem12-unit8-carbonyl-p04-fig2",
+ "name": "Table 8.1 Common and IUPAC names of some aldehydes and ketones",
+ "fingerprint": {
+  "sha": "555a1afbfbff61f585472971436d22413a6ab013f6409b39b8b1c4d9be21ae09",
+  "dhash": "e32b35703c1b99b22c1b49b0d144d741c1805680c7e11811c1f19801d9dcbc81d40a300169db588c3174d2eaf4e19941ccf19849d2c31801d1c53b41510c3001a19838b1c1f038f951103001d1403d14a120381dc1c43c41458036a14f003001c5003041dcc93901d4c43d1151643681e1003001a5c53ca1512636a1d8983811",
+  "aspect": 1.156
+ },
+ "image": "chem12-unit8-carbonyl-p04-fig2.jpg",
+ "result": {
+  "title": "Table 8.1 Common and IUPAC names of some aldehydes and ketones",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · Table 8.1 · p. 230",
+  "content_type": "diagram",
+  "summary": "Structures with common and IUPAC names for 9 aldehydes and 4 ketones.",
+  "key_points": [
+   "Methanal: Formaldehyde",
+   "Ethanal: Acetaldehyde",
+   "Prop-2-enal: Acrolein",
+   "Pentan-2-one: Methyl n-propyl ketone",
+   "4-Methylpent-3-en-2-one: Mesityl oxide"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 8.1 Common and IUPAC names of some aldehydes and ketones",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-table81",
+    "description": "Structures with common and IUPAC names for 9 aldehydes and 4 ketones.",
+    "labels": [
+     {
+      "name": "Methanal",
+      "description": "Formaldehyde"
+     },
+     {
+      "name": "Ethanal",
+      "description": "Acetaldehyde"
+     },
+     {
+      "name": "Prop-2-enal",
+      "description": "Acrolein"
+     },
+     {
+      "name": "Pentan-2-one",
+      "description": "Methyl n-propyl ketone"
+     },
+     {
+      "name": "4-Methylpent-3-en-2-one",
+      "description": "Mesityl oxide"
+     }
+    ]
+   }
+  ]
+ }
+}

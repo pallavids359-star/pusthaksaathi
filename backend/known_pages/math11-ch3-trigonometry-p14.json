@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch3-trigonometry-p14",
+ "name": "Trigonometric Functions p.56",
+ "fingerprint": {
+  "sha": "bdf943bfa33b8ff3bb39a04d136b0fd2e4ec0007e559221f4192000d8bf36463",
+  "dhash": "40000000000000000000000012000000338100003912040001b22d0011932d0a3c89669b1a60000019a6d34919a6f603306a768e10640c18106c3860125c79800064a38018070e00002638403990d00019ab9340002d134012dc800010cc80021cca80001b15b5c21938a682002ba6800000000000008000000000000000d000",
+  "aspect": 0.569
+ },
+ "image": "math11-ch3-trigonometry-p14.jpg",
+ "result": {
+  "title": "Examples 6–8",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3 · p. 56",
+  "content_type": "text",
+  "summary": "Example 6 ends with tan x = 4/3, cot x = 3/4. Example 7: cot x = −5/12 in quadrant II gives tan x = −12/5, sec x = −13/5, cos x = −5/13, sin x = 12/13, cosec x = 13/12. Example 8: sin(31π/3) = √3/2.",
+  "key_points": [
+   "Ex 6: tan x = sin x/cos x = 4/3, cot x = 3/4.",
+   "Ex 7: tan x = −12/5; sec²x = 1 + 144/25 = 169/25; in II sec x = −13/5, cos x = −5/13.",
+   "sin x = tan x cos x = 12/13; cosec x = 13/12.",
+   "Ex 8: sin(31π/3) = sin(10π + π/3) = sin(π/3) = √3/2."
+  ],
+  "flowchart": {
+   "title": "Finding the other five",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Use the given ratio",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Pythagorean identity",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Choose the sign by quadrant",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Take reciprocals",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 56
+ }
+}

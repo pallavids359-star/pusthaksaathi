@@ -1,0 +1,95 @@
+{
+ "id": "phy11-ch6-rotation-p21",
+ "name": "Systems of Particles and Rotational Motion p.112",
+ "fingerprint": {
+  "sha": "b38059c89fb28daf5a0ec18803da75d6f416eadd5ffa6b4a038021a23bba249c",
+  "dhash": "949ae50d188ae915aab0fa552224aa482801d4582e30758324a4d4c934acd4511264e5517240d47012b495a2e85887838d7a8ca928aab8a656303d205db4cda43556030082261d80024831b0be18b018f280250c7ac06f820e10f0b81e00f1b032400fa1200000005590aa5175665c9036001c600008000002000420000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p21.jpg",
+ "result": {
+  "title": "Centre of gravity",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · p. 112",
+  "content_type": "both",
+  "summary": "A cardboard balances on a pencil tip at its centre of gravity G, where the total gravitational torque is zero. In uniform gravity Σmᵢrᵢ = 0 about G, so the CG coincides with the CM. Hanging the body from different points also locates the CG.",
+  "key_points": [
+   "The pencil tip supplies an upward force equal to Mg: translational equilibrium (Fig. 6.24).",
+   "Rotational equilibrium: total torque of the forces mᵢg about G is zero.",
+   "τ_g = Σrᵢ × mᵢg = 0 (Eq. 6.33) defines the CG.",
+   "With g the same everywhere: Σmᵢrᵢ = 0 about G → CG = CM.",
+   "Fig. 6.25: suspend from A — the vertical AA₁ passes through the CG; repeat from B and C — the lines meet at G."
+  ],
+  "flowchart": {
+   "title": "Finding the CG by suspension",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Hang from A, draw the vertical",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Hang from B, draw the vertical",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Hang from C (check)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Lines meet at G",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.24 Balancing a cardboard on the tip of a pencil",
+    "box_2d": [
+     580,
+     220,
+     765,
+     455
+    ],
+    "model": "rotation",
+    "scene": "com-pencil",
+    "description": "The point of support G is the centre of gravity; R = Mg.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.25 Determining the centre of gravity of an irregular body",
+    "box_2d": [
+     500,
+     545,
+     805,
+     860
+    ],
+    "model": "rotation",
+    "scene": "com-cardboard",
+    "description": "Verticals through the suspension points A, B, C meet at G.",
+    "labels": []
+   }
+  ],
+  "page_no": 112
+ }
+}

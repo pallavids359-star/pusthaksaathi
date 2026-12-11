@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p02-fig1",
+ "name": "Fig 2.2 Licence plate codes",
+ "fingerprint": {
+  "sha": "71eea0e3f705e5838864a2c913e22389ac2913eb87ca33c00115af8b97da58d5",
+  "dhash": "080000c8030025e4280003306940665c6540e64c3b00230c4340219c2b40e4d46900ac646341a1146942a1344340e314035ce6542b1220046b3323046b45a43429606004033220144758a0144d4ca0142b66600c1cb1a93444b1a95364a5d25932c1b035199005008c202011c6038900600b4d20300b6d201003690080000000",
+  "aspect": 0.981
+ },
+ "image": "math11-ch2-relations-p02-fig1.jpg",
+ "result": {
+  "title": "Fig 2.2 Licence plate codes",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.2 · p. 25",
+  "content_type": "diagram",
+  "summary": "3 states × 3 codes = 9 codes.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.2 Licence plate codes",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "cart-plates",
+    "description": "3 states × 3 codes = 9 codes.",
+    "labels": []
+   }
+  ]
+ }
+}

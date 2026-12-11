@@ -1,0 +1,78 @@
+{
+ "id": "bio11-ch16-excretory-p12",
+ "name": "Excretory Products and their Elimination p.216",
+ "fingerprint": {
+  "sha": "fe92f5b350ba45017124974c410ab2b8d0758b2c6d1a60f649496d95248e9b97",
+  "dhash": "16000b0060000000486acc00929b240096312800339650004ad25c004d2000000b91580004947000448e400079770000e2965800b0d00000c74000000d00000072000000600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008c00000022000000",
+  "aspect": 0.46
+ },
+ "image": "bio11-ch16-excretory-p12.jpg",
+ "result": {
+  "title": "Exercises 8–12",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · Exercises · p. 216",
+  "content_type": "text",
+  "summary": "Exercises 8–12 on osmoregulation, nitrogenous wastes, the JGA and naming/filling in key terms. Short answers from the chapter are given below.",
+  "key_points": [
+   "Q8 Osmoregulation: regulation of the ionic and fluid volume (water and salt balance) of body fluids.",
+   "Q9 Terrestrial animals must conserve water; ammonia is very toxic and needs a lot of water to remove, so they excrete less toxic urea or uric acid.",
+   "Q10 JGA: senses a fall in GFR/blood pressure and releases renin (renin–angiotensin–aldosterone), restoring GFR and blood pressure.",
+   "Q11 (a) Amphioxus (b) Columns of Bertini (c) Vasa recta.",
+   "Q12 (a) impermeable; permeable (b) ADH (c) nitrogenous wastes (d) 25–30 g."
+  ],
+  "flowchart": {
+   "title": "Q9: why terrestrial animals are not ammonotelic",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Living on land",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Water must be conserved",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Ammonia: most toxic, needs much water",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Convert to less toxic wastes",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Ureotelic or uricotelic",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 216
+ }
+}

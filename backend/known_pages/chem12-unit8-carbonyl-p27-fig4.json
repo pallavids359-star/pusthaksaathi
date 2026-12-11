@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p27-fig4",
+ "name": "Hell–Volhard–Zelinsky reaction",
+ "fingerprint": {
+  "sha": "50fd7266b95752301672fe19c09acf69b44500d5154fbf89ca116950a6a9437c",
+  "dhash": "05a9000015b6480001b54000914a4e60914a36645924956458000c64c5c82f6041080200110806400548020001400200000002000000000000000600000006000000020000000600000006400000000000000d0000000d4000000e4000000d4000000d800000020000000101000004520000032900000f2900000d9b00000d0b",
+  "aspect": 4.594
+ },
+ "image": "chem12-unit8-carbonyl-p27-fig4.jpg",
+ "result": {
+  "title": "Hell–Volhard–Zelinsky reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2–8.9.4 · p. 253",
+  "content_type": "diagram",
+  "summary": "α-Halogenation with X₂ and red phosphorus.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Hell–Volhard–Zelinsky reaction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-hvz",
+    "description": "α-Halogenation with X₂ and red phosphorus.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "phy12-ch3-current-electricity-p22",
+ "name": "Current Electricity p.102",
+ "fingerprint": {
+  "sha": "d278c66763bc17bb28798a9f0ab4c5bdbb0b08d8593c899a8700fe072acb8e82",
+  "dhash": "18080000990800001a3000005d4800041d88040801b94ba805a6824805b734a805b2136805b2800805b4286805b0806805b1018805b4d32805b18e6805b3186805b4110805b8626805b9886805b9110805bcc04801bc0c0807b1621007a262d007bd095007b858a007ba94a007b9832007b99c401bb815a01ba0601000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p22.jpg",
+ "result": {
+  "title": "Example 3.7 solution; summary (1–3)",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Example 3.7 · Summary · p. 102",
+  "content_type": "text",
+  "summary": "Three mesh equations give I_g = 4.87 mA. The summary begins: current is net charge per unit time; a steady current needs a source of emf; Ohm's law V = RI.",
+  "key_points": [
+   "Mesh BADB: 20I₁ + 3I_g − 12I₂ = 0; mesh BCDB: 2I₁ − 6I_g − I₂ = 0; mesh ADCEA: 13I₂ + I_g = 2.",
+   "These give I₂ = 31.5 I_g, then 410.5 I_g = 2 → I_g = 4.87 mA.",
+   "Summary 1: current through an area = net charge passing per unit time.",
+   "Summary 2: a steady current needs a closed circuit and a source; emf = work done per unit charge by the source (a voltage, not a force).",
+   "Summary 3: Ohm's law V = RI; 1 Ω = 1 V A⁻¹."
+  ],
+  "flowchart": {
+   "title": "Example 3.7",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Mesh BADB",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Mesh BCDB",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Mesh ADCEA",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "I₂ = 31.5 I_g",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "I_g = 4.87 mA",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 102
+ }
+}

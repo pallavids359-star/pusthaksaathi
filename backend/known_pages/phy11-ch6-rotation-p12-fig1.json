@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p12-fig1",
+ "name": "Example 6.4 scalar and vector products",
+ "fingerprint": {
+  "sha": "c9e7e0eea99d64df3a4675b742a8116e741d1f51174b425d87c98a1448e63dc2",
+  "dhash": "314590254e9b58d95a8aa9b57c8ca9354d326a4552db4e49528d0ec952ada6cd58962ecd52965d45529642b9489240454a964005063500058d4c800220000000a2020000900000000000000000804080006d9a401ec912c82cc992c82cc996c8000c06000cd210c003d64000035640000000000000c000000bc800000bc80000",
+  "aspect": 2.059
+ },
+ "image": "phy11-ch6-rotation-p12-fig1.jpg",
+ "result": {
+  "title": "Example 6.4 scalar and vector products",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5–6.6 · p. 103",
+  "content_type": "diagram",
+  "summary": "a = 3î − 4ĵ + 5k̂, b = −2î + ĵ − 3k̂.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.4 scalar and vector products",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "cross-ex64",
+    "description": "a = 3î − 4ĵ + 5k̂, b = −2î + ĵ − 3k̂.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "id": "bio11-ch16-excretory-p03",
+ "name": "Excretory Products and their Elimination p.207",
+ "fingerprint": {
+  "sha": "13ab71cbdaea1856cddd37a46f3d6191c493d99aa5de79f4616a2ff88bca5180",
+  "dhash": "a450904015550006989908e6928a3cf028bd2ed46531079ca4a637bc58933784b59333c8b4bb03d8122c01f02cb726e6189b39c494fb28500000a1c0086b66c600fb922001c3920001c6f27002136270800b2ce00e732ce09bb346009b8746800e2726000c6926a8006186a0930c3ccb96a58ca900000000820824000000d100",
+  "aspect": 0.542
+ },
+ "image": "bio11-ch16-excretory-p03.jpg",
+ "result": {
+  "title": "Kidney structure and the nephron",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 207",
+  "content_type": "both",
+  "summary": "The cortex extends between the medullary pyramids as the Columns of Bertini. Each kidney has nearly one million nephrons, the functional units, each made of a glomerulus and a renal tubule.",
+  "key_points": [
+   "Cortex extends between the medullary pyramids as renal columns called Columns of Bertini (Fig. 16.2).",
+   "Each kidney has nearly one million nephrons, the functional units of the kidney (Fig. 16.3).",
+   "A nephron has two parts: the glomerulus and the renal tubule.",
+   "Glomerulus: a tuft of capillaries formed by the afferent arteriole, a fine branch of the renal artery.",
+   "Blood from the glomerulus is carried away by the efferent arteriole.",
+   "The renal tubule begins with a double-walled cup, Bowman's capsule, which encloses the glomerulus.",
+   "Glomerulus + Bowman's capsule = Malpighian body or renal corpuscle (Fig. 16.4).",
+   "The tubule continues as a highly coiled proximal convoluted tubule (PCT)."
+  ],
+  "flowchart": {
+   "title": "Parts of a nephron",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Nephron (functional unit)",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Glomerulus: tuft of capillaries",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Renal tubule",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Afferent arteriole brings blood in",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Efferent arteriole takes blood out",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Bowman's capsule encloses glomerulus",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Malpighian body (renal corpuscle)",
+     "kind": "end"
+    },
+    {
+     "id": "h",
+     "label": "Continues as PCT",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.2 Longitudinal section of kidney",
+    "box_2d": [
+     148,
+     476,
+     439,
+     877
+    ],
+    "model": "excretory",
+    "scene": "kidney-ls",
+    "description": "Cut kidney showing the renal capsule, cortex, medullary pyramids, renal columns, calyces and renal pelvis, with the renal artery, renal vein and ureter at the hilum.",
+    "labels": [
+     {
+      "name": "Medullary pyramid",
+      "description": "Conical mass of the medulla"
+     },
+     {
+      "name": "Renal column",
+      "description": "Cortex between pyramids (Bertini)"
+     },
+     {
+      "name": "Calyx",
+      "description": "Receives urine from a pyramid"
+     },
+     {
+      "name": "Renal artery",
+      "description": "Brings blood in"
+     },
+     {
+      "name": "Renal vein",
+      "description": "Takes blood out"
+     },
+     {
+      "name": "Renal pelvis",
+      "description": "Funnel-shaped space"
+     },
+     {
+      "name": "Ureter",
+      "description": "Carries urine away"
+     },
+     {
+      "name": "Cortex",
+      "description": "Outer zone"
+     },
+     {
+      "name": "Renal capsule",
+      "description": "Tough outer layer"
+     }
+    ]
+   },
+   {
+    "caption": "Figure 16.3 Nephron with blood vessels, duct and tubule",
+    "box_2d": [
+     510,
+     118,
+     885,
+     749
+    ],
+    "model": "excretory",
+    "scene": "nephron",
+    "description": "A nephron: glomerulus inside Bowman's capsule, PCT, Henle's loop (descending and ascending limbs), DCT and collecting duct, with the afferent and efferent arterioles and the vasa recta.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Brings blood to the glomerulus"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Takes blood away"
+     },
+     {
+      "name": "Glomerulus",
+      "description": "Capillary tuft"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Cup around glomerulus"
+     },
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "Main site of reabsorption"
+     },
+     {
+      "name": "Distal convoluted tubule",
+      "description": "Conditional reabsorption"
+     },
+     {
+      "name": "Descending limb of loop of Henle",
+      "description": "Permeable to water"
+     },
+     {
+      "name": "Ascending limb of loop of Henle",
+      "description": "Impermeable to water"
+     },
+     {
+      "name": "Vasa recta",
+      "description": "U-shaped vessel along the loop"
+     },
+     {
+      "name": "Collecting duct",
+      "description": "Receives many DCTs"
+     }
+    ]
+   }
+  ],
+  "page_no": 207
+ }
+}

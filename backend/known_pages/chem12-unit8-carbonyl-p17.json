@@ -1,0 +1,96 @@
+{
+ "id": "chem12-unit8-carbonyl-p17",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.243",
+ "fingerprint": {
+  "sha": "fea25c3ae58668a68a4dc852466a1ab01b9458eb5d02c1285b2c2e588c5d0678",
+  "dhash": "03c646e20082dd4201652e2000d5c2a100600f40887815a36514a1b37111212b591188c36c29a1d3632c607b7e2840c374a9838b5a0c8e0b74d6140b1058700b59b9400b5693000b5e84000b71b500033878800b25ca408b87911624e60524b476524ac41729368b1689a4ad0695931d0744ba490003465101000800000c8000",
+  "aspect": 0.63
+ },
+ "image": "chem12-unit8-carbonyl-p17.jpg",
+ "result": {
+  "title": "Electrophilic substitution; uses of aldehydes and ketones",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4–8.5 · p. 243",
+  "content_type": "both",
+  "summary": "Aromatic aldehydes and ketones undergo electrophilic substitution; the carbonyl group is deactivating and meta-directing. Aldehydes and ketones are important solvents, starting materials and flavours.",
+  "key_points": [
+   "Benzaldehyde + HNO₃/H₂SO₄ (273–283 K) → m-nitrobenzaldehyde.",
+   "Intext 8.4 (answers): (i) butanone < propanone < propanal < ethanal; (ii) acetophenone < p-tolualdehyde < benzaldehyde < p-nitrobenzaldehyde.",
+   "Intext 8.5: cyclopentanone + NH₂OH → oxime; cyclohexanone + 2,4-DNPH → 2,4-DNP derivative; RCH=CHCHO + semicarbazide → semicarbazone; acetophenone + CH₃CH₂NH₂ → imine.",
+   "Formalin (40% HCHO) preserves biological specimens; HCHO makes bakelite and urea-formaldehyde glues.",
+   "Acetaldehyde → acetic acid, ethyl acetate, vinyl acetate, polymers, drugs. Benzaldehyde: perfumery and dyes.",
+   "Acetone and ethyl methyl ketone are industrial solvents; butyraldehyde, vanillin, acetophenone and camphor are known for odours and flavours."
+  ],
+  "flowchart": {
+   "title": "Reactivity in nucleophilic addition (Intext 8.4)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Most hindered, most e⁻-rich: least reactive",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Ketones < aldehydes",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Electron-donating groups lower reactivity",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Electron-withdrawing (NO₂) raises it",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Nitration of benzaldehyde",
+    "box_2d": [
+     150,
+     330,
+     240,
+     780
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-nitration-ald",
+    "description": "–CHO directs the nitro group to the meta position.",
+    "labels": []
+   },
+   {
+    "caption": "Intext Question 8.5 reactions",
+    "box_2d": [
+     400,
+     180,
+     640,
+     560
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-in85-i",
+    "description": "Four reactions with ammonia derivatives.",
+    "labels": []
+   }
+  ],
+  "page_no": 243
+ }
+}

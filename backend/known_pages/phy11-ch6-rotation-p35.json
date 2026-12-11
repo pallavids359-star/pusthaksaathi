@@ -1,0 +1,71 @@
+{
+ "id": "phy11-ch6-rotation-p35",
+ "name": "Systems of Particles and Rotational Motion p.126",
+ "fingerprint": {
+  "sha": "cd27bef60ba5f55ed3bebdb3cd7ebca4362ac80b70034f0fb928112663bd0dbb",
+  "dhash": "458e6d29d492c926d9b51234c5891942d43198a572d325a966255345e4c4dcb36ec96c96cb5315d8e2324a52cd229b94cd0f5d25d94b6a17c9485449d6c8a4ccd50b2a9ac99244ddd8b2a00004a0084802c000000b0000006c000000e00000008000000000000000000000000000000000000000001000000000000000360000",
+  "aspect": 0.543
+ },
+ "image": "phy11-ch6-rotation-p35.jpg",
+ "result": {
+  "title": "Exercises 6.10–6.17",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Exercises · p. 126",
+  "content_type": "text",
+  "summary": "Exercises on torque and angular speed, rotational energy, conservation of angular momentum, power and centres of gravity. Short answers are below.",
+  "key_points": [
+   "6.10 α = τ/I: I_sphere = 2MR²/5 < I_hollow cylinder = MR², so the solid sphere gains the greater angular speed (2.5×).",
+   "6.11 I = ½ × 20 × 0.25² = 0.625 kg m²; KE = ½Iω² = 3125 J; L = Iω = 62.5 J s.",
+   "6.12 (a) ω₂ = ω₁ × I₁/I₂ = 40 × 5/2 = 100 rev/min. (b) KE ∝ L²/I → new KE = 2.5 × initial; the extra comes from the child's internal (muscular) energy.",
+   "6.13 Hollow cylinder I = MR² = 0.48 kg m²; τ = 30 × 0.4 = 12 N m; α = 25 rad/s²; a = Rα = 10 m/s².",
+   "6.14 P = τω = 180 × 200 = 36 kW.",
+   "6.15 Remaining disc: CG at R/6 from the original centre, on the side opposite the hole.",
+   "6.16 10 g × (45 − 12) = m × (50 − 45) → m = 66 g.",
+   "6.17 KE_trans = ½(5.30×10⁻²⁶)(500)² = 6.63×10⁻²¹ J; KE_rot = 4.42×10⁻²¹ J = ½Iω² → ω ≈ 6.75×10¹² rad/s."
+  ],
+  "flowchart": {
+   "title": "Exercise 6.12",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "No external torque: I₁ω₁ = I₂ω₂",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "I₂ = (2/5)I₁",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "ω₂ = 2.5 ω₁ = 100 rpm",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "KE = L²/2I rises 2.5 times",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 126
+ }
+}

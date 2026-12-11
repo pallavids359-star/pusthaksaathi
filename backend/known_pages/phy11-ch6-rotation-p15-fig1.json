@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p15-fig1",
+ "name": "Fig. 6.18 τ = r × F",
+ "fingerprint": {
+  "sha": "93dbc7480df26f2e81aa83bf28c2669d1ee887307ce509ba2edb2fc561c6bdf2",
+  "dhash": "05d0000000d0000000d0000000d0000000d0000000d0000000d0000000d0000004d0000010d0000058d000002cd0000004d0000814d0000c06d000290ad000180a5400b3035048b9055483c0050c5f030591d1200187020007c8768806c74d2809321800165852082cdc240058ce8800b202d000600000009000800010000000",
+  "aspect": 0.928
+ },
+ "image": "phy11-ch6-rotation-p15-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.18 τ = r × F",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.7.1–6.7.2 · p. 106",
+  "content_type": "diagram",
+  "summary": "τ is perpendicular to the plane of r and F; r sin θ is the lever arm.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.18 τ = r × F",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "torque",
+    "description": "τ is perpendicular to the plane of r and F; r sin θ is the lever arm.",
+    "labels": []
+   }
+  ]
+ }
+}

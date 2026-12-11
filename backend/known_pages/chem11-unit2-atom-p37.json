@@ -1,0 +1,111 @@
+{
+ "id": "chem11-unit2-atom-p37",
+ "name": "Structure of Atom p.65",
+ "fingerprint": {
+  "sha": "82e8bb1480dde7d14925ceccb871588646a14e47c3a171410f7987789efd4ebe",
+  "dhash": "6010100d0cce6d625d0c28f25468874962e21eac60a498987a121d1056b48d68656483a572c89a3c792c3d6069acef7168b8c36d59b41e844e4c989468bc7d206ab8c731698a992d6b561924666c9f106964ad2062c023000e0b04111c0000001800000000000000000000000000000000028000000000000006800000020000",
+  "aspect": 0.601
+ },
+ "image": "chem11-unit2-atom-p37.jpg",
+ "result": {
+  "title": "Causes of extra stability of half-filled and filled subshells",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.6 · p. 65",
+  "content_type": "both",
+  "summary": "Completely filled and half-filled subshells are more stable because of the symmetrical distribution of electrons and the larger exchange energy.",
+  "key_points": [
+   "Symmetry leads to stability: filled or half-filled subshells have a symmetrical distribution of electrons.",
+   "Electrons in the same subshell shield each other relatively little, so they are held more strongly by the nucleus.",
+   "Exchange energy: electrons with the same spin in degenerate orbitals exchange positions, releasing energy.",
+   "The number of exchanges is maximum for half-filled or full subshells, so exchange energy and stability are maximum.",
+   "For d⁵: electron 1 has 4 exchanges, electron 2 has 3, electron 3 has 2, electron 4 has 1 — 10 in all (Fig. 2.18).",
+   "Exchange energy is the basis of Hund's rule (parallel spins as far as possible).",
+   "Extra stability comes from (i) small shielding, (ii) smaller coulombic repulsion and (iii) larger exchange energy."
+  ],
+  "flowchart": {
+   "title": "Why d⁵ and d¹⁰ are stable",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Symmetrical distribution of electrons",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Little mutual shielding",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Many parallel-spin exchanges",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Large exchange energy",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Extra stability (Cr, Cu)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.18 Possible exchanges for a d⁵ configuration",
+    "box_2d": [
+     72,
+     85,
+     686,
+     951
+    ],
+    "model": "atom",
+    "scene": "aufbau-24",
+    "description": "Five d boxes with parallel-spin electrons; arrows show 4, 3, 2 and 1 exchanges by electrons 1 to 4.",
+    "labels": [
+     {
+      "name": "4 exchanges by electron 1",
+      "description": ""
+     },
+     {
+      "name": "3 exchanges by electron 2",
+      "description": ""
+     },
+     {
+      "name": "2 exchanges by electron 3",
+      "description": ""
+     },
+     {
+      "name": "1 exchange by electron 4",
+      "description": "Total 10"
+     }
+    ]
+   }
+  ],
+  "page_no": 65
+ }
+}

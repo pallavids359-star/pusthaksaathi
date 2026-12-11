@@ -1,0 +1,106 @@
+{
+ "id": "phy12-ch5-magnetism-p06",
+ "name": "Magnetism and Matter p.141",
+ "fingerprint": {
+  "sha": "8236394479954f23c02e44a681897d55aa9ef6a7377356f92fe55ae928139f98",
+  "dhash": "0000600300006422000078c020007e100000663064b698007aba10007449d8627116861272172520705307007483070036912580696c5a40692dca406d5a8a406c1b3a406a586a4068d98a4068628a4068c62a4068ec0a4068728a406eb80a4069904a406b6d9a406c6532406ca98a406d8e0a40692a6a706c29ca7000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p06.jpg",
+ "result": {
+  "title": "Table 5.1 The dipole analogy; Example 5.2",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.4 · Example 5.2 · p. 141",
+  "content_type": "both",
+  "summary": "Table 5.1 pairs electric and magnetic dipole results. Example 5.2 asks which arrangements of two needles P and Q are in equilibrium (Fig. 5.4).",
+  "key_points": [
+   "Electrostatics ↔ magnetism: 1/ε0 ↔ μ0; p ↔ m.",
+   "Equatorial field (short dipole): −p/4πε0r³ ↔ −μ0m/4πr³.",
+   "Axial field: 2p/4πε0r³ ↔ μ0 2m/4πr³.",
+   "Torque: p × E ↔ m × B; energy: −p·E ↔ −m·B.",
+   "Ex 5.2: B_P = −(μ0/4π) m_P/r³ on the normal bisector, (μ0/4π) 2m_P/r³ on the axis.",
+   "Equilibrium is stable when m_Q ∥ B_P and unstable when antiparallel."
+  ],
+  "flowchart": {
+   "title": "Example 5.2 method",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find B of P at Q's position",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Compare with m_Q",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "m_Q ⊥ B: torque, no equilibrium",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "∥: stable; antiparallel: unstable",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "U = −m_Q·B_P",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 5.1 The dipole analogy",
+    "box_2d": [
+     210,
+     95,
+     385,
+     875
+    ],
+    "model": "magnetism",
+    "scene": "analogy",
+    "description": "Electric and magnetic dipoles side by side: fields, torque and energy.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.4 Example 5.2: needle P and positions Q₁–Q₆",
+    "box_2d": [
+     530,
+     265,
+     730,
+     530
+    ],
+    "model": "magnetism",
+    "scene": "dipoles",
+    "description": "Choose a position of Q to see the field of P there, the torque and the equilibrium.",
+    "labels": []
+   }
+  ],
+  "page_no": 141
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "chem11-unit2-atom-p24",
+ "name": "Structure of Atom p.52",
+ "fingerprint": {
+  "sha": "be1fc30de8833f88d0294d7319511828f9f98b36394de1927799bf8a13bd2fe8",
+  "dhash": "018c830ea40ad8293a58d912339ad715d494f0a14d2ce4b12b5ce46a24c4cf98a000c2ccfc40d0b868a0d260f2b4d249769ad9096b42de20e609ecc84a34c4a6ad94c7326b0ed5581234cc225258872b4564de9bca84c62ac614cbab9824c8caa0e0b32487a4d509d384d9750040c73700000000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p24.jpg",
+ "result": {
+  "title": "Uncertainty examples and failure of the Bohr model",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.5.2 · p. 52",
+  "content_type": "text",
+  "summary": "For an electron the uncertainty is huge, so fixed Bohr orbits cannot be true. Bohr's model ignores the wave nature of the electron and contradicts the uncertainty principle.",
+  "key_points": [
+   "For a milligram object Δv·Δx ≈ 10⁻²⁸ m² s⁻¹: insignificant.",
+   "For an electron Δv·Δx ≈ 10⁻⁴ m² s⁻¹: locating it to 10⁻⁸ m makes Δv ≈ 10⁴ m s⁻¹, too large for fixed orbits.",
+   "Exact statements of position and momentum are replaced by probabilities in the quantum mechanical model.",
+   "Problem 2.15: locating an electron within 0.1 Å → Δv = 5.79 × 10⁶ m s⁻¹.",
+   "Problem 2.16: 40 g golf ball at 45 m/s with 2% speed accuracy → Δx = 1.46 × 10⁻³³ m (meaningless for large bodies).",
+   "Bohr's model ignores the dual behaviour of matter and contradicts Heisenberg's principle — the reasons it fails."
+  ],
+  "flowchart": {
+   "title": "Why Bohr's model fails",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Bohr: electron as particle in fixed orbit",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Ignores wave nature of electron",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Fixed orbit needs exact position and velocity",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Contradicts uncertainty principle",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Replaced by quantum mechanics",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 52
+ }
+}

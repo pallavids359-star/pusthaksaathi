@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p01-fig1",
+ "name": "Fig 2.1 Colours × objects",
+ "fingerprint": {
+  "sha": "575a622324a2cd8bfd8d2d5f316c2ebbf7eba81fe858e6b04779b824db2ccecf",
+  "dhash": "8c0002c88c0002c8140000d0148002c0948002d0148002c0c40000d00c0002c81c0002c8940000d0148002c0148002c0948000d08c0002c0cc0002c80c0000c0948002d0548002c0148002c0148002d02c0002c8ec0006c800800114e99014c0da901655db901555a5241e5912010000016c18910164999001651a9000671a90",
+  "aspect": 0.68
+ },
+ "image": "math11-ch2-relations-p01-fig1.jpg",
+ "result": {
+  "title": "Fig 2.1 Colours × objects",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.1–2.2 · p. 24",
+  "content_type": "diagram",
+  "summary": "2 colours × 3 objects = 6 ordered pairs.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.1 Colours × objects",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "cart-colours",
+    "description": "2 colours × 3 objects = 6 ordered pairs.",
+    "labels": []
+   }
+  ]
+ }
+}

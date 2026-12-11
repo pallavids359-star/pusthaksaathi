@@ -1,0 +1,101 @@
+{
+ "id": "chem11-unit2-atom-p42",
+ "name": "Structure of Atom p.70",
+ "fingerprint": {
+  "sha": "46ee4f1f62e80f89a66d14f7ee609ab6a641a6b66daf8846e33a5924ec3fb319",
+  "dhash": "0000000363222366630620c463310b5252d85934755b5899632e93756568aae566a0c1877b32a0be73d26b746882e352690a8582512a161b715938517268c9147ab3c9006b4e262d712c5c8d66b3265256c62c205da661407a88a4466410a20666d2833360e1a6802865a6802c61a68000028000000000000006800000068000",
+  "aspect": 0.541
+ },
+ "image": "chem11-unit2-atom-p42.jpg",
+ "result": {
+  "title": "Exercises 2.14–2.30",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Exercises · p. 70",
+  "content_type": "text",
+  "summary": "Exercises on Bohr energies, de Broglie wavelengths, configurations and quantum numbers. Short answers are below.",
+  "key_points": [
+   "2.14 Ionising H from n = 5 needs 8.72 × 10⁻²⁰ J, 1/25 of the ground-state ionisation energy.",
+   "2.15 n = 6 → ground state: up to 15 emission lines [n(n − 1)/2]. 2.16 E₅ = −8.72 × 10⁻²⁰ J; r₅ = 1322.5 pm.",
+   "2.17 Longest Balmer line (3 → 2): ν̄ = 15,233 cm⁻¹. 2.18 ΔE (1 → 5) = 2.09 × 10⁻¹⁸ J; λ = 95 nm. 2.19 5.45 × 10⁻¹⁹ J; λ = 3.65 × 10⁻⁵ cm.",
+   "2.20 λ = 3.55 × 10⁻¹¹ m. 2.21 λ = 896.7 nm.",
+   "2.22 Isoelectronic: Na⁺ and Mg²⁺ (10 e⁻); K⁺, Ca²⁺, S²⁻ and Ar (18 e⁻).",
+   "2.23 H⁻ 1s²; Na⁺, O²⁻, F⁻ 1s²2s²2p⁶ · 3s¹ → Z = 11, 2p³ → 7, 3p⁵ → 17 · [He]2s¹ Li, [Ne]3s²3p³ P, [Ar]4s²3d¹ Sc.",
+   "2.24 g orbitals first at n = 5. 2.25 3d: n = 3, l = 2, mₗ = −2 … +2. 2.26 29 protons; [Ar]3d¹⁰4s¹ (copper).",
+   "2.28 n = 3: l = 0, 1, 2; 1p and 3f are impossible, 2s and 2p possible. 2.29 1s, 3p, 4d, 4f. 2.30 Not possible: (a) n = 0, (c) l = 1 with n = 1, (e) l = 3 with n = 3."
+  ],
+  "flowchart": {
+   "title": "Is a set of quantum numbers allowed?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Given n, l, mₗ, mₛ",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "n ≥ 1?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "0 ≤ l ≤ n − 1?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "|mₗ| ≤ l and mₛ = ±½?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Allowed",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Not allowed",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 70
+ }
+}

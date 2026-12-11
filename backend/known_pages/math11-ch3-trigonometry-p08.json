@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p08",
+ "name": "Trigonometric Functions p.50",
+ "fingerprint": {
+  "sha": "1b57c5e9af0ccbd6dac8713f3c665e206ca62cd7e23efdff5c76431e8ccf822f",
+  "dhash": "4000000000000000000000003708000036800000196b24593b2a26c934b690b91b4d0890074c0005030c0002071c004e071d001c0f0c526034b4b1a339c4a3903ad2de2c3116dd97391671083de1a4000de5a48034cc278a3231da6801d34b0013936960033369600133534001b3534001bb4b0000100000000000000001a000",
+  "aspect": 0.6
+ },
+ "image": "math11-ch3-trigonometry-p08.jpg",
+ "result": {
+  "title": "Quadrantal angles; zeros; other functions",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3 · p. 50",
+  "content_type": "text",
+  "summary": "At A, B, C, D the coordinates give cos and sin of 0, π/2, π, 3π/2. sin and cos repeat after 2π. sin x = 0 ⇔ x = nπ; cos x = 0 ⇔ x = (2n + 1)π/2. cosec, sec, tan, cot are defined from sin and cos.",
+  "key_points": [
+   "A(1, 0), B(0, 1), C(−1, 0), D(0, −1): cos 0 = 1, sin π/2 = 1, cos π = −1, sin 3π/2 = −1, cos 2π = 1.",
+   "sin(2nπ + x) = sin x, cos(2nπ + x) = cos x, n ∈ Z.",
+   "sin x = 0 ⇔ x = nπ; cos x = 0 ⇔ x = (2n + 1)π/2.",
+   "cosec x = 1/sin x (x ≠ nπ); sec x = 1/cos x (x ≠ (2n + 1)π/2).",
+   "tan x = sin x/cos x (x ≠ (2n + 1)π/2); cot x = cos x/sin x (x ≠ nπ)."
+  ],
+  "flowchart": {
+   "title": "Zeros of sin and cos",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "sin x = 0",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "P on the x-axis",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "x = nπ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cos x = 0 ⇒ P on y-axis ⇒ x = (2n + 1)π/2",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 50
+ }
+}

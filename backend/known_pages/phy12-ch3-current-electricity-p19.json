@@ -1,0 +1,109 @@
+{
+ "id": "phy12-ch3-current-electricity-p19",
+ "name": "Current Electricity p.99",
+ "fingerprint": {
+  "sha": "c0485f159bc6910c747cd516ff5f37f8c428ee7c1643b2297c1397d9494d0284",
+  "dhash": "00006003000060020000664010006f3020006e2069a94a406ca9a24068db1a406d8c6a406d530a406a130a006a89aa406c942a406c0e5a486a258a486c259a4869253a48799c62407a6990487267104866ee044068183a4068330a406aa68a4069b62a406bc60a406b029a4069eb2a40684a2a4068b68a7068314a7000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p19.jpg",
+ "result": {
+  "title": "Example 3.5 solution; Example 3.6 network",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Example 3.5–3.6 · p. 99",
+  "content_type": "both",
+  "summary": "Using symmetry and the loop ABCC′EA: ε = (5/2)IR, so R_eq = (5/6)R. With R = 1 Ω and 10 V, the total current is 12 A and I = 4 A. Example 3.6 needs Kirchhoff's rules for a general network.",
+  "key_points": [
+   "Paths AA′, AD and AB are symmetric, so each carries I; at A′, B, D the current splits equally (I/2).",
+   "Loop ABCC′EA: −IR − (1/2)IR − IR + ε = 0, so ε = (5/2)IR.",
+   "R_eq = ε/(3I) = (5/6)R = 5/6 Ω.",
+   "Total current 3I = 10/(5/6) = 12 A, so I = 4 A; middle edges carry 2 A.",
+   "Without symmetry, apply Kirchhoff's rules to enough junctions and loops — Example 3.6 (Fig. 3.17)."
+  ],
+  "flowchart": {
+   "title": "Example 3.5",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Symmetry: I in each edge from A",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "I/2 in middle edges",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Loop: ε = (5/2)IR",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "R_eq = 5R/6",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "3I = 12 A, I = 4 A",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.17 Network for Example 3.6",
+    "box_2d": [
+     685,
+     225,
+     890,
+     565
+    ],
+    "model": "physics",
+    "scene": "network",
+    "description": "Network with 4 Ω, 2 Ω, 1 Ω resistors, a 10 V cell and a 5 V cell between A, B, C, D.",
+    "labels": [
+     {
+      "name": "A, B, C, D",
+      "description": "Junctions"
+     },
+     {
+      "name": "10 V",
+      "description": "Main cell"
+     },
+     {
+      "name": "5 V",
+      "description": "Second cell"
+     },
+     {
+      "name": "I₁, I₂, I₃",
+      "description": "Unknown currents"
+     }
+    ]
+   }
+  ],
+  "page_no": 99
+ }
+}

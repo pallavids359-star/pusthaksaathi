@@ -1,0 +1,68 @@
+{
+ "id": "chem11-unit2-atom-p15",
+ "name": "Structure of Atom p.43",
+ "fingerprint": {
+  "sha": "9f81bcd56a96a558ff468e82c11738bf1cebee23b4682114b3ea8e0ac7f28efc",
+  "dhash": "290004059228c202c954d248ad84d0398224fa688764fb24ca14d2b1ec20e11ce820d12cd184e458cda8ed40c094db80c374e50395accc2882a8f4708558f2c19510d308c1d0cc53cb94c014c818d31ac184c3aac344d231d214cda29020f59aa868f5dabb6cf558af08f4458288da0200000000000020000006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p15.jpg",
+ "result": {
+  "title": "Problems 2.6–2.9: photon calculations",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 43",
+  "content_type": "text",
+  "summary": "Worked problems apply E = hν, E = hc/λ and the photoelectric equation.",
+  "key_points": [
+   "Problem 2.6: ν = 5 × 10¹⁴ Hz → E = 3.313 × 10⁻¹⁹ J per photon; one mole of photons = 199.51 kJ mol⁻¹.",
+   "Problem 2.7: 100 W bulb at 400 nm → E = 4.969 × 10⁻¹⁹ J per photon → 2.012 × 10²⁰ photons per second.",
+   "Problem 2.8: 300 nm on sodium (KE 1.68 × 10⁵ J mol⁻¹) → photon energy 3.99 × 10⁵ J mol⁻¹, minimum energy 2.31 × 10⁵ J mol⁻¹ (3.84 × 10⁻¹⁹ J per electron), maximum wavelength 517 nm (green).",
+   "Problem 2.9: ν₀ = 7.0 × 10¹⁴ s⁻¹ and ν = 1.0 × 10¹⁵ s⁻¹ → KE = h(ν − ν₀) = 1.988 × 10⁻¹⁹ J.",
+   "Energy per mole of photons = energy per photon × 6.022 × 10²³."
+  ],
+  "flowchart": {
+   "title": "Solving a photoelectric problem",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find photon energy: hν or hc/λ",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Subtract work function hν₀",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Get kinetic energy",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Multiply by Nₐ for per mole",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 43
+ }
+}

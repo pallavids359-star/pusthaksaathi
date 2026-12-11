@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p38-fig1",
+ "name": "Table 2.6 Electronic configurations of the elements (H to Xe)",
+ "fingerprint": {
+  "sha": "045f49f7184441578bf6b3dbb8b4fbba3d74a1da81a13929bc36ba884e980553",
+  "dhash": "00040827066b25408cacd6a820acd2a820969b6b24849b6f24a49a6b24849a6c24849b6d24a49a6a20a49b6f64a2db6c24a29a6821a36b6321a553e620a553ae20a45e6e20a51a6e20ac79ee24b4536f29b59b6d21a41a6921a4596a64b40d6d2cad296b2da5296f24a4296c2425296b2ca56d6e20a5686860a568692494296d",
+  "aspect": 0.724
+ },
+ "image": "chem11-unit2-atom-p38-fig1.jpg",
+ "result": {
+  "title": "Table 2.6 Electronic configurations of the elements (H to Xe)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 66",
+  "content_type": "diagram",
+  "summary": "Electrons in each subshell (1s to 7s) for Z = 1 to 54; starred elements are exceptions.",
+  "key_points": [
+   "Cr*: 3d⁵ 4s¹",
+   "Cu*: 3d¹⁰ 4s¹",
+   "Pd*: 4d¹⁰ 5s⁰",
+   "Ag*: 4d¹⁰ 5s¹"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.6 Electronic configurations of the elements (H to Xe)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-24",
+    "description": "Electrons in each subshell (1s to 7s) for Z = 1 to 54; starred elements are exceptions.",
+    "labels": [
+     {
+      "name": "Cr*",
+      "description": "3d⁵ 4s¹"
+     },
+     {
+      "name": "Cu*",
+      "description": "3d¹⁰ 4s¹"
+     },
+     {
+      "name": "Pd*",
+      "description": "4d¹⁰ 5s⁰"
+     },
+     {
+      "name": "Ag*",
+      "description": "4d¹⁰ 5s¹"
+     }
+    ]
+   }
+  ]
+ }
+}

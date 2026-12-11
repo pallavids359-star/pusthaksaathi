@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p26-fig2",
+ "name": "Example 6.11 Motor wheel 1200 → 3120 rpm",
+ "fingerprint": {
+  "sha": "abb5d8899ce638b1ecf05defe0f3b84599e43eda1374c1bacf3757415fa492a8",
+  "dhash": "2103041246cc8a2d4aa4f9287aa6494a74e6e92a4d28a52252d0671d5294ebb4432b99b4525b4b244c2494a352d36b2d5652ab145656a9946653c9944d13269954d3198844ba990c7492db2c750820a35b539d0c59ab25945aaba590462a24b450c40b655464a5284332d62c5926e7244495685649001001492000006c400000",
+  "aspect": 2.703
+ },
+ "image": "phy11-ch6-rotation-p26-fig2.jpg",
+ "result": {
+  "title": "Example 6.11 Motor wheel 1200 → 3120 rpm",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.10 · Examples 6.10–6.11 · p. 117",
+  "content_type": "diagram",
+  "summary": "Find the angular acceleration and the revolutions in 16 s.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.11 Motor wheel 1200 → 3120 rpm",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "Find the angular acceleration and the revolutions in 16 s.",
+    "labels": []
+   }
+  ]
+ }
+}

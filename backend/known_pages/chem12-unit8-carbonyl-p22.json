@@ -1,0 +1,136 @@
+{
+ "id": "chem12-unit8-carbonyl-p22",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.248",
+ "fingerprint": {
+  "sha": "144660066d32ad8d9bf0657532be35f28fff3934486becda68ca3be1257379ac",
+  "dhash": "3942f2903c7093202162764021c9c99020000060200000e021041780200001082144964821c4964c20cb00a0216a44c0200186c020428db9213e1c372133598c20f0e1e821d974662184b16021760c00207032682141b969037199882e7157929dac280511a8562a0da94923059a4d40059a0d08904010001100000000068000",
+  "aspect": 0.65
+ },
+ "image": "chem12-unit8-carbonyl-p22.jpg",
+ "result": {
+  "title": "Example 8.5 solutions; Intext 8.7",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Example 8.5 · p. 248",
+  "content_type": "both",
+  "summary": "Worked conversions to carboxylic acids using Jones reagent, cyanide, Grignard reagents with CO₂, KMnO₄ oxidation and Tollens' reagent.",
+  "key_points": [
+   "(i) Butan-1-ol → butanoic acid: CrO₃–H₂SO₄ (Jones reagent).",
+   "(ii) Benzyl alcohol → benzyl bromide (HBr) → benzyl cyanide (KCN) → phenylethanoic acid (H₃O⁺, Δ).",
+   "(iii) 3-Nitrobromobenzene → Grignard (Mg, ether) → CO₂ (dry ice) → H₃O⁺ → 3-nitrobenzoic acid.",
+   "(iv) 4-Methylacetophenone → KMnO₄/KOH → dipotassium benzene-1,4-dicarboxylate → dil. H₂SO₄ → terephthalic acid.",
+   "(v) Cyclohexene → KMnO₄–H₂SO₄, heat → hexane-1,6-dioic acid (adipic acid).",
+   "(vi) Butanal → butanoic acid with Tollens' reagent.",
+   "Intext 8.7: ethylbenzene, acetophenone, styrene → KMnO₄–KOH then H₃O⁺ → benzoic acid; bromobenzene → Mg/ether → CO₂ → H₃O⁺ → benzoic acid."
+  ],
+  "flowchart": {
+   "title": "Benzyl alcohol → phenylethanoic acid",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "C₆H₅CH₂OH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "HBr → C₆H₅CH₂Br",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "KCN → C₆H₅CH₂CN",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "H₃O⁺, Δ → C₆H₅CH₂COOH",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 8.5 (i)–(ii)",
+    "box_2d": [
+     100,
+     195,
+     300,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex85-ii",
+    "description": "Butan-1-ol → butanoic acid; benzyl alcohol → phenylethanoic acid.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.5 (iii)",
+    "box_2d": [
+     320,
+     195,
+     480,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex85-iii",
+    "description": "3-Nitrobromobenzene → 3-nitrobenzoic acid via a Grignard reagent and CO₂.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.5 (iv)",
+    "box_2d": [
+     495,
+     195,
+     595,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex85-iv",
+    "description": "4-Methylacetophenone → terephthalic acid.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.5 (v)",
+    "box_2d": [
+     600,
+     195,
+     670,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex85-v",
+    "description": "Cyclohexene → adipic acid.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.5 (vi)",
+    "box_2d": [
+     680,
+     195,
+     710,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex85-vi",
+    "description": "Butanal → butanoic acid (Tollens').",
+    "labels": []
+   }
+  ],
+  "page_no": 248
+ }
+}

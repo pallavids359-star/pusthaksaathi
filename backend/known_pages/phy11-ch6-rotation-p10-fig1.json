@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p10-fig1",
+ "name": "Fig. 6.13 Decay of a radium nucleus",
+ "fingerprint": {
+  "sha": "6ca253856aa8d31f36219d804812f25f351cb0731b1838efbe02b4fd59b4af65",
+  "dhash": "0005a0080006a0290006202a0005202a0005202b0003002800034028000b4028000a4028000a00290002002900068028001600284014c8281095c8296004c0286b25d6186b14d619600200291081c028c002c829c0014429e001b228e00188280001c6494001cb490000070800004000000000000038000c0032002c00b2002c",
+  "aspect": 1.966
+ },
+ "image": "phy11-ch6-rotation-p10-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.13 Decay of a radium nucleus",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.4–6.5 · p. 101",
+  "content_type": "diagram",
+  "summary": "(a) CM in uniform motion; (b) CM at rest — Rn and α fly back to back.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.13 Decay of a radium nucleus",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "decay",
+    "description": "(a) CM in uniform motion; (b) CM at rest — Rn and α fly back to back.",
+    "labels": []
+   }
+  ]
+ }
+}

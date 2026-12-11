@@ -1,0 +1,129 @@
+{
+ "id": "phy12-ch3-current-electricity-p09",
+ "name": "Current Electricity p.89",
+ "fingerprint": {
+  "sha": "191524cc75f6c58ad5f937a2872420435fba09a88adf5f669d262dc3dba65834",
+  "dhash": "00006003000060020000664008006f3020006d2064004880385249006d641a006d34880072d1498066c54cc061089c607d6d0f8032894900303bcc000c039c80044730000cdc65800499a68025a3a84034e62160060c670031a0324032c032806784c0007d14d8003a1154007a5a50006a46800069328830728a283000060000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p09.jpg",
+ "result": {
+  "title": "Limitations of Ohm's law",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5.1–3.7 · p. 89",
+  "content_type": "both",
+  "summary": "μ = eτ/m. Ohm's law fails when V is not proportional to I, when the V–I relation depends on the sign of V (diode), or when it is not unique (GaAs). Materials are classed by resistivity.",
+  "key_points": [
+   "Mobility μ = v_d/E = eτ/m (Eq. 3.25).",
+   "(a) V stops being proportional to I (Fig. 3.5: good conductor curve bends away from the dashed straight line).",
+   "(b) The relation depends on the sign of V — e.g. a diode (Fig. 3.6).",
+   "(c) The relation is not unique: more than one V for the same I — GaAs (Fig. 3.7, negative resistance region).",
+   "Non-ohmic devices are widely used in electronics.",
+   "Conductors, semiconductors and insulators in increasing order of resistivity."
+  ],
+  "flowchart": {
+   "title": "Does it obey Ohm's law?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Plot I against V",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Straight line through origin?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Ohmic (resistor)",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Depends on the sign of V?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Diode",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Non-unique: GaAs-like",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.5 Linear Ohm's law and a real conductor",
+    "box_2d": [
+     145,
+     600,
+     385,
+     875
+    ],
+    "model": "physics",
+    "scene": "ohm",
+    "description": "Dashed line: linear Ohm's law; solid line: V against I for a good conductor.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 3.6 Characteristic curve of a diode",
+    "box_2d": [
+     465,
+     100,
+     725,
+     380
+    ],
+    "model": "physics",
+    "scene": "ohm",
+    "description": "Current flows easily only for one sign of V; note the different scales (mA and μA).",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 3.7 Current against voltage for GaAs",
+    "box_2d": [
+     505,
+     560,
+     700,
+     875
+    ],
+    "model": "physics",
+    "scene": "ohm",
+    "description": "Non-linear and negative-resistance regions: the same current at more than one voltage.",
+    "labels": []
+   }
+  ],
+  "page_no": 89
+ }
+}

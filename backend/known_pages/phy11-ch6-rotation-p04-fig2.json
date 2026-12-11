@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p04-fig2",
+ "name": "Fig. 6.6(b) Translation plus rotation",
+ "fingerprint": {
+  "sha": "5c52fd756192b2579dd971db824508417c8bd4c6b7b0703d59ba90026f904376",
+  "dhash": "000020000000c0000003c8000005a80000058000000be401000ac4010823c801209fc401a971700508c71c04619ea64663230b02768005b36c010291690001505a00016cf80000e6e10000f2e10000706000015e500000fad0000008800003048000069620000d4e00000e4b40000e6b00000c6000000ec100000e8000000d00",
+  "aspect": 1.969
+ },
+ "image": "phy11-ch6-rotation-p04-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.6(b) Translation plus rotation",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1–6.2 · p. 95",
+  "content_type": "diagram",
+  "summary": "O and P move differently; the body turns as it moves along Tr₂.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.6(b) Translation plus rotation",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "motion-compare",
+    "description": "O and P move differently; the body turns as it moves along Tr₂.",
+    "labels": []
+   }
+  ]
+ }
+}

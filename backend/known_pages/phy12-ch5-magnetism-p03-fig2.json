@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p03-fig2",
+ "name": "Fig. 5.2(b) Field lines of a current-carrying finite solenoid",
+ "fingerprint": {
+  "sha": "7ac78377b493c8cdf572eb44e99813fae06836fe1727e1df93bdf31c61786f7c",
+  "dhash": "000b2000000e21000006201002c9b7200669e5103135a9a07c95aa08066aa680f1aaa568b774a28901e18c608ef5aa623a699271cded961c9a669a762661b65964e1b6693763b6999d4da22660fdb24c3c79926041e39a041ed5a800322cacf49d4896147894a3407b6da98060cda4d061c9b4200229901020010c00000b1800",
+  "aspect": 0.56
+ },
+ "image": "phy12-ch5-magnetism-p03-fig2.jpg",
+ "result": {
+  "title": "Fig. 5.2(b) Field lines of a current-carrying finite solenoid",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "diagram",
+  "summary": "The same pattern as a bar magnet.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.2(b) Field lines of a current-carrying finite solenoid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "lines-solenoid",
+    "description": "The same pattern as a bar magnet.",
+    "labels": []
+   }
+  ]
+ }
+}

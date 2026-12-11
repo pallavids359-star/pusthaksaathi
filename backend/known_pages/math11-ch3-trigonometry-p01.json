@@ -1,0 +1,95 @@
+{
+ "id": "math11-ch3-trigonometry-p01",
+ "name": "Trigonometric Functions p.43",
+ "fingerprint": {
+  "sha": "a1b5243753c906905f58686903e1027a3873492286d36b61db4b737c6c976869",
+  "dhash": "0003cc800002f40e0002d08d000090e5c32a324a64bb1268aad1253205a0898005c22484100224065c294879aa2749e4cad5c1a6492983c6910e9ad590b83993862961d675a9c878b256897894dc66539c092ca56380000026cc5c589c71cf283760e1243c001c08f0b80780ce4908b91a410d300008000004000000000c8000",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p01.jpg",
+ "result": {
+  "title": "Introduction; angles",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.1–3.2 · p. 43",
+  "content_type": "both",
+  "summary": "Trigonometry ('measuring the sides of a triangle') is used in navigation, surveying, seismology, circuits and tides. An angle measures the rotation of a ray from its initial side to its terminal side about the vertex (Fig 3.1).",
+  "key_points": [
+   "'Trigonometry' comes from Greek trigon and metron.",
+   "Uses: navigation, surveying, seismology, electric circuits, atoms, tides, music.",
+   "This chapter generalises trigonometric ratios of acute angles to trigonometric functions.",
+   "An angle is a measure of rotation of a ray about its initial point (vertex).",
+   "Fig 3.1: (i) anticlockwise rotation — positive angle; (ii) clockwise — negative angle."
+  ],
+  "flowchart": {
+   "title": "Angle as rotation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Initial side OA",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Rotate about vertex O",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Terminal side OB",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Anticlockwise +, clockwise −",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.1(i) Positive angle",
+    "box_2d": [
+     725,
+     150,
+     880,
+     465
+    ],
+    "model": "maths",
+    "scene": "angle-positive",
+    "description": "Anticlockwise rotation from the initial side.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.1(ii) Negative angle",
+    "box_2d": [
+     725,
+     500,
+     880,
+     815
+    ],
+    "model": "maths",
+    "scene": "angle-negative",
+    "description": "Clockwise rotation.",
+    "labels": []
+   }
+  ],
+  "page_no": 43
+ }
+}

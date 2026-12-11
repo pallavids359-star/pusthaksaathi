@@ -1,0 +1,132 @@
+{
+ "id": "chem12-unit8-carbonyl-p08",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.234",
+ "fingerprint": {
+  "sha": "be0d695152cf094610f3b35d16dc0bc0d6c7c714996d9ad060f6a553d3e3935c",
+  "dhash": "23c94b1100e4d91627cb292ca7cb33260000007a03d1a668039398cc00ea599900ce0111006134f400e534c8106ccbc2212286ac23423c3203de3c3031d331603162344023da3da021cc34001398b440287809a12c4946011a80d0412d082a69396c240110a80ce12a2828c520140cc120002421d000010010000000000d0000",
+  "aspect": 0.666
+ },
+ "image": "chem12-unit8-carbonyl-p08.jpg",
+ "result": {
+  "title": "Ketones from nitriles and Friedel–Crafts; Example 8.1",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.3 · p. 234",
+  "content_type": "both",
+  "summary": "A nitrile with a Grignard reagent then hydrolysis gives a ketone. Benzene with an acyl chloride and anhydrous AlCl₃ gives an aromatic ketone (Friedel–Crafts acylation). Example 8.1 names reagents for common conversions.",
+  "key_points": [
+   "CH₃CH₂C≡N + C₆H₅MgBr (ether) → imine salt → H₃O⁺ → propiophenone (1-phenylpropanone).",
+   "Friedel–Crafts acylation: benzene + Ar/R–COCl, anhydrous AlCl₃ → aryl ketone.",
+   "Ex 8.1: hexan-1-ol → hexanal: PCC (C₅H₅NH⁺CrO₃Cl⁻); cyclohexanol → cyclohexanone: anhydrous CrO₃.",
+   "Ex 8.1: p-fluorotoluene → p-fluorobenzaldehyde: CrO₃ in acetic anhydride (or 1. CrO₂Cl₂ 2. H₂O).",
+   "Ex 8.1: ethanenitrile → ethanal: DIBAL-H; allyl alcohol → propenal: PCC; but-2-ene → ethanal: O₃/H₂O–Zn dust.",
+   "Intext 8.2: (i) benzene + C₂H₅COCl → propiophenone; (ii) (C₆H₅CH₂)₂Cd + 2CH₃COCl → 2 C₆H₅CH₂COCH₃; (iii) propyne + H₂O (Hg²⁺, H₂SO₄) → propanone; (iv) 4-nitrotoluene → 4-nitrobenzaldehyde (Etard)."
+  ],
+  "flowchart": {
+   "title": "Nitrile → ketone",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "R–C≡N",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "+ R′MgBr in ether",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Imine magnesium salt",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Hydrolysis H₃O⁺",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Ketone R–CO–R′",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Ketone from a nitrile and a Grignard reagent",
+    "box_2d": [
+     142,
+     130,
+     241,
+     905
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-nitrile-grignard",
+    "description": "Propanenitrile + C₆H₅MgBr → propiophenone.",
+    "labels": []
+   },
+   {
+    "caption": "Friedel–Crafts acylation",
+    "box_2d": [
+     335,
+     360,
+     416,
+     850
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-friedel-crafts",
+    "description": "Benzene + acyl chloride, anhyd. AlCl₃ → aryl ketone.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.1 reagents for transformations",
+    "box_2d": [
+     410,
+     140,
+     627,
+     935
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex81-i",
+    "description": "Six conversions and the reagents that bring them about.",
+    "labels": []
+   },
+   {
+    "caption": "Intext Question 8.2",
+    "box_2d": [
+     651,
+     140,
+     873,
+     935
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-in82-i",
+    "description": "Products of four reactions (answers in 3D).",
+    "labels": []
+   }
+  ],
+  "page_no": 234
+ }
+}

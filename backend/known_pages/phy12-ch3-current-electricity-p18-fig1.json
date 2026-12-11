@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p18-fig1",
+ "name": "Fig. 3.15 Junction and loop rules",
+ "fingerprint": {
+  "sha": "f637b22057c1839455750188642094a8509ada0b2bc2457e519d277a18787009",
+  "dhash": "0b1000004b11000000018000cad9a000cd398050872000108018005080290050800c00500014005082090050803000508b246050b3096550b3186110b6989519a2b82d3184c1689080100290800309888003599080035218800530948001a0148000c019800600508206411a82088010d5276b50cc48863a0c48860816000600",
+  "aspect": 1.6
+ },
+ "image": "phy12-ch3-current-electricity-p18-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.15 Junction and loop rules",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.12 · Example 3.5 · p. 98",
+  "content_type": "diagram",
+  "summary": "Circuit with 30 Ω, 40 Ω, 1 Ω, 20 Ω resistors and 45 V and 80 V cells; junction a and loops ahdcba, ahdefga.",
+  "key_points": [
+   "a: Junction: I₃ = I₁ + I₂",
+   "h: Point: same current in and out",
+   "45 V, 80 V: Cells"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.15 Junction and loop rules",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "kirchhoff",
+    "description": "Circuit with 30 Ω, 40 Ω, 1 Ω, 20 Ω resistors and 45 V and 80 V cells; junction a and loops ahdcba, ahdefga.",
+    "labels": [
+     {
+      "name": "a",
+      "description": "Junction: I₃ = I₁ + I₂"
+     },
+     {
+      "name": "h",
+      "description": "Point: same current in and out"
+     },
+     {
+      "name": "45 V, 80 V",
+      "description": "Cells"
+     }
+    ]
+   }
+  ]
+ }
+}

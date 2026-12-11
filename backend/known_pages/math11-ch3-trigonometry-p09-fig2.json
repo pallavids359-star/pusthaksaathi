@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p09-fig2",
+ "name": "Fig 3.7 Angle −x: Q(a, −b)",
+ "fingerprint": {
+  "sha": "7f1c518183006f94b76596ffcea94372b7a1d35784eb9ade58795e50b681e21c",
+  "dhash": "2005000040052000900520000005200000010100000d200000389100004f952000b938000161148009cd7608009563007da5592a7901d1a849259394e52791850183d18021a5531402d523200145360000e110400019280000369580003294800001200000150000000520000005200000050000000100000004c80000164800",
+  "aspect": 0.997
+ },
+ "image": "math11-ch3-trigonometry-p09-fig2.jpg",
+ "result": {
+  "title": "Fig 3.7 Angle −x: Q(a, −b)",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3–3.3.1 · p. 51",
+  "content_type": "diagram",
+  "summary": "Reflection of P in the x-axis.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.7 Angle −x: Q(a, −b)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "unit-negative",
+    "description": "Reflection of P in the x-axis.",
+    "labels": []
+   }
+  ]
+ }
+}

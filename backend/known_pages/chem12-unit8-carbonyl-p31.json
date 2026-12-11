@@ -1,0 +1,93 @@
+{
+ "id": "chem12-unit8-carbonyl-p31",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.257",
+ "fingerprint": {
+  "sha": "4fefe7b57c7a9172fc11ee245cc7cbb67d41c87d9e5aa226d4e3c80103d2128f",
+  "dhash": "3619a19b698704033983a50b6b478f8b69671c8b1081aa4b79879a0b6907a30b79c69b03788301936686cbb3784130e378c061c32d85638b794ed3537356195b7aad3a9338e5c09b7b6a96496128360969b41e876ae19e4b01cd40019a8d8040fe0598006d05520076879600640da00059058820000191280000000000034000",
+  "aspect": 0.648
+ },
+ "image": "chem12-unit8-carbonyl-p31.jpg",
+ "result": {
+  "title": "Exercises 8.17–8.20 and answers to intext questions",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Exercises · p. 257",
+  "content_type": "both",
+  "summary": "Completing syntheses, explaining observations and a structure problem. Short answers are below.",
+  "key_points": [
+   "8.16 Acetylation: introducing CH₃CO– (e.g. benzene + CH₃COCl/AlCl₃ → acetophenone); Cannizzaro, cross aldol and decarboxylation as defined in the text.",
+   "8.17 (i) C₆H₅COOK (ii) phthaloyl chloride (iii) C₆H₅CH=NNHCONH₂ (iv) C₆H₅COCl/AlCl₃ (v) 4-oxocyclohexanecarboxylate (only CHO oxidised) (vi) 2-[cyano(hydroxy)methyl]benzoic acid (vii) C₆H₅CH=C(CH₃)CHO (viii) CH₃CH(OH)CH₂COOC₂H₅ (ix) cyclohexanone (x) 1. B₂H₆ 2. H₂O₂/OH⁻ 3. PCC (xi) cyclohexylidenecyclohexane.",
+   "8.18 (i) Three methyl groups near C=O block the nucleophile (steric hindrance). (ii) The NH₂ next to C=O is an amide: its lone pair is delocalised, so only the –NH–NH₂ end reacts. (iii) Esterification is reversible; removing water or ester shifts the equilibrium forward.",
+   "8.19 C : H : O = 5.81 : 11.63 : 1.16 → C₅H₁₀O (M = 86); not Tollens', bisulphite +, iodoform +, oxidises to ethanoic + propanoic acids → pentan-2-one CH₃COCH₂CH₂CH₃.",
+   "8.20 Carboxylate has two equivalent structures with the charge on two electronegative O atoms; phenoxide structures put charge on carbon, so carboxylate is more stable.",
+   "Intext 8.1 answers: CH₃CH(OCH₃)CHO, CH₃CH(OH)CH₂CHO, 2-hydroxycyclopentanecarbaldehyde, OHCCH₂CH₂COCH₃, di-sec-butyl ketone, 4-fluoroacetophenone."
+  ],
+  "flowchart": {
+   "title": "Solving 8.19",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "% → moles → C₅H₁₀O",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Ketone (no Tollens')",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Methyl ketone (iodoform +)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Oxidation: C₂ + C₃ acids",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Pentan-2-one",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Answers to Intext 8.1 structures",
+    "box_2d": [
+     723,
+     85,
+     873,
+     520
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "Structures of the intext 8.1 compounds.",
+    "labels": []
+   }
+  ],
+  "page_no": 257
+ }
+}

@@ -1,0 +1,1624 @@
+{
+ "id": "phy12-ch5-magnetism",
+ "name": "Physics XII · Chapter 5 Magnetism and Matter",
+ "title": "Magnetism and Matter",
+ "subject": "Physics",
+ "class": "XII",
+ "chapter_no": 5,
+ "summary": "A bar magnet is a magnetic dipole, equivalent to a solenoid; its field lines are closed loops, and its far field is B = (μ0/4π)(2m/r³) on the axis and −(μ0/4π)(m/r³) on the equator. In a uniform field a dipole feels torque m × B but no force and has energy −m·B. Because monopoles do not exist, the magnetic flux through any closed surface is zero. Materials respond to H with magnetisation M = χH, so B = μ0(H + M) = μ0μr H; they are diamagnetic (χ < 0), paramagnetic (small χ > 0) or ferromagnetic (χ ≫ 1, domains).",
+ "key_points": [
+  "Field lines: closed loops, tangent = direction of B, density = strength, never cross.",
+  "Bar magnet ≡ solenoid: B_axial = (μ0/4π)2m/r³, B_equatorial = −(μ0/4π)m/r³.",
+  "Uniform field: τ = m × B, U = −m·B, no net force.",
+  "Gauss's law for magnetism: ∮B·dS = 0 (no monopoles).",
+  "M = m/V, H = B/μ0 − M, B = μ0(H + M), M = χH, μr = 1 + χ.",
+  "Dia (χ < 0, superconductor χ = −1), para (small χ > 0), ferro (χ ≫ 1, domains; hard vs soft)."
+ ],
+ "flowchart": {
+  "title": "Chapter 5 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Bar magnet and field lines",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Equivalent solenoid",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Dipole in a uniform field",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Gauss's law for magnetism",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Magnetisation and H",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Dia-, para- and ferromagnetism",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Introduction to magnetism",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.1 · p. 136",
+   "content_type": "text",
+   "summary": "Magnetism is everywhere, from galaxies to atoms. Moving charges produce magnetic fields (Oersted, Ampere, Biot, Savart). This chapter studies magnetism in its own right, starting from well-known facts about magnets.",
+   "key_points": [
+    "Magnetic fields exist everywhere: galaxies, atoms, living beings; the earth's magnetism predates humans.",
+    "The word 'magnet' comes from Magnesia, an island in Greece with magnetic ore (as early as 600 BC).",
+    "Moving charges / electric currents produce magnetic fields (Chapter 4: Oersted, Ampere, Biot, Savart).",
+    "The earth behaves as a magnet, its field pointing roughly from geographic south to north.",
+    "A freely suspended bar magnet points north–south; the end pointing to geographic north is the north pole."
+   ],
+   "flowchart": {
+    "title": "Known facts about magnets",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Earth behaves as a magnet",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Free magnet points N–S",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Like poles repel, unlike attract",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Poles cannot be isolated",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Magnets made from iron and its alloys",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 136
+  },
+  {
+   "title": "The bar magnet and iron filings",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.1–5.2.1 · p. 137",
+   "content_type": "both",
+   "summary": "Like poles repel and unlike poles attract. A magnet cannot be split into an isolated pole: no magnetic monopoles. Iron filings around a bar magnet show a pattern like an electric dipole, and the same pattern appears around a solenoid.",
+   "key_points": [
+    "Like poles repel; a north pole attracts a south pole.",
+    "Breaking a bar magnet gives two weaker bar magnets: isolated poles (monopoles) do not exist.",
+    "Magnets can be made from iron and its alloys.",
+    "Iron filings on glass over a bar magnet (Fig. 5.1): the pattern suggests the magnet is a magnetic dipole.",
+    "A similar filing pattern forms around a current-carrying solenoid.",
+    "Field lines are not called 'lines of force': they do not give the direction of the force on a moving charge.",
+    "(i) Magnetic field lines form continuous closed loops — unlike electric dipole lines, which start on + and end on −."
+   ],
+   "flowchart": {
+    "title": "Seeing the field",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Sprinkle iron filings over a magnet",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Tap the glass",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Filings line up along B",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Pattern = magnetic dipole",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Plot field lines",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 5.1 Iron filings around a bar magnet",
+     "box_2d": [
+      380,
+      445,
+      735,
+      705
+     ],
+     "model": "magnetism",
+     "scene": "filings",
+     "description": "Filings align along the field; the pattern shows the bar magnet is a magnetic dipole.",
+     "labels": []
+    }
+   ],
+   "page_no": 137
+  },
+  {
+   "title": "Properties of field lines; Fig. 5.2 and 5.3",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+   "content_type": "both",
+   "summary": "The tangent to a field line gives the direction of B and the density of lines its strength; field lines never intersect. Bar magnet, solenoid and electric dipole field lines look alike far away (Fig. 5.2).",
+   "key_points": [
+    "(ii) The tangent to a field line at a point gives the direction of the net field B there.",
+    "(iii) More lines per unit area → stronger B (B is larger around region ii than region i in Fig. 5.2a).",
+    "(iv) Field lines never intersect, otherwise B would have two directions at that point.",
+    "Field lines can be plotted by moving a small compass needle and noting its direction.",
+    "Fig. 5.2: (a) bar magnet, (b) solenoid, (c) electric dipole — similar at large distances; i and ii are closed Gaussian surfaces.",
+    "Ampere's hypothesis: all magnetic phenomena can be explained by circulating currents (§5.2.2)."
+   ],
+   "flowchart": {
+    "title": "Reading field lines",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Line direction = direction of B",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Line density = strength of B",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Lines never cross",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Lines form closed loops",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 5.2(a) Field lines of a bar magnet",
+     "box_2d": [
+      160,
+      140,
+      420,
+      370
+     ],
+     "model": "magnetism",
+     "scene": "lines-magnet",
+     "description": "Closed loops: out of N, into S outside the magnet; S to N inside.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.2(b) Field lines of a current-carrying finite solenoid",
+     "box_2d": [
+      160,
+      420,
+      420,
+      645
+     ],
+     "model": "magnetism",
+     "scene": "lines-solenoid",
+     "description": "The same pattern as a bar magnet.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.2(c) Field lines of an electric dipole",
+     "box_2d": [
+      160,
+      695,
+      420,
+      905
+     ],
+     "model": "magnetism",
+     "scene": "lines-dipole",
+     "description": "Lines start on +q and end on −q; inside, they point from + to −.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.3(a) Axial field of a finite solenoid",
+     "box_2d": [
+      485,
+      125,
+      680,
+      520
+     ],
+     "model": "magnetism",
+     "scene": "equiv",
+     "description": "Far from the solenoid its axial field equals that of a bar magnet: B = (μ0/4π)(2m/r³).",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.3(b) A magnetic needle in a uniform field B",
+     "box_2d": [
+      685,
+      125,
+      790,
+      530
+     ],
+     "model": "magnetism",
+     "scene": "needle",
+     "description": "The needle oscillates about B; used to find B or m.",
+     "labels": []
+    }
+   ],
+   "page_no": 138
+  },
+  {
+   "title": "Equivalent solenoid; dipole in a uniform field",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.2.2–5.2.3 · p. 139",
+   "content_type": "both",
+   "summary": "A bar magnet behaves like a solenoid of circulating currents: its far axial field is B = (μ0/4π)(2m/r³). In a uniform field a dipole feels torque τ = m × B and has potential energy U = −m·B.",
+   "key_points": [
+    "Cutting a bar magnet is like cutting a solenoid: two smaller, weaker solenoids; the field lines stay continuous.",
+    "Far axial field of a finite solenoid: B = (μ0/4π)(2m/r³) (Eq. 5.1) — same as a bar magnet.",
+    "Magnetic moment of a bar magnet = magnetic moment of the equivalent solenoid.",
+    "Torque on a needle: τ = m × B (5.2); τ = mB sin θ, a restoring torque.",
+    "U_m = −mB cos θ = −m·B (5.3), with U = 0 at θ = 90°.",
+    "U is minimum (−mB) at θ = 0° (most stable) and maximum (+mB) at θ = 180° (most unstable)."
+   ],
+   "flowchart": {
+    "title": "Dipole in a uniform field",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Needle at angle θ to B",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Torque τ = mB sin θ",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Net force?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "Zero (uniform field)",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "U = −mB cos θ",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Stable at 0°, unstable at 180°",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "uniform B"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 5.1 Cutting a bar magnet; needle vs iron nail",
+     "box_2d": [
+      825,
+      100,
+      925,
+      690
+     ],
+     "model": "magnetism",
+     "scene": "cut-across",
+     "description": "Cutting across or along the length gives two magnets, each with N and S.",
+     "labels": []
+    }
+   ],
+   "page_no": 139
+  },
+  {
+   "title": "Example 5.1; the electrostatic analog",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Example 5.1 · §5.2.4 · p. 140",
+   "content_type": "both",
+   "summary": "Cutting a magnet always gives two magnets. A needle in a uniform field feels only a torque; an iron nail near a magnet is in a non-uniform field, so it is also attracted. Replacing E → B, p → m, 1/4πε0 → μ0/4π turns electric dipole results into magnetic ones.",
+   "key_points": [
+    "(a) Cut across or along its length: two magnets, each with a north and a south pole.",
+    "(b) Uniform field: torque but no force. The nail has an induced moment in a non-uniform field → force + torque; net attraction (induced S nearer the N pole).",
+    "(c) Not every configuration has poles: a toroid or an infinite straight wire has no net magnetic moment.",
+    "(d) Bring ends together: any repulsion → both magnetised. A magnet attracts at its ends but not at its middle — use this to find which bar is the magnet.",
+    "Analogy: E → B, p → m, 1/4πε0 → μ0/4π.",
+    "B_E = −(μ0/4π) m/r³ (equatorial, 5.4); B_A = (μ0/4π) 2m/r³ (axial, 5.5), for r ≫ l."
+   ],
+   "flowchart": {
+    "title": "Example 5.1(d): which bar is the magnet?",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Lower an end of A onto an end of B",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Then onto the middle of B",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "No force at B's middle → B is the magnet",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Same force everywhere → A is the magnet",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 5.1 solution",
+     "box_2d": [
+      160,
+      310,
+      625,
+      900
+     ],
+     "model": "magnetism",
+     "scene": "cut-along",
+     "description": "Two magnets after cutting; force vs torque; toroid; finding the magnetised bar.",
+     "labels": []
+    }
+   ],
+   "page_no": 140
+  },
+  {
+   "title": "Table 5.1 The dipole analogy; Example 5.2",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.2.4 · Example 5.2 · p. 141",
+   "content_type": "both",
+   "summary": "Table 5.1 pairs electric and magnetic dipole results. Example 5.2 asks which arrangements of two needles P and Q are in equilibrium (Fig. 5.4).",
+   "key_points": [
+    "Electrostatics ↔ magnetism: 1/ε0 ↔ μ0; p ↔ m.",
+    "Equatorial field (short dipole): −p/4πε0r³ ↔ −μ0m/4πr³.",
+    "Axial field: 2p/4πε0r³ ↔ μ0 2m/4πr³.",
+    "Torque: p × E ↔ m × B; energy: −p·E ↔ −m·B.",
+    "Ex 5.2: B_P = −(μ0/4π) m_P/r³ on the normal bisector, (μ0/4π) 2m_P/r³ on the axis.",
+    "Equilibrium is stable when m_Q ∥ B_P and unstable when antiparallel."
+   ],
+   "flowchart": {
+    "title": "Example 5.2 method",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Find B of P at Q's position",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Compare with m_Q",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "m_Q ⊥ B: torque, no equilibrium",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "∥: stable; antiparallel: unstable",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "U = −m_Q·B_P",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table 5.1 The dipole analogy",
+     "box_2d": [
+      210,
+      95,
+      385,
+      875
+     ],
+     "model": "magnetism",
+     "scene": "analogy",
+     "description": "Electric and magnetic dipoles side by side: fields, torque and energy.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.4 Example 5.2: needle P and positions Q₁–Q₆",
+     "box_2d": [
+      530,
+      265,
+      730,
+      530
+     ],
+     "model": "magnetism",
+     "scene": "dipoles",
+     "description": "Choose a position of Q to see the field of P there, the torque and the equilibrium.",
+     "labels": []
+    }
+   ],
+   "page_no": 141
+  },
+  {
+   "title": "Example 5.2 answer; Gauss's law for magnetism",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Example 5.2 · §5.3 · p. 142",
+   "content_type": "both",
+   "summary": "Q₃ is stable because m_Q is parallel to B_P on the bisector. Answers: PQ₁, PQ₂ not in equilibrium; PQ₃, PQ₆ stable; PQ₅, PQ₄ unstable; PQ₆ lowest energy. For magnetic fields, as many lines leave any closed surface as enter it.",
+   "key_points": [
+    "(a) PQ₁ and PQ₂: not in equilibrium (m_Q ⊥ B_P).",
+    "(b) Stable: PQ₃, PQ₆; unstable: PQ₅, PQ₄.",
+    "(c) Lowest potential energy: PQ₆ (on the axis the field is twice as strong).",
+    "Electric dipole (Fig. 5.2c): surface i has zero net flux; surface ii enclosing +q has net outward flux.",
+    "Magnetic fields (Fig. 5.2a, b): lines are closed loops, so net flux through surfaces i and ii is zero.",
+    "Flux through an element: Δφ_B = B·ΔS (Fig. 5.5); total φ_B = ΣB·ΔS = 0 (5.6); compare ΣE·ΔS = q/ε0."
+   ],
+   "flowchart": {
+    "title": "Gauss's law for magnetism",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Divide a closed surface into elements ΔS",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Flux through each: B·ΔS",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Add over all elements",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Lines in = lines out",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Net flux = 0",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 5.5 Magnetic flux through an area element ΔS",
+     "box_2d": [
+      560,
+      525,
+      745,
+      820
+     ],
+     "model": "magnetism",
+     "scene": "gauss",
+     "description": "Move a closed surface around a magnet: the lines entering always equal the lines leaving.",
+     "labels": []
+    }
+   ],
+   "page_no": 142
+  },
+  {
+   "title": "No monopoles; Example 5.3",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+   "content_type": "both",
+   "summary": "Gauss's law for magnetism differs from electrostatics because isolated magnetic poles do not exist: there are no sources or sinks of B. Example 5.3 asks which field-line diagrams in Fig. 5.6 are wrong.",
+   "key_points": [
+    "Isolated poles (monopoles) are not known to exist; there are no sources or sinks of B.",
+    "The simplest magnetic element is a dipole or a current loop.",
+    "All magnetic phenomena can be explained by arrangements of dipoles and/or current loops.",
+    "Gauss's law for magnetism: the net magnetic flux through any closed surface is zero.",
+    "Example 5.3: seven field-line pictures (a)–(g); find the wrong ones and those that are correct electrostatic fields."
+   ],
+   "flowchart": {
+    "title": "Checking a field-line picture",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Do lines start or end at a point?",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Do lines cross?",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Does a closed loop enclose a current?",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Is the net flux through every closed surface zero?",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 5.6(a) Lines from a long wire",
+     "box_2d": [
+      379,
+      198,
+      514,
+      332
+     ],
+     "model": "magnetism",
+     "scene": "wrong-a",
+     "description": "Wrong for B: this is the E field of a charged wire; B circles the wire.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(e) Bar magnet",
+     "box_2d": [
+      379,
+      380,
+      514,
+      620
+     ],
+     "model": "magnetism",
+     "scene": "wrong-e",
+     "description": "Right: closed loops outside and inside the magnet.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(b) Crossing lines in empty space",
+     "box_2d": [
+      522,
+      203,
+      626,
+      337
+     ],
+     "model": "magnetism",
+     "scene": "wrong-b",
+     "description": "Wrong: lines never cross, and closed B loops need an enclosed current.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(f) Lines from charged plates",
+     "box_2d": [
+      566,
+      412,
+      718,
+      588
+     ],
+     "model": "magnetism",
+     "scene": "wrong-f",
+     "description": "Wrong for B: these are E lines of a charged capacitor.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(c) Toroid",
+     "box_2d": [
+      634,
+      166,
+      805,
+      358
+     ],
+     "model": "magnetism",
+     "scene": "wrong-c",
+     "description": "Right: B is completely confined within the toroid.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(d) Solenoid with straight lines",
+     "box_2d": [
+      809,
+      160,
+      881,
+      385
+     ],
+     "model": "magnetism",
+     "scene": "wrong-d",
+     "description": "Wrong: the lines must curve out at the ends and close.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.6(g) Field between pole pieces",
+     "box_2d": [
+      777,
+      412,
+      881,
+      588
+     ],
+     "model": "magnetism",
+     "scene": "wrong-g",
+     "description": "Wrong: some fringing at the edges is inevitable.",
+     "labels": []
+    }
+   ],
+   "page_no": 143
+  },
+  {
+   "title": "Example 5.3 answers; Example 5.4",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Example 5.3–5.4 · p. 144",
+   "content_type": "both",
+   "summary": "(a), (b), (d), (f), (g) are wrong as magnetic field lines; (c) the toroid and (e) the bar magnet are right. (a) and (f) correctly show electrostatic fields. Example 5.4 asks about lines of force, monopoles and self-forces.",
+   "key_points": [
+    "(a) Wrong: B lines cannot emanate from a point; it is the E field of a positively charged wire.",
+    "(b) Wrong: lines cannot cross, and a static B loop must enclose a current.",
+    "(c) Right: lines confined in a toroid, each loop enclosing current.",
+    "(d) Wrong: a solenoid's lines curve out at the ends and close (Ampere's law).",
+    "(e) Right: closed loops inside and outside a bar magnet; net flux around each pole is zero.",
+    "(f) Wrong: lines emanate from the plate — E lines of charged plates. (g) Wrong: fringing is inevitable.",
+    "Ex 5.4 asks: are B lines lines of force? How would Gauss's law change with monopoles? Can a magnet exert a torque on itself?"
+   ],
+   "flowchart": {
+    "title": "Example 5.3 verdicts",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Figure",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Net flux zero and no crossings?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Closed loops enclose current?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "Right: (c) toroid, (e) bar magnet",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "Wrong: (a), (b), (d), (f), (g)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": "No"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "Yes"
+     },
+     {
+      "from": "c",
+      "to": "e",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 5.3 solution",
+     "box_2d": [
+      150,
+      300,
+      745,
+      895
+     ],
+     "model": "magnetism",
+     "scene": "wrong-a",
+     "description": "Toggle between the book's figures and the correct field lines.",
+     "labels": []
+    },
+    {
+     "caption": "Example 5.4 Field lines, monopoles and self-forces",
+     "box_2d": [
+      750,
+      300,
+      920,
+      895
+     ],
+     "model": "magnetism",
+     "scene": "gauss",
+     "description": "If monopoles existed, ∮B·dS = μ0 q_m.",
+     "labels": []
+    }
+   ],
+   "page_no": 144
+  },
+  {
+   "title": "Example 5.4 answers; magnetisation",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Example 5.4 · §5.4 · p. 145",
+   "content_type": "text",
+   "summary": "B lines are not lines of force, since the force qv × B is normal to B. With monopoles ∮B·dS = μ0q_m. Magnetisation M is the net magnetic moment per unit volume; a material core adds B_m to the solenoid's field B0 = μ0nI.",
+   "key_points": [
+    "(a) No: the magnetic force is always normal to B, so field lines are not lines of force.",
+    "(b) With monopoles: ∮B·dS = μ0 q_m, where q_m is the enclosed magnetic charge.",
+    "(c) No force or torque on an element from its own field, but one element of a wire does exert a force on another (zero for a straight wire).",
+    "(d) Yes: a system with zero net charge can have a net magnetic moment (e.g. paramagnetic atoms).",
+    "Magnetisation M = m_net/V (5.7); dimensions L⁻¹A, unit A m⁻¹.",
+    "Solenoid: B0 = μ0nI (5.8); with a magnetised core B = B0 + B_m (5.9)."
+   ],
+   "flowchart": {
+    "title": "Magnetisation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Atoms carry magnetic moments",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Add them up vectorially in the sample",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "M = m_net / V",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Core adds B_m to B0 = μ0nI",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 145
+  },
+  {
+   "title": "Magnetic intensity H and susceptibility χ",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.4 · p. 146",
+   "content_type": "both",
+   "summary": "B_m = μ0M. Magnetic intensity H = B/μ0 − M, so B = μ0(H + M). For linear materials M = χH, giving B = μ0(1 + χ)H = μ0μr H = μH. Only one of χ, μr, μ is independent.",
+   "key_points": [
+    "B_m = μ0M (5.10).",
+    "H = B/μ0 − M (5.11), unit A m⁻¹; B = μ0(H + M) (5.12).",
+    "H represents the external cause (solenoid current); M the response of the material.",
+    "M = χH (5.13): χ is the magnetic susceptibility (dimensionless).",
+    "χ small and positive: paramagnetic; small and negative: diamagnetic (M opposite to H).",
+    "B = μ0(1 + χ)H = μ0μr H = μH (5.14, 5.15); μr = 1 + χ, μ = μ0μr — the analogue of the dielectric constant."
+   ],
+   "flowchart": {
+    "title": "From current to B",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Current I in a solenoid",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "H = nI",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Material responds: M = χH",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "B = μ0(H + M)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "B = μ0μr H",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 5.5 Solenoid with a core of μr = 400",
+     "box_2d": [
+      835,
+      310,
+      920,
+      900
+     ],
+     "model": "magnetism",
+     "scene": "magnetisation",
+     "description": "Find H, M, B and the magnetising current.",
+     "labels": []
+    }
+   ],
+   "page_no": 146
+  },
+  {
+   "title": "Example 5.5; Table 5.2; diamagnetism",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Example 5.5 · §5.5 · p. 147",
+   "content_type": "both",
+   "summary": "Example 5.5: H = 2 × 10³ A/m, B = 1.0 T, M ≈ 8 × 10⁵ A/m, I_M = 794 A. Materials are diamagnetic (χ < 0), paramagnetic (small χ > 0) or ferromagnetic (χ ≫ 1). Diamagnetic substances move from stronger to weaker field.",
+   "key_points": [
+    "(a) H = nI = 1000 × 2.0 = 2 × 10³ A/m (independent of the core).",
+    "(b) B = μr μ0 H = 400 × 4π × 10⁻⁷ × 2 × 10³ ≈ 1.0 T.",
+    "(c) M = (μr − 1)H = 399H ≈ 8 × 10⁵ A/m.",
+    "(d) I_M: extra current without the core giving the same B; B = μ0n(I + I_M) → I_M = 794 A.",
+    "Table 5.2: dia −1 ≤ χ < 0, 0 ≤ μr < 1; para 0 < χ < ε, 1 < μr < 1 + ε; ferro χ ≫ 1, μr ≫ 1.",
+    "Fig. 5.7(a): field lines are expelled from a diamagnetic bar; the field inside drops by about 1 part in 10⁵."
+   ],
+   "flowchart": {
+    "title": "Example 5.5",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "H = nI = 2 × 10³ A/m",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "B = μrμ0H ≈ 1.0 T",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "M = (μr − 1)H ≈ 8 × 10⁵ A/m",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "I_M = 794 A",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 5.5 solution",
+     "box_2d": [
+      150,
+      95,
+      390,
+      690
+     ],
+     "model": "magnetism",
+     "scene": "magnetisation",
+     "description": "H, B, M and the magnetising current for μr = 400, I = 2 A.",
+     "labels": []
+    },
+    {
+     "caption": "Table 5.2 Diamagnetic, paramagnetic and ferromagnetic materials",
+     "box_2d": [
+      580,
+      95,
+      730,
+      690
+     ],
+     "model": "magnetism",
+     "scene": "materials",
+     "description": "Ranges of χ, μr and μ.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.7(a) Field lines near a diamagnetic substance",
+     "box_2d": [
+      600,
+      695,
+      690,
+      880
+     ],
+     "model": "magnetism",
+     "scene": "materials",
+     "description": "Lines are pushed out; the field inside is reduced.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.7(b) Field lines near a paramagnetic substance",
+     "box_2d": [
+      698,
+      695,
+      775,
+      880
+     ],
+     "model": "magnetism",
+     "scene": "materials",
+     "description": "Lines are drawn in; the field inside is enhanced.",
+     "labels": []
+    }
+   ],
+   "page_no": 147
+  },
+  {
+   "title": "Diamagnetism, superconductors and paramagnetism",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.5.1–5.5.2 · p. 148",
+   "content_type": "text",
+   "summary": "In diamagnetic atoms the net moment is zero; an applied field speeds up some orbiting electrons and slows others (Lenz's law), giving a moment opposite to B. Superconductors are perfect diamagnets (Meissner effect). Paramagnetic atoms have permanent moments that partly align with the field.",
+   "key_points": [
+    "Orbiting electrons act as current loops; in diamagnetic atoms the resultant moment is zero.",
+    "An applied field speeds up or slows down electrons (Lenz's law) → a net moment opposite to B → repulsion.",
+    "Diamagnetic: Bi, Cu, Pb, Si, N₂ (STP), water, NaCl. Diamagnetism is present in all substances but is weak.",
+    "Superconductors: perfect conductivity and perfect diamagnetism, χ = −1, μr = 0 — field completely expelled (Meissner effect); used in maglev trains.",
+    "Paramagnetic: atoms have permanent moments; random thermal motion cancels them; a strong field at low temperature aligns them.",
+    "Paramagnetic: Al, Na, Ca, O₂ (STP), CuCl₂; χ depends on temperature; magnetisation saturates when all dipoles align."
+   ],
+   "flowchart": {
+    "title": "Dia or para?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Atom in a magnetic field",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Permanent atomic moment?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Diamagnetic: induced moment opposite to B, repelled",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Paramagnetic: moments align with B, weakly attracted",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "No"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "Yes"
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 148
+  },
+  {
+   "title": "Ferromagnetism and domains",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · §5.5.3 · p. 149",
+   "content_type": "both",
+   "summary": "Ferromagnetic atoms align spontaneously over domains (~1 mm, ~10¹¹ atoms). An applied field turns the domains and the aligned ones grow. Hard ferromagnets (Alnico, lodestone) stay magnetised; soft iron does not. Above a certain temperature a ferromagnet becomes paramagnetic.",
+   "key_points": [
+    "Ferromagnetic substances are strongly magnetised and strongly attracted to a magnet.",
+    "Atomic moments interact (a quantum effect) and align over domains; each domain is fully magnetised.",
+    "Fig. 5.8(a): randomly oriented domains — no bulk magnetisation.",
+    "Fig. 5.8(b): in a field B0 domains orient and the aligned ones grow into one giant domain.",
+    "Hard ferromagnets keep their magnetisation (Alnico, lodestone) → permanent magnets, compass needles; soft iron loses it.",
+    "Ferromagnetic elements: Fe, Co, Ni, Gd; μr > 1000. At high temperature a ferromagnet becomes a paramagnet (gradually)."
+   ],
+   "flowchart": {
+    "title": "Magnetising a ferromagnet",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Random domains: no net M",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Apply B₀",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Domains rotate and aligned ones grow",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Giant domain: strong M",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Remove B₀: hard keeps M, soft loses it",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 5.8(a) Randomly oriented domains",
+     "box_2d": [
+      148,
+      712,
+      240,
+      856
+     ],
+     "model": "magnetism",
+     "scene": "domains",
+     "description": "Each domain is magnetised, but in random directions.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 5.8(b) Aligned domains",
+     "box_2d": [
+      252,
+      700,
+      380,
+      868
+     ],
+     "model": "magnetism",
+     "scene": "domains",
+     "description": "In a field B₀ the domains align and merge.",
+     "labels": []
+    }
+   ],
+   "page_no": 149
+  },
+  {
+   "title": "Summary",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Summary · p. 150",
+   "content_type": "text",
+   "summary": "Key results: poles cannot be isolated; in a uniform field a magnet feels torque m × B but no force, with energy −m·B; far fields of a magnet; Gauss's law for magnetism; H, M, χ, μr; and the three classes of magnetic material.",
+   "key_points": [
+    "Magnets point N–S; like poles repel; cutting a magnet gives two magnets; poles cannot be isolated.",
+    "Uniform field: force 0, torque m × B, energy −m·B (zero at m ⊥ B).",
+    "r ≫ l: B = (μ0/4π)(2m/r³) along the axis, −(μ0/4π)(m/r³) on the equator.",
+    "Gauss's law: ΣB·ΔS = 0 over any closed surface.",
+    "H = B0/μ0; B = μ0(H + M); M = χH; μ = μ0μr, μr = 1 + χ.",
+    "Dia: χ small, negative; para: small, positive; ferro: large. Room-temperature ferromagnets that keep magnetism = permanent magnets."
+   ],
+   "flowchart": {
+    "title": "Chapter 5 at a glance",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Bar magnet and field lines",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Dipole in a uniform field",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Gauss's law: no monopoles",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "M, H, χ, μr",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Dia, para, ferro",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 150
+  },
+  {
+   "title": "Points to ponder; table of quantities",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Points to Ponder · p. 151",
+   "content_type": "text",
+   "summary": "Technology used magnets long before the science was understood. Monopoles do not exist, so B lines are closed loops. A tiny change in χ (−10⁻⁵ vs +10⁻⁵) separates dia- and paramagnetism. Table of quantities: μ0, B, m, φ_B, M, H, χ, μr, μ.",
+   "key_points": [
+    "Use of magnets predates the scientific understanding (after 1800 AD) by about 2000 years.",
+    "No monopoles: a cut magnet gives two magnets; electric charge exists and is quantised (|e| = 1.6 × 10⁻¹⁹ C).",
+    "Consequence: B lines are continuous closed loops; E lines start on + and end on − charge.",
+    "χ ≈ −10⁻⁵ (dia) vs +10⁻⁵ (para): a tiny difference, radically different behaviour.",
+    "μ0/4π = 10⁻⁷ T m A⁻¹; B in tesla (1 T = 10⁴ G); m in A m²; φ_B in weber (Wb = T m²).",
+    "M and H in A m⁻¹; χ and μr dimensionless; μ in T m A⁻¹ (N A⁻²)."
+   ],
+   "flowchart": {
+    "title": "Units at a glance",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "B: tesla (10⁴ G)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "m: A m²",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "φ_B: weber = T m²",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "M, H: A m⁻¹",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "χ, μr: no units",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 151
+  },
+  {
+   "title": "Superconductors, other magnets; Exercises 5.1–5.6",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Points to Ponder · Exercises · p. 152",
+   "content_type": "text",
+   "summary": "A superconductor is a perfect diamagnet (χ = −1, μr = 0) and a perfect conductor, explained by BCS theory. Diamagnetism is universal. Exercises 5.1–5.6 with answers.",
+   "key_points": [
+    "Superconductor: χ = −1, μr = 0, μ = 0; field totally expelled; BCS theory (1957), Nobel Prize 1972.",
+    "Other types: ferrimagnetic, antiferromagnetic, spin glass.",
+    "5.1 m = τ/(B sin θ) = 4.5×10⁻²/(0.25 × 0.5) = 0.36 J/T.",
+    "5.2 Stable: m ∥ B, U = −mB = −0.048 J; unstable: m antiparallel, U = +0.048 J.",
+    "5.3 m = NIA = 800 × 3.0 × 2.5×10⁻⁴ = 0.60 J/T, along the axis (current-sense rule); it acts like a bar magnet.",
+    "5.4 (the solenoid of 5.3) τ = mB sin 30° = 0.60 × 0.25 × 0.5 = 7.5×10⁻² N m.",
+    "5.5 (a) W = mB(1 − cos θ): (i) 0.33 J, (ii) 0.66 J. (b) τ = mB sin θ: (i) 0.33 N m, (ii) 0.",
+    "5.6 (a) m = 2000 × 1.6×10⁻⁴ × 4.0 = 1.28 A m² (see next page)."
+   ],
+   "flowchart": {
+    "title": "Exercise 5.5",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "W = mB(cos θ₁ − cos θ₂)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "0° → 90°: mB = 0.33 J",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "0° → 180°: 2mB = 0.66 J",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "τ = mB sin θ: 0.33 N m, then 0",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 152
+  },
+  {
+   "title": "Exercises 5.6–5.7",
+   "subject": "Physics",
+   "chapter": "Chapter 5 Magnetism and Matter · Exercises · p. 153",
+   "content_type": "text",
+   "summary": "Exercise 5.6: m = 1.28 A m²; in a uniform field the force is zero and the torque is 0.048 N m. Exercise 5.7: B = 0.96 G on the axis and 0.48 G on the equator at 10 cm from a 0.48 J/T magnet.",
+   "key_points": [
+    "5.6 (a) m = NIA = 1.28 A m² along the axis.",
+    "5.6 (b) Uniform field: net force 0; τ = mB sin 30° = 1.28 × 7.5×10⁻² × 0.5 = 0.048 N m.",
+    "5.7 (a) Axis: B = (μ0/4π)(2m/r³) = 10⁻⁷ × 2 × 0.48 / 10⁻³ = 0.96 × 10⁻⁴ T = 0.96 G, along S → N.",
+    "5.7 (b) Equator: B = (μ0/4π)(m/r³) = 0.48 G, along N → S (opposite to m)."
+   ],
+   "flowchart": {
+    "title": "Exercise 5.7",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "m = 0.48 J/T, r = 0.10 m",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "μ0/4π = 10⁻⁷",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Axis: 2m/r³ → 0.96 G",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Equator: m/r³ → 0.48 G, opposite to m",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 153
+  }
+ ],
+ "fingerprint": {
+  "sha": "7ec2926362f9193efdb93c6e2e7b3cdc0909eeed29626c00f5afdcda84b6af80",
+  "text": "physics introduction magnetic phenomena universal nature vast distant galaxies tiny invisible atoms humans beasts permeated through through with host magnetic fields from variety sources earth magnetism predates human evolution word magnet derived from name island greece called magnesia where magnetic deposits were found early previous chapter have learned that moving charges electric currents produce magnetic fields this discovery which made early part nineteenth century credited oersted ampere biot savart among others present chapter take look magnetism subject right some commonly known ideas regarding magnetism earth behaves magnet with magnetic field pointing approximately from geographic south north when magnet freely suspended points north south direction which points geographic north called north pole which points geographic south called south pole magnet chapter five magnetism matter reprint magnetism matter there repulsive force when north poles south poles magnets brought close together conversely there attractive force between north pole magnet south pole other cannot isolate north south pole magnet magnet broken into halves similar magnets with somewhat weaker properties unlike electric charges isolated magnetic north south poles known magnetic monopoles exist possible make magnets iron alloys begin with description magnet behaviour external magnetic field describe gauss magnetism next describe materials classified basis their magnetic properties describe para ferromagnetism hehe hehe arar arar agnet agnetagnet agnetagnet begin study examining iron filings sprinkled sheet glass placed over short magnet arrangement iron filings shown pattern iron filings suggests that magnet poles similar positive negative charge electric dipole mentioned introductory section pole designated north pole other south pole when suspended freely these poles point approximately towards geographic north south poles respectively similar pattern iron filings observed around current carrying solenoid magnetic field lines magnetic field lines magnetic field lines magnetic field lines magnetic field lines pattern iron filings permits plot magnetic field lines this shown both magnet current carrying solenoid comparison refer chapter figure electric field lines electric dipole also displayed magnetic field lines visual intuitive realisation magnetic field their properties magnetic field lines magnet solenoid form continuous closed loops this unlike electric dipole where these field lines begin from positive charge negative charge escape infinity some textbooks magnetic field lines called magnetic lines force this nomenclature avoided since confusing unlike electrostatics field lines magnetism indicate direction force moving charge figure figurefigure figurefigure arrangement iron filings surrounding magnet pattern mimics magnetic field lines pattern suggests that magnet magnetic dipole reprint physics tangent field line given point represents direction"
+ }
+}

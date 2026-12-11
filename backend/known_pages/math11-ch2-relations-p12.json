@@ -1,0 +1,94 @@
+{
+ "id": "math11-ch2-relations-p12",
+ "name": "Relations and Functions p.35",
+ "fingerprint": {
+  "sha": "54d620e3f29a589d88680e8930bac01e7878fa2217e217b58c9d1de6dacd26ca",
+  "dhash": "0000000500000000000000000000d4900000d490d2652560b89844800018000010590000001800000709a060074d40e0000803800129260000291c00005c3800003ce0005ae18c4053654990a73829004671583072830c2007000c005d280c1008880c006050180041001800058018004da000000180000000000000001a0000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch2-relations-p12.jpg",
+ "result": {
+  "title": "Reciprocal, modulus and signum",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 35",
+  "content_type": "both",
+  "summary": "1/x has domain and range R − {0} (Fig 2.12). The modulus function |x| equals x for x ≥ 0 and −x for x < 0 (Fig 2.13). The signum function is defined next.",
+  "key_points": [
+   "Graph of 1/x: two branches in quadrants I and III; never meets the axes.",
+   "Modulus f(x) = |x|: x for x ≥ 0, −x for x < 0; range [0, ∞).",
+   "Graph of |x| is a V with its vertex at the origin.",
+   "Signum: f(x) = 1 if x > 0, 0 if x = 0, −1 if x < 0."
+  ],
+  "flowchart": {
+   "title": "Modulus function",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "x ≥ 0?",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Yes: f(x) = x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "No: f(x) = −x",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "V-shaped graph",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.12 f(x) = 1/x",
+    "box_2d": [
+     190,
+     295,
+     510,
+     660
+    ],
+    "model": "maths",
+    "scene": "fn-reciprocal",
+    "description": "Domain and range: all reals except 0.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 2.13 f(x) = |x|",
+    "box_2d": [
+     510,
+     510,
+     815,
+     870
+    ],
+    "model": "maths",
+    "scene": "fn-modulus",
+    "description": "Modulus function.",
+    "labels": []
+   }
+  ],
+  "page_no": 35
+ }
+}

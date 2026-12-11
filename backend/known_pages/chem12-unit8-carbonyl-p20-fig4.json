@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p20-fig4",
+ "name": "Benzamide → benzoic acid",
+ "fingerprint": {
+  "sha": "74ae07ad048671256323200e473e04435af769413f453e613fc39b805bfa7a21",
+  "dhash": "cd2005a4ce241184cf2453e4cb04b3448a94bba44180aaa064986c8064184c8220586c003058640630286416301a641a305a645a301a6416342d6417342d6401242d6c02241c4c00642c6c00600c6900c800a9008804b800c0003200d0005200c000100080000000800000008800408018016d8099016120a9016920c1017920",
+  "aspect": 5.134
+ },
+ "image": "chem12-unit8-carbonyl-p20-fig4.jpg",
+ "result": {
+  "title": "Benzamide → benzoic acid",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 246",
+  "content_type": "diagram",
+  "summary": "Hydrolysis with H₃O⁺.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Benzamide → benzoic acid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-benzamide-hydrolysis",
+    "description": "Hydrolysis with H₃O⁺.",
+    "labels": []
+   }
+  ]
+ }
+}

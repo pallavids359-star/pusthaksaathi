@@ -1,0 +1,70 @@
+{
+ "id": "math11-ch2-relations-p17",
+ "name": "Relations and Functions p.40",
+ "fingerprint": {
+  "sha": "5589d47328fa0b2e2d3e838743c2a5d26804badae96b40020da3123396d678ba",
+  "dhash": "400000000000000000000000170000003704040000342e001511500015316800051154000d3154000d3270061c5a000e144a983816d438e1169aa18516dac70415a64c2115a670b51ca1e06b1cf5884b1ed602941cb86c0c1c4294731dc225940d37299416a5169a15c066080ce927280ca50000000002200005a0004001a000",
+  "aspect": 0.583
+ },
+ "image": "math11-ch2-relations-p17.jpg",
+ "result": {
+  "title": "Miscellaneous Exercise Q1–10",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Miscellaneous Exercise · p. 40",
+  "content_type": "text",
+  "summary": "Answers to the miscellaneous exercise.",
+  "key_points": [
+   "Q1: at x = 3, x² = 9 and 3x = 9 agree ⇒ f is a function; at x = 2, x² = 4 but 3x = 6 ⇒ g is not.",
+   "Q2: (1.21 − 1)/0.1 = 2.1. Q3: x² − 8x + 12 = (x − 2)(x − 6) ⇒ domain R − {2, 6}.",
+   "Q4: √(x − 1): domain [1, ∞), range [0, ∞). Q5: |x − 1|: domain R, range [0, ∞).",
+   "Q6: x²/(1 + x²): range [0, 1).",
+   "Q7: f + g = 3x − 2; f − g = −x + 4; f/g = (x + 1)/(2x − 3), x ≠ 3/2. Q8: a = 2, b = −1.",
+   "Q9: all false — (2,2) ∉ R; (4,2) ∈ R but (2,4) ∉ R; (16,4), (4,2) ∈ R but (16,2) ∉ R.",
+   "Q10: (i) true, f ⊂ A × B; (ii) false, 2 has two images (9 and 11)."
+  ],
+  "flowchart": {
+   "title": "Misc Q6 range",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "y = x²/(1 + x²)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "0 ≤ y",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "y = 1 − 1/(1 + x²) < 1",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Range [0, 1)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 40
+ }
+}

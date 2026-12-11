@@ -1,0 +1,65 @@
+{
+ "id": "chem11-unit2-atom-p33-fig1",
+ "name": "Table 2.5 Arrangement of orbitals with increasing energy ((n + l) rule)",
+ "fingerprint": {
+  "sha": "81b267d406594bc01668552b056f7d075c4cddeac19ca812a6d39ecf17511d01",
+  "dhash": "0000000b4cd95aa4ccdd5b6d00c70d6a0cb5c2d55596515555945ad56496d0d56492d4d56492d5d16492d5d56492d4cd5450dac974d2d2c16492d2d16492d55d6492d6d56492d4c564d1d2d914d3c0d14492d4d52492d5d56492d5d564d2d4c55450d2c97492d2d16492d6d56492d2450c5315919a24c24cd125da56a58b9917",
+  "aspect": 0.511
+ },
+ "image": "chem11-unit2-atom-p33-fig1.jpg",
+ "result": {
+  "title": "Table 2.5 Arrangement of orbitals with increasing energy ((n + l) rule)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.3–2.6.4 · p. 61",
+  "content_type": "diagram",
+  "summary": "Values of n, l and n + l for 1s, 2s, 2p, 3s, 3p, 4s, 3d and 4p, showing which has lower energy.",
+  "key_points": [
+   "1s: n + l = 1",
+   "2s: n + l = 2",
+   "2p, 3s: n + l = 3",
+   "3p, 4s: n + l = 4",
+   "3d, 4p: n + l = 5"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.5 Arrangement of orbitals with increasing energy ((n + l) rule)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "Values of n, l and n + l for 1s, 2s, 2p, 3s, 3p, 4s, 3d and 4p, showing which has lower energy.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "n + l = 1"
+     },
+     {
+      "name": "2s",
+      "description": "n + l = 2"
+     },
+     {
+      "name": "2p, 3s",
+      "description": "n + l = 3"
+     },
+     {
+      "name": "3p, 4s",
+      "description": "n + l = 4"
+     },
+     {
+      "name": "3d, 4p",
+      "description": "n + l = 5"
+     }
+    ]
+   }
+  ]
+ }
+}

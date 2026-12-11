@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p27-fig3",
+ "name": "Decarboxylation",
+ "fingerprint": {
+  "sha": "5c20d9f2edfb4f3ff844bfe9dcb08bf773dfae663bce60bc7e4610b531af51d9",
+  "dhash": "404a000040d9400042d1480040d4480040ea880040eac800c0e6c800c0648800c0e28800c8e8882480c0000048c0ad3648c02d3668a024362ca4a67239a4257239a424d234a0a4d274a02c7274a02c7b54a02e7a81a0000989a8082981ba0029819a0000819e400901d8000001dc000001da0000009a0000009e4000009a0000",
+  "aspect": 8.692
+ },
+ "image": "chem12-unit8-carbonyl-p27-fig3.jpg",
+ "result": {
+  "title": "Decarboxylation",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2–8.9.4 · p. 253",
+  "content_type": "diagram",
+  "summary": "R–COONa + NaOH/CaO → R–H + Na₂CO₃.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Decarboxylation",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-decarboxylation",
+    "description": "R–COONa + NaOH/CaO → R–H + Na₂CO₃.",
+    "labels": []
+   }
+  ]
+ }
+}

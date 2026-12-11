@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p10-fig2",
+ "name": "Fig. 6.14 Trajectories of a binary star",
+ "fingerprint": {
+  "sha": "c6b0537f3209e36793c93d5e9ed018ebcfb1cbf39adfb7e707a389be3640a277",
+  "dhash": "014800000148000001600008893250007266485a366ed85a99933018d993a459d54a88f96664c8a5a26c406ca266c14a6666c15a6664c15ad546b25ad54da25a54c1a14259d32146d9bb21eed9912024d9b322b1d999229256c2a00a6664c8daa2644059514a202901480000016800080060000000c0001802c8005902c80059",
+  "aspect": 2.546
+ },
+ "image": "phy11-ch6-rotation-p10-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.14 Trajectories of a binary star",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.4–6.5 · p. 101",
+  "content_type": "diagram",
+  "summary": "(a) CM C in uniform motion; (b) CM at rest, stars in a circle.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.14 Trajectories of a binary star",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "binary",
+    "description": "(a) CM C in uniform motion; (b) CM at rest, stars in a circle.",
+    "labels": []
+   }
+  ]
+ }
+}

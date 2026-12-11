@@ -1,0 +1,93 @@
+{
+ "id": "phy11-ch6-rotation-p15",
+ "name": "Systems of Particles and Rotational Motion p.106",
+ "fingerprint": {
+  "sha": "05f5703ec53e7a9627f9a4d0ff12f1250d87e1e0a922419b275229537cd2e123",
+  "dhash": "5201c6851800f2a91800c8aa4801a988682de64b3018d8da34f0e6727940c4533c99d098c700d0708842c9a2512ccab33545df19c52cdccc2d2af8641990c2678464e66cb486f32d751cd2e97074f0e614d0e9a68b80da47cda8ec472da8dc569b6ad4d5902cf1a2f40cc46f9a8ce5b9110099880000000100000000000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p15.jpg",
+ "result": {
+  "title": "Torque and angular momentum of a particle",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.7.1–6.7.2 · p. 106",
+  "content_type": "both",
+  "summary": "Torque τ = r × F, magnitude rF sin θ = r⊥F = rF⊥ (unit N m, dimensions ML²T⁻², a vector unlike work). Angular momentum l = r × p, magnitude rp sin θ = r⊥p.",
+  "key_points": [
+   "τ = r × F (Eq. 6.23); τ = rF sin θ (6.24a) = r⊥F = rF⊥ (6.24b,c).",
+   "r⊥ = r sin θ is the perpendicular distance of the line of action from the origin (Fig. 6.18).",
+   "τ = 0 if r = 0, F = 0, or θ = 0° or 180° (line of action through the origin).",
+   "Dimensions ML²T⁻² like work, but torque is a vector; SI unit N m.",
+   "Reversing F reverses τ; reversing both r and F leaves τ unchanged.",
+   "Angular momentum l = r × p (6.25a), l = rp sin θ = r⊥p = rp⊥ (6.26)."
+  ],
+  "flowchart": {
+   "title": "Finding a torque",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Position r of the point of application",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Force F",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Angle θ between them",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "τ = rF sin θ",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Direction: right-hand rule",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.18 τ = r × F",
+    "box_2d": [
+     120,
+     165,
+     405,
+     505
+    ],
+    "model": "rotation",
+    "scene": "torque",
+    "description": "τ is perpendicular to the plane of r and F; r sin θ is the lever arm.",
+    "labels": []
+   }
+  ],
+  "page_no": 106
+ }
+}

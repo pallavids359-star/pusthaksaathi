@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p20-fig2",
+ "name": "Fig. 6.22 Example 6.7: moment of a couple",
+ "fingerprint": {
+  "sha": "6c701f1c61f0d5785af5f244de05bcb7ed66fa5184e9b00844628fe1350894d3",
+  "dhash": "000000070000000100000016100000360000000c300000b5340000b2b000003234000064320000a4380000646ca002c066502991db50292185801c41a2c92c818164590120b3300120596805202cd00400172006000b400600048002000100130000003100000039000000360004401b000000190004e0080016a40c000ee404",
+  "aspect": 2.463
+ },
+ "image": "phy11-ch6-rotation-p20-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.22 Example 6.7: moment of a couple",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8–6.8.1 · p. 111",
+  "content_type": "diagram",
+  "summary": "Forces F and −F at B and A; moment AB × F about any origin O.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.22 Example 6.7: moment of a couple",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "couple-b",
+    "description": "Forces F and −F at B and A; moment AB × F about any origin O.",
+    "labels": []
+   }
+  ]
+ }
+}

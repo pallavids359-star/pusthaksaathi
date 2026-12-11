@@ -1,0 +1,57 @@
+{
+ "id": "phy12-ch3-current-electricity-p13-fig1",
+ "name": "Fig. 3.11 Heat produced in a resistor connected to a cell",
+ "fingerprint": {
+  "sha": "044bbf013cbf87239c3e38a3e973af7730ed52ffb8bf1f010e43ac37e5854574",
+  "dhash": "80400024234e6200424a4ac8ca1663743a0e43462c0e534c040e5300180e5340580e5344148e4340048e5346040db346060e535206000718060003480600075006000d2006000f4007008c40490936800001ab00d8a8cc4cccac449424ae269651a5532c94b7492ce7d2644967e5c648a5768d8a9052058a89c96918ce0d4928",
+  "aspect": 1.148
+ },
+ "image": "phy12-ch3-current-electricity-p13-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.11 Heat produced in a resistor connected to a cell",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.9–3.10 · p. 93",
+  "content_type": "diagram",
+  "summary": "A resistor R across the terminals of an electrolytic cell; the cell's chemical energy is dissipated as heat in R.",
+  "key_points": [
+   "R: Resistor"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.11 Heat produced in a resistor connected to a cell",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cell",
+    "description": "A resistor R across the terminals of an electrolytic cell; the cell's chemical energy is dissipated as heat in R.",
+    "labels": [
+     {
+      "name": "R",
+      "description": "Resistor"
+     },
+     {
+      "name": "Positive electrode",
+      "description": ""
+     },
+     {
+      "name": "Negative electrode",
+      "description": ""
+     },
+     {
+      "name": "Electrolyte",
+      "description": ""
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3706 @@
+{
+ "id": "chem12-unit8-carbonyl",
+ "name": "Chemistry XII · Unit 8 Aldehydes, Ketones and Carboxylic Acids",
+ "title": "Aldehydes, Ketones and Carboxylic Acids",
+ "subject": "Chemistry",
+ "class": "XII",
+ "chapter_no": 8,
+ "summary": "Aldehydes, ketones and carboxylic acids all contain the polar carbonyl group (sp², trigonal planar C=O). Aldehydes and ketones are made by oxidising alcohols, from acyl chlorides, nitriles, esters and hydrocarbons; they undergo nucleophilic addition, reduction, oxidation (Tollens', Fehling's, haloform), aldol and Cannizzaro reactions. Carboxylic acids are made by oxidation and hydrolysis, are H-bonded dimers, are more acidic than alcohols and phenols, and react at the O–H, C–OH, –COOH and the hydrocarbon part.",
+ "key_points": [
+  "Carbonyl carbon: sp², 120°, π bond to O; C=O is polar (C electrophilic, O nucleophilic).",
+  "Aldehydes: Rosenmund, Stephen, DIBAL-H, Etard, Gatterman–Koch; ketones: dialkylcadmium, nitrile + Grignard, Friedel–Crafts acylation.",
+  "Boiling points: hydrocarbons < ethers < aldehydes, ketones < alcohols < carboxylic acids (dimers).",
+  "Nucleophilic addition (aldehydes > ketones): HCN, NaHSO₃, alcohols (acetal), H₂N–Z (>C=N–Z).",
+  "α-H → aldol condensation; no α-H → Cannizzaro; Clemmensen/Wolff–Kishner: >C=O → >CH₂.",
+  "Tests: Tollens' (silver mirror) and Fehling's (red Cu₂O) for aldehydes; iodoform for CH₃CO–; 2,4-DNP for C=O; NaHCO₃ for –COOH.",
+  "Acidity: RCOOH > phenol > alcohol (carboxylate resonance); EWG increase and EDG decrease acidity; esterification, SOCl₂, LiAlH₄, decarboxylation, HVZ."
+ ],
+ "flowchart": {
+  "title": "Unit 8 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Nomenclature and structure of C=O",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Preparation of aldehydes and ketones",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Physical properties",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Reactions: addition, redox, aldol, Cannizzaro",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Carboxylic acids: preparation",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Acidity and reactions of acids",
+    "kind": "step"
+   },
+   {
+    "id": "6",
+    "label": "Uses",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   },
+   {
+    "from": "5",
+    "to": "6",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Aldehydes, ketones and carboxylic acids: introduction",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Objectives · p. 227",
+   "content_type": "both",
+   "summary": "This unit studies compounds with the carbon–oxygen double bond (>C=O), the carbonyl group. The family includes aldehydes, ketones, carboxylic acids and their derivatives: acyl halides, amides, esters and anhydrides.",
+   "key_points": [
+    "Carbonyl compounds are found in fabrics, flavourings, plastics and drugs.",
+    "Aldehyde: the carbonyl carbon is bonded to a carbon and a hydrogen (R–CHO). Ketone: it is bonded to two carbons (R–CO–R′).",
+    "Carboxylic acid: the carbonyl carbon carries an –OH group (R–COOH).",
+    "Amide: the carbonyl carbon carries –NH₂ (R–CONH₂). Acyl halide: it carries a halogen (R–COX).",
+    "Esters (R–COOR′) and anhydrides (R–CO–O–CO–R′) are derivatives of carboxylic acids.",
+    "Objectives: nomenclature, structures, preparation, reactions and mechanisms, acidity, and uses."
+   ],
+   "flowchart": {
+    "title": "What is attached to the C=O?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": ">C=O group",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "H and R → aldehyde",
+      "kind": "end"
+     },
+     {
+      "id": "c",
+      "label": "Two R → ketone",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "OH → carboxylic acid",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "NH₂ → amide",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "X → acyl halide",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "General formulas of carbonyl compounds",
+     "box_2d": [
+      705,
+      410,
+      895,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-classes",
+     "description": "Aldehyde, ketone, carboxylic acid, acyl halide and amide, each built on the C=O group.",
+     "labels": [
+      {
+       "name": "Aldehyde",
+       "description": "R–CHO"
+      },
+      {
+       "name": "Ketone",
+       "description": "R–CO–R′"
+      },
+      {
+       "name": "Carboxylic acid",
+       "description": "R–COOH"
+      },
+      {
+       "name": "Acyl halide",
+       "description": "R–COX"
+      },
+      {
+       "name": "Amide",
+       "description": "R–CONH₂"
+      }
+     ]
+    }
+   ],
+   "page_no": 227
+  },
+  {
+   "title": "Occurrence and common names of aldehydes",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 228",
+   "content_type": "both",
+   "summary": "Aldehydes, ketones and acids occur widely in nature and give fragrance and flavour. The common names of aldehydes come from the common names of the corresponding acids.",
+   "key_points": [
+    "Ester R–COOR′ and acid anhydride R–CO–O–CO–R′ complete the family of carboxylic acid derivatives.",
+    "Natural aldehydes: vanillin (vanilla beans), salicylaldehyde (meadow sweet) and cinnamaldehyde (cinnamon) have pleasant fragrances.",
+    "Used in food, pharmaceuticals, solvents (acetone), adhesives, paints, resins, perfumes, plastics and fabrics.",
+    "Common names of aldehydes: replace the ending –ic of the acid with aldehyde (formic acid → formaldehyde).",
+    "Substituent positions use Greek letters α, β, γ, δ: the α-carbon is the one directly linked to the aldehyde group.",
+    "Examples: acetaldehyde (CH₃CHO), benzaldehyde (C₆H₅CHO), β-bromobutyraldehyde."
+   ],
+   "flowchart": {
+    "title": "Naming an aldehyde (common name)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Find the related acid (e.g. acetic acid)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Replace –ic acid by aldehyde",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Mark substituents α, β, γ from the CHO carbon",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "e.g. β-bromobutyraldehyde",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Ester and acid anhydride",
+     "box_2d": [
+      95,
+      420,
+      180,
+      700
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-classes",
+     "description": "General structures of an ester and an acid anhydride.",
+     "labels": [
+      {
+       "name": "Ester",
+       "description": "R–CO–OR′"
+      },
+      {
+       "name": "Acid anhydride",
+       "description": "R–CO–O–CO–R′"
+      }
+     ]
+    },
+    {
+     "caption": "Vanillin, salicylaldehyde and cinnamaldehyde",
+     "box_2d": [
+      253,
+      320,
+      392,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-natural",
+     "description": "Three natural aromatic aldehydes with pleasant fragrances.",
+     "labels": [
+      {
+       "name": "Vanillin",
+       "description": "From vanilla beans"
+      },
+      {
+       "name": "Salicylaldehyde",
+       "description": "From meadow sweet"
+      },
+      {
+       "name": "Cinnamaldehyde",
+       "description": "From cinnamon"
+      }
+     ]
+    },
+    {
+     "caption": "Common names: acetaldehyde, benzaldehyde, β-bromobutyraldehyde",
+     "box_2d": [
+      759,
+      320,
+      849,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-common",
+     "description": "Common names with Greek-letter positions.",
+     "labels": [
+      {
+       "name": "Acetaldehyde",
+       "description": "CH₃CHO"
+      },
+      {
+       "name": "Benzaldehyde",
+       "description": "C₆H₅CHO"
+      },
+      {
+       "name": "β-Bromobutyraldehyde",
+       "description": "Br on the β-carbon"
+      }
+     ]
+    }
+   ],
+   "page_no": 228
+  },
+  {
+   "title": "Common names of ketones and IUPAC names",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 229",
+   "content_type": "both",
+   "summary": "Common names of ketones name the two groups on the carbonyl. IUPAC names replace the –e of the alkane with –al (aldehydes) or –one (ketones).",
+   "key_points": [
+    "Common names of ketones: name the two alkyl/aryl groups + ketone; positions α, α′, β, β′ start next to C=O.",
+    "Dimethyl ketone is called acetone. Alkyl phenyl ketones: acyl group + phenone (acetophenone, propiophenone); benzophenone has two phenyls.",
+    "IUPAC: alkane name with –e replaced by –al (aldehyde) or –one (ketone).",
+    "Aldehydes: number the longest chain from the CHO carbon. Ketones: number from the end nearer the C=O.",
+    "Substituents are prefixed in alphabetical order with position numbers; in cyclic ketones the carbonyl carbon is C1.",
+    "A CHO on a ring: suffix carbaldehyde (cyclohexanecarbaldehyde). Benzenecarbaldehyde = benzaldehyde (accepted by IUPAC)."
+   ],
+   "flowchart": {
+    "title": "IUPAC name of an aldehyde/ketone",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Pick the longest chain with C=O",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Number: CHO = C1; ketone C=O as low as possible",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Alkane –e → –al or –one",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Prefix substituents alphabetically with numbers",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Common names of ketones",
+     "box_2d": [
+      235,
+      285,
+      335,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-common",
+     "description": "Acetone, acetophenone, propiophenone and benzophenone.",
+     "labels": [
+      {
+       "name": "Acetone",
+       "description": "CH₃COCH₃"
+      },
+      {
+       "name": "Acetophenone",
+       "description": "C₆H₅COCH₃"
+      },
+      {
+       "name": "Propiophenone",
+       "description": "C₆H₅COCH₂CH₃"
+      },
+      {
+       "name": "Benzophenone",
+       "description": "C₆H₅COC₆H₅"
+      }
+     ]
+    },
+    {
+     "caption": "IUPAC names of aldehydes and ketones",
+     "box_2d": [
+      655,
+      220,
+      860,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-iupac",
+     "description": "Ethanal, 4-bromo-3-methylheptanal, 3-methylcyclopentanone, cyclohexanecarbaldehyde, pent-2-enal and 1-phenylpropan-1-one.",
+     "labels": [
+      {
+       "name": "Ethanal",
+       "description": "CH₃CHO"
+      },
+      {
+       "name": "4-Bromo-3-methylheptanal",
+       "description": "Numbered from CHO"
+      },
+      {
+       "name": "3-Methylcyclopentanone",
+       "description": "C=O carbon is C1"
+      },
+      {
+       "name": "Cyclohexanecarbaldehyde",
+       "description": "CHO on a ring"
+      }
+     ]
+    }
+   ],
+   "page_no": 229
+  },
+  {
+   "title": "Table 8.1 Common and IUPAC names",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · Table 8.1 · p. 230",
+   "content_type": "both",
+   "summary": "More IUPAC examples and Table 8.1, which lists the common and IUPAC names of common aldehydes and ketones.",
+   "key_points": [
+    "3-Oxopentanal and 2,4-dimethylpentan-3-one; 4-nitrobenzaldehyde (4-nitrobenzenecarbaldehyde).",
+    "Propane-1,2,3-tricarbaldehyde: when CHO groups are treated alike, name with the parent chain + carbaldehyde.",
+    "HCHO methanal (formaldehyde), CH₃CHO ethanal (acetaldehyde), (CH₃)₂CHCHO 2-methylpropanal (isobutyraldehyde).",
+    "CH₃CH(OCH₃)CHO 2-methoxypropanal; CH₃(CH₂)₃CHO pentanal (valeraldehyde); CH₂=CHCHO prop-2-enal (acrolein).",
+    "Phthaldehyde = benzene-1,2-dicarbaldehyde; m-bromobenzaldehyde = 3-bromobenzaldehyde.",
+    "Ketones: pentan-2-one (methyl n-propyl ketone), 2,4-dimethylpentan-3-one (diisopropyl ketone), 2-methylcyclohexanone, 4-methylpent-3-en-2-one (mesityl oxide)."
+   ],
+   "flowchart": {
+    "title": "Common → IUPAC",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Formaldehyde → methanal",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Acetaldehyde → ethanal",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Acetone → propanone",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Acrolein → prop-2-enal",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Mesityl oxide → 4-methylpent-3-en-2-one",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "IUPAC examples",
+     "box_2d": [
+      96,
+      270,
+      313,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-iupac",
+     "description": "3-Oxopentanal, 2,4-dimethylpentan-3-one, 4-nitrobenzaldehyde and propane-1,2,3-tricarbaldehyde.",
+     "labels": [
+      {
+       "name": "3-Oxopentanal",
+       "description": "Aldehyde + ketone"
+      },
+      {
+       "name": "4-Nitrobenzaldehyde",
+       "description": "NO₂ para to CHO"
+      }
+     ]
+    },
+    {
+     "caption": "Table 8.1 Common and IUPAC names of some aldehydes and ketones",
+     "box_2d": [
+      359,
+      125,
+      877,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-table81",
+     "description": "Structures with common and IUPAC names for 9 aldehydes and 4 ketones.",
+     "labels": [
+      {
+       "name": "Methanal",
+       "description": "Formaldehyde"
+      },
+      {
+       "name": "Ethanal",
+       "description": "Acetaldehyde"
+      },
+      {
+       "name": "Prop-2-enal",
+       "description": "Acrolein"
+      },
+      {
+       "name": "Pentan-2-one",
+       "description": "Methyl n-propyl ketone"
+      },
+      {
+       "name": "4-Methylpent-3-en-2-one",
+       "description": "Mesityl oxide"
+      }
+     ]
+    }
+   ],
+   "page_no": 230
+  },
+  {
+   "title": "Structure of the carbonyl group; preparation begins",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.2–8.2.1 · p. 231",
+   "content_type": "both",
+   "summary": "The carbonyl carbon is sp²-hybridised and trigonal planar, with a π bond to oxygen. C=O is polar: carbon is electrophilic, oxygen nucleophilic. Aldehydes and ketones are made by oxidising or dehydrogenating alcohols and from hydrocarbons.",
+   "key_points": [
+    "Carbonyl carbon: sp², three σ bonds in one plane at about 120°; its p orbital overlaps with oxygen's p orbital to form the π bond (Fig. 8.1).",
+    "Oxygen has two lone pairs; the π electron cloud lies above and below the plane.",
+    "C=O is polarised (O more electronegative): carbon is an electrophile (Lewis acid), oxygen a nucleophile (Lewis base).",
+    "Resonance between neutral (A) and dipolar (B, C⁺–O⁻) structures explains the high dipole moment; more polar than ethers.",
+    "Preparation 1: oxidation of primary alcohols → aldehydes, secondary alcohols → ketones.",
+    "Preparation 2: dehydrogenation — alcohol vapours over Ag or Cu (industrial, for volatile alcohols).",
+    "Preparation 3: ozonolysis of alkenes (then Zn dust and water) gives aldehydes, ketones or both."
+   ],
+   "flowchart": {
+    "title": "Forming the carbonyl group",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "C: sp² hybrid orbitals + one p",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Three σ bonds at 120°",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Side-on p–p overlap with O",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "π bond above and below the plane",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Polar C(δ+)=O(δ−)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 8.1 Orbital diagram for the formation of the carbonyl group",
+     "box_2d": [
+      220,
+      200,
+      360,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "orbital",
+     "description": "sp² carbon with p orbitals forming a π bond with oxygen; bond angles 120° in a trigonal plane.",
+     "labels": [
+      {
+       "name": "σ bond",
+       "description": "sp²–sp² overlap"
+      },
+      {
+       "name": "π bond",
+       "description": "p–p sideways overlap"
+      },
+      {
+       "name": "120°",
+       "description": "Trigonal planar angles"
+      }
+     ]
+    },
+    {
+     "caption": "Resonance structures (A) and (B)",
+     "box_2d": [
+      398,
+      92,
+      498,
+      370
+     ],
+     "model": "carbonyl",
+     "scene": "orbital",
+     "description": "Neutral >C=O (A) and dipolar >C⁺–O⁻ (B).",
+     "labels": [
+      {
+       "name": "(A)",
+       "description": "Neutral"
+      },
+      {
+       "name": "(B)",
+       "description": "Dipolar"
+      }
+     ]
+    }
+   ],
+   "page_no": 231
+  },
+  {
+   "title": "Preparation of aldehydes: Rosenmund, Stephen, DIBAL-H",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.1–8.2.2 · p. 232",
+   "content_type": "both",
+   "summary": "Alkynes are hydrated to carbonyl compounds. Aldehydes are made from acyl chlorides by Rosenmund reduction, from nitriles by the Stephen reaction or DIBAL-H, and from esters by DIBAL-H.",
+   "key_points": [
+    "Hydration of alkynes: ethyne + H₂O (H₂SO₄, HgSO₄) → acetaldehyde; all other alkynes give ketones.",
+    "Rosenmund reduction: acyl chloride + H₂ over Pd–BaSO₄ → aldehyde (e.g. benzoyl chloride → benzaldehyde).",
+    "Stephen reaction: RCN + SnCl₂ + HCl → RCH=NH (imine) → hydrolysis → RCHO.",
+    "DIBAL-H [AlH(i-Bu)₂] reduces nitriles selectively to imines, then H₂O gives aldehydes; a C=C bond is not affected.",
+    "Esters are also reduced to aldehydes with DIBAL-H: CH₃(CH₂)₉COOC₂H₅ → CH₃(CH₂)₉CHO.",
+    "Aromatic aldehydes come from aromatic hydrocarbons (next page)."
+   ],
+   "flowchart": {
+    "title": "Which method for an aldehyde?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Starting compound",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Acyl chloride?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Rosenmund: H₂, Pd–BaSO₄",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Nitrile?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Stephen (SnCl₂/HCl) or DIBAL-H, then H₂O",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Ester: DIBAL-H, then H₂O",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Rosenmund reduction",
+     "box_2d": [
+      240,
+      330,
+      340,
+      895
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-rosenmund",
+     "description": "Benzoyl chloride + H₂ over Pd–BaSO₄ → benzaldehyde.",
+     "labels": []
+    },
+    {
+     "caption": "Stephen reaction",
+     "box_2d": [
+      415,
+      330,
+      445,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-stephen",
+     "description": "RCN + SnCl₂ + HCl → RCH=NH → RCHO.",
+     "labels": []
+    },
+    {
+     "caption": "Nitrile → aldehyde with DIBAL-H",
+     "box_2d": [
+      528,
+      300,
+      600,
+      905
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-dibal-nitrile",
+     "description": "R–CN → R–CHO; CH₃CH=CHCH₂CH₂CN → CH₃CH=CHCH₂CH₂CHO.",
+     "labels": []
+    },
+    {
+     "caption": "Ester → aldehyde with DIBAL-H",
+     "box_2d": [
+      624,
+      330,
+      684,
+      905
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-dibal-ester",
+     "description": "CH₃(CH₂)₉COOC₂H₅ → CH₃(CH₂)₉CHO.",
+     "labels": []
+    }
+   ],
+   "page_no": 232
+  },
+  {
+   "title": "Aromatic aldehydes and preparation of ketones",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.2–8.2.3 · p. 233",
+   "content_type": "both",
+   "summary": "Toluene can be oxidised to benzaldehyde if the oxidation is stopped at the aldehyde stage (Etard reaction, CrO₃/acetic anhydride), or via benzal chloride. The Gatterman–Koch reaction formylates benzene. Ketones are made from acyl chlorides with dialkylcadmium.",
+   "key_points": [
+    "Etard reaction: toluene + CrO₂Cl₂ (in CS₂) → chromium complex → H₃O⁺ → benzaldehyde.",
+    "Toluene + CrO₃ in acetic anhydride (273–283 K) → benzylidene diacetate → aqueous acid → benzaldehyde.",
+    "Side-chain chlorination: toluene + Cl₂/hν → benzal chloride → H₂O, 373 K → benzaldehyde (commercial method).",
+    "Gatterman–Koch: benzene + CO + HCl (anhydrous AlCl₃ or CuCl) → benzaldehyde.",
+    "Ketones: 2 R–Mg–X + CdCl₂ → R₂Cd + 2 Mg(X)Cl, then 2 R′–COCl + R₂Cd → 2 R′–CO–R + CdCl₂."
+   ],
+   "flowchart": {
+    "title": "Toluene → benzaldehyde (Etard)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Toluene C₆H₅CH₃",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "CrO₂Cl₂ in CS₂",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Chromium complex (hard to oxidise further)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Hydrolysis H₃O⁺",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Benzaldehyde",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Etard reaction",
+     "box_2d": [
+      96,
+      190,
+      169,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-etard",
+     "description": "Toluene + CrO₂Cl₂ → chromium complex → benzaldehyde.",
+     "labels": []
+    },
+    {
+     "caption": "Toluene + CrO₃ in acetic anhydride",
+     "box_2d": [
+      275,
+      85,
+      352,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-cro3-acetic",
+     "description": "Via benzylidene diacetate to benzaldehyde.",
+     "labels": []
+    },
+    {
+     "caption": "Side chain chlorination followed by hydrolysis",
+     "box_2d": [
+      448,
+      260,
+      516,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-side-chain",
+     "description": "Toluene → benzal chloride → benzaldehyde.",
+     "labels": []
+    },
+    {
+     "caption": "Gatterman–Koch reaction",
+     "box_2d": [
+      624,
+      360,
+      699,
+      780
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-gattermann-koch",
+     "description": "Benzene + CO, HCl → benzaldehyde.",
+     "labels": []
+    },
+    {
+     "caption": "Ketones from acyl chlorides and dialkylcadmium",
+     "box_2d": [
+      800,
+      300,
+      868,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-dialkylcadmium",
+     "description": "R₂Cd from a Grignard reagent and CdCl₂, then reaction with an acyl chloride.",
+     "labels": []
+    }
+   ],
+   "page_no": 233
+  },
+  {
+   "title": "Ketones from nitriles and Friedel–Crafts; Example 8.1",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.3 · p. 234",
+   "content_type": "both",
+   "summary": "A nitrile with a Grignard reagent then hydrolysis gives a ketone. Benzene with an acyl chloride and anhydrous AlCl₃ gives an aromatic ketone (Friedel–Crafts acylation). Example 8.1 names reagents for common conversions.",
+   "key_points": [
+    "CH₃CH₂C≡N + C₆H₅MgBr (ether) → imine salt → H₃O⁺ → propiophenone (1-phenylpropanone).",
+    "Friedel–Crafts acylation: benzene + Ar/R–COCl, anhydrous AlCl₃ → aryl ketone.",
+    "Ex 8.1: hexan-1-ol → hexanal: PCC (C₅H₅NH⁺CrO₃Cl⁻); cyclohexanol → cyclohexanone: anhydrous CrO₃.",
+    "Ex 8.1: p-fluorotoluene → p-fluorobenzaldehyde: CrO₃ in acetic anhydride (or 1. CrO₂Cl₂ 2. H₂O).",
+    "Ex 8.1: ethanenitrile → ethanal: DIBAL-H; allyl alcohol → propenal: PCC; but-2-ene → ethanal: O₃/H₂O–Zn dust.",
+    "Intext 8.2: (i) benzene + C₂H₅COCl → propiophenone; (ii) (C₆H₅CH₂)₂Cd + 2CH₃COCl → 2 C₆H₅CH₂COCH₃; (iii) propyne + H₂O (Hg²⁺, H₂SO₄) → propanone; (iv) 4-nitrotoluene → 4-nitrobenzaldehyde (Etard)."
+   ],
+   "flowchart": {
+    "title": "Nitrile → ketone",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "R–C≡N",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "+ R′MgBr in ether",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Imine magnesium salt",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Hydrolysis H₃O⁺",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Ketone R–CO–R′",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Ketone from a nitrile and a Grignard reagent",
+     "box_2d": [
+      142,
+      130,
+      241,
+      905
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-nitrile-grignard",
+     "description": "Propanenitrile + C₆H₅MgBr → propiophenone.",
+     "labels": []
+    },
+    {
+     "caption": "Friedel–Crafts acylation",
+     "box_2d": [
+      335,
+      360,
+      416,
+      850
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-friedel-crafts",
+     "description": "Benzene + acyl chloride, anhyd. AlCl₃ → aryl ketone.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.1 reagents for transformations",
+     "box_2d": [
+      410,
+      140,
+      627,
+      935
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex81-i",
+     "description": "Six conversions and the reagents that bring them about.",
+     "labels": []
+    },
+    {
+     "caption": "Intext Question 8.2",
+     "box_2d": [
+      651,
+      140,
+      873,
+      935
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-in82-i",
+     "description": "Products of four reactions (answers in 3D).",
+     "labels": []
+    }
+   ],
+   "page_no": 234
+  },
+  {
+   "title": "Physical properties of aldehydes and ketones",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.3 · p. 235",
+   "content_type": "both",
+   "summary": "Aldehydes and ketones boil higher than hydrocarbons and ethers (dipole–dipole forces) but lower than alcohols (no intermolecular H-bonding). Lower members mix with water because they H-bond with it.",
+   "key_points": [
+    "Methanal is a gas; ethanal a volatile liquid; others are liquids or solids at room temperature.",
+    "b.p. (similar mass): n-butane 273 K < methoxyethane 281 K < propanal 322 K < acetone 329 K < propan-1-ol 370 K.",
+    "Methanal, ethanal and propanone mix with water in all proportions (H-bonds with water); solubility falls as the alkyl chain grows.",
+    "All are fairly soluble in organic solvents (benzene, ether, methanol, chloroform).",
+    "Lower aldehydes smell sharp and pungent; larger ones are more fragrant — used in perfumes and flavourings.",
+    "Example 8.2: n-pentane < ethoxyethane < butanal < butan-1-ol (H-bonding highest, then polarity)."
+   ],
+   "flowchart": {
+    "title": "Boiling point order",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Compare compounds of similar mass",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Intermolecular H-bonding?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Highest: alcohols",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Polar C=O?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Middle: aldehydes, ketones",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Lowest: ethers, alkanes",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Boiling points of compounds of molecular mass 58–60",
+     "box_2d": [
+      287,
+      350,
+      400,
+      825
+     ],
+     "model": "carbonyl",
+     "scene": "hbond-carbonyl-water",
+     "description": "n-Butane, methoxyethane, propanal, acetone, propan-1-ol.",
+     "labels": []
+    },
+    {
+     "caption": "Hydrogen bonding of carbonyl compounds with water",
+     "box_2d": [
+      462,
+      395,
+      525,
+      895
+     ],
+     "model": "carbonyl",
+     "scene": "hbond-carbonyl-water",
+     "description": "Two carbonyl O atoms accept H-bonds from one water molecule.",
+     "labels": [
+      {
+       "name": "δ− O",
+       "description": "Accepts the H-bond"
+      },
+      {
+       "name": "H₂O",
+       "description": "Donates H"
+      }
+     ]
+    }
+   ],
+   "page_no": 235
+  },
+  {
+   "title": "Chemical reactions: nucleophilic addition",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 236",
+   "content_type": "both",
+   "summary": "Aldehydes and ketones undergo nucleophilic addition. The nucleophile attacks the carbonyl carbon perpendicular to the plane; carbon goes from sp² to sp³ (tetrahedral alkoxide), which then takes a proton. Aldehydes are more reactive than ketones.",
+   "key_points": [
+    "Intext 8.3: CH₃CH₂CH₃ < CH₃OCH₃ < CH₃CHO < CH₃CH₂OH (increasing b.p.).",
+    "Unlike alkenes (electrophilic addition), carbonyl compounds undergo nucleophilic addition.",
+    "Step 1 (slow): Nu⁻ attacks the electrophilic carbon roughly perpendicular to the sp² plane → tetrahedral alkoxide intermediate (sp² → sp³).",
+    "Step 2 (fast): the alkoxide captures H⁺; net result: Nu⁻ and H⁺ added across C=O (Fig. 8.2).",
+    "Aldehydes > ketones in reactivity: steric (two bulky groups hinder the nucleophile) and electronic (two alkyl groups reduce the carbon's electrophilicity).",
+    "Example 8.3: benzaldehyde is less reactive than propanal — resonance with the ring lowers the polarity of C=O."
+   ],
+   "flowchart": {
+    "title": "Nucleophilic addition (Fig. 8.2)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Planar carbonyl, sp² carbon",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Nu⁻ attacks carbon (slow)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Tetrahedral alkoxide, sp³",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "H⁺ adds to O (fast)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Addition product",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 8.2 Nucleophilic attack on carbonyl carbon",
+     "box_2d": [
+      245,
+      110,
+      550,
+      620
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-nucleophilic",
+     "description": "Nucleophile attacks the planar carbonyl, giving a tetrahedral intermediate and then the addition product.",
+     "labels": [
+      {
+       "name": "Planar",
+       "description": "sp² carbonyl"
+      },
+      {
+       "name": "Step 1 slow",
+       "description": "Nu⁻ attacks"
+      },
+      {
+       "name": "Tetrahedral intermediate",
+       "description": "Alkoxide"
+      },
+      {
+       "name": "Step 2 fast",
+       "description": "H⁺ adds"
+      },
+      {
+       "name": "Addition product",
+       "description": "Nu and OH on carbon"
+      }
+     ]
+    },
+    {
+     "caption": "Example 8.3 resonance in benzaldehyde",
+     "box_2d": [
+      785,
+      215,
+      865,
+      500
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-benzaldehyde",
+     "description": "The ring pushes electron density into C=O, reducing its electrophilicity.",
+     "labels": []
+    }
+   ],
+   "page_no": 236
+  },
+  {
+   "title": "Addition of HCN, NaHSO₃, Grignard reagents and alcohols",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 237",
+   "content_type": "both",
+   "summary": "HCN adds (base-catalysed) to give cyanohydrins. Sodium hydrogensulphite forms crystalline adducts used to purify aldehydes. Alcohols give hemiacetals and acetals; ketones with ethylene glycol give cyclic ketals.",
+   "key_points": [
+    "HCN adds slowly; a base makes CN⁻, a stronger nucleophile, giving cyanohydrins (useful synthetic intermediates).",
+    "NaHSO₃ adds to give a water-soluble bisulphite compound; equilibrium lies right for most aldehydes, left for most ketones (steric).",
+    "The adduct gives back the carbonyl compound with dilute acid or alkali → separation and purification of aldehydes.",
+    "Grignard reagents add to give alcohols (Unit 7).",
+    "Aldehyde + one R′OH (dry HCl) → hemiacetal; + second R′OH → acetal (gem-dialkoxy) + H₂O.",
+    "Ketone + ethylene glycol → cyclic ethylene glycol ketal. Dry HCl protonates C=O and increases carbon's electrophilicity."
+   ],
+   "flowchart": {
+    "title": "Acetal formation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Aldehyde + R′OH (dry HCl)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Hemiacetal (alkoxyalcohol)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "+ second R′OH",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Acetal + H₂O",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Aqueous acid reverses it",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Addition of HCN (cyanohydrin formation)",
+     "box_2d": [
+      128,
+      95,
+      298,
+      483
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-nucleophilic",
+     "description": "CN⁻ attacks the carbonyl carbon; the tetrahedral intermediate takes H⁺ to give a cyanohydrin.",
+     "labels": [
+      {
+       "name": "CN⁻",
+       "description": "Nucleophile"
+      },
+      {
+       "name": "Tetrahedral intermediate",
+       "description": "Alkoxide"
+      },
+      {
+       "name": "Cyanohydrin",
+       "description": ">C(OH)CN"
+      }
+     ]
+    },
+    {
+     "caption": "Addition of sodium hydrogensulphite",
+     "box_2d": [
+      345,
+      95,
+      440,
+      715
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-bisulphite",
+     "description": ">C=O + NaHSO₃ → bisulphite addition compound (crystalline).",
+     "labels": []
+    },
+    {
+     "caption": "Hemiacetal and acetal formation",
+     "box_2d": [
+      645,
+      95,
+      725,
+      640
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-acetal",
+     "description": "R–CHO + R′OH → hemiacetal → acetal + H₂O.",
+     "labels": []
+    },
+    {
+     "caption": "Ethylene glycol ketal",
+     "box_2d": [
+      785,
+      95,
+      855,
+      640
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ketal",
+     "description": "Ketone + ethylene glycol → cyclic ketal + H₂O.",
+     "labels": []
+    }
+   ],
+   "page_no": 237
+  },
+  {
+   "title": "Addition of ammonia derivatives; reduction",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · Table 8.2 · p. 238",
+   "content_type": "both",
+   "summary": "Ammonia and its derivatives H₂N–Z add to C=O and lose water to give >C=N–Z (imines, oximes, hydrazones, semicarbazones, 2,4-DNP derivatives). Aldehydes and ketones are reduced to alcohols or to hydrocarbons.",
+   "key_points": [
+    "Acetals and ketals are hydrolysed by aqueous mineral acids back to aldehydes and ketones.",
+    ">C=O + H₂N–Z ⇌ >C=N–Z + H₂O: reversible, acid-catalysed; rapid dehydration favours the product.",
+    "Table 8.2: NH₃ → imine; R–NH₂ → Schiff's base; NH₂OH → oxime; NH₂NH₂ → hydrazone; C₆H₅NHNH₂ → phenylhydrazone; 2,4-DNPH → 2,4-DNP derivative; semicarbazide → semicarbazone.",
+    "2,4-DNP derivatives are yellow, orange or red solids used to characterise aldehydes and ketones.",
+    "Reduction to alcohols: NaBH₄, LiAlH₄ or H₂/catalyst — aldehydes → 1° alcohols, ketones → 2° alcohols.",
+    "Reduction to hydrocarbons: >C=O → >CH₂ by Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner (next page)."
+   ],
+   "flowchart": {
+    "title": "Forming >C=N–Z",
+    "nodes": [
+     {
+      "id": "0",
+      "label": ">C=O + H₂N–Z",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Nucleophilic addition (H⁺)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Carbinolamine >C(OH)NHZ",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Loses H₂O",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": ">C=N–Z",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Addition of ammonia derivatives",
+     "box_2d": [
+      212,
+      110,
+      280,
+      690
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-oxime",
+     "description": ">C=O + H₂N–Z ⇌ intermediate → >C=N–Z + H₂O.",
+     "labels": []
+    },
+    {
+     "caption": "Table 8.2 N-substituted derivatives of aldehydes and ketones",
+     "box_2d": [
+      330,
+      115,
+      710,
+      960
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-dnp",
+     "description": "Reagent, derivative and product name for seven H₂N–Z reagents.",
+     "labels": [
+      {
+       "name": "Oxime",
+       "description": "From NH₂OH"
+      },
+      {
+       "name": "Hydrazone",
+       "description": "From NH₂NH₂"
+      },
+      {
+       "name": "2,4-DNP derivative",
+       "description": "Coloured solid"
+      },
+      {
+       "name": "Semicarbazone",
+       "description": "From semicarbazide"
+      }
+     ]
+    }
+   ],
+   "page_no": 238
+  },
+  {
+   "title": "Wolff–Kishner reduction and oxidation; Tollens' and Fehling's tests",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+   "content_type": "both",
+   "summary": "Clemmensen and Wolff–Kishner reductions turn >C=O into >CH₂. Aldehydes are easily oxidised to acids, even by Tollens' and Fehling's reagents; ketones need vigorous conditions and break C–C bonds.",
+   "key_points": [
+    "Clemmensen: >C=O + Zn–Hg/HCl → >CH₂ + H₂O. Wolff–Kishner: NH₂NH₂ (→ hydrazone), then KOH/ethylene glycol, heat → >CH₂ + N₂.",
+    "Aldehydes → carboxylic acids with HNO₃, KMnO₄, K₂Cr₂O₇, and also with mild agents (Tollens', Fehling's).",
+    "Ketones oxidise only vigorously, with C–C cleavage → mixture of acids with fewer carbons.",
+    "Tollens' test: warm with ammoniacal AgNO₃ → bright silver mirror; RCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → RCOO⁻ + 2Ag + 2H₂O + 4NH₃.",
+    "Fehling's test: A = aqueous CuSO₄, B = alkaline sodium potassium tartrate (Rochelle salt); aldehyde gives a red-brown Cu₂O precipitate.",
+    "RCHO + 2Cu²⁺ + 5OH⁻ → RCOO⁻ + Cu₂O + 3H₂O. Aromatic aldehydes do not respond to Fehling's test."
+   ],
+   "flowchart": {
+    "title": "Aldehyde or ketone?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Unknown carbonyl compound",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Silver mirror with Tollens'?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Aldehyde",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Ketone",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "Red ppt with Fehling's?",
+      "kind": "decision"
+     },
+     {
+      "id": "f",
+      "label": "Aliphatic aldehyde",
+      "kind": "end"
+     },
+     {
+      "id": "g",
+      "label": "Aromatic aldehyde",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "c",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": "Yes"
+     },
+     {
+      "from": "e",
+      "to": "g",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Clemmensen reduction",
+     "box_2d": [
+      142,
+      250,
+      190,
+      795
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-clemmensen",
+     "description": ">C=O + Zn–Hg/HCl → >CH₂.",
+     "labels": []
+    },
+    {
+     "caption": "Wolff–Kishner reduction",
+     "box_2d": [
+      207,
+      250,
+      263,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-wolff-kishner",
+     "description": ">C=O → hydrazone → >CH₂ + N₂.",
+     "labels": []
+    },
+    {
+     "caption": "Oxidation of an aldehyde",
+     "box_2d": [
+      367,
+      460,
+      404,
+      700
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-oxid-aldehyde",
+     "description": "R–CHO + [O] → R–COOH.",
+     "labels": []
+    },
+    {
+     "caption": "Oxidation of a ketone by C–C cleavage",
+     "box_2d": [
+      470,
+      330,
+      565,
+      870
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-oxid-ketone",
+     "description": "R–CH₂–CO–CH₂–R′ cleaves on either side of C=O.",
+     "labels": []
+    },
+    {
+     "caption": "Tollens' test",
+     "box_2d": [
+      835,
+      280,
+      875,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "tests-tollens",
+     "description": "Silver mirror from aldehydes.",
+     "labels": []
+    },
+    {
+     "caption": "Fehling's test",
+     "box_2d": [
+      692,
+      285,
+      715,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "tests-fehling",
+     "description": "Red-brown Cu₂O from aliphatic aldehydes.",
+     "labels": []
+    }
+   ],
+   "page_no": 239
+  },
+  {
+   "title": "Haloform reaction; Example 8.4",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 240",
+   "content_type": "both",
+   "summary": "Methyl ketones are oxidised by sodium hypohalite to the salt of an acid with one carbon fewer, plus haloform. The iodoform test detects CH₃CO– or CH₃CH(OH)– groups. Example 8.4 identifies acetophenone.",
+   "key_points": [
+    "R–CO–CH₃ + NaOX → R–COONa + CHX₃ (X = Cl, Br, I); the CH₃ group becomes the haloform.",
+    "The haloform reaction does not affect a C=C double bond in the molecule.",
+    "Iodoform test (NaOI): yellow CHI₃ for CH₃CO– groups, and CH₃CH(OH)– groups (oxidised to CH₃CO– first).",
+    "Ex 8.4: A (C₈H₈O) forms an orange-red 2,4-DNP derivative → aldehyde or ketone.",
+    "No Tollens'/Fehling's → ketone; positive iodoform → methyl ketone; no reaction with Br₂ water/Baeyer's → unsaturation is an aromatic ring.",
+    "Drastic oxidation gives B = C₇H₆O₂ = benzoic acid, so A = acetophenone (phenyl methyl ketone)."
+   ],
+   "flowchart": {
+    "title": "Example 8.4 reasoning",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "2,4-DNP positive: C=O present",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "No Tollens'/Fehling's: ketone",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Iodoform positive: CH₃CO–",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Aromatic, oxidises to benzoic acid",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "A = acetophenone",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Haloform reaction",
+     "box_2d": [
+      158,
+      90,
+      305,
+      700
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-haloform",
+     "description": "R–COCH₃ + NaOX → R–COONa + CHX₃; e.g. 4-methylpent-3-en-2-one + NaOCl.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.4: acetophenone with 2,4-DNPH",
+     "box_2d": [
+      740,
+      180,
+      860,
+      960
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex84",
+     "description": "Acetophenone + 2,4-dinitrophenylhydrazine → 2,4-DNP derivative.",
+     "labels": []
+    }
+   ],
+   "page_no": 240
+  },
+  {
+   "title": "Reactions due to α-hydrogen: aldol condensation",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 241",
+   "content_type": "both",
+   "summary": "α-Hydrogens of aldehydes and ketones are acidic because the carbonyl group withdraws electrons and the conjugate base (enolate) is resonance-stabilised. With dilute alkali, compounds with an α-H give aldols or ketols, which lose water to give α,β-unsaturated carbonyl compounds.",
+   "key_points": [
+    "Ex 8.4 reactions: acetophenone + NaOH/I₂ → sodium benzoate + CHI₃; acetophenone + H₂CrO₄ → benzoic acid.",
+    "α-H acidity: strong electron withdrawal by C=O + resonance stabilisation of the conjugate base.",
+    "Aldol reaction: with dilute alkali, two molecules (at least one α-H) give a β-hydroxy aldehyde (aldol) or β-hydroxy ketone (ketol).",
+    "2 CH₃CHO (dil. NaOH) ⇌ 3-hydroxybutanal (aldol) → Δ, −H₂O → but-2-enal.",
+    "2 propanone (Ba(OH)₂) ⇌ 4-hydroxy-4-methylpentan-2-one (ketol) → Δ, −H₂O → 4-methylpent-3-en-2-one.",
+    "Aldol = aldehyde + alcohol; losing water gives the α,β-unsaturated product: aldol condensation (name used for ketones too)."
+   ],
+   "flowchart": {
+    "title": "Aldol condensation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Aldehyde with α-H + dil. NaOH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Enolate (carbanion) forms",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Attacks second C=O",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "β-Hydroxy aldehyde (aldol)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Heat: −H₂O → α,β-unsaturated aldehyde",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 8.4 reactions",
+     "box_2d": [
+      100,
+      110,
+      200,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex84-iodoform",
+     "description": "Acetophenone → benzoic acid (H₂CrO₄) and → sodium benzoate + CHI₃ (NaOH/I₂).",
+     "labels": []
+    },
+    {
+     "caption": "Acidity of α-hydrogen: resonance of the conjugate base",
+     "box_2d": [
+      350,
+      320,
+      425,
+      745
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-enolate",
+     "description": "Removing an α-H gives a carbanion stabilised by resonance with C=O.",
+     "labels": []
+    },
+    {
+     "caption": "Aldol condensation of ethanal",
+     "box_2d": [
+      500,
+      295,
+      590,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-aldol",
+     "description": "2 CH₃CHO → 3-hydroxybutanal → but-2-enal.",
+     "labels": []
+    },
+    {
+     "caption": "Aldol condensation of propanone",
+     "box_2d": [
+      605,
+      225,
+      705,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ketol",
+     "description": "2 propanone → ketol → 4-methylpent-3-en-2-one.",
+     "labels": []
+    }
+   ],
+   "page_no": 241
+  },
+  {
+   "title": "Cross aldol condensation and Cannizzaro reaction",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+   "content_type": "both",
+   "summary": "Aldol condensation between two different carbonyl compounds is cross aldol; if both have α-H, four products form. Aldehydes without α-H undergo the Cannizzaro reaction with concentrated alkali: one molecule is reduced to an alcohol, the other oxidised to a carboxylate.",
+   "key_points": [
+    "Cross aldol of ethanal + propanal → but-2-enal and 2-methylpent-2-enal (self) + 2-methylbut-2-enal and pent-2-enal (cross).",
+    "Ketones can be one partner: benzaldehyde + acetophenone (OH⁻, 293 K) → 1,3-diphenylprop-2-en-1-one (benzalacetophenone).",
+    "Cannizzaro: aldehydes with no α-H + concentrated alkali, heat → self oxidation–reduction (disproportionation).",
+    "2 HCHO + conc. KOH → CH₃OH + HCOOK.",
+    "2 C₆H₅CHO + conc. NaOH → C₆H₅CH₂OH + C₆H₅COONa."
+   ],
+   "flowchart": {
+    "title": "Aldol or Cannizzaro?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Aldehyde + base",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Has an α-hydrogen?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Dilute alkali: aldol condensation",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Concentrated alkali: Cannizzaro",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Cross aldol condensation of ethanal and propanal",
+     "box_2d": [
+      175,
+      250,
+      405,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-cross-aldol",
+     "description": "Four products: two self and two cross aldol products.",
+     "labels": []
+    },
+    {
+     "caption": "Cross aldol of benzaldehyde and acetophenone",
+     "box_2d": [
+      475,
+      295,
+      570,
+      960
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-claisen-schmidt",
+     "description": "Gives benzalacetophenone (major product).",
+     "labels": []
+    },
+    {
+     "caption": "Cannizzaro reaction of formaldehyde",
+     "box_2d": [
+      690,
+      215,
+      775,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-cannizzaro",
+     "description": "2 HCHO + conc. KOH → methanol + potassium formate.",
+     "labels": []
+    },
+    {
+     "caption": "Cannizzaro reaction of benzaldehyde",
+     "box_2d": [
+      795,
+      215,
+      860,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-cannizzaro-phcho",
+     "description": "2 C₆H₅CHO + conc. NaOH → benzyl alcohol + sodium benzoate.",
+     "labels": []
+    }
+   ],
+   "page_no": 242
+  },
+  {
+   "title": "Electrophilic substitution; uses of aldehydes and ketones",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4–8.5 · p. 243",
+   "content_type": "both",
+   "summary": "Aromatic aldehydes and ketones undergo electrophilic substitution; the carbonyl group is deactivating and meta-directing. Aldehydes and ketones are important solvents, starting materials and flavours.",
+   "key_points": [
+    "Benzaldehyde + HNO₃/H₂SO₄ (273–283 K) → m-nitrobenzaldehyde.",
+    "Intext 8.4 (answers): (i) butanone < propanone < propanal < ethanal; (ii) acetophenone < p-tolualdehyde < benzaldehyde < p-nitrobenzaldehyde.",
+    "Intext 8.5: cyclopentanone + NH₂OH → oxime; cyclohexanone + 2,4-DNPH → 2,4-DNP derivative; RCH=CHCHO + semicarbazide → semicarbazone; acetophenone + CH₃CH₂NH₂ → imine.",
+    "Formalin (40% HCHO) preserves biological specimens; HCHO makes bakelite and urea-formaldehyde glues.",
+    "Acetaldehyde → acetic acid, ethyl acetate, vinyl acetate, polymers, drugs. Benzaldehyde: perfumery and dyes.",
+    "Acetone and ethyl methyl ketone are industrial solvents; butyraldehyde, vanillin, acetophenone and camphor are known for odours and flavours."
+   ],
+   "flowchart": {
+    "title": "Reactivity in nucleophilic addition (Intext 8.4)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Most hindered, most e⁻-rich: least reactive",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Ketones < aldehydes",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Electron-donating groups lower reactivity",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Electron-withdrawing (NO₂) raises it",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Nitration of benzaldehyde",
+     "box_2d": [
+      150,
+      330,
+      240,
+      780
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-nitration-ald",
+     "description": "–CHO directs the nitro group to the meta position.",
+     "labels": []
+    },
+    {
+     "caption": "Intext Question 8.5 reactions",
+     "box_2d": [
+      400,
+      180,
+      640,
+      560
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-in85-i",
+     "description": "Four reactions with ammonia derivatives.",
+     "labels": []
+    }
+   ],
+   "page_no": 243
+  },
+  {
+   "title": "Carboxylic acids: nomenclature",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.6.1 · Table 8.3 · p. 244",
+   "content_type": "both",
+   "summary": "Carboxylic acids contain the carboxyl group –COOH (carbonyl + hydroxyl). Common names come from natural sources; IUPAC names replace –e of the alkane with –oic acid.",
+   "key_points": [
+    "Aliphatic RCOOH or aromatic ArCOOH; C₁₂–C₁₈ fatty acids occur in fats as esters of glycerol.",
+    "Acids are starting materials for anhydrides, esters, acid chlorides and amides.",
+    "Common names end in –ic acid: formic (red ants, formica), acetic (vinegar, acetum), butyric (rancid butter, butyrum).",
+    "IUPAC: alkane –e → –oic acid; the carboxyl carbon is C1.",
+    "Several –COOH groups: name the chain + dicarboxylic/tricarboxylic acid with position numbers.",
+    "Table 8.3: methanoic, ethanoic, propanoic, butanoic, 2-methylpropanoic, ethanedioic (oxalic), propanedioic (malonic), butanedioic (succinic), pentanedioic (glutaric), hexanedioic (adipic) acids."
+   ],
+   "flowchart": {
+    "title": "IUPAC name of an acid",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Longest chain including –COOH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "–COOH carbon = C1",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Alkane –e → –oic acid",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Extra –COOH: dioic / dicarboxylic acid",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table 8.3 Names and structures of some carboxylic acids",
+     "box_2d": [
+      598,
+      135,
+      880,
+      905
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-table83",
+     "description": "Structures, common and IUPAC names of aliphatic acids.",
+     "labels": [
+      {
+       "name": "Formic acid",
+       "description": "Methanoic acid"
+      },
+      {
+       "name": "Acetic acid",
+       "description": "Ethanoic acid"
+      },
+      {
+       "name": "Oxalic acid",
+       "description": "Ethanedioic acid"
+      },
+      {
+       "name": "Adipic acid",
+       "description": "Hexanedioic acid"
+      }
+     ]
+    }
+   ],
+   "page_no": 244
+  },
+  {
+   "title": "Structure of the carboxyl group; preparation of acids",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.6.2–8.7 · p. 245",
+   "content_type": "both",
+   "summary": "The bonds to the carboxyl carbon lie in one plane at about 120°. The carboxyl carbon is less electrophilic than a carbonyl carbon because of resonance with the –OH lone pair. Primary alcohols are oxidised to acids.",
+   "key_points": [
+    "Aromatic acids in Table 8.3: benzoic (benzenecarboxylic), phenylacetic (2-phenylethanoic), phthalic (benzene-1,2-dicarboxylic) acids.",
+    "Carboxyl group: planar, bond angles ≈ 120°.",
+    "Resonance delocalises the –OH lone pair onto C=O, so the carboxyl carbon is less electrophilic than in aldehydes and ketones.",
+    "Intext 8.6: (i) 3-phenylpropanoic acid (ii) 3-methylbut-2-enoic acid (iii) 2-methylcyclopentanecarboxylic acid (iv) 2,4,6-trinitrobenzoic acid.",
+    "Primary alcohols → acids with KMnO₄ (neutral, acidic or alkaline), K₂Cr₂O₇ or CrO₃ in acid (Jones reagent).",
+    "RCH₂OH → (1. alkaline KMnO₄ 2. H₃O⁺) → RCOOH; decan-1-ol → (CrO₃–H₂SO₄) → decanoic acid."
+   ],
+   "flowchart": {
+    "title": "Primary alcohol → acid",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "R–CH₂OH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Oxidise: KMnO₄ or Jones reagent",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "R–CHO (not isolated)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "R–COOH",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Aromatic acids (Table 8.3 continued)",
+     "box_2d": [
+      97,
+      100,
+      290,
+      865
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-table83",
+     "description": "Benzoic, phenylacetic and phthalic acids.",
+     "labels": []
+    },
+    {
+     "caption": "Resonance in the carboxyl group",
+     "box_2d": [
+      370,
+      300,
+      435,
+      745
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-carboxyl",
+     "description": "Three structures showing why the carboxyl carbon is less electrophilic.",
+     "labels": []
+    },
+    {
+     "caption": "Oxidation of primary alcohols to acids",
+     "box_2d": [
+      780,
+      380,
+      865,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-jones",
+     "description": "Alkaline KMnO₄ or Jones reagent.",
+     "labels": []
+    }
+   ],
+   "page_no": 245
+  },
+  {
+   "title": "Acids from alkylbenzenes, nitriles, amides and Grignard reagents",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 246",
+   "content_type": "both",
+   "summary": "Vigorous oxidation of alkylbenzenes gives aromatic acids. Nitriles hydrolyse through amides to acids. Grignard reagents react with CO₂ (dry ice) to give salts that acidify to acids.",
+   "key_points": [
+    "Aldehydes also give acids with mild oxidising agents (Section 8.4).",
+    "Alkylbenzenes + chromic acid or KMnO₄ (acid/alkaline) → benzoic acid: the whole side chain becomes –COOH, whatever its length.",
+    "1° and 2° alkyl groups are oxidised this way; a tertiary group is not. Suitable alkenes also give acids.",
+    "R–CN → (H⁺ or OH⁻, H₂O) → R–CONH₂ → (H⁺ or OH⁻, Δ) → R–COOH; mild conditions stop at the amide.",
+    "CH₃CONH₂ + H₃O⁺, Δ → CH₃COOH + NH₃; benzamide → benzoic acid + NH₃.",
+    "R–MgX + CO₂ (dry ether) → R–COOMgX → H₃O⁺ → RCOOH."
+   ],
+   "flowchart": {
+    "title": "Making an acid from an alkyl halide (one more carbon)",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Alkyl halide R–X",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "KCN → R–CN",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Mg, ether → R–MgX",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Hydrolysis → R–COOH",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "CO₂ then H₃O⁺ → R–COOH",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "e",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Oxidation of toluene to benzoic acid",
+     "box_2d": [
+      275,
+      260,
+      335,
+      910
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-alkylbenzene",
+     "description": "KMnO₄–KOH, heat, then H₃O⁺.",
+     "labels": []
+    },
+    {
+     "caption": "Oxidation of propylbenzene to benzoic acid",
+     "box_2d": [
+      355,
+      250,
+      430,
+      915
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-propylbenzene",
+     "description": "The whole side chain is oxidised.",
+     "labels": []
+    },
+    {
+     "caption": "Nitrile → amide → acid",
+     "box_2d": [
+      520,
+      330,
+      615,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-nitrile-hydrolysis",
+     "description": "R–CN → R–CONH₂ → R–COOH.",
+     "labels": []
+    },
+    {
+     "caption": "Benzamide → benzoic acid",
+     "box_2d": [
+      620,
+      330,
+      700,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-benzamide-hydrolysis",
+     "description": "Hydrolysis with H₃O⁺.",
+     "labels": []
+    },
+    {
+     "caption": "Grignard reagent + CO₂",
+     "box_2d": [
+      775,
+      330,
+      830,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-grignard-co2",
+     "description": "R–MgX + CO₂ → R–COOMgX → RCOOH.",
+     "labels": []
+    }
+   ],
+   "page_no": 246
+  },
+  {
+   "title": "Acids from acyl halides, anhydrides and esters; Example 8.5",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 247",
+   "content_type": "both",
+   "summary": "Methods 3 and 4 convert alkyl halides into acids with one extra carbon (ascending the series). Acyl chlorides, anhydrides and esters all hydrolyse to carboxylic acids.",
+   "key_points": [
+    "Nitrile and Grignard methods add one carbon to an alkyl halide: ascending the series.",
+    "RCOCl + H₂O → RCOOH + HCl; faster with aqueous base (RCOO⁻), then acidify.",
+    "Anhydrides + H₂O → acids: (C₆H₅CO)₂O → 2 C₆H₅COOH; C₆H₅COOCOCH₃ → C₆H₅COOH + CH₃COOH.",
+    "Acidic hydrolysis of esters gives acids directly (ethyl benzoate ⇌ benzoic acid + ethanol).",
+    "Basic hydrolysis gives carboxylates (ethyl butanoate + NaOH → sodium butanoate), which acidify to acids.",
+    "Example 8.5 asks for six transformations (solutions on the next page)."
+   ],
+   "flowchart": {
+    "title": "Ester → acid (basic hydrolysis)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "RCOOR′ + NaOH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "RCOONa + R′OH",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Acidify H₃O⁺",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "RCOOH",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Hydrolysis of acyl chlorides",
+     "box_2d": [
+      240,
+      310,
+      310,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-acyl-hydrolysis",
+     "description": "RCOCl + H₂O → RCOOH + HCl.",
+     "labels": []
+    },
+    {
+     "caption": "Hydrolysis of anhydrides",
+     "box_2d": [
+      310,
+      310,
+      410,
+      810
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-anhydride-hydrolysis",
+     "description": "Benzoic anhydride → benzoic acid.",
+     "labels": []
+    },
+    {
+     "caption": "Hydrolysis of esters",
+     "box_2d": [
+      505,
+      290,
+      685,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ester-acid",
+     "description": "Acidic and basic hydrolysis of esters.",
+     "labels": []
+    }
+   ],
+   "page_no": 247
+  },
+  {
+   "title": "Example 8.5 solutions; Intext 8.7",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Example 8.5 · p. 248",
+   "content_type": "both",
+   "summary": "Worked conversions to carboxylic acids using Jones reagent, cyanide, Grignard reagents with CO₂, KMnO₄ oxidation and Tollens' reagent.",
+   "key_points": [
+    "(i) Butan-1-ol → butanoic acid: CrO₃–H₂SO₄ (Jones reagent).",
+    "(ii) Benzyl alcohol → benzyl bromide (HBr) → benzyl cyanide (KCN) → phenylethanoic acid (H₃O⁺, Δ).",
+    "(iii) 3-Nitrobromobenzene → Grignard (Mg, ether) → CO₂ (dry ice) → H₃O⁺ → 3-nitrobenzoic acid.",
+    "(iv) 4-Methylacetophenone → KMnO₄/KOH → dipotassium benzene-1,4-dicarboxylate → dil. H₂SO₄ → terephthalic acid.",
+    "(v) Cyclohexene → KMnO₄–H₂SO₄, heat → hexane-1,6-dioic acid (adipic acid).",
+    "(vi) Butanal → butanoic acid with Tollens' reagent.",
+    "Intext 8.7: ethylbenzene, acetophenone, styrene → KMnO₄–KOH then H₃O⁺ → benzoic acid; bromobenzene → Mg/ether → CO₂ → H₃O⁺ → benzoic acid."
+   ],
+   "flowchart": {
+    "title": "Benzyl alcohol → phenylethanoic acid",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "C₆H₅CH₂OH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "HBr → C₆H₅CH₂Br",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "KCN → C₆H₅CH₂CN",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "H₃O⁺, Δ → C₆H₅CH₂COOH",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 8.5 (i)–(ii)",
+     "box_2d": [
+      100,
+      195,
+      300,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex85-ii",
+     "description": "Butan-1-ol → butanoic acid; benzyl alcohol → phenylethanoic acid.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.5 (iii)",
+     "box_2d": [
+      320,
+      195,
+      480,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex85-iii",
+     "description": "3-Nitrobromobenzene → 3-nitrobenzoic acid via a Grignard reagent and CO₂.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.5 (iv)",
+     "box_2d": [
+      495,
+      195,
+      595,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex85-iv",
+     "description": "4-Methylacetophenone → terephthalic acid.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.5 (v)",
+     "box_2d": [
+      600,
+      195,
+      670,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex85-v",
+     "description": "Cyclohexene → adipic acid.",
+     "labels": []
+    },
+    {
+     "caption": "Example 8.5 (vi)",
+     "box_2d": [
+      680,
+      195,
+      710,
+      890
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ex85-vi",
+     "description": "Butanal → butanoic acid (Tollens').",
+     "labels": []
+    }
+   ],
+   "page_no": 248
+  },
+  {
+   "title": "Physical properties of carboxylic acids; acidity",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.8–8.9.1 · p. 249",
+   "content_type": "both",
+   "summary": "Acids boil higher than aldehydes, ketones and even alcohols of similar mass because of extensive H-bonding; most exist as dimers in the vapour. Acids react with metals, alkalis and even hydrogencarbonates.",
+   "key_points": [
+    "Aliphatic acids up to C₉ are colourless liquids with unpleasant odours; higher acids are waxy, odourless solids.",
+    "Most acids exist as H-bonded dimers in the vapour and in aprotic solvents; the H-bonds are not fully broken even in the vapour.",
+    "Acids up to four carbons mix with water (H-bonds); solubility falls with chain length. Benzoic acid is nearly insoluble in cold water.",
+    "2R–COOH + 2Na → 2R–COONa + H₂; R–COOH + NaOH → R–COONa + H₂O.",
+    "R–COOH + NaHCO₃ → R–COONa + H₂O + CO₂ — phenols do not do this: the test for –COOH.",
+    "In water, acids dissociate to H₃O⁺ and the resonance-stabilised carboxylate ion."
+   ],
+   "flowchart": {
+    "title": "Is it a carboxylic acid?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Add NaHCO₃ solution",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Brisk effervescence (CO₂)?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Carboxylic acid",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Not an acid (phenol, ester, alcohol…)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Carboxylic acid dimer",
+     "box_2d": [
+      145,
+      80,
+      270,
+      325
+     ],
+     "model": "carbonyl",
+     "scene": "hbond-dimer",
+     "description": "Two acid molecules joined by two O–H···O=C hydrogen bonds.",
+     "labels": []
+    },
+    {
+     "caption": "Hydrogen bonding of RCOOH with H₂O",
+     "box_2d": [
+      285,
+      70,
+      415,
+      380
+     ],
+     "model": "carbonyl",
+     "scene": "hbond-acid-water",
+     "description": "The acid donates and accepts H-bonds with water molecules.",
+     "labels": []
+    },
+    {
+     "caption": "Reactions with metals and alkalies",
+     "box_2d": [
+      600,
+      300,
+      700,
+      800
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-acid-nahco3",
+     "description": "With Na, NaOH and NaHCO₃.",
+     "labels": []
+    },
+    {
+     "caption": "Dissociation and the carboxylate ion",
+     "box_2d": [
+      750,
+      300,
+      835,
+      875
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-carboxylate",
+     "description": "RCOOH + H₂O ⇌ H₃O⁺ + RCOO⁻; two equivalent resonance structures.",
+     "labels": []
+    }
+   ],
+   "page_no": 249
+  },
+  {
+   "title": "pKₐ and acid strength; effect of substituents",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1 · p. 250",
+   "content_type": "both",
+   "summary": "Acid strength is given by pKₐ = −log Kₐ; a smaller pKₐ means a stronger acid. Carboxylic acids are stronger than alcohols and phenols because the carboxylate ion is better stabilised by resonance.",
+   "key_points": [
+    "Kₐ = Keq[H₂O] = [H₃O⁺][RCOO⁻]/[RCOOH]; pKₐ = −log Kₐ.",
+    "pKₐ: HCl −7.0, CF₃COOH 0.23 (strongest carboxylic acid), benzoic acid 4.19, acetic acid 4.76; ethanol ≈ 16, phenol 10.",
+    "Strong acids pKₐ < 1; moderately strong 1–5; weak 5–15; extremely weak > 15.",
+    "Carboxylate: two equivalent resonance structures with the negative charge on two electronegative O atoms.",
+    "Phenoxide: non-equivalent structures put charge on less electronegative carbons → less stabilised → phenols are weaker acids.",
+    "Electron-withdrawing groups (EWG) stabilise the carboxylate (inductive/resonance) and increase acidity; electron-donating groups (EDG) decrease it."
+   ],
+   "flowchart": {
+    "title": "Why RCOOH > phenol > alcohol in acidity",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Lose H⁺",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Carboxylate: charge on 2 O, equivalent forms",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Phenoxide: charge partly on C",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Alkoxide: no resonance",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Acidity: acid > phenol > alcohol",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Effect of electron-withdrawing and donating groups",
+     "box_2d": [
+      755,
+      330,
+      870,
+      935
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-series",
+     "description": "EWG stabilises the carboxylate and strengthens the acid; EDG destabilises it and weakens the acid.",
+     "labels": [
+      {
+       "name": "EWG",
+       "description": "Stronger acid"
+      },
+      {
+       "name": "EDG",
+       "description": "Weaker acid"
+      }
+     ]
+    }
+   ],
+   "page_no": 250
+  },
+  {
+   "title": "Order of acidity; anhydride and ester formation",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1–8.9.2 · p. 251",
+   "content_type": "both",
+   "summary": "The acid-strengthening effect increases Ph < I < Br < Cl < F < CN < NO₂ < CF₃. A phenyl or vinyl group directly on –COOH increases acidity. Acids form anhydrides on heating with H₂SO₄ or P₂O₅, and esters with alcohols.",
+   "key_points": [
+    "Group effect: Ph < I < Br < Cl < F < CN < NO₂ < CF₃.",
+    "CF₃COOH > CCl₃COOH > CHCl₂COOH > NO₂CH₂COOH > NC–CH₂COOH > FCH₂COOH > ClCH₂COOH > BrCH₂COOH > HCOOH > ClCH₂CH₂COOH > C₆H₅COOH > C₆H₅CH₂COOH > CH₃COOH > CH₃CH₂COOH.",
+    "Phenyl or vinyl directly on –COOH increases acidity: the sp² carbon is more electronegative (despite resonance).",
+    "4-Methoxybenzoic (pKₐ 4.46) < benzoic (4.19) < 4-nitrobenzoic (3.41): EDG weakens, EWG strengthens.",
+    "2 CH₃COOH → (H⁺, Δ or P₂O₅, Δ) → ethanoic anhydride + H₂O.",
+    "Esterification: RCOOH + R′OH ⇌ (H⁺: conc. H₂SO₄ or HCl gas) RCOOR′ + H₂O."
+   ],
+   "flowchart": {
+    "title": "Effect of substituents on acidity",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Substituent near –COOH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "EWG pulls electron density",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Carboxylate charge spread out",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Conjugate base more stable",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Stronger acid (lower pKₐ)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Order of acidity of carboxylic acids",
+     "box_2d": [
+      170,
+      175,
+      295,
+      885
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-series",
+     "description": "Acids arranged by increasing pKₐ.",
+     "labels": []
+    },
+    {
+     "caption": "Resonance of vinyl/phenyl acids",
+     "box_2d": [
+      335,
+      300,
+      415,
+      705
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-series",
+     "description": "Direct attachment of sp² carbon increases acidity.",
+     "labels": []
+    },
+    {
+     "caption": "4-Methoxybenzoic, benzoic and 4-nitrobenzoic acids",
+     "box_2d": [
+      495,
+      330,
+      630,
+      720
+     ],
+     "model": "carbonyl",
+     "scene": "acidity-series",
+     "description": "pKₐ 4.46, 4.19, 3.41.",
+     "labels": []
+    },
+    {
+     "caption": "Formation of anhydride",
+     "box_2d": [
+      695,
+      320,
+      780,
+      830
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-anhydride",
+     "description": "2 CH₃COOH → (CH₃CO)₂O + H₂O.",
+     "labels": []
+    },
+    {
+     "caption": "Esterification",
+     "box_2d": [
+      845,
+      320,
+      870,
+      770
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-esterification",
+     "description": "RCOOH + R′OH ⇌ RCOOR′ + H₂O.",
+     "labels": []
+    }
+   ],
+   "page_no": 251
+  },
+  {
+   "title": "Mechanism of esterification; PCl₅, SOCl₂ and ammonia",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2 · p. 252",
+   "content_type": "both",
+   "summary": "Esterification is nucleophilic acyl substitution: protonation activates C=O, the alcohol adds, proton transfer makes a good leaving group, water leaves and the ester loses H⁺. –OH is replaced by Cl with PCl₅, PCl₃ or SOCl₂; with ammonia acids give amides.",
+   "key_points": [
+    "Protonation of C=O makes the carbon more electrophilic; R′OH adds → tetrahedral intermediate.",
+    "Proton transfer turns –OH into –⁺OH₂ (a good leaving group); water leaves → protonated ester → ester + H⁺.",
+    "RCOOH + PCl₅ → RCOCl + POCl₃ + HCl; 3RCOOH + PCl₃ → 3RCOCl + H₃PO₃; RCOOH + SOCl₂ → RCOCl + SO₂ + HCl.",
+    "SOCl₂ is preferred: SO₂ and HCl are gases, so the product is easy to purify.",
+    "CH₃COOH + NH₃ ⇌ CH₃COONH₄ (ammonium acetate) → Δ, −H₂O → CH₃CONH₂ (acetamide).",
+    "C₆H₅COOH + NH₃ ⇌ ammonium benzoate → Δ, −H₂O → benzamide."
+   ],
+   "flowchart": {
+    "title": "Mechanism of esterification",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "RCOOH + H⁺: protonated C=O",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "R′OH attacks: tetrahedral intermediate",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Proton transfer: –⁺OH₂",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Water leaves: protonated ester",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "−H⁺: ester RCOOR′",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Mechanism of esterification of carboxylic acids",
+     "box_2d": [
+      100,
+      160,
+      425,
+      950
+     ],
+     "model": "carbonyl",
+     "scene": "mechanism-esterification",
+     "description": "Six steps from carboxylic acid to ester (nucleophilic acyl substitution).",
+     "labels": [
+      {
+       "name": "Carboxylic acid",
+       "description": "Protonated by H⁺"
+      },
+      {
+       "name": "Tetrahedral intermediate",
+       "description": "After R′OH attack"
+      },
+      {
+       "name": "Protonated ester",
+       "description": "After water leaves"
+      },
+      {
+       "name": "Ester",
+       "description": "After losing H⁺"
+      }
+     ]
+    },
+    {
+     "caption": "Reactions with PCl₅, PCl₃ and SOCl₂",
+     "box_2d": [
+      540,
+      300,
+      625,
+      880
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-socl2",
+     "description": "–OH replaced by –Cl.",
+     "labels": []
+    },
+    {
+     "caption": "Reaction with ammonia",
+     "box_2d": [
+      715,
+      300,
+      855,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-acid-ammonia",
+     "description": "Ammonium salt, then amide on heating.",
+     "labels": []
+    }
+   ],
+   "page_no": 252
+  },
+  {
+   "title": "Phthalimide; reduction, decarboxylation and HVZ reaction",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2–8.9.4 · p. 253",
+   "content_type": "both",
+   "summary": "Phthalic acid with ammonia gives phthalamide and then phthalimide. Acids are reduced to primary alcohols by LiAlH₄ or diborane, lose CO₂ when their sodium salts are heated with soda lime, and are α-halogenated by the Hell–Volhard–Zelinsky reaction.",
+   "key_points": [
+    "Phthalic acid + NH₃ ⇌ ammonium phthalate → Δ, −2H₂O → phthalamide → strong heating, −NH₃ → phthalimide.",
+    "Reduction: RCOOH → (i) LiAlH₄/ether or B₂H₆ (ii) H₃O⁺ → RCH₂OH. Diborane does not easily reduce ester, nitro or halo groups; NaBH₄ does not reduce –COOH.",
+    "Decarboxylation: RCOONa + NaOH/CaO (soda lime, 3 : 1), heat → R–H + Na₂CO₃.",
+    "Kolbe electrolysis of alkali-metal carboxylates gives hydrocarbons with twice the alkyl carbons.",
+    "HVZ reaction: acids with an α-H + Cl₂ or Br₂ and a little red phosphorus → α-halocarboxylic acids."
+   ],
+   "flowchart": {
+    "title": "Reactions of the –COOH group",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Reduction: LiAlH₄/B₂H₆ → RCH₂OH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Decarboxylation: soda lime → R–H",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "HVZ: X₂/red P → α-halo acid",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Phthalic acid → phthalimide",
+     "box_2d": [
+      102,
+      275,
+      361,
+      835
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-phthalimide",
+     "description": "Via ammonium phthalate and phthalamide.",
+     "labels": []
+    },
+    {
+     "caption": "Reduction of carboxylic acids",
+     "box_2d": [
+      470,
+      340,
+      505,
+      855
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-acid-reduction",
+     "description": "R–COOH → R–CH₂OH.",
+     "labels": []
+    },
+    {
+     "caption": "Decarboxylation",
+     "box_2d": [
+      585,
+      340,
+      625,
+      780
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-decarboxylation",
+     "description": "R–COONa + NaOH/CaO → R–H + Na₂CO₃.",
+     "labels": []
+    },
+    {
+     "caption": "Hell–Volhard–Zelinsky reaction",
+     "box_2d": [
+      785,
+      340,
+      875,
+      865
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-hvz",
+     "description": "α-Halogenation with X₂ and red phosphorus.",
+     "labels": []
+    }
+   ],
+   "page_no": 253
+  },
+  {
+   "title": "Ring substitution; uses of carboxylic acids; summary",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.4–8.10 · p. 254",
+   "content_type": "both",
+   "summary": "Aromatic acids undergo electrophilic substitution; –COOH is deactivating and meta-directing, and they do not undergo Friedel–Crafts reactions. Carboxylic acids have many industrial uses.",
+   "key_points": [
+    "Benzoic acid + conc. HNO₃/H₂SO₄ → m-nitrobenzoic acid; + Br₂/FeBr₃ → m-bromobenzoic acid.",
+    "No Friedel–Crafts reaction: –COOH deactivates the ring and AlCl₃ bonds to the carboxyl group.",
+    "Intext 8.8 (answers): (i) CH₂FCO₂H (ii) CH₂FCO₂H (iii) CH₃CHFCH₂CO₂H (iv) F₃C–C₆H₄–COOH (CF₃ is electron-withdrawing).",
+    "Methanoic acid: rubber, textile, dyeing, leather, electroplating. Ethanoic acid: solvent, vinegar.",
+    "Hexanedioic acid → nylon-6,6. Esters of benzoic acid: perfumery. Sodium benzoate: food preservative.",
+    "Higher fatty acids → soaps and detergents."
+   ],
+   "flowchart": {
+    "title": "Uses of carboxylic acids",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "HCOOH: rubber, textiles, leather",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "CH₃COOH: vinegar, solvent",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Adipic acid: nylon-6,6",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Sodium benzoate: preservative",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Fatty acids: soaps",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Ring substitution in benzoic acid",
+     "box_2d": [
+      202,
+      230,
+      304,
+      900
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-ring-nitration",
+     "description": "Nitration and bromination at the meta position.",
+     "labels": []
+    }
+   ],
+   "page_no": 254
+  },
+  {
+   "title": "Summary and Exercises 8.1–8.5",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Summary · Exercises · p. 255",
+   "content_type": "text",
+   "summary": "Summary of the unit, and the first exercises on terms, IUPAC names and structures. Short answers are below.",
+   "key_points": [
+    "Summary: aldehydes/ketones add HCN, NaHSO₃, alcohols, ammonia derivatives and Grignard reagents; α-H compounds give aldol; no α-H gives Cannizzaro; Tollens'/Fehling's distinguish aldehydes; acids are much more acidic than alcohols and phenols.",
+    "8.1 Cyanohydrin CH₃CH(OH)CN; acetal CH₃CH(OCH₃)₂; semicarbazone >C=NNHCONH₂; aldol CH₃CH(OH)CH₂CHO; hemiacetal CH₃CH(OH)OCH₃; oxime >C=NOH; ketal (cyclic, from ethylene glycol); imine >C=NH; 2,4-DNP derivative >C=NNHC₆H₃(NO₂)₂; Schiff's base >C=NR.",
+    "8.2 (i) 4-methylpentanal (ii) 6-chloro-4-ethylhexan-3-one (iii) but-2-enal (iv) pentane-2,4-dione (v) 3,3,5-trimethylhexan-2-one (vi) 3,3-dimethylbutanoic acid (vii) benzene-1,4-dicarbaldehyde.",
+    "8.3 (i) (CH₃)₂CHCH₂CHO (ii) p-O₂NC₆H₄COCH₂CH₃ (iii) p-CH₃C₆H₄CHO (iv) (CH₃)₂C=CHCOCH₃ (v) CH₃COCH₂CH(Cl)CH₃ (vi) CH₃CH(C₆H₅)CH(Br)CH₂COOH (vii) (p-HOC₆H₄)₂CO (viii) CH₃C≡C–CH=CH–COOH.",
+    "8.4 (i) heptan-2-one (methyl n-pentyl ketone) (ii) 4-bromo-2-methylhexanal (iii) heptanal (iv) 3-phenylprop-2-enal (cinnamaldehyde) (v) cyclopentanecarbaldehyde (vi) diphenylmethanone (benzophenone).",
+    "8.5 (i) C₆H₅CH=NNHC₆H₃(NO₂)₂ (ii) cyclopropylidene–NOH (iii) CH₃CH(OCH₃)₂ (iv) cyclobutylidene=NNHCONH₂ (v) 2-ethyl-2-propyl-1,3-dioxolane (vi) HOCH₂OCH₃."
+   ],
+   "flowchart": {
+    "title": "IUPAC naming check",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Longest chain containing C=O/COOH",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Lowest number to the main group",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Prefix substituents alphabetically",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Add suffix: –al, –one, –oic acid",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 255
+  },
+  {
+   "title": "Exercises 8.6–8.16",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Exercises · p. 256",
+   "content_type": "both",
+   "summary": "Exercises on predicting products, aldol and Cannizzaro reactions, conversions, chemical tests and syntheses. Short answers are below.",
+   "key_points": [
+    "8.6 Cyclohexanecarbaldehyde with (i) PhMgBr, H₃O⁺ → cyclohexyl(phenyl)methanol (ii) Tollens' → cyclohexanecarboxylate (acid) (iii) semicarbazide → semicarbazone (iv) excess ethanol, acid → diethyl acetal (v) Zn–Hg/HCl → methylcyclohexane.",
+    "8.7 Aldol: 2-methylpentanal, cyclohexanone, 1-phenylpropanone, phenylacetaldehyde. Cannizzaro: methanal, benzaldehyde, 2,2-dimethylbutanal. Neither: benzophenone, butan-1-ol.",
+    "8.8 Ethanal → (dil. NaOH) 3-hydroxybutanal → (i) NaBH₄: butane-1,3-diol (ii) heat: but-2-enal (iii) but-2-enal + Tollens': but-2-enoic acid.",
+    "8.9 3-Hydroxy-2-methylpentanal (propanal + propanal), 2-ethyl-3-hydroxyhexanal (butanal + butanal), 3-hydroxy-2-methylhexanal (propanal nucleophile, butanal electrophile), 2-ethyl-3-hydroxypentanal (butanal nucleophile, propanal electrophile).",
+    "8.10 C₉H₁₀O: 2-ethylbenzaldehyde (Tollens' +, Cannizzaro, gives phthalic acid). 8.11 A = butyl butanoate, B = butanoic acid, C = butan-1-ol.",
+    "8.12 (i) di-tert-butyl ketone < methyl tert-butyl ketone < acetone < acetaldehyde (ii) (CH₃)₂CHCOOH < CH₃CH₂CH₂COOH < CH₃CH(Br)CH₂COOH < CH₃CH₂CH(Br)COOH (iii) 4-methoxybenzoic < benzoic < 4-nitrobenzoic < 3,4-dinitrobenzoic acid.",
+    "8.13 Tollens': propanal (i), benzaldehyde (vi). Iodoform: acetophenone (ii), pentan-2-one (v), ethanal (vii). NaHCO₃: benzoic acid (iii, iv).",
+    "8.14 From benzene via toluene (CH₃Cl/AlCl₃): (i) KMnO₄ → benzoic acid → CH₃OH/H⁺ (ii) benzoic acid + HNO₃/H₂SO₄ (iii) nitrate toluene, oxidise p-nitrotoluene (iv) Cl₂/hν → KCN → H₃O⁺ (v) p-nitrotoluene + CrO₂Cl₂, H₃O⁺.",
+    "8.15 (i) NaBH₄ then conc. H₂SO₄ (ii) SOCl₂ then H₂/Pd–BaSO₄ (iii) PCC then dil. NaOH (iv) CH₃COCl/AlCl₃ then HNO₃/H₂SO₄ (v) C₆H₅MgBr/H₃O⁺ then PCC (vi) Mg/ether then CH₃CHO, H₃O⁺ (vii) CH₃CHO/dil. NaOH, Δ then H₂/Pd (viii) HCN then H₃O⁺ (ix) HNO₃/H₂SO₄ then B₂H₆."
+   ],
+   "flowchart": {
+    "title": "Exercise 8.13: which test?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Pair of compounds",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "One is an aldehyde?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Tollens' test",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "One has CH₃CO–?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Iodoform test",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "NaHCO₃ test (–COOH)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Exercise 8.13: chemical tests",
+     "box_2d": [
+      554,
+      140,
+      627,
+      930
+     ],
+     "model": "carbonyl",
+     "scene": "tests-tollens",
+     "description": "Distinguish pairs of compounds with Tollens', iodoform and NaHCO₃ tests.",
+     "labels": []
+    }
+   ],
+   "page_no": 256
+  },
+  {
+   "title": "Exercises 8.17–8.20 and answers to intext questions",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Exercises · p. 257",
+   "content_type": "both",
+   "summary": "Completing syntheses, explaining observations and a structure problem. Short answers are below.",
+   "key_points": [
+    "8.16 Acetylation: introducing CH₃CO– (e.g. benzene + CH₃COCl/AlCl₃ → acetophenone); Cannizzaro, cross aldol and decarboxylation as defined in the text.",
+    "8.17 (i) C₆H₅COOK (ii) phthaloyl chloride (iii) C₆H₅CH=NNHCONH₂ (iv) C₆H₅COCl/AlCl₃ (v) 4-oxocyclohexanecarboxylate (only CHO oxidised) (vi) 2-[cyano(hydroxy)methyl]benzoic acid (vii) C₆H₅CH=C(CH₃)CHO (viii) CH₃CH(OH)CH₂COOC₂H₅ (ix) cyclohexanone (x) 1. B₂H₆ 2. H₂O₂/OH⁻ 3. PCC (xi) cyclohexylidenecyclohexane.",
+    "8.18 (i) Three methyl groups near C=O block the nucleophile (steric hindrance). (ii) The NH₂ next to C=O is an amide: its lone pair is delocalised, so only the –NH–NH₂ end reacts. (iii) Esterification is reversible; removing water or ester shifts the equilibrium forward.",
+    "8.19 C : H : O = 5.81 : 11.63 : 1.16 → C₅H₁₀O (M = 86); not Tollens', bisulphite +, iodoform +, oxidises to ethanoic + propanoic acids → pentan-2-one CH₃COCH₂CH₂CH₃.",
+    "8.20 Carboxylate has two equivalent structures with the charge on two electronegative O atoms; phenoxide structures put charge on carbon, so carboxylate is more stable.",
+    "Intext 8.1 answers: CH₃CH(OCH₃)CHO, CH₃CH(OH)CH₂CHO, 2-hydroxycyclopentanecarbaldehyde, OHCCH₂CH₂COCH₃, di-sec-butyl ketone, 4-fluoroacetophenone."
+   ],
+   "flowchart": {
+    "title": "Solving 8.19",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "% → moles → C₅H₁₀O",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Ketone (no Tollens')",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Methyl ketone (iodoform +)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Oxidation: C₂ + C₃ acids",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Pentan-2-one",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Answers to Intext 8.1 structures",
+     "box_2d": [
+      723,
+      85,
+      873,
+      520
+     ],
+     "model": "carbonyl",
+     "scene": "molecules-iupac",
+     "description": "Structures of the intext 8.1 compounds.",
+     "labels": []
+    }
+   ],
+   "page_no": 257
+  },
+  {
+   "title": "Answers to intext questions 8.2–8.8",
+   "subject": "Chemistry",
+   "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Answers · p. 258",
+   "content_type": "both",
+   "summary": "Answers to the intext questions with structures.",
+   "key_points": [
+    "8.2 (i) propiophenone (ii) phenylacetone C₆H₅CH₂COCH₃ (iii) propanone (iv) 4-nitrobenzaldehyde.",
+    "8.3 CH₃CH₂CH₃ < CH₃OCH₃ < CH₃CHO < CH₃CH₂OH.",
+    "8.4 (i) butanone < propanone < propanal < ethanal (ii) acetophenone < p-tolualdehyde < benzaldehyde < p-nitrobenzaldehyde.",
+    "8.5 (i) cyclopentanone oxime (ii) cyclohexanone 2,4-DNP derivative (iii) R–CH=CH–CH=N–NH–CO–NH₂ (iv) C₆H₅C(CH₃)=N–CH₂CH₃.",
+    "8.6 (i) 3-phenylpropanoic acid (ii) 3-methylbut-2-enoic acid (iii) 2-methylcyclopentanecarboxylic acid (iv) 2,4,6-trinitrobenzoic acid.",
+    "8.7 Each → benzoic acid: side-chain oxidation (KMnO₄–KOH, H₃O⁺) or bromobenzene → PhMgBr → CO₂ → H₃O⁺.",
+    "8.8 (i) CH₂FCO₂H (ii) CH₂FCO₂H (iii) CH₃CHFCH₂CO₂H (iv) F₃C–C₆H₄–COOH."
+   ],
+   "flowchart": {
+    "title": "Intext 8.7 route",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Alkylbenzene or styrene",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "KMnO₄–KOH oxidation",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Potassium benzoate",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "H₃O⁺",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Benzoic acid",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Answers 8.2 structures",
+     "box_2d": [
+      102,
+      120,
+      193,
+      920
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-in82-i",
+     "description": "Products of the intext 8.2 reactions.",
+     "labels": []
+    },
+    {
+     "caption": "Answers 8.5 structures",
+     "box_2d": [
+      247,
+      120,
+      373,
+      920
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-in85-i",
+     "description": "Oxime, 2,4-DNP derivative, semicarbazone and imine.",
+     "labels": []
+    },
+    {
+     "caption": "Answers 8.7: routes to benzoic acid",
+     "box_2d": [
+      422,
+      125,
+      777,
+      915
+     ],
+     "model": "carbonyl",
+     "scene": "reaction-in87-i",
+     "description": "Ethylbenzene, acetophenone, bromobenzene and styrene to benzoic acid.",
+     "labels": []
+    }
+   ],
+   "page_no": 258
+  }
+ ],
+ "fingerprint": {
+  "sha": "23067221e09a8a61873f3a3a587a2ecb15d3104aeea00914dbc15111e772154e",
+  "text": "after studying this unit will able write common iupac names aldehydes ketones carboxylic acids write structures compounds containing functional groups namely carbonyl carboxyl groups describe important methods preparation reactions these classes compounds correlate physical properties chemical reactions aldehydes ketones carboxylic acids with their structures explain mechanism selected reactions aldehydes ketones understand various factors affecting acidity carboxylic acids their reactions describe uses aldehydes ketones carboxylic acids objectives carbonyl compounds utmost importance organic chemistry they constituents fabrics flavourings plastics drugs unitunitunitunitunit aldehydes aldehydesaldehydes aldehydesaldehydes eetones tonestones tonestones andand andand carboxylic carboxyliccarboxylic carboxyliccarboxylic aacids cidscids cidscids aldehydes aldehydesaldehydes aldehydesaldehydes eetones tonestones tonestones andand andand carboxylic carboxyliccarboxylic carboxyliccarboxylic aacids cidscids cidscids previous unit have studied organic compounds with functional groups containing carbon oxygen single bond this unit will study about organic compounds containing carbon oxygen double bond called carbonyl group which most important functional groups organic chemistry aldehydes carbonyl group bonded carbon hydrogen while ketones bonded carbon atoms carbonyl compounds which carbon carbonyl group bonded carbon hydrogen oxygen hydroxyl moiety known carboxylic acids while compounds where carbon attached carbon hydrogen nitrogen moiety halogens called amides acyl halides respectively esters anhydrides derivatives carboxylic acids general formulas these classes compounds given below reprint chemistry aldehydes ketones carboxylic acids widespread plants animal kingdom they play important role biochemical processes life they fragrance flavour nature example vanillin from vanilla beans salicylaldehyde from meadow sweet cinnamaldehyde from cinnamon have very pleasant fragrances nomenclature aldehydes ketones aldehydes ketones simplest most important carbonyl compounds there systems nomenclature aldehydes ketones common names aldehydes ketones often called their common names instead iupac names common names most aldehydes derived from common names corresponding carboxylic acids section replacing ending acid with aldehyde same time names reflect latin greek term original source acid aldehyde location substituent carbon chain indicated greek letters carbon being directly linked aldehyde group carbon next example nomenclature structure carbonyl groupnomenclature structure carbonyl groupnomenclature structure carbonyl groupnomenclature structure carbonyl groupnomenclature structure carbonyl group they used many food products pharmaceuticals flavours some these families manufactured solvents acetone preparing materials like adhesives paints resins perfumes plastics fabrics reprint aldehydes ketones carboxylic acids common names ketones derived naming alkyl aryl groups bonded carbonyl group locations substituents indicated greek letters beginning with carbon atoms next carbonyl group indicated some ketones have historical common names simplest dimethyl ketone called acetone alkyl phenyl ketones usually named adding name acyl group prefix word phenone example iupac names iupac names open"
+ }
+}

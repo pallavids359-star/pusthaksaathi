@@ -1,0 +1,110 @@
+{
+ "id": "chem11-unit2-atom-p21",
+ "name": "Structure of Atom p.49",
+ "fingerprint": {
+  "sha": "3bf5bb232ca6331a0e40b910cee793917b0a905ab3c9a98ce3deda939437a6a2",
+  "dhash": "4800949188449298a418d9cb9964c9b181d4a5258cd8b36a886c72abaa547b4bb2547556f12c6565b35c68c9cb14f3c94824b712c08c74aad458d113d670f190c130b14eabd4cacaa394ceada548d2a69d44e088a72ce860ac20b473a0b4e29bf0c4b229982ceaa5f4c4cc629194cc1200000000910000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p21.jpg",
+ "result": {
+  "title": "Problems 2.10–2.11, limitations of Bohr's model",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.4.1–2.5.1 · p. 49",
+  "content_type": "text",
+  "summary": "Worked problems apply Bohr's equations. Bohr's model fails for multi-electron atoms, fine structure, Zeeman and Stark effects and chemical bonding, leading to the quantum mechanical model.",
+  "key_points": [
+   "Problem 2.10: n = 5 → 2 (Balmer, visible): ΔE = −4.58 × 10⁻¹⁹ J, ν = 6.91 × 10¹⁴ Hz, λ = 434 nm.",
+   "Problem 2.11: He⁺ first orbit: E₁ = −8.72 × 10⁻¹⁸ J, r = 0.02645 nm.",
+   "Bohr's model explains the stability and line spectra of hydrogen and hydrogen-like ions.",
+   "It fails to explain doublets (fine lines), spectra of other atoms (even helium), and the Zeeman (magnetic) and Stark (electric) effects.",
+   "It cannot explain how atoms form molecules by chemical bonds.",
+   "Two developments led to a better model: the dual behaviour of matter and Heisenberg's uncertainty principle.",
+   "de Broglie (1924): matter, like radiation, has both particle and wave properties."
+  ],
+  "flowchart": {
+   "title": "Bohr's model: successes and failures",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Bohr's model",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Explains H atom stability",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Explains H line spectrum",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Fails: multi-electron spectra",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Fails: Zeeman/Stark, doublets",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Fails: chemical bonding",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Quantum mechanical model needed",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 49
+ }
+}

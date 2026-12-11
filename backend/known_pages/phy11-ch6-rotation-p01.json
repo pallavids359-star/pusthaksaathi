@@ -1,0 +1,79 @@
+{
+ "id": "phy11-ch6-rotation-p01",
+ "name": "Systems of Particles and Rotational Motion p.92",
+ "fingerprint": {
+  "sha": "6018e30204e35bebd7795c8b811adbcc3ffe0b9304f458c850d0ba0b1d0b2061",
+  "dhash": "0000005b000d405a000d405b8000103cc04020406d44af48ffffffbe5ff7fed6000a0000424b4462204ad980248a9285240f4614284d513224c8793c61cae5ab20494ce9230e1b2e6308209b214ea8ae62ca75ad63ca52cd658a20825c4b696f784912a670490695544a9080404a52c6000a4bae0000000000000000000c0000",
+  "aspect": 0.668
+ },
+ "image": "phy11-ch6-rotation-p01.jpg",
+ "result": {
+  "title": "Introduction: extended bodies and rigid bodies",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1 · p. 92",
+  "content_type": "text",
+  "summary": "Real bodies have finite size, so the point-particle model is not always enough. An extended body is a system of particles; its centre of mass is a key idea. A rigid body keeps a perfectly definite shape.",
+  "key_points": [
+   "Earlier chapters treated bodies as single point particles.",
+   "An extended body is first of all a system of particles; we study the motion of the system as a whole.",
+   "Centre of mass of a system of particles is the key concept.",
+   "Rigid body: distances between all pairs of particles never change; no real body is perfectly rigid.",
+   "Wheels, tops, steel beams, molecules and planets can often be treated as rigid (ignore warping, bending, vibrating).",
+   "Contents: centre of mass, its motion, linear momentum, vector product, angular velocity, torque and angular momentum, equilibrium, moment of inertia, rotational kinematics and dynamics, angular momentum about a fixed axis."
+  ],
+  "flowchart": {
+   "title": "From particles to rigid bodies",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Point particle model",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Extended body = system of particles",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Centre of mass",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Rigid body (fixed shape)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Translation + rotation",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 92
+ }
+}

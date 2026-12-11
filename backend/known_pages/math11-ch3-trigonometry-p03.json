@@ -1,0 +1,82 @@
+{
+ "id": "math11-ch3-trigonometry-p03",
+ "name": "Trigonometric Functions p.45",
+ "fingerprint": {
+  "sha": "e5ef8b33df267b33542948fa6e6975e7db45509c1262abfc91777c610d9fac92",
+  "dhash": "00000005000000000000000000006848a28968d061d213305b6d7350aaa4c6502626ea80cc350d801c619960324ed3a0066692e094371e00703e3b000061b0000145c0000166800003361000031a000044e90550dbd44450dd926e209ca14aa0324d9a40b6ecb550d24895a04c0000000010000000000000001a0000001a0005",
+  "aspect": 0.586
+ },
+ "image": "math11-ch3-trigonometry-p03.jpg",
+ "result": {
+  "title": "Radian measure",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.2 · p. 45",
+  "content_type": "both",
+  "summary": "An arc of length 1 in a unit circle subtends 1 radian. A full turn is 2π radians. In a circle of radius r, an arc of length l subtends θ = l/r radians, i.e. l = rθ.",
+  "key_points": [
+   "1 radian: angle subtended at the centre by an arc of length 1 in a unit circle (Fig 3.4).",
+   "Fig 3.4 shows 1, −1, 1½ and −1½ radian.",
+   "Circumference of the unit circle = 2π ⇒ one revolution = 2π radian.",
+   "In a circle of radius r an arc of length r subtends 1 radian.",
+   "θ = l/r, or l = rθ."
+  ],
+  "flowchart": {
+   "title": "Radian measure",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Arc length l",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Radius r",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "θ = l / r",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "l = r θ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.4 Angles of 1, −1, 1½ and −1½ radian",
+    "box_2d": [
+     280,
+     125,
+     645,
+     870
+    ],
+    "model": "maths",
+    "scene": "radian-arc",
+    "description": "Arc length equal to the radius gives 1 radian.",
+    "labels": []
+   }
+  ],
+  "page_no": 45
+ }
+}

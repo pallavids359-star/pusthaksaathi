@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p06-fig1",
+ "name": "Fig. 6.8 Determining the CM of a thin rod",
+ "fingerprint": {
+  "sha": "70d650db4fee65787ceca248388412ee2b18cf46f4adb650ef8c9ba63a5030a6",
+  "dhash": "0a40b0000b24b2000b2072000b2d3200030d20000a4d20000a4d20000a6d20002a4d2400020c2024ea4d20806a352497528c60e7420c60e66e552497830400006a4d20040a4d2400030d2400000d2000000d0000000d0000000d0000000c0000000000002404100010114120258c928927d09a9876ca48d8728a515952ab5448",
+  "aspect": 3.897
+ },
+ "image": "phy11-ch6-rotation-p06-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.8 Determining the CM of a thin rod",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.2 · p. 97",
+  "content_type": "diagram",
+  "summary": "Equal elements dm at x and −x cancel in ∫x dm.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.8 Determining the CM of a thin rod",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-rod",
+    "description": "Equal elements dm at x and −x cancel in ∫x dm.",
+    "labels": []
+   }
+  ]
+ }
+}

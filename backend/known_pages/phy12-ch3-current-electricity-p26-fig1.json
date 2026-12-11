@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p26-fig1",
+ "name": "Fig. 3.20 Network for Exercise 3.7",
+ "fingerprint": {
+  "sha": "e9c467da3cf7e63d7987d14248cdc1d9c3621bb3cf3cb99e80656177eb5c2876",
+  "dhash": "000300000001200000070080120d6000007930a0ba630ae4b2252a8003872680262301aa58c302603983001b268b296e44e3286ed1330198d81903b2c60700e6c503039259c1260edc513ce2d63918e2481c6662d007030a400b198ac0030c0ad039980ad066600ad0c3020ac0c10202c62b268ac998e6861b1602f84a7a4268",
+  "aspect": 0.725
+ },
+ "image": "phy12-ch3-current-electricity-p26-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.20 Network for Exercise 3.7",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Exercises · p. 106",
+  "content_type": "diagram",
+  "summary": "Bridge-like network A, B, C, D with 10 Ω, 5 Ω resistors and a 10 V cell with a 10 Ω resistor.",
+  "key_points": [
+   "A, B, C, D: Junctions",
+   "10 V: Source",
+   "BD: 5 Ω cross branch"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.20 Network for Exercise 3.7",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "ex37",
+    "description": "Bridge-like network A, B, C, D with 10 Ω, 5 Ω resistors and a 10 V cell with a 10 Ω resistor.",
+    "labels": [
+     {
+      "name": "A, B, C, D",
+      "description": "Junctions"
+     },
+     {
+      "name": "10 V",
+      "description": "Source"
+     },
+     {
+      "name": "BD",
+      "description": "5 Ω cross branch"
+     }
+    ]
+   }
+  ]
+ }
+}

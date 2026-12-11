@@ -1,0 +1,55 @@
+{
+ "id": "chem11-unit2-atom-p12-fig1",
+ "name": "Fig. 2.8 Wavelength–intensity relationship",
+ "fingerprint": {
+  "sha": "ac8d4106dc092affd242bf108734a4521b1895ff91cc03c7359f28903a2f7b36",
+  "dhash": "c6520000dd300028f4c400d0e44802d2cc60004a64440034140200409d2d0000248c800064b26000e4a79000a568c800e4416400a4d09300e4900c80e4a01640a5a02b30e52090c8e50264a2e4458799e45339cce44c4273c4b9841cd4e35a86d62b5a94c2df2501c42f290dc0c6d6e4cac6dcc4350000080a66b4374a764772",
+  "aspect": 0.938
+ },
+ "image": "chem11-unit2-atom-p12-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.8 Wavelength–intensity relationship",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 40",
+  "content_type": "diagram",
+  "summary": "Intensity against wavelength for two temperatures; the hotter curve (T₂) is higher and peaks at a shorter wavelength.",
+  "key_points": [
+   "T₂ > T₁: Hotter curve",
+   "Intensity: Energy emitted",
+   "Wavelength: Horizontal axis"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.8 Wavelength–intensity relationship",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "blackbody",
+    "description": "Intensity against wavelength for two temperatures; the hotter curve (T₂) is higher and peaks at a shorter wavelength.",
+    "labels": [
+     {
+      "name": "T₂ > T₁",
+      "description": "Hotter curve"
+     },
+     {
+      "name": "Intensity",
+      "description": "Energy emitted"
+     },
+     {
+      "name": "Wavelength",
+      "description": "Horizontal axis"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p08-fig1",
+ "name": "Ketone from a nitrile and a Grignard reagent",
+ "fingerprint": {
+  "sha": "1c0695dd5fb3ce299f4e816235acb8c17d25d0c41d781423f5281d4be21f36fc",
+  "dhash": "0580000001a01000000000000080b10400003914000039140000a81400006b2c20826b2d00106b09699a2b686ddb286866cd43a02dcf0be8a1c320601010e2080000200d0000b20c0000321600003206000010160000000600000014000000600000006800000030000000780000001000000069000000e9000000f6000000f8",
+  "aspect": 6.059
+ },
+ "image": "chem12-unit8-carbonyl-p08-fig1.jpg",
+ "result": {
+  "title": "Ketone from a nitrile and a Grignard reagent",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.3 · p. 234",
+  "content_type": "diagram",
+  "summary": "Propanenitrile + C₆H₅MgBr → propiophenone.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Ketone from a nitrile and a Grignard reagent",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-nitrile-grignard",
+    "description": "Propanenitrile + C₆H₅MgBr → propiophenone.",
+    "labels": []
+   }
+  ]
+ }
+}

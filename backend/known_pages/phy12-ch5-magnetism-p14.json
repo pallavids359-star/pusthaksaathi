@@ -1,0 +1,106 @@
+{
+ "id": "phy12-ch5-magnetism-p14",
+ "name": "Magnetism and Matter p.149",
+ "fingerprint": {
+  "sha": "6395021bdad5bcacd906115770b3aa3d248432044571b2cdd903525b80b4b444",
+  "dhash": "0000600300006422000078800028fe10248067206748a1a46b3589a470c749c4751ca350612b0b3073294b3074a629c06a4e98c074cac9806acb89206b27980079aa18007adc68006629880072d3800062665800625cc80078b3c8007272500073922000631cc00072310b0071f10b007c8b2b007e8203300000003008060200",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p14.jpg",
+ "result": {
+  "title": "Ferromagnetism and domains",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.5.3 · p. 149",
+  "content_type": "both",
+  "summary": "Ferromagnetic atoms align spontaneously over domains (~1 mm, ~10¹¹ atoms). An applied field turns the domains and the aligned ones grow. Hard ferromagnets (Alnico, lodestone) stay magnetised; soft iron does not. Above a certain temperature a ferromagnet becomes paramagnetic.",
+  "key_points": [
+   "Ferromagnetic substances are strongly magnetised and strongly attracted to a magnet.",
+   "Atomic moments interact (a quantum effect) and align over domains; each domain is fully magnetised.",
+   "Fig. 5.8(a): randomly oriented domains — no bulk magnetisation.",
+   "Fig. 5.8(b): in a field B0 domains orient and the aligned ones grow into one giant domain.",
+   "Hard ferromagnets keep their magnetisation (Alnico, lodestone) → permanent magnets, compass needles; soft iron loses it.",
+   "Ferromagnetic elements: Fe, Co, Ni, Gd; μr > 1000. At high temperature a ferromagnet becomes a paramagnet (gradually)."
+  ],
+  "flowchart": {
+   "title": "Magnetising a ferromagnet",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Random domains: no net M",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Apply B₀",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Domains rotate and aligned ones grow",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Giant domain: strong M",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Remove B₀: hard keeps M, soft loses it",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.8(a) Randomly oriented domains",
+    "box_2d": [
+     148,
+     712,
+     240,
+     856
+    ],
+    "model": "magnetism",
+    "scene": "domains",
+    "description": "Each domain is magnetised, but in random directions.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.8(b) Aligned domains",
+    "box_2d": [
+     252,
+     700,
+     380,
+     868
+    ],
+    "model": "magnetism",
+    "scene": "domains",
+    "description": "In a field B₀ the domains align and merge.",
+    "labels": []
+   }
+  ],
+  "page_no": 149
+ }
+}

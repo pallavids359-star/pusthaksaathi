@@ -1,0 +1,98 @@
+{
+ "id": "math11-ch2-relations-p07",
+ "name": "Relations and Functions p.30",
+ "fingerprint": {
+  "sha": "df55054098ea0423173fb542ee1eec9f7648f122a968daf7cedce896445886d2",
+  "dhash": "4000000000000000000000001300000036c1450034c268210d24a2c5355931370d1228b43526998c0e0bb49a0cd6249b34e2308c0c69d1c60514e3810da1c60035294c093d4c618934b2e9a43eb71996360e00003239641534d1365639cc12a23a0958a33e50950d359389c53da72a4c192c6600000000440005a0004001a000",
+  "aspect": 0.586
+ },
+ "image": "math11-ch2-relations-p07.jpg",
+ "result": {
+  "title": "Exercise 2.2; functions",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Exercise 2.2 · §2.4 · p. 30",
+  "content_type": "both",
+  "summary": "Exercise 2.2 answers. A function is a relation in which every element of A has one and only one image in B.",
+  "key_points": [
+   "Q2: R = {(1,6), (2,7), (3,8)}; domain {1, 2, 3}; range {6, 7, 8}.",
+   "Q3: R = {(1,4), (1,6), (2,9), (3,4), (3,6), (5,4), (5,6)}.",
+   "Q4 (Fig 2.7): R = {(x, y): y = x − 2, x ∈ P} = {(5,3), (6,4), (7,5)}; domain {5, 6, 7}; range {3, 4, 5}.",
+   "Q5: R = {(1,1),(1,2),(1,3),(1,4),(1,6),(2,2),(2,4),(2,6),(3,3),(3,6),(4,4),(6,6)}; domain = range = {1, 2, 3, 4, 6}.",
+   "Q6: domain {0, 1, 2, 3, 4, 5}, range {5, …, 10}. Q7: {(2,8), (3,27), (5,125), (7,343)}. Q8: 2⁶ = 64. Q9: domain Z, range Z.",
+   "Definition 5: f is a function if every element of A has exactly one image; then f(a) = b (image), a = preimage."
+  ],
+  "flowchart": {
+   "title": "Is the relation a function?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Relation from A to B",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Every element of A has an image?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Exactly one image each?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "Function f: A → B",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "Not a function",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.7 Exercise 2.2 Q4",
+    "box_2d": [
+     270,
+     510,
+     415,
+     870
+    ],
+    "model": "maths",
+    "scene": "arrow-minus2",
+    "description": "y = x − 2: every element has exactly one image — a function.",
+    "labels": []
+   }
+  ],
+  "page_no": 30
+ }
+}

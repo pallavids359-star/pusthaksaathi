@@ -1,0 +1,69 @@
+{
+ "id": "math11-ch3-trigonometry-p30",
+ "name": "Trigonometric Functions p.72",
+ "fingerprint": {
+  "sha": "5f376240c9e60212f9aef3df585792adc8bfbeee468bb7bb89b3cd74b68783b5",
+  "dhash": "4000000000000000000000001600080033000000149a68001492690016c9920016c998000c92c80032a148033a89184714dc0a5c14b8187014b830e11a49d3861db3c7191f771c191ecb30801839a2001c8b100018852c001b60c0001b5200001d4000001b24a00018e9480018a948001b20a0001b208000000000000005b200",
+  "aspect": 0.583
+ },
+ "image": "math11-ch3-trigonometry-p30.jpg",
+ "result": {
+  "title": "Miscellaneous Exercise Q4–10; Summary",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous · Summary · p. 72",
+  "content_type": "text",
+  "summary": "Answers to the miscellaneous exercise, then the chapter summary: l = rθ, conversions and the basic identities.",
+  "key_points": [
+   "Q4: 2 − 2cos(x − y) = 4 sin²((x − y)/2). Q5: (sin x + sin 7x) + (sin 3x + sin 5x) = 2sin 4x(cos 3x + cos x) = 4cos x cos 2x sin 4x.",
+   "Q6: numerator 2sin 6x(cos x + cos 3x), denominator 2cos 6x(cos x + cos 3x) ⇒ tan 6x. Q7: use sum-to-product twice.",
+   "Q8: tan x = −4/3 (II): sin(x/2) = 2/√5, cos(x/2) = 1/√5, tan(x/2) = 2.",
+   "Q9: cos x = −1/3 (III): sin(x/2) = √6/3, cos(x/2) = −√3/3, tan(x/2) = −√2.",
+   "Q10: sin x = 1/4 (II): sin(x/2) = √(8 + 2√15)/4, cos(x/2) = √(8 − 2√15)/4, tan(x/2) = 4 + √15.",
+   "Summary: l = rθ; radian = (π/180) × degree; cos²x + sin²x = 1; 1 + tan²x = sec²x; 1 + cot²x = cosec²x."
+  ],
+  "flowchart": {
+   "title": "Misc Q8",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "tan x = −4/3, x in II ⇒ cos x = −3/5",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "x/2 in quadrant I",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "sin(x/2) = √((1 + 3/5)/2) = 2/√5",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cos(x/2) = 1/√5, tan(x/2) = 2",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 72
+ }
+}

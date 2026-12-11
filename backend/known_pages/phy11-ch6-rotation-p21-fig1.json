@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p21-fig1",
+ "name": "Fig. 6.24 Balancing a cardboard on the tip of a pencil",
+ "fingerprint": {
+  "sha": "ccad6137dac15536fbf949c4a006d77086e18a54ea3e91f46502bdbf78c2e7f6",
+  "dhash": "000a0c00000a1800000a4401002b280120038001006a200c3fea089a681a02d36fea60656daa5810cbea470936aa56c4b16a56b2ceaa5e1976825d0c9ef65b564f065a9b2f770d800b1f8600004e8803032a8d0000da900000ca8000006a9000007a9000019a1000034a9000062e900006bf100012399000712890006cc99000",
+  "aspect": 0.974
+ },
+ "image": "phy11-ch6-rotation-p21-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.24 Balancing a cardboard on the tip of a pencil",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · p. 112",
+  "content_type": "diagram",
+  "summary": "The point of support G is the centre of gravity; R = Mg.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.24 Balancing a cardboard on the tip of a pencil",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-pencil",
+    "description": "The point of support G is the centre of gravity; R = Mg.",
+    "labels": []
+   }
+  ]
+ }
+}

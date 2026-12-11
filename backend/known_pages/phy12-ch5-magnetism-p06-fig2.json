@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p06-fig2",
+ "name": "Fig. 5.4 Example 5.2: needle P and positions Q₁–Q₆",
+ "fingerprint": {
+  "sha": "91f31c825d77df77cb7d6ff71aba53fcdd78b47bbfadb5b7b4def0b853318e5e",
+  "dhash": "3206198008064c400007364000039c00008b4903007b610603c37c8607248e430c1301a10c5802900a6801c0194a032636920264d304a319348b59b6b79b8e76b71b86773306c62411113725126018e8090909480d388290066649a0036b06400da33c800e734300060f440001936000a0c30000686394008068e800c9772900",
+  "aspect": 0.874
+ },
+ "image": "phy12-ch5-magnetism-p06-fig2.jpg",
+ "result": {
+  "title": "Fig. 5.4 Example 5.2: needle P and positions Q₁–Q₆",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.4 · Example 5.2 · p. 141",
+  "content_type": "diagram",
+  "summary": "Choose a position of Q to see the field of P there, the torque and the equilibrium.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.4 Example 5.2: needle P and positions Q₁–Q₆",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "dipoles",
+    "description": "Choose a position of Q to see the field of P there, the torque and the equilibrium.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "id": "chem12-unit8-carbonyl-p10",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.236",
+ "fingerprint": {
+  "sha": "e5bf53cf64e75457145907c0132fb51c576f2a69009cf866f67541566aa6c326",
+  "dhash": "0328aa54031ac854031949804322b4244329b72569d22089c4c5664cc0e9ccc4d169a69de1694c29e16931b4e062c39124018732b2c69312a9c523068c1e63006466800001e98b2c01692ad501f435d50072c8d501696860b5d519303509ab8c196a59c434eb47281e1a65941c3a691498d9022bd202000010000000000d0000",
+  "aspect": 0.666
+ },
+ "image": "chem12-unit8-carbonyl-p10.jpg",
+ "result": {
+  "title": "Chemical reactions: nucleophilic addition",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 236",
+  "content_type": "both",
+  "summary": "Aldehydes and ketones undergo nucleophilic addition. The nucleophile attacks the carbonyl carbon perpendicular to the plane; carbon goes from sp² to sp³ (tetrahedral alkoxide), which then takes a proton. Aldehydes are more reactive than ketones.",
+  "key_points": [
+   "Intext 8.3: CH₃CH₂CH₃ < CH₃OCH₃ < CH₃CHO < CH₃CH₂OH (increasing b.p.).",
+   "Unlike alkenes (electrophilic addition), carbonyl compounds undergo nucleophilic addition.",
+   "Step 1 (slow): Nu⁻ attacks the electrophilic carbon roughly perpendicular to the sp² plane → tetrahedral alkoxide intermediate (sp² → sp³).",
+   "Step 2 (fast): the alkoxide captures H⁺; net result: Nu⁻ and H⁺ added across C=O (Fig. 8.2).",
+   "Aldehydes > ketones in reactivity: steric (two bulky groups hinder the nucleophile) and electronic (two alkyl groups reduce the carbon's electrophilicity).",
+   "Example 8.3: benzaldehyde is less reactive than propanal — resonance with the ring lowers the polarity of C=O."
+  ],
+  "flowchart": {
+   "title": "Nucleophilic addition (Fig. 8.2)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Planar carbonyl, sp² carbon",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Nu⁻ attacks carbon (slow)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Tetrahedral alkoxide, sp³",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "H⁺ adds to O (fast)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Addition product",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 8.2 Nucleophilic attack on carbonyl carbon",
+    "box_2d": [
+     245,
+     110,
+     550,
+     620
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-nucleophilic",
+    "description": "Nucleophile attacks the planar carbonyl, giving a tetrahedral intermediate and then the addition product.",
+    "labels": [
+     {
+      "name": "Planar",
+      "description": "sp² carbonyl"
+     },
+     {
+      "name": "Step 1 slow",
+      "description": "Nu⁻ attacks"
+     },
+     {
+      "name": "Tetrahedral intermediate",
+      "description": "Alkoxide"
+     },
+     {
+      "name": "Step 2 fast",
+      "description": "H⁺ adds"
+     },
+     {
+      "name": "Addition product",
+      "description": "Nu and OH on carbon"
+     }
+    ]
+   },
+   {
+    "caption": "Example 8.3 resonance in benzaldehyde",
+    "box_2d": [
+     785,
+     215,
+     865,
+     500
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-benzaldehyde",
+    "description": "The ring pushes electron density into C=O, reducing its electrophilicity.",
+    "labels": []
+   }
+  ],
+  "page_no": 236
+ }
+}

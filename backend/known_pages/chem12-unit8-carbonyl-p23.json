@@ -1,0 +1,122 @@
+{
+ "id": "chem12-unit8-carbonyl-p23",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.249",
+ "fingerprint": {
+  "sha": "ff5d130f9e57cc4a34a5432a583569a6b217e7325918b99be60dd52d969270cb",
+  "dhash": "4315264ee0328d8b4c72ceba53747a557235cad3e435425aa43d90b5833a9155bb1291921a344a986434dad5623664e24579c1886529cd18699504006974480b793569110359a49023c6c8a00086652001a6698400a4e99003c54916070989460e60163109cb5cb201a256e300201231000121080005a2590000000000068000",
+  "aspect": 0.665
+ },
+ "image": "chem12-unit8-carbonyl-p23.jpg",
+ "result": {
+  "title": "Physical properties of carboxylic acids; acidity",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.8–8.9.1 · p. 249",
+  "content_type": "both",
+  "summary": "Acids boil higher than aldehydes, ketones and even alcohols of similar mass because of extensive H-bonding; most exist as dimers in the vapour. Acids react with metals, alkalis and even hydrogencarbonates.",
+  "key_points": [
+   "Aliphatic acids up to C₉ are colourless liquids with unpleasant odours; higher acids are waxy, odourless solids.",
+   "Most acids exist as H-bonded dimers in the vapour and in aprotic solvents; the H-bonds are not fully broken even in the vapour.",
+   "Acids up to four carbons mix with water (H-bonds); solubility falls with chain length. Benzoic acid is nearly insoluble in cold water.",
+   "2R–COOH + 2Na → 2R–COONa + H₂; R–COOH + NaOH → R–COONa + H₂O.",
+   "R–COOH + NaHCO₃ → R–COONa + H₂O + CO₂ — phenols do not do this: the test for –COOH.",
+   "In water, acids dissociate to H₃O⁺ and the resonance-stabilised carboxylate ion."
+  ],
+  "flowchart": {
+   "title": "Is it a carboxylic acid?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Add NaHCO₃ solution",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Brisk effervescence (CO₂)?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Carboxylic acid",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Not an acid (phenol, ester, alcohol…)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Carboxylic acid dimer",
+    "box_2d": [
+     145,
+     80,
+     270,
+     325
+    ],
+    "model": "carbonyl",
+    "scene": "hbond-dimer",
+    "description": "Two acid molecules joined by two O–H···O=C hydrogen bonds.",
+    "labels": []
+   },
+   {
+    "caption": "Hydrogen bonding of RCOOH with H₂O",
+    "box_2d": [
+     285,
+     70,
+     415,
+     380
+    ],
+    "model": "carbonyl",
+    "scene": "hbond-acid-water",
+    "description": "The acid donates and accepts H-bonds with water molecules.",
+    "labels": []
+   },
+   {
+    "caption": "Reactions with metals and alkalies",
+    "box_2d": [
+     600,
+     300,
+     700,
+     800
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-nahco3",
+    "description": "With Na, NaOH and NaHCO₃.",
+    "labels": []
+   },
+   {
+    "caption": "Dissociation and the carboxylate ion",
+    "box_2d": [
+     750,
+     300,
+     835,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-carboxylate",
+    "description": "RCOOH + H₂O ⇌ H₃O⁺ + RCOO⁻; two equivalent resonance structures.",
+    "labels": []
+   }
+  ],
+  "page_no": 249
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p16-fig4",
+ "name": "Cannizzaro reaction of benzaldehyde",
+ "fingerprint": {
+  "sha": "9755f3bc7cc35282777fc8c31d59133c27f1dec11b95787fa5b5a042852675bf",
+  "dhash": "8000c020c0018164c8018164c801c164c8056150a0054850a0056050a3757cd629757cd629237c5f35a6655bb5277c5729a368d6a0056850a1254550a005c950a805c150e8018154e8014150c8038164c0008060000000000000802000000000000000008000804048004014b401a549d1018965d901d965e901d966e101d976",
+  "aspect": 7.886
+ },
+ "image": "chem12-unit8-carbonyl-p16-fig4.jpg",
+ "result": {
+  "title": "Cannizzaro reaction of benzaldehyde",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+  "content_type": "diagram",
+  "summary": "2 C₆H₅CHO + conc. NaOH → benzyl alcohol + sodium benzoate.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Cannizzaro reaction of benzaldehyde",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-cannizzaro-phcho",
+    "description": "2 C₆H₅CHO + conc. NaOH → benzyl alcohol + sodium benzoate.",
+    "labels": []
+   }
+  ]
+ }
+}

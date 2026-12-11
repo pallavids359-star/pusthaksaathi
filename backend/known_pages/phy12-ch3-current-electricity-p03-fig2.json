@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p03-fig2",
+ "name": "Fig. 3.2 Illustrating R = ρl/A",
+ "fingerprint": {
+  "sha": "61ea405d8a6c64d995965763dd39075115361a89a96e352a787edeebe9440d06",
+  "dhash": "081bcb40037fa0481b0200001b52000003f000801816800001160040000401000010efa0006defd10befc8007bfe2000b700200089000020b8000800180c2000010d220000802000101df54801bfdf483782a00837b2000033f8004000142800450620009a2d9b20d2ad1320d5193292a91129926d4cc1486b26d4c29724ba32",
+  "aspect": 0.304
+ },
+ "image": "phy12-ch3-current-electricity-p03-fig2.jpg",
+ "result": {
+  "title": "Fig. 3.2 Illustrating R = ρl/A",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.3–3.4 · p. 83",
+  "content_type": "diagram",
+  "summary": "(a) slab of length l and area A; (b) two slabs end to end (2l); (c) slab cut lengthwise (A/2 each).",
+  "key_points": [
+   "(a): Length l, area A",
+   "(b): Length 2l: resistance 2R",
+   "(c): Area A/2: resistance 2R"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.2 Illustrating R = ρl/A",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "(a) slab of length l and area A; (b) two slabs end to end (2l); (c) slab cut lengthwise (A/2 each).",
+    "labels": [
+     {
+      "name": "(a)",
+      "description": "Length l, area A"
+     },
+     {
+      "name": "(b)",
+      "description": "Length 2l: resistance 2R"
+     },
+     {
+      "name": "(c)",
+      "description": "Area A/2: resistance 2R"
+     }
+    ]
+   }
+  ]
+ }
+}

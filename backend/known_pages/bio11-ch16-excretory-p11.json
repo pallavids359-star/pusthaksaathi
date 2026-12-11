@@ -1,0 +1,90 @@
+{
+ "id": "bio11-ch16-excretory-p11",
+ "name": "Excretory Products and their Elimination p.215",
+ "fingerprint": {
+  "sha": "bae25d6fcdfc7340187d9da98a181ef26cf7f36ea3c38e2fa8ca537e753d8422",
+  "dhash": "616ea0235b1dc98cfa9b483632c6a9311462aa4b535a59957ad21974aaddaa32a872523599159a58cb5c9842599c6cc10080002b08488bca00000574c966dce0c4a6cad3d68929e5472885625138b3266155d4353aba4c34526829322d824e85e1038e9360720da666120dac63000da260200da400000000000000100000018d",
+  "aspect": 0.293
+ },
+ "image": "bio11-ch16-excretory-p11.jpg",
+ "result": {
+  "title": "Summary and exercises 1–7",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · Summary, Exercises · p. 215",
+  "content_type": "text",
+  "summary": "The rest of the summary covers GFR regulation, reabsorption, the counter-current mechanism and micturition, followed by exercises 1–7. Short answers from the chapter are given below.",
+  "key_points": [
+   "JGA regulates GFR; nearly 99% of the filtrate is reabsorbed; PCT is the major site of reabsorption and selective secretion.",
+   "Henle's loop maintains the 300–1200 mOsmol L⁻¹ gradient; DCT and collecting duct reabsorb much water and some electrolytes; H⁺, K⁺ and NH₃ are secreted.",
+   "Filtrate is concentrated about four times (300 → 1200 mOsmol L⁻¹), an excellent way to conserve water.",
+   "Q1 GFR: amount of filtrate formed by the kidneys per minute (≈125 ml/min).",
+   "Q2 Autoregulation of GFR: a fall in GFR activates JG cells → renin → angiotensin II raises glomerular pressure → GFR restored.",
+   "Q3 True/False: (a) True (b) False – ADH increases water reabsorption, making urine concentrated (c) True (d) True (e) True.",
+   "Q7 Match: Ammonotelism – bony fish; Bowman's capsule – renal tubule; Micturition – urinary bladder; Uricotelism – birds; ADH – water reabsorption."
+  ],
+  "flowchart": {
+   "title": "From blood to urine: the whole chapter",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Glomerular filtration",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Reabsorption (~99%)",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Tubular secretion",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Concentration by counter current",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Storage in urinary bladder",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Micturition",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 215
+ }
+}

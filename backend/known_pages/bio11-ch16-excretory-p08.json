@@ -1,0 +1,137 @@
+{
+ "id": "bio11-ch16-excretory-p08",
+ "name": "Excretory Products and their Elimination p.212",
+ "fingerprint": {
+  "sha": "19744f7ac25feac53ff41c32cab2bae13583d84cf5b4b952451c37f0b254c557",
+  "dhash": "442440c433912920aac956645a4d316020440000224480005a8d65a0e9472aa0c904b3404cb266a4c96338a05b65e5404dc244e0134f5aa4891e6aa0f8d82a40b4c8cca49c8899a424b14460544a9664d9209280cb15494094855584532b544024000000240a4ac02acc8a6435608a64652aaca0000000001170111006800000",
+  "aspect": 0.583
+ },
+ "image": "bio11-ch16-excretory-p08.jpg",
+ "result": {
+  "title": "Regulation of kidney function",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.4–16.6 · p. 212",
+  "content_type": "text",
+  "summary": "Kidney function is controlled by hormonal feedback involving the hypothalamus (ADH), the JGA (renin–angiotensin) and the heart (ANF).",
+  "key_points": [
+   "The medullary gradient lets water leave the collecting tubule easily; human kidneys make urine nearly four times more concentrated than the initial filtrate.",
+   "Kidney function is regulated by hormonal feedback involving the hypothalamus, JGA and, to some extent, the heart.",
+   "Osmoreceptors respond to changes in blood volume, body fluid volume and ionic concentration.",
+   "Excess fluid loss → osmoreceptors stimulate the hypothalamus → ADH (vasopressin) released from the neurohypophysis → more water reabsorbed from the later parts of the tubule → prevents diuresis.",
+   "More body fluid switches off the osmoreceptors and suppresses ADH (feedback). ADH also constricts blood vessels, raising blood pressure and GFR.",
+   "Renin–angiotensin: a fall in glomerular blood flow/pressure/GFR → JG cells release renin → angiotensinogen → angiotensin I → angiotensin II.",
+   "Angiotensin II is a powerful vasoconstrictor (raises glomerular BP and GFR) and makes the adrenal cortex release aldosterone (Na⁺ and water reabsorption from the distal tubule).",
+   "More blood to the heart's atria → Atrial Natriuretic Factor (ANF) → vasodilation → lower blood pressure; ANF checks the renin–angiotensin mechanism.",
+   "Micturition: urine is stored in the bladder until the CNS gives a voluntary signal, triggered by stretching of the bladder."
+  ],
+  "flowchart": {
+   "title": "Hormonal regulation of the kidney",
+   "nodes": [
+    {
+     "id": "s",
+     "label": "What has changed?",
+     "kind": "decision"
+    },
+    {
+     "id": "a1",
+     "label": "Osmoreceptors → hypothalamus",
+     "kind": "step"
+    },
+    {
+     "id": "a2",
+     "label": "ADH released",
+     "kind": "step"
+    },
+    {
+     "id": "a3",
+     "label": "More water reabsorbed (no diuresis)",
+     "kind": "end"
+    },
+    {
+     "id": "b1",
+     "label": "JG cells release renin",
+     "kind": "step"
+    },
+    {
+     "id": "b2",
+     "label": "Angiotensinogen → angiotensin I → II",
+     "kind": "step"
+    },
+    {
+     "id": "b3",
+     "label": "Vasoconstriction + aldosterone",
+     "kind": "step"
+    },
+    {
+     "id": "b4",
+     "label": "BP and GFR rise",
+     "kind": "end"
+    },
+    {
+     "id": "c1",
+     "label": "Atria release ANF",
+     "kind": "step"
+    },
+    {
+     "id": "c2",
+     "label": "Vasodilation: BP falls",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "s",
+     "to": "a1",
+     "label": "Fluid loss"
+    },
+    {
+     "from": "a1",
+     "to": "a2",
+     "label": ""
+    },
+    {
+     "from": "a2",
+     "to": "a3",
+     "label": ""
+    },
+    {
+     "from": "s",
+     "to": "b1",
+     "label": "GFR falls"
+    },
+    {
+     "from": "b1",
+     "to": "b2",
+     "label": ""
+    },
+    {
+     "from": "b2",
+     "to": "b3",
+     "label": ""
+    },
+    {
+     "from": "b3",
+     "to": "b4",
+     "label": ""
+    },
+    {
+     "from": "s",
+     "to": "c1",
+     "label": "More blood to atria"
+    },
+    {
+     "from": "c1",
+     "to": "c2",
+     "label": ""
+    },
+    {
+     "from": "c2",
+     "to": "b4",
+     "label": "checks"
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 212
+ }
+}

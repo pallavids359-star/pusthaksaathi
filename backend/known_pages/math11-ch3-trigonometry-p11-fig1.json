@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p11-fig1",
+ "name": "Table: behaviour of the six functions in each quadrant",
+ "fingerprint": {
+  "sha": "b0276e695428444d909f683a28ae89df5709170bc473c48e7beaf459ed3d098c",
+  "dhash": "c89949914595a9a95c9cb8b9499891b1418687a74d8e99b5a444488be0d444ab489a89b5489495b5e4d4c998a0f8e9e84a9995b1c8c881a94cc99893a46568ca41d581a9c98681a54daa99b1e48cc98de2d4e1a8469a89b1c6d485a14e089a99a56149a84ed581a14a9281a54c9a95b5d4c8ca99b0656aa8559a95b552d081a1",
+  "aspect": 2.397
+ },
+ "image": "math11-ch3-trigonometry-p11-fig1.jpg",
+ "result": {
+  "title": "Table: behaviour of the six functions in each quadrant",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 53",
+  "content_type": "diagram",
+  "summary": "Trace each graph from the unit circle.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table: behaviour of the six functions in each quadrant",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-sin",
+    "description": "Trace each graph from the unit circle.",
+    "labels": []
+   }
+  ]
+ }
+}

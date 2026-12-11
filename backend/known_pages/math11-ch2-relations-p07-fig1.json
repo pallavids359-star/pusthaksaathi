@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p07-fig1",
+ "name": "Fig 2.7 Exercise 2.2 Q4",
+ "fingerprint": {
+  "sha": "e27e6c4d86af2dcd1611174ccb53b7747adbae9a0225b8df8b9756372c733a56",
+  "dhash": "5a0000b4520000b0700000f0120000b0b90001626c8002c9d20103b4da4005a6934b0512b7232312b12b0b722d200b6321a30a3721a00a536585225958800239328b06b1368b06915883026f65a08a2521a30a9531a10b592900034bb32b0b52b7230312b3030132da40eda4d6066a946c8032c9b10cd372520e1914300e0848",
+  "aspect": 1.809
+ },
+ "image": "math11-ch2-relations-p07-fig1.jpg",
+ "result": {
+  "title": "Fig 2.7 Exercise 2.2 Q4",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Exercise 2.2 · §2.4 · p. 30",
+  "content_type": "diagram",
+  "summary": "y = x − 2: every element has exactly one image — a function.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.7 Exercise 2.2 Q4",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "arrow-minus2",
+    "description": "y = x − 2: every element has exactly one image — a function.",
+    "labels": []
+   }
+  ]
+ }
+}

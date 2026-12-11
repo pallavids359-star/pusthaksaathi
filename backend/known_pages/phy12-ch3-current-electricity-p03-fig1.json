@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p03-fig1",
+ "name": "Fig. 3.1 Charges +Q and −Q at the ends of a metallic cylinder",
+ "fingerprint": {
+  "sha": "38e47a258b6e0763f62a13c3b45b6e87e9b687d53bd0d9775425df43704c88d2",
+  "dhash": "2d0000602d000164ac8021653c8019649c816565bc9665619c8665671c8019648c8021652d2001642d0001640d00004000000000004094006493296334d2cab7b4d24a964325142c9b6d976cba70976c20402820b674b2d076b4b39200006000764b2710e64e369900020040c918cda4d938a5a64d2494a63a5c2e70b29a6ec2",
+  "aspect": 1.972
+ },
+ "image": "phy12-ch3-current-electricity-p03-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.1 Charges +Q and −Q at the ends of a metallic cylinder",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.3–3.4 · p. 83",
+  "content_type": "diagram",
+  "summary": "Electrons drift because of the field created between the end charges.",
+  "key_points": [
+   "+Q: Positive end disc",
+   "−Q: Negative end disc",
+   "E: Field from + to −"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.1 Charges +Q and −Q at the ends of a metallic cylinder",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "drift",
+    "description": "Electrons drift because of the field created between the end charges.",
+    "labels": [
+     {
+      "name": "+Q",
+      "description": "Positive end disc"
+     },
+     {
+      "name": "−Q",
+      "description": "Negative end disc"
+     },
+     {
+      "name": "E",
+      "description": "Field from + to −"
+     }
+    ]
+   }
+  ]
+ }
+}

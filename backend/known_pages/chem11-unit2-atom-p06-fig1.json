@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p06-fig1",
+ "name": "Fig. 2.5 A. Rutherford's scattering experiment",
+ "fingerprint": {
+  "sha": "1fb96fca6c5c9dadf4e18715b85f964269023308f74beb6af573a2a79ef47b50",
+  "dhash": "000006b4000010340000270000045c620000b369000464d4a02cd8d2122cea8ab058ccc5a950f1b9a950e32da81046478850d63ba1509e0ba010cc86a158ed4cb159f139b152ec551072e7141030c54a50216da41030b3a8a2217872b2a06f8366d92b0ded51ab196800221000480010400012101568a0905763a6d012831651",
+  "aspect": 1.939
+ },
+ "image": "chem11-unit2-atom-p06-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.5 A. Rutherford's scattering experiment",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.2 · p. 34",
+  "content_type": "diagram",
+  "summary": "α-particles from a source pass a lead plate and hit a gold foil inside a circular photographic/ZnS screen.",
+  "key_points": [
+   "Source of α-particles: Radioactive source",
+   "Lead plate: Narrows the beam",
+   "Gold foil: Very thin target",
+   "Photographic plate: Records where particles land"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.5 A. Rutherford's scattering experiment",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "rutherford",
+    "description": "α-particles from a source pass a lead plate and hit a gold foil inside a circular photographic/ZnS screen.",
+    "labels": [
+     {
+      "name": "Source of α-particles",
+      "description": "Radioactive source"
+     },
+     {
+      "name": "Lead plate",
+      "description": "Narrows the beam"
+     },
+     {
+      "name": "Gold foil",
+      "description": "Very thin target"
+     },
+     {
+      "name": "Photographic plate",
+      "description": "Records where particles land"
+     }
+    ]
+   }
+  ]
+ }
+}

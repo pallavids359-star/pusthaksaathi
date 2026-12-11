@@ -1,0 +1,78 @@
+{
+ "id": "phy11-ch6-rotation-p30",
+ "name": "Systems of Particles and Rotational Motion p.121",
+ "fingerprint": {
+  "sha": "2c36a007c8db755d73b625d849f90ccafae0ac924e63507623389e85ad62aaf5",
+  "dhash": "264a7aa75250d2895114e6a430dee6a828dce8565a74da07d240d5a14a50db60e2609b66e09ca85e9a90ea699348e371aa9ad1b24509a60b4526ec342ab6d4ec5498e9a351aac55260c2ca85860dcc8dc1327417c752fa704946e659e300e9229432dac2c88ced00b32c6c12329a628031126000000100002200000000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p30.jpg",
+ "result": {
+  "title": "Angular momentum about a fixed axis",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.12 · p. 121",
+  "content_type": "text",
+  "summary": "For each particle, the component of l along the axis is mr⊥²ω. Summing, L_z = Iω k̂. For bodies symmetric about the axis L⊥ = 0, so L = Iω.",
+  "key_points": [
+   "l = (OC × mv) + (CP × mv); CP × mv = mr⊥²ω k̂ along the axis; OC × mv is ⊥ to it.",
+   "For a particle, l and ω are not necessarily parallel (unlike p and v).",
+   "Whole body: L⊥ = Σ OCᵢ × mᵢvᵢ (6.42a), L_z = Iω k̂ (6.42b), L = L_z + L⊥ (6.42c).",
+   "Symmetric bodies: each particle with velocity v has a partner with −v → L⊥ = 0 and L = Iω k̂ (6.42d).",
+   "For bodies not symmetric about the axis, L does not lie along the axis."
+  ],
+  "flowchart": {
+   "title": "L for a fixed axis",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "l of each particle",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Component along axis: mr⊥²ω",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Sum → L_z = Iω",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Symmetric body: L⊥ = 0",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "L = Iω",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 121
+ }
+}

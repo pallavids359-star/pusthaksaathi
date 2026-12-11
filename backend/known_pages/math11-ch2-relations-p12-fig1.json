@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p12-fig1",
+ "name": "Fig 2.12 f(x) = 1/x",
+ "fingerprint": {
+  "sha": "45a612dd15cd57f707166f9ce5831bc925c7d3579c60c482771ebb4799412119",
+  "dhash": "4c0500000001000000032000000520000015200000012000001520000005200000150000001500004005040400154000c24934945a49249532d9a4b536d944b000070000369b4890000b4800000b4100000b4800000b4b000003464000030e0000073981000b28c500016c0b002cd31a001a482e0009901b001ca06c0036e0e6",
+  "aspect": 0.784
+ },
+ "image": "math11-ch2-relations-p12-fig1.jpg",
+ "result": {
+  "title": "Fig 2.12 f(x) = 1/x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 35",
+  "content_type": "diagram",
+  "summary": "Domain and range: all reals except 0.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.12 f(x) = 1/x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-reciprocal",
+    "description": "Domain and range: all reals except 0.",
+    "labels": []
+   }
+  ]
+ }
+}

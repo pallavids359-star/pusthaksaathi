@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p01-fig2",
+ "name": "Fig 3.1(ii) Negative angle",
+ "fingerprint": {
+  "sha": "a781cabb00f9227e84e734bd8cfca8706067a03a525c4d2e9b434d0812b3c1b1",
+  "dhash": "90011500f105a581e9058b800c01db815c8424653a588a8509080001029a00000a58000101f0000001690000016c80000172400000b92000004c9000002e4800001324000009b2000002ec80000172400000bb2000005990000022c000001160000000b80000005a2012083a0000c486601a0810223b58b2b2b9a4928030c2e2",
+  "aspect": 1.607
+ },
+ "image": "math11-ch3-trigonometry-p01-fig2.jpg",
+ "result": {
+  "title": "Fig 3.1(ii) Negative angle",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.1–3.2 · p. 43",
+  "content_type": "diagram",
+  "summary": "Clockwise rotation.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.1(ii) Negative angle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "angle-negative",
+    "description": "Clockwise rotation.",
+    "labels": []
+   }
+  ]
+ }
+}

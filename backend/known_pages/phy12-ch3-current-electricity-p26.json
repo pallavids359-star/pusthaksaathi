@@ -1,0 +1,96 @@
+{
+ "id": "phy12-ch3-current-electricity-p26",
+ "name": "Current Electricity p.106",
+ "fingerprint": {
+  "sha": "703115f9e3423885f93abec56f82e8c1540fe9cf96575db5eb0dea6db16bfc14",
+  "dhash": "18080000990800001ab000005d0881101dc910a0005d54a00559c6d000594260005a52500018c910005899c80058a0c00010a180000384000001a40000039c0000053400001d64000039ec1000616000004e6110005855280051318000fd2a90019a42b003000000020000000000000000000000180200001800000000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p26.jpg",
+ "result": {
+  "title": "Exercises 3.4–3.9",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Exercises · p. 106",
+  "content_type": "both",
+  "summary": "Exercises on resistivity, temperature coefficients, a Kirchhoff network (Fig. 3.20), battery charging and drift time. Short answers are below.",
+  "key_points": [
+   "3.4 ρ = RA/l = 5.0 × 6.0×10⁻⁷/15 = 2.0×10⁻⁷ Ω m.",
+   "3.5 α = (2.7 − 2.1)/(2.1 × 72.5) = 0.0039 °C⁻¹.",
+   "3.6 R₁ = 230/3.2 = 71.9 Ω, R₂ = 230/2.8 = 82.1 Ω → ΔT = 840 °C → T ≈ 867 °C.",
+   "3.7 (Fig. 3.20): AB 4/17 A, BC 6/17 A, CD 4/17 A, AD 6/17 A, BD 2/17 A; total 10/17 A.",
+   "3.8 I = (120 − 8)/(15.5 + 0.5) = 7 A; terminal voltage = 8 + 7 × 0.5 = 11.5 V; the series resistor limits the charging current.",
+   "3.9 v_d = I/(neA) = 3/(8.5×10²⁸ × 1.6×10⁻¹⁹ × 2×10⁻⁶) = 1.1×10⁻⁴ m/s → t = 3.0/v_d ≈ 2.7×10⁴ s ≈ 7.5 h."
+  ],
+  "flowchart": {
+   "title": "Exercise 3.8 (charging)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Supply 120 V opposes battery 8 V",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Net 112 V across 16 Ω",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "I = 7 A",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Terminal V = ε + Ir = 11.5 V",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.20 Network for Exercise 3.7",
+    "box_2d": [
+     340,
+     490,
+     575,
+     710
+    ],
+    "model": "physics",
+    "scene": "ex37",
+    "description": "Bridge-like network A, B, C, D with 10 Ω, 5 Ω resistors and a 10 V cell with a 10 Ω resistor.",
+    "labels": [
+     {
+      "name": "A, B, C, D",
+      "description": "Junctions"
+     },
+     {
+      "name": "10 V",
+      "description": "Source"
+     },
+     {
+      "name": "BD",
+      "description": "5 Ω cross branch"
+     }
+    ]
+   }
+  ],
+  "page_no": 106
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "chem12-unit8-carbonyl-p11",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.237",
+ "fingerprint": {
+  "sha": "cb6e4fa0a67ce22f6145877753fd5ee6c6ef0412c78dc3c6651dc5d217fa460a",
+  "dhash": "00e963992453d88400d5d6ad972592da42cd995a8e69e2658a69b3661e03cd93000199b11d9b4a3c19134a2c00183ca10926d8b30032d7130033ac39003ca0940179935c00f8948b10f252cc027a13b4b4cce189333c84cd0745a593130181b40e0001f21cc5a54408e42d751ccca591000c22000401a259000000000002c000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p11.jpg",
+ "result": {
+  "title": "Addition of HCN, NaHSO₃, Grignard reagents and alcohols",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 237",
+  "content_type": "both",
+  "summary": "HCN adds (base-catalysed) to give cyanohydrins. Sodium hydrogensulphite forms crystalline adducts used to purify aldehydes. Alcohols give hemiacetals and acetals; ketones with ethylene glycol give cyclic ketals.",
+  "key_points": [
+   "HCN adds slowly; a base makes CN⁻, a stronger nucleophile, giving cyanohydrins (useful synthetic intermediates).",
+   "NaHSO₃ adds to give a water-soluble bisulphite compound; equilibrium lies right for most aldehydes, left for most ketones (steric).",
+   "The adduct gives back the carbonyl compound with dilute acid or alkali → separation and purification of aldehydes.",
+   "Grignard reagents add to give alcohols (Unit 7).",
+   "Aldehyde + one R′OH (dry HCl) → hemiacetal; + second R′OH → acetal (gem-dialkoxy) + H₂O.",
+   "Ketone + ethylene glycol → cyclic ethylene glycol ketal. Dry HCl protonates C=O and increases carbon's electrophilicity."
+  ],
+  "flowchart": {
+   "title": "Acetal formation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Aldehyde + R′OH (dry HCl)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Hemiacetal (alkoxyalcohol)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "+ second R′OH",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Acetal + H₂O",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Aqueous acid reverses it",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Addition of HCN (cyanohydrin formation)",
+    "box_2d": [
+     128,
+     95,
+     298,
+     483
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-nucleophilic",
+    "description": "CN⁻ attacks the carbonyl carbon; the tetrahedral intermediate takes H⁺ to give a cyanohydrin.",
+    "labels": [
+     {
+      "name": "CN⁻",
+      "description": "Nucleophile"
+     },
+     {
+      "name": "Tetrahedral intermediate",
+      "description": "Alkoxide"
+     },
+     {
+      "name": "Cyanohydrin",
+      "description": ">C(OH)CN"
+     }
+    ]
+   },
+   {
+    "caption": "Addition of sodium hydrogensulphite",
+    "box_2d": [
+     345,
+     95,
+     440,
+     715
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-bisulphite",
+    "description": ">C=O + NaHSO₃ → bisulphite addition compound (crystalline).",
+    "labels": []
+   },
+   {
+    "caption": "Hemiacetal and acetal formation",
+    "box_2d": [
+     645,
+     95,
+     725,
+     640
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-acetal",
+    "description": "R–CHO + R′OH → hemiacetal → acetal + H₂O.",
+    "labels": []
+   },
+   {
+    "caption": "Ethylene glycol ketal",
+    "box_2d": [
+     785,
+     95,
+     855,
+     640
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ketal",
+    "description": "Ketone + ethylene glycol → cyclic ketal + H₂O.",
+    "labels": []
+   }
+  ],
+  "page_no": 237
+ }
+}

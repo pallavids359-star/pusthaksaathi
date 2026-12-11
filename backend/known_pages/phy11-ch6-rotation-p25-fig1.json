@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p25-fig1",
+ "name": "Table 6.1 Moments of inertia of some regular shaped bodies",
+ "fingerprint": {
+  "sha": "a9c6b89b2f723ba05100824312e01c0ef1f0ebb6ae16d951983759804decd4f8",
+  "dhash": "bcd34182b0e30992c4bc169cc5320e58b1731e5bc4b80658c5381d38b1711e1bb0710299c63416d8c6350e18b2711839b27111fbc0b01698c6b21618b2330c1b90751c18b275129ac6ba3c18c6301c18b271865ac5b71d1cc3363d18b3691d3ac5b40938c6303918b271191b90e80398c7380d989631085a8071189890711c98",
+  "aspect": 0.918
+ },
+ "image": "phy11-ch6-rotation-p25-fig1.jpg",
+ "result": {
+  "title": "Table 6.1 Moments of inertia of some regular shaped bodies",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.9 · Table 6.1 · p. 116",
+  "content_type": "diagram",
+  "summary": "Ring, rod, disc, cylinders and sphere about specific axes.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 6.1 Moments of inertia of some regular shaped bodies",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "inertia-table",
+    "description": "Ring, rod, disc, cylinders and sphere about specific axes.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p09-fig1",
+ "name": "Example 5.3 solution",
+ "fingerprint": {
+  "sha": "9fc409cd87171aacdc76fccf3b76c5633d5bda2a009113075154347e9726231f",
+  "dhash": "e0690896f914a649d9953248ba8b3528f3b32326b2c895d6d831444ada853595b2789cb4f9a2653afb267554b6ac8274d334c646f904b24bb3356d49b9126d2ad9c948abd5d19236b36b2b2eda491e9ada5514b2bd2a2493d6ed74b2d1536262f7d17669f525616af486d6c6b2d5948cd9428a49d5dac89ab2c9c956b2542628",
+  "aspect": 0.731
+ },
+ "image": "phy12-ch5-magnetism-p09-fig1.jpg",
+ "result": {
+  "title": "Example 5.3 solution",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.3–5.4 · p. 144",
+  "content_type": "diagram",
+  "summary": "Toggle between the book's figures and the correct field lines.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.3 solution",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-a",
+    "description": "Toggle between the book's figures and the correct field lines.",
+    "labels": []
+   }
+  ]
+ }
+}

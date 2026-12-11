@@ -1,0 +1,109 @@
+{
+ "id": "phy11-ch6-rotation-p20",
+ "name": "Systems of Particles and Rotational Motion p.111",
+ "fingerprint": {
+  "sha": "eae4592370f9141b7ae33b577f9bb794b720a65a478b1d140983c40e67c41c6e",
+  "dhash": "8825d4913e30d493c268d511e600cd421610ca004a506e220700ea224f22c00358886b46384ae4ce46a2d2b8490270e5008468c9cc34ef10d1d2e8273a0ef5c90618e88be4caf2279d42c3563226d152c296e102b4d46ad4e120f361d3a0d83a96986807dc2aeae91122b5a55632cc3a96b4c4ad000000004090000000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p20.jpg",
+ "result": {
+  "title": "Compass couple; Example 6.7; principle of moments",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8–6.8.1 · p. 111",
+  "content_type": "both",
+  "summary": "Earth's field puts a couple on a compass needle. The moment of a couple, AB × F, does not depend on the origin. A lever is in equilibrium when load arm × load = effort arm × effort; mechanical advantage = F₁/F₂ = d₂/d₁.",
+  "key_points": [
+   "Fig. 6.21(b): equal and opposite forces on the N and S poles form a couple unless the needle points N–S.",
+   "Ex 6.7: moment = r₁ × (−F) + r₂ × F = (r₂ − r₁) × F = AB × F — independent of the origin (Fig. 6.22).",
+   "Lever: light rod pivoted at the fulcrum; forces F₁ (load) and F₂ (effort) at d₁ and d₂ (Fig. 6.23).",
+   "Translational: R − F₁ − F₂ = 0; rotational about the fulcrum: d₁F₁ − d₂F₂ = 0.",
+   "Principle of moments: d₁F₁ = d₂F₂ (6.32a).",
+   "M.A. = F₁/F₂ = d₂/d₁ (6.32b): > 1 when the effort arm is longer — see-saw, beam balance."
+  ],
+  "flowchart": {
+   "title": "Using a lever",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Load F₁ at d₁",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Effort F₂ at d₂",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Balance: d₁F₁ = d₂F₂",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "M.A. = d₂/d₁",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.21(b) Couple on a compass needle",
+    "box_2d": [
+     130,
+     145,
+     305,
+     420
+    ],
+    "model": "rotation",
+    "scene": "couple-compass",
+    "description": "Earth's magnetic field exerts equal and opposite forces on the poles.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.22 Example 6.7: moment of a couple",
+    "box_2d": [
+     452,
+     105,
+     560,
+     450
+    ],
+    "model": "rotation",
+    "scene": "couple-b",
+    "description": "Forces F and −F at B and A; moment AB × F about any origin O.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.23 Principle of moments for a lever",
+    "box_2d": [
+     232,
+     500,
+     338,
+     830
+    ],
+    "model": "rotation",
+    "scene": "lever-seesaw",
+    "description": "Load F₁ at d₁, effort F₂ at d₂, reaction R at the fulcrum O.",
+    "labels": []
+   }
+  ],
+  "page_no": 111
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p26-fig1",
+ "name": "Fig. 6.29 Specifying the angular position of a rigid body",
+ "fingerprint": {
+  "sha": "d17eb61b4a2fcb25290aa3608706c0640210a95868cb20e7ffd7ed85c339c488",
+  "dhash": "00b640000402010011ff00200ffa40103c024f08f08a40646c0a4032e00a4012d00a4010d00a5010d01a6090c7a24810fc0a9780e0a32db3e13b1023340da3e43eda984d58b29b082d6a4d8016d322300b3a424b0f6c443307ac4c0401da51060266720d036a640c009c08248b2e125b030000d0888cb3449cb4d2a00a000cc0",
+  "aspect": 0.81
+ },
+ "image": "phy11-ch6-rotation-p26-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.29 Specifying the angular position of a rigid body",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.10 · Examples 6.10–6.11 · p. 117",
+  "content_type": "diagram",
+  "summary": "P moves in the x–y plane; θ measured from x′; θ₀ at t = 0.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.29 Specifying the angular position of a rigid body",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "P moves in the x–y plane; θ measured from x′; θ₀ at t = 0.",
+    "labels": []
+   }
+  ]
+ }
+}

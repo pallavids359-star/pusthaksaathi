@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p17-fig2",
+ "name": "Intext Question 8.5 reactions",
+ "fingerprint": {
+  "sha": "e5f666ea0568bcba9e58ffa01834b447f1bfd2df421cf1a088f666951e4be1dd",
+  "dhash": "1c608001b2801403b31c8c06b25c8e44325ce21c9c80003600084a3698802a5922400ecc99c84316b7000b80a216666c22d66664a6172a6158000948080124c01400368112089c000000c406b4d8b5b3b65da19800003014108c9026029a00300291001812930108229a038059864680b6380248225ccb1026236534b48176c4",
+  "aspect": 1.174
+ },
+ "image": "chem12-unit8-carbonyl-p17-fig2.jpg",
+ "result": {
+  "title": "Intext Question 8.5 reactions",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4–8.5 · p. 243",
+  "content_type": "diagram",
+  "summary": "Four reactions with ammonia derivatives.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Intext Question 8.5 reactions",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-in85-i",
+    "description": "Four reactions with ammonia derivatives.",
+    "labels": []
+   }
+  ]
+ }
+}

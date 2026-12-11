@@ -1,0 +1,141 @@
+{
+ "id": "phy11-ch6-rotation-p02",
+ "name": "Systems of Particles and Rotational Motion p.93",
+ "fingerprint": {
+  "sha": "57ed849b045d265c842ae59ff146f0236a8af653029731a953ab698aabf8584c",
+  "dhash": "8112d0c80730b6aa0690d2331c10ccd32990ccdb7658daab647441806b52098433a259b26ab41d2094140328ad263320512a6180c926678099228fa0352c1980525a69805ac4c1904c7007801c723c621d1058b01c5058b069b05f82258c03807b4c89a06c509e00ecb01d04cb0eeb342b12e2ad000100002210100000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p02.jpg",
+ "result": {
+  "title": "Translation and rotation",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 93",
+  "content_type": "both",
+  "summary": "A block sliding down an incline is in pure translation: every particle has the same velocity. A cylinder rolling down the same incline also rotates. A body fixed along a line can only rotate about that axis.",
+  "key_points": [
+   "Pure translation: all particles of the body have the same velocity at any instant (Fig. 6.1).",
+   "A rolling cylinder is not in pure translation: P₁, P₂, P₃, P₄ have different velocities (Fig. 6.2).",
+   "If the cylinder rolls without slipping, the contact point P₃ has zero velocity at every instant.",
+   "Fixing a body along a straight line allows only rotation; that line is the axis of rotation.",
+   "Examples of rotation about a fixed axis: ceiling fan, potter's wheel, giant wheel, merry-go-round (Fig. 6.3)."
+  ],
+  "flowchart": {
+   "title": "What kind of motion?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Rigid body",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Fixed along a line?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Rotation about a fixed axis",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "All particles same velocity?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Pure translation",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Translation + rotation (rolling)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.1 Translational (sliding) motion of a block down an inclined plane",
+    "box_2d": [
+     125,
+     180,
+     240,
+     415
+    ],
+    "model": "rotation",
+    "scene": "motion-translate",
+    "description": "Points P₁ and P₂ of the block move with the same velocity.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.2 Rolling motion of a cylinder",
+    "box_2d": [
+     595,
+     180,
+     710,
+     420
+    ],
+    "model": "rotation",
+    "scene": "motion-roll",
+    "description": "P₁–P₄ have different velocities; the contact point P₃ is at rest.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.3(a) A ceiling fan",
+    "box_2d": [
+     275,
+     560,
+     470,
+     740
+    ],
+    "model": "rotation",
+    "scene": "axis-fan",
+    "description": "Rotation about a fixed vertical axis.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.3(b) A potter's wheel",
+    "box_2d": [
+     500,
+     540,
+     740,
+     770
+    ],
+    "model": "rotation",
+    "scene": "axis-wheel",
+    "description": "Rotation about a fixed axis.",
+    "labels": []
+   }
+  ],
+  "page_no": 93
+ }
+}

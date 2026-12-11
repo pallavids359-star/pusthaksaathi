@@ -1,0 +1,95 @@
+{
+ "id": "phy11-ch6-rotation-p13",
+ "name": "Systems of Particles and Rotational Motion p.104",
+ "fingerprint": {
+  "sha": "43390e83c3ea828565dd476e74afc5bfaf4b516846204c0396e0da440f705456",
+  "dhash": "a48ec689654aca551122e8a7d2a8b49994aa633083966930935c64f2632a3018c666d9359cc44cb594a40c66a0b28e92945a4f0012341d38c31e3910e6767f78e220af60db340160d7ac1310e7a80100da92d74a92984c0a654a0ed0261a6c339a96d399d0b8c54695a2d725b496c5a4b32ce52200010000a0800000000d0000",
+  "aspect": 0.662
+ },
+ "image": "phy11-ch6-rotation-p13.jpg",
+ "result": {
+  "title": "Angular velocity as a vector",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.6 · p. 104",
+  "content_type": "both",
+  "summary": "Angular velocity ω = dθ/dt; every particle has v = ωr, with the same ω, so ω describes the whole body. ω is a vector along the axis, pointing the way a right-handed screw advances.",
+  "key_points": [
+   "Average angular velocity Δθ/Δt; instantaneous ω = dθ/dt.",
+   "vᵢ = ωrᵢ for every particle (Eq. 6.19); on the axis r = 0 so v = 0.",
+   "Pure translation: all parts have the same velocity; pure rotation: all parts have the same angular velocity.",
+   "ω is a vector along the axis of rotation (right-handed screw rule) (Fig. 6.17a).",
+   "Fig. 6.17(b): with origin O on the axis and r = OP, the linear velocity is v = ω × r."
+  ],
+  "flowchart": {
+   "title": "Direction of ω",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Body rotates",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Turn a right-handed screw with it",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Screw advances along ω",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Reverse the sense → ω reverses",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.17(a) Direction of the angular velocity vector",
+    "box_2d": [
+     215,
+     540,
+     320,
+     875
+    ],
+    "model": "rotation",
+    "scene": "axis-vector",
+    "description": "A right-handed screw turning with the body advances along ω.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.17(b) v = ω × r",
+    "box_2d": [
+     440,
+     565,
+     615,
+     860
+    ],
+    "model": "rotation",
+    "scene": "axis-vector",
+    "description": "ω along the fixed axis; v is perpendicular to ω and r, tangent to the circle.",
+    "labels": []
+   }
+  ],
+  "page_no": 104
+ }
+}

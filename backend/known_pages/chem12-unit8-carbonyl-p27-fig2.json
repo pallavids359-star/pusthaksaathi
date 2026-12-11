@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p27-fig2",
+ "name": "Reduction of carboxylic acids",
+ "fingerprint": {
+  "sha": "4f929d7d92291188e47a548b236dedf4c6de36900d7f74b297151bd12b8eabbd",
+  "dhash": "01224a6005663a600556b66005262e6005672260055324600543346005533e6051191e6a51d90f5a50d30d6a61d303aa605005aa6b50052b2b500d2b206005a660600dee716405cc59a604db01a604840126048c01a4048c05d00684053406800334068005a406800344068003b4068003b4024003b4120005a4120003a01200",
+  "aspect": 10.139
+ },
+ "image": "chem12-unit8-carbonyl-p27-fig2.jpg",
+ "result": {
+  "title": "Reduction of carboxylic acids",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2–8.9.4 · p. 253",
+  "content_type": "diagram",
+  "summary": "R–COOH → R–CH₂OH.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Reduction of carboxylic acids",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-reduction",
+    "description": "R–COOH → R–CH₂OH.",
+    "labels": []
+   }
+  ]
+ }
+}

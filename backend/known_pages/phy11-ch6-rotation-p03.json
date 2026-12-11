@@ -1,0 +1,108 @@
+{
+ "id": "phy11-ch6-rotation-p03",
+ "name": "Systems of Particles and Rotational Motion p.94",
+ "fingerprint": {
+  "sha": "cdb34a3b69b8cb54e24f524f33c1c863b6d5695c444970b0973ffa2be8526e06",
+  "dhash": "4a000458020004b07f0467c06a123300e2501f04d648ae1cd220ad13ca520ce4632020307a4802d01e0469c83201e5c0352ed5d235ac18303adc70e035b4c0c0316586704f0ead074b8c0db65574feed2614e6e6c904b551268cea5416a8c5532aa4d71a626cb995534ad966156cdb6e02c8eb950000000009004200000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p03.jpg",
+ "result": {
+  "title": "Rotation about a fixed axis; rotation with one point fixed",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 94",
+  "content_type": "both",
+  "summary": "In rotation about a fixed axis every particle moves in a circle in a plane perpendicular to the axis, centred on the axis; points on the axis stay still. In a spinning top or a pedestal fan only one point is fixed.",
+  "key_points": [
+   "Fig. 6.4: P₁ moves in a circle of radius r₁ with centre C₁ on the z-axis; P₂ in a circle of radius r₂ centred at C₂.",
+   "The circles may lie in different planes, but all are perpendicular to the fixed axis.",
+   "A particle on the axis like P₃ (r = 0) remains stationary.",
+   "Spinning top (Fig. 6.5a): the tip O is fixed; the axis sweeps out a cone about the vertical — precession.",
+   "Oscillating table fan (Fig. 6.5b): pivot O fixed; blades rotate while their axis oscillates sideways."
+  ],
+  "flowchart": {
+   "title": "Rotation about a fixed axis",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Each particle at distance r from the axis",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Moves in a circle of radius r",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Plane ⊥ axis, centre on axis",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Points on the axis: at rest",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.4 A rigid body rotating about the z-axis",
+    "box_2d": [
+     125,
+     160,
+     425,
+     475
+    ],
+    "model": "rotation",
+    "scene": "axis-body",
+    "description": "Each point (P₁, P₂) moves in a circle centred on the axis (C₁, C₂); P₃ on the axis is stationary.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.5(a) A spinning top",
+    "box_2d": [
+     125,
+     555,
+     270,
+     850
+    ],
+    "model": "rotation",
+    "scene": "top-top",
+    "description": "The tip O is fixed; the axis precesses, sweeping a cone.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.5(b) An oscillating table fan",
+    "box_2d": [
+     305,
+     540,
+     545,
+     870
+    ],
+    "model": "rotation",
+    "scene": "top-fan",
+    "description": "Blades rotate; the axis of rotation oscillates about the pivot O.",
+    "labels": []
+   }
+  ],
+  "page_no": 94
+ }
+}

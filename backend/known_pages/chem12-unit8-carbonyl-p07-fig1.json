@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p07-fig1",
+ "name": "Etard reaction",
+ "fingerprint": {
+  "sha": "44f46cfb85b67513e141971d0f4b3cd2c45bda9dba6dac246e67afe8c8240122",
+  "dhash": "b000d8033001c807b001d007b014d853b214c4938204d430c82e04b8416a41a9536a45a9406805a8472905a84e3900684e710b884f6103c84f190068478901a8510a40a9502a40a9902e00b8900c803280148052801480520004001080000000000000000008000000064058002820d8802d656c800e6574802f6574802d6064",
+  "aspect": 7.875
+ },
+ "image": "chem12-unit8-carbonyl-p07-fig1.jpg",
+ "result": {
+  "title": "Etard reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.2–8.2.3 · p. 233",
+  "content_type": "diagram",
+  "summary": "Toluene + CrO₂Cl₂ → chromium complex → benzaldehyde.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Etard reaction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-etard",
+    "description": "Toluene + CrO₂Cl₂ → chromium complex → benzaldehyde.",
+    "labels": []
+   }
+  ]
+ }
+}

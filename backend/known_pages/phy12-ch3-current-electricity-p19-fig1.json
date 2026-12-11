@@ -1,0 +1,60 @@
+{
+ "id": "phy12-ch3-current-electricity-p19-fig1",
+ "name": "Fig. 3.17 Network for Example 3.6",
+ "fingerprint": {
+  "sha": "9d50145b0e8fe8065d753fff37153d7f22e5647bdd9edd79238fbff39e91d44a",
+  "dhash": "006c06400129164016924e401884ba40090c67200cb1cea032b236c4691846c44c34986846d258246708063437301612d890064b6304324aca6a422cb140b63c0444b62424a6426f99464a2a6ca096da73112a502b89ea2405e3aba0007917d2019c4652018336940065cea00082632000009b4000002e400000124000000240",
+  "aspect": 1.277
+ },
+ "image": "phy12-ch3-current-electricity-p19-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.17 Network for Example 3.6",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Example 3.5–3.6 · p. 99",
+  "content_type": "diagram",
+  "summary": "Network with 4 Ω, 2 Ω, 1 Ω resistors, a 10 V cell and a 5 V cell between A, B, C, D.",
+  "key_points": [
+   "A, B, C, D: Junctions",
+   "10 V: Main cell",
+   "5 V: Second cell",
+   "I₁, I₂, I₃: Unknown currents"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.17 Network for Example 3.6",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "network",
+    "description": "Network with 4 Ω, 2 Ω, 1 Ω resistors, a 10 V cell and a 5 V cell between A, B, C, D.",
+    "labels": [
+     {
+      "name": "A, B, C, D",
+      "description": "Junctions"
+     },
+     {
+      "name": "10 V",
+      "description": "Main cell"
+     },
+     {
+      "name": "5 V",
+      "description": "Second cell"
+     },
+     {
+      "name": "I₁, I₂, I₃",
+      "description": "Unknown currents"
+     }
+    ]
+   }
+  ]
+ }
+}

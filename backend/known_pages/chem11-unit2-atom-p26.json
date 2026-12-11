@@ -1,0 +1,70 @@
+{
+ "id": "chem11-unit2-atom-p26",
+ "name": "Structure of Atom p.54",
+ "fingerprint": {
+  "sha": "3327f1ddde92fe1888a02a7fdf974e7edbfc9527dd0ecf629441a72b6b3a8fce",
+  "dhash": "02a40006d48cd4ca0566f49a155af41a1922d14a2b32f29a08d6f5c61654f1645aacf88e4c8af0dac390f5524912f3c26962d30a33aedd4e549cfcb22c30f290158cd50a8aa6f0e6a4b4f62ea524f18ae4e0d28ae220f5568e18fec6ba24f222caa4fca2e988d1906464d9cc6210ecac00000000400000000006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p26.jpg",
+ "result": {
+  "title": "Atomic orbitals and features of the quantum mechanical model",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6 · p. 54",
+  "content_type": "text",
+  "summary": "One-electron wave functions are atomic orbitals. ψ has no physical meaning, but |ψ|² gives the probability density of finding the electron.",
+  "key_points": [
+   "Wave functions of one-electron systems are called atomic orbitals; ψ depends on the electron's coordinates.",
+   "Probability of finding the electron at a point ∝ |ψ|² at that point.",
+   "Schrödinger's equation cannot be solved exactly for multi-electron atoms; approximate methods show their orbitals resemble hydrogen's but are contracted.",
+   "In multi-electron atoms orbital energies depend on both n and l.",
+   "Features: (1) electron energy in atoms is quantised; (2) quantised levels come from the wave nature of electrons.",
+   "(3) Exact position and velocity cannot be known together; only probabilities are given.",
+   "(4) An orbital holds at most two electrons, filled in order of increasing energy. (5) |ψ|² is the probability density, always positive."
+  ],
+  "flowchart": {
+   "title": "Reading an orbital",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Wave function ψ (no physical meaning)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Square it: |ψ|²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Probability density at each point",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Region where electron is most likely",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 54
+ }
+}

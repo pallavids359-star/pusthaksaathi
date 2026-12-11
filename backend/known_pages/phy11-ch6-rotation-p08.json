@@ -1,0 +1,79 @@
+{
+ "id": "phy11-ch6-rotation-p08",
+ "name": "Systems of Particles and Rotational Motion p.99",
+ "fingerprint": {
+  "sha": "c13ba05f9157cbf7a9bafced1be827d489c4498232d3288e834c60bdfee2facd",
+  "dhash": "9c946e361294ee746660c8091320e91b2998d52a2410e811d4b6c119c918d8a5c930c2928930e31ed4c6e02a354eb6e628a6e9d4b5a2cb0b8c96ca69659cec63ccace988c970e84ac93bc9c38c8eb529d4d6d6145572c2d70ca8e29370b2eeb6b80893a894d4d32b29c4c489622ce4dbd20ea26b000000008200082100034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p08.jpg",
+ "result": {
+  "title": "Motion of the centre of mass",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.3 · p. 99",
+  "content_type": "text",
+  "summary": "Differentiating MR = Σmᵢrᵢ twice gives MA = ΣFᵢ. Internal forces cancel in pairs (Newton's third law), so MA = F_ext: the CM moves as if all the mass were there and all external forces acted there.",
+  "key_points": [
+   "MR = Σmᵢrᵢ (6.7) → MV = Σmᵢvᵢ (6.8) → MA = Σmᵢaᵢ (6.9), with constant masses.",
+   "MA = F₁ + F₂ + … + Fₙ (6.10), each Fᵢ including internal and external forces.",
+   "Internal forces occur in equal and opposite pairs and cancel: MA = F_ext (Eq. 6.11).",
+   "No knowledge of internal forces is needed to find the motion of the CM.",
+   "Holds for any system: particles with internal motion, or a rigid body translating and rotating.",
+   "This justifies treating extended bodies as particles in earlier chapters."
+  ],
+  "flowchart": {
+   "title": "Motion of the centre of mass",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "MR = Σmᵢrᵢ",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Differentiate: MV = Σmᵢvᵢ",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Again: MA = ΣFᵢ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Internal forces cancel",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "MA = F_ext",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 99
+ }
+}

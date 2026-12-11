@@ -1,0 +1,55 @@
+{
+ "id": "chem12-unit8-carbonyl-p11-fig1",
+ "name": "Addition of HCN (cyanohydrin formation)",
+ "fingerprint": {
+  "sha": "60b5f760f6987c14f12d2942ebbbcf4cc42d5700b5ff1aada9fc820462d81404",
+  "dhash": "0580300b4e71b94b0e6139cb862031801010001100000100000030da9a00b4d89a00b2c82110bb88e3002d08d59ad44895528248c29027086404a488b910a9604000bae83000b01800003150000400001000195000841d44342e0f6461b81c502490192294641960a0e00000019e400041864000000600000192000005da0002",
+  "aspect": 1.767
+ },
+ "image": "chem12-unit8-carbonyl-p11-fig1.jpg",
+ "result": {
+  "title": "Addition of HCN (cyanohydrin formation)",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 237",
+  "content_type": "diagram",
+  "summary": "CN⁻ attacks the carbonyl carbon; the tetrahedral intermediate takes H⁺ to give a cyanohydrin.",
+  "key_points": [
+   "CN⁻: Nucleophile",
+   "Tetrahedral intermediate: Alkoxide",
+   "Cyanohydrin: >C(OH)CN"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Addition of HCN (cyanohydrin formation)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-nucleophilic",
+    "description": "CN⁻ attacks the carbonyl carbon; the tetrahedral intermediate takes H⁺ to give a cyanohydrin.",
+    "labels": [
+     {
+      "name": "CN⁻",
+      "description": "Nucleophile"
+     },
+     {
+      "name": "Tetrahedral intermediate",
+      "description": "Alkoxide"
+     },
+     {
+      "name": "Cyanohydrin",
+      "description": ">C(OH)CN"
+     }
+    ]
+   }
+  ]
+ }
+}

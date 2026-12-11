@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p03-fig5",
+ "name": "Fig. 5.3(b) A magnetic needle in a uniform field B",
+ "fingerprint": {
+  "sha": "5f76037ab580b4245ea2e10502e3765686aa8a57fb4cbb407e1bb5497696407c",
+  "dhash": "090d32141603881400048000000cd000000d8004000f2000140e284441593404003a00040168840002d8000402be400201ba0007456028150b72228502b20000166a0005164880000f0800000a4d101418ed0c941028000035a8000009b0000403500000034c0014124a2c941268000402600000032c0004012c8000012c8000",
+  "aspect": 2.984
+ },
+ "image": "phy12-ch5-magnetism-p03-fig5.jpg",
+ "result": {
+  "title": "Fig. 5.3(b) A magnetic needle in a uniform field B",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "diagram",
+  "summary": "The needle oscillates about B; used to find B or m.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.3(b) A magnetic needle in a uniform field B",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "needle",
+    "description": "The needle oscillates about B; used to find B or m.",
+    "labels": []
+   }
+  ]
+ }
+}

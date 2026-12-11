@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p34-fig1",
+ "name": "Fig. 6.33 Non-uniform bar hung by two strings (Exercise 6.8)",
+ "fingerprint": {
+  "sha": "d5740d1ce9ed25ed8e5b9508c9cb03424070041ccfe913214a043512bc06aaaf",
+  "dhash": "300c80011034800501a200050188000b20cc00170068002d4030005b441000b926000169310002c181000529490002456d090c8524001901371992011b19e40505a7880101ae9005002000010032000105d0000105800005001000050080000100000005000000010000000500000001000900000000000100194800001d4800",
+  "aspect": 1.25
+ },
+ "image": "phy11-ch6-rotation-p34-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.33 Non-uniform bar hung by two strings (Exercise 6.8)",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Exercises · p. 125",
+  "content_type": "diagram",
+  "summary": "Strings at 36.9° and 53.1° to the vertical; find the CG distance d.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.33 Non-uniform bar hung by two strings (Exercise 6.8)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "lever-strings",
+    "description": "Strings at 36.9° and 53.1° to the vertical; find the CG distance d.",
+    "labels": []
+   }
+  ]
+ }
+}

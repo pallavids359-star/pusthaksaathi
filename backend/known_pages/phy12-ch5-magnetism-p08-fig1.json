@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig1",
+ "name": "Fig. 5.6(a) Lines from a long wire",
+ "fingerprint": {
+  "sha": "73289647624043e2d679df98f0f80473efa82a2431ae321adb4e1ba4942b417d",
+  "dhash": "00012000000120000001200000016000000b2000000b1000000a9000002a9000041a920009629d10ace68d646e129b80819a971fb06cacf35f16cb0020fec01b207ec0c39fb4c80248e8a4e4c39a931c383699c5596a8cb2064a9488081a9320000a9400000a9000000290000002100000000000000120000002d00000069000",
+  "aspect": 0.671
+ },
+ "image": "phy12-ch5-magnetism-p08-fig1.jpg",
+ "result": {
+  "title": "Fig. 5.6(a) Lines from a long wire",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Wrong for B: this is the E field of a charged wire; B circles the wire.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(a) Lines from a long wire",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-a",
+    "description": "Wrong for B: this is the E field of a charged wire; B circles the wire.",
+    "labels": []
+   }
+  ]
+ }
+}

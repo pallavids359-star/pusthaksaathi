@@ -1,0 +1,79 @@
+{
+ "id": "phy11-ch6-rotation-p05",
+ "name": "Systems of Particles and Rotational Motion p.96",
+ "fingerprint": {
+  "sha": "7d8550c37acc4f26a6c5d2129203bd4cbf97da6e4184a163940610dd8de9afb5",
+  "dhash": "0da8535249c87460e806ed0de8cec2c486d0e49c6830d4b6f30ad003956878132320781b725078730a906ce30521e689e926d409cb24cc28c6b6e9b23630c1389060ec2293836700db18ea401120ac0b8c92c9b363dac64245b8cb66ec24d236f80ef534e806c454984ec356a4a2e14bf8c0c9940004000020000010000d0000",
+  "aspect": 0.658
+ },
+ "image": "phy11-ch6-rotation-p05.jpg",
+ "result": {
+  "title": "Centre of mass of n particles",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.2 · p. 96",
+  "content_type": "text",
+  "summary": "X = (m₁x₁ + m₂x₂)/(m₁ + m₂). For n particles R = Σmᵢrᵢ/M. Equal masses: the CM is midway (two) or at the centroid (three). With the CM as origin, Σmᵢrᵢ = 0.",
+  "key_points": [
+   "X = (m₁x₁ + m₂x₂)/(m₁ + m₂) (Eq. 6.1): a mass-weighted mean; equal masses → midway.",
+   "n particles on a line: X = Σmᵢxᵢ/Σmᵢ (Eq. 6.2); Σmᵢ = M, the total mass.",
+   "Three particles in a plane: X = Σmᵢxᵢ/M, Y = Σmᵢyᵢ/M (Eq. 6.3); equal masses → centroid of the triangle.",
+   "In space: X, Y, Z = Σmᵢ(xᵢ, yᵢ, zᵢ)/M (Eq. 6.4a–c); vector form R = Σmᵢrᵢ/M (6.4d).",
+   "If the origin is the centre of mass, Σmᵢrᵢ = 0.",
+   "A rigid body has too many particles to sum, so it is treated as a continuous distribution of mass."
+  ],
+  "flowchart": {
+   "title": "Finding the CM of particles",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Choose axes and origin",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Multiply each mass by its coordinate",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Add: Σmᵢxᵢ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Divide by total mass M",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "R = Σmᵢrᵢ / M",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 96
+ }
+}

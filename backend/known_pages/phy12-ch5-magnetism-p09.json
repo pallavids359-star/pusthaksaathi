@@ -1,0 +1,112 @@
+{
+ "id": "phy12-ch5-magnetism-p09",
+ "name": "Magnetism and Matter p.144",
+ "fingerprint": {
+  "sha": "cbeb1742417e2ac00025a241a1952169f7fb5f0e02b81d6fe133dc469457be34",
+  "dhash": "18080000990800001a3000005d4800041d88000801b292a805baeaa805baeb5805b9919805b8816805b9946805bb6a6805b9529805bcd29805ba8e2805ba985805bf215805b9e6d805b98b4805bbaa4805be2a4805b9189805ba12a805ba55280599151805a0a90805b0a2a805b324a805b926a819b610a819b1580800020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p09.jpg",
+ "result": {
+  "title": "Example 5.3 answers; Example 5.4",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.3–5.4 · p. 144",
+  "content_type": "both",
+  "summary": "(a), (b), (d), (f), (g) are wrong as magnetic field lines; (c) the toroid and (e) the bar magnet are right. (a) and (f) correctly show electrostatic fields. Example 5.4 asks about lines of force, monopoles and self-forces.",
+  "key_points": [
+   "(a) Wrong: B lines cannot emanate from a point; it is the E field of a positively charged wire.",
+   "(b) Wrong: lines cannot cross, and a static B loop must enclose a current.",
+   "(c) Right: lines confined in a toroid, each loop enclosing current.",
+   "(d) Wrong: a solenoid's lines curve out at the ends and close (Ampere's law).",
+   "(e) Right: closed loops inside and outside a bar magnet; net flux around each pole is zero.",
+   "(f) Wrong: lines emanate from the plate — E lines of charged plates. (g) Wrong: fringing is inevitable.",
+   "Ex 5.4 asks: are B lines lines of force? How would Gauss's law change with monopoles? Can a magnet exert a torque on itself?"
+  ],
+  "flowchart": {
+   "title": "Example 5.3 verdicts",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Figure",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Net flux zero and no crossings?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Closed loops enclose current?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "Right: (c) toroid, (e) bar magnet",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "Wrong: (a), (b), (d), (f), (g)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.3 solution",
+    "box_2d": [
+     150,
+     300,
+     745,
+     895
+    ],
+    "model": "magnetism",
+    "scene": "wrong-a",
+    "description": "Toggle between the book's figures and the correct field lines.",
+    "labels": []
+   },
+   {
+    "caption": "Example 5.4 Field lines, monopoles and self-forces",
+    "box_2d": [
+     750,
+     300,
+     920,
+     895
+    ],
+    "model": "magnetism",
+    "scene": "gauss",
+    "description": "If monopoles existed, ∮B·dS = μ0 q_m.",
+    "labels": []
+   }
+  ],
+  "page_no": 144
+ }
+}

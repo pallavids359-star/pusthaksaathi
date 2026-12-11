@@ -1,0 +1,71 @@
+{
+ "id": "chem11-unit2-atom-p44",
+ "name": "Structure of Atom p.72",
+ "fingerprint": {
+  "sha": "889bc294a957630c95f15c4d3e4545814515d185096abb08afb404404b21da06",
+  "dhash": "118425676a24838c66a2118a64a9465a6b99435278c49a9d64249a666c2c9a4a6832c99661658b3874648c606b4261466b76d50966501d0d632944aa7470e226656342d7669d25446aaca99568d28a8d65468525692e309978920d42755a492260c546a160d565b27b6d21ac5b240000002908a200000000000d8000000d8000",
+  "aspect": 0.545
+ },
+ "image": "chem11-unit2-atom-p44.jpg",
+ "result": {
+  "title": "Exercises 2.48–2.62",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Exercises · p. 72",
+  "content_type": "text",
+  "summary": "Exercises on photon counts, the photoelectric effect, spectral series, de Broglie wavelengths and the uncertainty principle. Short answers are below.",
+  "key_points": [
+   "2.48 About 10 photons (9.5). 2.49 Energy = 8.28 × 10⁻¹⁰ J.",
+   "2.50 589 nm: 5.093 × 10¹⁴ Hz; 589.6 nm: 5.088 × 10¹⁴ Hz; ΔE = 3.43 × 10⁻²² J.",
+   "2.51 Cs: λ₀ = 653 nm, ν₀ = 4.59 × 10¹⁴ Hz; at 500 nm KE = 9.3 × 10⁻²⁰ J, v = 4.5 × 10⁵ m s⁻¹.",
+   "2.53 Photon 4.83 eV − 0.35 eV → W₀(Ag) = 4.48 eV. 2.54 Binding energy = 1.22 × 10⁻¹⁵ J (≈ 7.6 keV).",
+   "2.55 n = 5, infrared (Paschen). 2.56 n = 5 → 2 (Balmer), λ = 434 nm, visible.",
+   "2.57 455 pm. 2.58 494 m s⁻¹. 2.59 332 pm. 2.60 1.52 × 10⁻³⁸ m.",
+   "2.61 Δp ≥ 2.64 × 10⁻²³ kg m s⁻¹.",
+   "2.62 Order: 3p (5) < 3d (2 = 4, same energy) < 4p (3 = 6, same energy) < 4d (1)."
+  ],
+  "flowchart": {
+   "title": "Solving de Broglie problems",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Get mass m and velocity v",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "If KE given: v = √(2KE/m)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "λ = h / (m v)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Express in pm or nm",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 72
+ }
+}

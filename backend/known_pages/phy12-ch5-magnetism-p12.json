@@ -1,0 +1,122 @@
+{
+ "id": "phy12-ch5-magnetism-p12",
+ "name": "Magnetism and Matter p.147",
+ "fingerprint": {
+  "sha": "a6510f62089669e27b2be53f9bc71aff4aeb0b72abea5642f78c632e50de6dce",
+  "dhash": "000060030000642200007ac010007e102000663069d422406ab322406c809a406c4c8a406f040a406f1a0a406ed08a606e34ca406a83430068d5c80073b99800730718007b4d400065a9c1007347180070cec9a074f8e1a07870614078f0e1a0319013a06f0003c0732a9180712e2980733b59c0651a29a07688003000070000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p12.jpg",
+ "result": {
+  "title": "Example 5.5; Table 5.2; diamagnetism",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.5 · §5.5 · p. 147",
+  "content_type": "both",
+  "summary": "Example 5.5: H = 2 × 10³ A/m, B = 1.0 T, M ≈ 8 × 10⁵ A/m, I_M = 794 A. Materials are diamagnetic (χ < 0), paramagnetic (small χ > 0) or ferromagnetic (χ ≫ 1). Diamagnetic substances move from stronger to weaker field.",
+  "key_points": [
+   "(a) H = nI = 1000 × 2.0 = 2 × 10³ A/m (independent of the core).",
+   "(b) B = μr μ0 H = 400 × 4π × 10⁻⁷ × 2 × 10³ ≈ 1.0 T.",
+   "(c) M = (μr − 1)H = 399H ≈ 8 × 10⁵ A/m.",
+   "(d) I_M: extra current without the core giving the same B; B = μ0n(I + I_M) → I_M = 794 A.",
+   "Table 5.2: dia −1 ≤ χ < 0, 0 ≤ μr < 1; para 0 < χ < ε, 1 < μr < 1 + ε; ferro χ ≫ 1, μr ≫ 1.",
+   "Fig. 5.7(a): field lines are expelled from a diamagnetic bar; the field inside drops by about 1 part in 10⁵."
+  ],
+  "flowchart": {
+   "title": "Example 5.5",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "H = nI = 2 × 10³ A/m",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "B = μrμ0H ≈ 1.0 T",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "M = (μr − 1)H ≈ 8 × 10⁵ A/m",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "I_M = 794 A",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.5 solution",
+    "box_2d": [
+     150,
+     95,
+     390,
+     690
+    ],
+    "model": "magnetism",
+    "scene": "magnetisation",
+    "description": "H, B, M and the magnetising current for μr = 400, I = 2 A.",
+    "labels": []
+   },
+   {
+    "caption": "Table 5.2 Diamagnetic, paramagnetic and ferromagnetic materials",
+    "box_2d": [
+     580,
+     95,
+     730,
+     690
+    ],
+    "model": "magnetism",
+    "scene": "materials",
+    "description": "Ranges of χ, μr and μ.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.7(a) Field lines near a diamagnetic substance",
+    "box_2d": [
+     600,
+     695,
+     690,
+     880
+    ],
+    "model": "magnetism",
+    "scene": "materials",
+    "description": "Lines are pushed out; the field inside is reduced.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.7(b) Field lines near a paramagnetic substance",
+    "box_2d": [
+     698,
+     695,
+     775,
+     880
+    ],
+    "model": "magnetism",
+    "scene": "materials",
+    "description": "Lines are drawn in; the field inside is enhanced.",
+    "labels": []
+   }
+  ],
+  "page_no": 147
+ }
+}

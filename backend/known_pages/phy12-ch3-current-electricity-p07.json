@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch3-current-electricity-p07",
+ "name": "Current Electricity p.87",
+ "fingerprint": {
+  "sha": "7cdcf6fa6906414b68bf5f93df3e5291c1f6dd34a6de2fd89ce12f58d0cfb5b6",
+  "dhash": "00006003000060020000664000006f3000006d2018000c007955d800664568006842b240698c3a406c9a5a4065929a6068912a4068a6da406e858a406a179a406b333a406ce42a406e898a406e038a4068664a406ed80a406f324a406b296a4069922a406a2d2a406a685a406a2912406ca9a2406c000a703524003000061200",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p07.jpg",
+ "result": {
+  "title": "Conductivity; Example 3.1 drift speed in copper",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5 · Example 3.1 · p. 87",
+  "content_type": "text",
+  "summary": "Comparing with j = σE gives σ = ne²τ/m. In a copper wire carrying 1.5 A the drift speed is only about 1 mm/s — tiny compared with thermal speeds and with the speed at which the field travels.",
+  "key_points": [
+   "σ = ne²τ/m (Eq. 3.23), assuming n and τ do not depend on E.",
+   "Ex 3.1: n = (6.0×10²³/63.5) × 9.0×10⁶ = 8.5×10²⁸ m⁻³ (one free electron per Cu atom).",
+   "v_d = I/(neA) = 1.5/(8.5×10²⁸ × 1.6×10⁻¹⁹ × 1.0×10⁻⁷) = 1.1×10⁻³ m/s = 1.1 mm/s.",
+   "Electrons drift towards increasing potential, opposite to E.",
+   "Thermal speed of Cu atoms at 300 K ~2×10² m/s: drift is ~10⁻⁵ times smaller.",
+   "The field travels along the wire at 3×10⁸ m/s: drift is smaller by a factor of 10⁻¹¹."
+  ],
+  "flowchart": {
+   "title": "Example 3.1",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "n from density and atomic mass",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "n = 8.5×10²⁸ m⁻³",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "v_d = I/(neA)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "v_d = 1.1 mm/s",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 87
+ }
+}

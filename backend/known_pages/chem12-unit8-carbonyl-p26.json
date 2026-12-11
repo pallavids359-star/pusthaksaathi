@@ -1,0 +1,136 @@
+{
+ "id": "chem12-unit8-carbonyl-p26",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.252",
+ "fingerprint": {
+  "sha": "e064c35ccefd8c302d0be526d06e40835868248578d6e93112b87c9b0291b499",
+  "dhash": "29c6a21c2296a2242c94d6242e9756c815ca61d1342b43e12e811e812c804681230111812a6331b10b0d2981260d9789838a8d0807cca85601b449d603b0e34d01c324cc02432ccc02532ccc07731ccc07aaa2a703cdaa960b12b4201b5eb6a0702616466191b632018da1b000a350f0200508602000000020000000001b0000",
+  "aspect": 0.639
+ },
+ "image": "chem12-unit8-carbonyl-p26.jpg",
+ "result": {
+  "title": "Mechanism of esterification; PCl₅, SOCl₂ and ammonia",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2 · p. 252",
+  "content_type": "both",
+  "summary": "Esterification is nucleophilic acyl substitution: protonation activates C=O, the alcohol adds, proton transfer makes a good leaving group, water leaves and the ester loses H⁺. –OH is replaced by Cl with PCl₅, PCl₃ or SOCl₂; with ammonia acids give amides.",
+  "key_points": [
+   "Protonation of C=O makes the carbon more electrophilic; R′OH adds → tetrahedral intermediate.",
+   "Proton transfer turns –OH into –⁺OH₂ (a good leaving group); water leaves → protonated ester → ester + H⁺.",
+   "RCOOH + PCl₅ → RCOCl + POCl₃ + HCl; 3RCOOH + PCl₃ → 3RCOCl + H₃PO₃; RCOOH + SOCl₂ → RCOCl + SO₂ + HCl.",
+   "SOCl₂ is preferred: SO₂ and HCl are gases, so the product is easy to purify.",
+   "CH₃COOH + NH₃ ⇌ CH₃COONH₄ (ammonium acetate) → Δ, −H₂O → CH₃CONH₂ (acetamide).",
+   "C₆H₅COOH + NH₃ ⇌ ammonium benzoate → Δ, −H₂O → benzamide."
+  ],
+  "flowchart": {
+   "title": "Mechanism of esterification",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "RCOOH + H⁺: protonated C=O",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "R′OH attacks: tetrahedral intermediate",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Proton transfer: –⁺OH₂",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Water leaves: protonated ester",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "−H⁺: ester RCOOR′",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Mechanism of esterification of carboxylic acids",
+    "box_2d": [
+     100,
+     160,
+     425,
+     950
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-esterification",
+    "description": "Six steps from carboxylic acid to ester (nucleophilic acyl substitution).",
+    "labels": [
+     {
+      "name": "Carboxylic acid",
+      "description": "Protonated by H⁺"
+     },
+     {
+      "name": "Tetrahedral intermediate",
+      "description": "After R′OH attack"
+     },
+     {
+      "name": "Protonated ester",
+      "description": "After water leaves"
+     },
+     {
+      "name": "Ester",
+      "description": "After losing H⁺"
+     }
+    ]
+   },
+   {
+    "caption": "Reactions with PCl₅, PCl₃ and SOCl₂",
+    "box_2d": [
+     540,
+     300,
+     625,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-socl2",
+    "description": "–OH replaced by –Cl.",
+    "labels": []
+   },
+   {
+    "caption": "Reaction with ammonia",
+    "box_2d": [
+     715,
+     300,
+     855,
+     900
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-ammonia",
+    "description": "Ammonium salt, then amide on heating.",
+    "labels": []
+   }
+  ],
+  "page_no": 252
+ }
+}

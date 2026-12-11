@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p03-fig4",
+ "name": "Fig. 5.3(a) Axial field of a finite solenoid",
+ "fingerprint": {
+  "sha": "f53fb230e279203e408e4f8c2042cd789ae402624e1ab1390017e59b08e92dd8",
+  "dhash": "00b5008600b40082002c018c203a02ccc824d308802ca920b42d2d90b42d2c80b42d6d81b02964803029660b12296e0b10a945261069c6921369660310792a86b0396486b0292430b42de46ab42d6450a42da464c024b9ace82491902021245040b536600021136068b2b140687231800020008020223000002c6800002c6c00",
+  "aspect": 1.586
+ },
+ "image": "phy12-ch5-magnetism-p03-fig4.jpg",
+ "result": {
+  "title": "Fig. 5.3(a) Axial field of a finite solenoid",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "diagram",
+  "summary": "Far from the solenoid its axial field equals that of a bar magnet: B = (μ0/4π)(2m/r³).",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.3(a) Axial field of a finite solenoid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "equiv",
+    "description": "Far from the solenoid its axial field equals that of a bar magnet: B = (μ0/4π)(2m/r³).",
+    "labels": []
+   }
+  ]
+ }
+}

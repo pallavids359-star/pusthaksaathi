@@ -1,0 +1,123 @@
+{
+ "id": "phy12-ch3-current-electricity-p13",
+ "name": "Current Electricity p.93",
+ "fingerprint": {
+  "sha": "841dbc194aae2e4d3fcbddd0892be367b86c598caeb5ba58ed3a83aea3273e22",
+  "dhash": "00006003000060020000664020806f3000006d2072800000784c2c0063288800759909a075b1666062b13600744b37607c4c11806165270071252c206ec73860665f3800631c480066b9880070651c0072664800703c000018300c0078f5d80071c9e0007b34280067b588007194800075248c007708c8307965103000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p13.jpg",
+ "result": {
+  "title": "Ohmic loss and power transmission",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.9–3.10 · p. 93",
+  "content_type": "both",
+  "summary": "P = I²R = V²/R is the ohmic loss; the energy comes from the cell's chemical energy. Power lost in transmission cables P_c = P²R_c/V², so power is sent at very high voltage and stepped down by transformers.",
+  "key_points": [
+   "P = I²R = V²/R (Eq. 3.33) — heats a bulb filament to incandescence.",
+   "Fig. 3.11: the heat in R comes from the chemical energy of the electrolyte.",
+   "Power delivered P = VI (Eq. 3.34).",
+   "Loss in cables P_c = I²R_c = P²R_c/V² (Eq. 3.35): inversely proportional to V².",
+   "So transmission lines use enormous voltages (danger signs); transformers lower the voltage for use.",
+   "A cell (electrolytic) maintains a steady current: positive (P) and negative (N) electrodes."
+  ],
+  "flowchart": {
+   "title": "Why transmit at high voltage",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Same power P",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Raise V",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Current I = P/V falls",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Cable loss I²R_c falls as 1/V²",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Transformer lowers V for homes",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.11 Heat produced in a resistor connected to a cell",
+    "box_2d": [
+     255,
+     540,
+     470,
+     875
+    ],
+    "model": "physics",
+    "scene": "cell",
+    "description": "A resistor R across the terminals of an electrolytic cell; the cell's chemical energy is dissipated as heat in R.",
+    "labels": [
+     {
+      "name": "R",
+      "description": "Resistor"
+     },
+     {
+      "name": "Positive electrode",
+      "description": ""
+     },
+     {
+      "name": "Negative electrode",
+      "description": ""
+     },
+     {
+      "name": "Electrolyte",
+      "description": ""
+     }
+    ]
+   },
+   {
+    "caption": "Power transmission (Eqs. 3.34, 3.35)",
+    "box_2d": [
+     585,
+     100,
+     690,
+     900
+    ],
+    "model": "physics",
+    "scene": "transmission",
+    "description": "P = VI and P_c = P²R_c/V²: higher voltage, smaller cable loss.",
+    "labels": []
+   }
+  ],
+  "page_no": 93
+ }
+}

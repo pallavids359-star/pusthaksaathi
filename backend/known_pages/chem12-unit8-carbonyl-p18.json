@@ -1,0 +1,100 @@
+{
+ "id": "chem12-unit8-carbonyl-p18",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.244",
+ "fingerprint": {
+  "sha": "4c9c15e627a4b3b5684cf5459ad2caef70e0c985ae7b2c8adb1dfadefd089c4c",
+  "dhash": "03a918a403b55595032c6d0d032ad3672b1dd4c603130c59698640002d6722ca0376cb58c39494a5036d46930324d18b03abc74403cdad44039739550353530d0bb1c41583352ad4099d37209c947c2ec67b4f1550434320588f27255c0f0702580f47515a5727414a0727414a134b114d93c3011004000020004100000d0000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p18.jpg",
+ "result": {
+  "title": "Carboxylic acids: nomenclature",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.6.1 · Table 8.3 · p. 244",
+  "content_type": "both",
+  "summary": "Carboxylic acids contain the carboxyl group –COOH (carbonyl + hydroxyl). Common names come from natural sources; IUPAC names replace –e of the alkane with –oic acid.",
+  "key_points": [
+   "Aliphatic RCOOH or aromatic ArCOOH; C₁₂–C₁₈ fatty acids occur in fats as esters of glycerol.",
+   "Acids are starting materials for anhydrides, esters, acid chlorides and amides.",
+   "Common names end in –ic acid: formic (red ants, formica), acetic (vinegar, acetum), butyric (rancid butter, butyrum).",
+   "IUPAC: alkane –e → –oic acid; the carboxyl carbon is C1.",
+   "Several –COOH groups: name the chain + dicarboxylic/tricarboxylic acid with position numbers.",
+   "Table 8.3: methanoic, ethanoic, propanoic, butanoic, 2-methylpropanoic, ethanedioic (oxalic), propanedioic (malonic), butanedioic (succinic), pentanedioic (glutaric), hexanedioic (adipic) acids."
+  ],
+  "flowchart": {
+   "title": "IUPAC name of an acid",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Longest chain including –COOH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "–COOH carbon = C1",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Alkane –e → –oic acid",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Extra –COOH: dioic / dicarboxylic acid",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 8.3 Names and structures of some carboxylic acids",
+    "box_2d": [
+     598,
+     135,
+     880,
+     905
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-table83",
+    "description": "Structures, common and IUPAC names of aliphatic acids.",
+    "labels": [
+     {
+      "name": "Formic acid",
+      "description": "Methanoic acid"
+     },
+     {
+      "name": "Acetic acid",
+      "description": "Ethanoic acid"
+     },
+     {
+      "name": "Oxalic acid",
+      "description": "Ethanedioic acid"
+     },
+     {
+      "name": "Adipic acid",
+      "description": "Hexanedioic acid"
+     }
+    ]
+   }
+  ],
+  "page_no": 244
+ }
+}

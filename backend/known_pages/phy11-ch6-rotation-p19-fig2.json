@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p19-fig2",
+ "name": "Fig. 6.20(a) Equal parallel forces on a rod",
+ "fingerprint": {
+  "sha": "b9680a2b81e922d2885537578765e2e90ba6a603ec762edb0a7c64c75b7e96ca",
+  "dhash": "02900620829006246290163080800616a9688636e88341a0e80341a8e00340c8c00100cc400300cd400a50cd400a404d400b100d4001300d4000380d40012c0d48006c2d4000642d4000640c00006400c800e404c802a4144003a4155003340d4001300d000118014001180500018005000080038000d00ec800d02c4000600c",
+  "aspect": 3.402
+ },
+ "image": "phy11-ch6-rotation-p19-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.20(a) Equal parallel forces on a rod",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8 · p. 110",
+  "content_type": "diagram",
+  "summary": "Moments cancel; the net force makes the rod translate.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.20(a) Equal parallel forces on a rod",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "couple-a",
+    "description": "Moments cancel; the net force makes the rod translate.",
+    "labels": []
+   }
+  ]
+ }
+}

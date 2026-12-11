@@ -1,0 +1,79 @@
+{
+ "id": "phy12-ch5-magnetism-p15",
+ "name": "Magnetism and Matter p.150",
+ "fingerprint": {
+  "sha": "faee6386a8e65b0b0275e8e18604c627763c0f748af63973d0414ce27e166ce0",
+  "dhash": "18080000990800001a3000005d4800001d88000003b8aaa007ba88a003b4851003bea26003bb592003b91c4003b9004003ad498003ba931003b50e3003bc995003bb035003b9602003bc812003bb1b4003ba56c003b8107003b2412003ba292003b9224003b90c4003a000300000000002000000180200001800000000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p15.jpg",
+ "result": {
+  "title": "Summary",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Summary · p. 150",
+  "content_type": "text",
+  "summary": "Key results: poles cannot be isolated; in a uniform field a magnet feels torque m × B but no force, with energy −m·B; far fields of a magnet; Gauss's law for magnetism; H, M, χ, μr; and the three classes of magnetic material.",
+  "key_points": [
+   "Magnets point N–S; like poles repel; cutting a magnet gives two magnets; poles cannot be isolated.",
+   "Uniform field: force 0, torque m × B, energy −m·B (zero at m ⊥ B).",
+   "r ≫ l: B = (μ0/4π)(2m/r³) along the axis, −(μ0/4π)(m/r³) on the equator.",
+   "Gauss's law: ΣB·ΔS = 0 over any closed surface.",
+   "H = B0/μ0; B = μ0(H + M); M = χH; μ = μ0μr, μr = 1 + χ.",
+   "Dia: χ small, negative; para: small, positive; ferro: large. Room-temperature ferromagnets that keep magnetism = permanent magnets."
+  ],
+  "flowchart": {
+   "title": "Chapter 5 at a glance",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Bar magnet and field lines",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Dipole in a uniform field",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Gauss's law: no monopoles",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "M, H, χ, μr",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Dia, para, ferro",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 150
+ }
+}

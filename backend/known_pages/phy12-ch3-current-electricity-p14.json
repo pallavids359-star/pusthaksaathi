@@ -1,0 +1,100 @@
+{
+ "id": "phy12-ch3-current-electricity-p14",
+ "name": "Current Electricity p.94",
+ "fingerprint": {
+  "sha": "79fc8c7675d403b4bf4680562e3f852afb406af422c62fa75d968f802f25715c",
+  "dhash": "18080000990800001a3000005d0911041d8882a03534d2b01b3dbc300a3923501e1ba5600e522730021c09100d3124c0043e61901e99a7101a938c501a5b9080389952d01a1cc0581e0f92001d07d2381d7231a0007c49a00070ca0000b0107801e5221003732c80026b246000655a9000703f20187220181831c81000020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p14.jpg",
+ "result": {
+  "title": "Cells, emf and internal resistance",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.10 · p. 94",
+  "content_type": "both",
+  "summary": "A cell's emf ε = V₊ + V₋ is the potential difference between its terminals in open circuit. With current I flowing, the terminal voltage is V = ε − Ir, where r is the internal resistance.",
+  "key_points": [
+   "Fig. 3.12: electrodes P and N dipped in electrolyte; A and B are points in the electrolyte next to them.",
+   "P is at +V₊ relative to A; N at −V₋ relative to B: emf ε = V₊ + V₋ > 0 (Eq. 3.36).",
+   "emf is a potential difference, not a force (historical name).",
+   "Open circuit (R infinite, I = 0): V = ε (Eq. 3.37).",
+   "With current: V = ε − Ir (Eq. 3.38); r is the internal resistance of the electrolyte.",
+   "Inside the cell current flows N → P; outside through R it flows P → N. Dry cells have higher r."
+  ],
+  "flowchart": {
+   "title": "Terminal voltage",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "emf ε (open circuit)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Current I flows",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Drop Ir inside the cell",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "V = ε − Ir across R",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.12 (a) Electrolytic cell with resistor (b) symbol for a cell",
+    "box_2d": [
+     145,
+     115,
+     610,
+     350
+    ],
+    "model": "physics",
+    "scene": "cell",
+    "description": "Cell with terminals P and N connected to R; current I flows C → D through R.",
+    "labels": [
+     {
+      "name": "P",
+      "description": "Positive terminal"
+     },
+     {
+      "name": "N",
+      "description": "Negative terminal"
+     },
+     {
+      "name": "A, B",
+      "description": "Points in the electrolyte"
+     },
+     {
+      "name": "R",
+      "description": "External resistor"
+     }
+    ]
+   }
+  ],
+  "page_no": 94
+ }
+}

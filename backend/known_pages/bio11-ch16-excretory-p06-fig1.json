@@ -1,0 +1,78 @@
+{
+ "id": "bio11-ch16-excretory-p06-fig1",
+ "name": "Figure 16.5 Reabsorption and secretion along the nephron",
+ "fingerprint": {
+  "sha": "52e1a4042aaa352ba5bad1d8c07d02e5be5cfb40759209e825379ca070613c43",
+  "dhash": "0ec4b33201230844099c861a069a1b6403269b640c493b240c652cd106cdccd819cdccc9c44dcd5ac003ca1a9005c15380d35a1281b15e358165537480054cf0805b4ce5a01943e49c07436062055660e00d54088c155c48a03754c8806548c880d142ce80d34889826b49d9861141868629c9c0d618930d25a8c8622b26ce24",
+  "aspect": 0.974
+ },
+ "image": "bio11-ch16-excretory-p06-fig1.jpg",
+ "result": {
+  "title": "Figure 16.5 Reabsorption and secretion along the nephron",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.3–16.4 · p. 210",
+  "content_type": "diagram",
+  "summary": "The nephron drawn across the cortex and medulla, with arrows showing substances reabsorbed from (out of) or secreted into each segment.",
+  "key_points": [
+   "Proximal convoluted tubule: HCO₃⁻, NaCl, H₂O, nutrients, K⁺ out; H⁺, NH₃ in",
+   "Distal convoluted tubule: NaCl, H₂O, HCO₃⁻ out; K⁺, H⁺ in",
+   "Descending limb: H₂O out",
+   "Thick ascending limb: NaCl out",
+   "Thin ascending limb: NaCl out; urea in",
+   "Collecting duct: H₂O and urea out"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.5 Reabsorption and secretion along the nephron",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "excretory",
+    "scene": "reabsorb",
+    "description": "The nephron drawn across the cortex and medulla, with arrows showing substances reabsorbed from (out of) or secreted into each segment.",
+    "labels": [
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "HCO₃⁻, NaCl, H₂O, nutrients, K⁺ out; H⁺, NH₃ in"
+     },
+     {
+      "name": "Distal convoluted tubule",
+      "description": "NaCl, H₂O, HCO₃⁻ out; K⁺, H⁺ in"
+     },
+     {
+      "name": "Descending limb",
+      "description": "H₂O out"
+     },
+     {
+      "name": "Thick ascending limb",
+      "description": "NaCl out"
+     },
+     {
+      "name": "Thin ascending limb",
+      "description": "NaCl out; urea in"
+     },
+     {
+      "name": "Collecting duct",
+      "description": "H₂O and urea out"
+     },
+     {
+      "name": "Cortex",
+      "description": "Upper zone"
+     },
+     {
+      "name": "Medulla",
+      "description": "Lower zone"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "math11-ch3-trigonometry-p29",
+ "name": "Trigonometric Functions p.71",
+ "fingerprint": {
+  "sha": "f1ec1bd03ff9f23fdbd01064b655047d05fcc89710057d83297ef877ad9b3bcc",
+  "dhash": "00000005000000000000000000006040018368c80c9200000c924a00cd5b5800951a58001400000033993260b39c3a60074d268016492600074a9800075c30000761e000074300000f0a80000f594000076140001384a0004d01a0007acc00007264400065650000c9268000000000000010000000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p29.jpg",
+ "result": {
+  "title": "Examples 21–22; Miscellaneous Exercise",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous · p. 71",
+  "content_type": "text",
+  "summary": "Example 21: tan(x/2) = −3. Example 22: cos²x + cos²(x + π/3) + cos²(x − π/3) = 3/2. Miscellaneous exercise Q1–3.",
+  "key_points": [
+   "Ex 21: tan(x/2) = (3/√10)/(−1/√10) = −3.",
+   "Ex 22: use cos²A = (1 + cos 2A)/2 and cos(2x + 2π/3) + cos(2x − 2π/3) = 2cos 2x cos(2π/3) = −cos 2x.",
+   "LHS = ½[3 + cos 2x − cos 2x] = 3/2.",
+   "Misc Q1: 2cos(π/13)cos(9π/13) = cos(10π/13) + cos(8π/13) = −cos(3π/13) − cos(5π/13) ⇒ sum 0.",
+   "Misc Q2: = cos(3x − x) − cos 2x = 0.",
+   "Misc Q3: (cos x + cos y)² + (sin x − sin y)² = 2 + 2cos(x + y) = 4cos²((x + y)/2)."
+  ],
+  "flowchart": {
+   "title": "Example 22",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "cos²A = (1 + cos 2A)/2",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Add the three terms",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Pair the shifted cosines",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Result 3/2",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 71
+ }
+}

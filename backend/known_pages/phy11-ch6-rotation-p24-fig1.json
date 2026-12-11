@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p24-fig1",
+ "name": "Fig. 6.28 Two masses on a light rod rotating about its centre",
+ "fingerprint": {
+  "sha": "0dca5bf843182a76014e6a4d8ff52b264ad574f5f4568d4736568593d7080e63",
+  "dhash": "000520000001000000050000000100000005000000010000000a40000006c0000006d000000b00000005000000050000000100000005000000010000000500000001000000050002000100009005001600010006800100029001000a800100022023200081832b2ad937236a8133030200000000010001000000000000000000",
+  "aspect": 1.356
+ },
+ "image": "phy11-ch6-rotation-p24-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.28 Two masses on a light rod rotating about its centre",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.9 · p. 115",
+  "content_type": "diagram",
+  "summary": "Masses M/2 at ±l/2; I = Ml²/4.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.28 Two masses on a light rod rotating about its centre",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "inertia-dumbbell",
+    "description": "Masses M/2 at ±l/2; I = Ml²/4.",
+    "labels": []
+   }
+  ]
+ }
+}

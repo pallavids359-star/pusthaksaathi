@@ -1,0 +1,101 @@
+{
+ "id": "chem11-unit2-atom-p18",
+ "name": "Structure of Atom p.46",
+ "fingerprint": {
+  "sha": "597192a3a2bee4cf02357aa593ac169d3a725e22460702b777ed1862cd3cab2a",
+  "dhash": "0a60c95ea5a0d0dbc9a0a0a5ca20a423cc90778b8c10792d8350a9458910ab55851039248850b532881032f18810eae4ccb3cc8010a2cc5430ece0444478e1482b70d9523992e8722cdce42a7298bccc596a34c465da3aa362102b1b64d876494a6cb4c85130bdd9591a36325a92162200008000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p18.jpg",
+ "result": {
+  "title": "Bohr's model for the hydrogen atom: postulates",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.3–2.4 · p. 46",
+  "content_type": "both",
+  "summary": "Bohr (1913) used Planck's quantisation to explain the hydrogen atom: electrons move in fixed orbits of definite energy and emit or absorb radiation only when they jump between orbits.",
+  "key_points": [
+   "Line spectra are unique to each element and show regularity — clues to electronic structure.",
+   "Postulate 1: the electron moves in circular orbits of fixed radius and energy (stationary states), arranged concentrically.",
+   "Postulate 2: energy does not change in an orbit; the electron jumps up by absorbing and down by emitting energy, not continuously.",
+   "Postulate 3: frequency of radiation ν = ΔE/h = (E₂ − E₁)/h (Bohr's frequency rule, Eq. 2.10).",
+   "Postulate 4: angular momentum is quantised: mₑvr = n h/2π, n = 1, 2, 3 … (Eq. 2.11).",
+   "Angular momentum = Iω = mₑr²(v/r) = mₑvr.",
+   "Fig. 2.11 shows Lyman, Balmer and Paschen transitions on the energy level diagram."
+  ],
+  "flowchart": {
+   "title": "Bohr's postulates",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Electron in fixed circular orbit",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "No energy change while in orbit",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Jump between orbits: ΔE = hν",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Angular momentum mvr = nh/2π",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.11 Transitions of the electron in the hydrogen atom",
+    "box_2d": [
+     96,
+     107,
+     534,
+     491
+    ],
+    "model": "atom",
+    "scene": "bohr",
+    "description": "Energy levels n = 1 to ∞ with downward arrows for the Lyman (ultraviolet), Balmer (visible) and Paschen (infrared) series.",
+    "labels": [
+     {
+      "name": "n = 1",
+      "description": "Ground state"
+     },
+     {
+      "name": "Lyman series",
+      "description": "Ends on n = 1 (UV)"
+     },
+     {
+      "name": "Balmer series",
+      "description": "Ends on n = 2 (visible)"
+     },
+     {
+      "name": "Paschen series",
+      "description": "Ends on n = 3 (IR)"
+     }
+    ]
+   }
+  ],
+  "page_no": 46
+ }
+}

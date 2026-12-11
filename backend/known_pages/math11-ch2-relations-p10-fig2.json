@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p10-fig2",
+ "name": "Fig 2.10 f(x) = x²",
+ "fingerprint": {
+  "sha": "dee1080209605d121b663142a507f428eaeba6d6e89106f0032453e25230f619",
+  "dhash": "cc046000d83d8000e011b00060799000035490000391b00002d230000573b4005c9bb400125ab400db49b400cc2b34006029a400300da0000416a00810068005a5259495b96d96951b69a690a001a8051b4994900001a800000180000001a8000001a8000001a0000001a8000001800000058100000180000005a5b9000c45d9",
+  "aspect": 0.891
+ },
+ "image": "math11-ch2-relations-p10-fig2.jpg",
+ "result": {
+  "title": "Fig 2.10 f(x) = x²",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 33",
+  "content_type": "diagram",
+  "summary": "A parabola opening upwards.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.10 f(x) = x²",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-square",
+    "description": "A parabola opening upwards.",
+    "labels": []
+   }
+  ]
+ }
+}

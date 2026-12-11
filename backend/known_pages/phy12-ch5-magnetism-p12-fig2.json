@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p12-fig2",
+ "name": "Table 5.2 Diamagnetic, paramagnetic and ferromagnetic materials",
+ "fingerprint": {
+  "sha": "0c68486a355db39fc54bf7d21b8bea9fa5073836f14a5ff15d0b57b961dd3291",
+  "dhash": "a01a1242a0188a42a0123202a0133202a011b002a018b202a00c5002800c3400a16676229c7bc714e87a87e0d07fa7f09361b6128568d60aa164c44087604618ed644672e9651762f166564293673648b3653604cd6da612496c86e2f17e06c2937a764cc97916208d6cd608b26e3662eb36a6d2e965b6d2956a562c81681600",
+  "aspect": 3.13
+ },
+ "image": "phy12-ch5-magnetism-p12-fig2.jpg",
+ "result": {
+  "title": "Table 5.2 Diamagnetic, paramagnetic and ferromagnetic materials",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.5 · §5.5 · p. 147",
+  "content_type": "diagram",
+  "summary": "Ranges of χ, μr and μ.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 5.2 Diamagnetic, paramagnetic and ferromagnetic materials",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "materials",
+    "description": "Ranges of χ, μr and μ.",
+    "labels": []
+   }
+  ]
+ }
+}

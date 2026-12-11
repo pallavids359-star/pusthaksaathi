@@ -1,0 +1,79 @@
+{
+ "id": "phy11-ch6-rotation-p23",
+ "name": "Systems of Particles and Rotational Motion p.114",
+ "fingerprint": {
+  "sha": "5d37144ad06deed9a64f72c7de28fcac463ebdf8a010fd74eb594a7f53d83790",
+  "dhash": "e594c645d756db418a4a5200963272554454cb4caa4ae60466447600b8086a67e18af5dbc066fc30b11a70c2dd0ee38edab2840238b17003cdac70010a70f1b7aac1e298c66ad20929aaf5322a28c9695b92c000edcc7151ed26cd379ab6cd54b0a6d4b390e4d324c2b4e49a2988c5cc288cc8290000000000800000000d0000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p23.jpg",
+ "result": {
+  "title": "Example 6.9 answer; moment of inertia",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.9 · §6.9 · p. 114",
+  "content_type": "text",
+  "summary": "Ladder: N = 196 N, F₁ = F = 34.6 N, F₂ = 199 N at about 80° to the horizontal. The kinetic energy of a rotating body is K = ½Iω² with I = Σmᵢrᵢ² — the moment of inertia, the rotational analogue of mass.",
+  "key_points": [
+   "BC = 2√2 m. Vertical: N − W = 0 → N = 196.0 N; horizontal: F − F₁ = 0.",
+   "Moments about A: 2√2 F₁ − (1/2)W = 0 → F₁ = W/(4√2) = 34.6 N = F.",
+   "F₂ = √(N² + F²) = 199.0 N, at α = tan⁻¹(4√2) ≈ 80° to the horizontal.",
+   "Each particle: vᵢ = rᵢω, kᵢ = ½mᵢrᵢ²ω²; K = ½(Σmᵢrᵢ²)ω².",
+   "Moment of inertia I = Σmᵢrᵢ² (6.34); K = ½Iω² (6.35), compare K = ½mv².",
+   "I depends on the body and the axis, not on ω."
+  ],
+  "flowchart": {
+   "title": "Kinetic energy of rotation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Particle speed vᵢ = rᵢω",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "kᵢ = ½mᵢrᵢ²ω²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Sum: K = ½(Σmᵢrᵢ²)ω²",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "I = Σmᵢrᵢ²",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "K = ½Iω²",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 114
+ }
+}

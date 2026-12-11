@@ -1,0 +1,90 @@
+{
+ "id": "chem11-unit2-atom-p01",
+ "name": "Structure of Atom p.29",
+ "fingerprint": {
+  "sha": "ed981caa13305fcb2fba1578f99488b7f8ff73e3fd824f6a1c14dfc0d8ca7aa0",
+  "dhash": "00000b2400000b8000000b640004038c000000004ebc00004eac0044000000000c0cc64ca00e438e90462d908a4040c0d30ba291d88e8c57c90d148bd248e10bc0b9c769db8f2a4cd90eb356c44eaab6c5ed9ab4dac99349c64e9365dc4ca635d90eac92c10ccc99824c569d0009173900010000000001110006800000068000",
+  "aspect": 0.619
+ },
+ "image": "chem11-unit2-atom-p01.jpg",
+ "result": {
+  "title": "Structure of atom: introduction",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Objectives · p. 29",
+  "content_type": "text",
+  "summary": "Differences in the internal structure of atoms explain the different chemical behaviour of elements. The idea of atoms is ancient, but the first scientific atomic theory was Dalton's (1808).",
+  "key_points": [
+   "The unit covers sub-atomic particles, the Thomson, Rutherford and Bohr models, the quantum mechanical model, Planck's theory, the photoelectric effect, spectra, de Broglie and Heisenberg, quantum numbers, aufbau, Pauli, Hund and electronic configurations.",
+   "Early Indian and Greek philosophers (400 B.C.) thought matter was made of indivisible atoms; 'atom' comes from the Greek 'a-tomio', meaning uncut-able.",
+   "These early ideas were speculations that could not be tested and stayed dormant until the 19th century.",
+   "John Dalton (1808) gave the first scientific atomic theory: the atom is the ultimate particle of matter.",
+   "Dalton's theory explained the laws of conservation of mass, constant composition and multiple proportions.",
+   "It failed to explain why glass or ebonite gets charged when rubbed with silk or fur.",
+   "Experiments around 1900 showed atoms are made of electrons, protons and neutrons."
+  ],
+  "flowchart": {
+   "title": "From idea to sub-atomic particles",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Philosophers: indivisible atoms (400 B.C.)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Dalton's atomic theory (1808)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Explains laws of chemical combination",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Fails to explain charging by rubbing",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Discharge-tube experiments",
+     "kind": "step"
+    },
+    {
+     "id": "5",
+     "label": "Atoms contain electrons, protons, neutrons",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 29
+ }
+}

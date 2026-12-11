@@ -1,0 +1,92 @@
+{
+ "id": "math11-ch2-relations-p01",
+ "name": "Relations and Functions p.24",
+ "fingerprint": {
+  "sha": "8027e1267c05086e6d055fd9e099237cf5385776b90fe56702247570f53f5276",
+  "dhash": "40004000000000020000ec800001688600016cd600006cf71c649b6e3c54a9641903149200c94a8000e1908633000078338db0f838a871e438c5e5c63965c5c6329e0dcc32d670c83272e47939152248334e5a4830b82c00195a2ca035c492a236126aca3c92481a32921c9b323ab26c106da360000000000001a0004001a000",
+  "aspect": 0.586
+ },
+ "image": "math11-ch2-relations-p01.jpg",
+ "result": {
+  "title": "Introduction; Cartesian product of sets",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.1–2.2 · p. 24",
+  "content_type": "both",
+  "summary": "A relation links pairs of objects in a certain order; functions are special relations. Pairing 2 colours with 3 objects gives 6 ordered pairs (Fig 2.1).",
+  "key_points": [
+   "Mathematics is about patterns: links between quantities that change.",
+   "A relation involves pairs of objects in a certain order (m < n, l ∥ m, A ⊂ B).",
+   "A function is a special relation: a precise correspondence between quantities.",
+   "A = {red, blue}, B = {b, c, s}: 6 distinct pairs (red, b), (red, c), (red, s), (blue, b), (blue, c), (blue, s).",
+   "An ordered pair (p, q) has p ∈ P first and q ∈ Q second."
+  ],
+  "flowchart": {
+   "title": "From pairs to functions",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Sets A and B",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Ordered pairs (a, b)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Cartesian product A × B",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Relation: a subset of A × B",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Function: special relation",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.1 Colours × objects",
+    "box_2d": [
+     735,
+     740,
+     868,
+     865
+    ],
+    "model": "maths",
+    "scene": "cart-colours",
+    "description": "2 colours × 3 objects = 6 ordered pairs.",
+    "labels": []
+   }
+  ],
+  "page_no": 24
+ }
+}

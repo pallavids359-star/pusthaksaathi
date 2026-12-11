@@ -1,0 +1,108 @@
+{
+ "id": "phy11-ch6-rotation-p12",
+ "name": "Systems of Particles and Rotational Motion p.103",
+ "fingerprint": {
+  "sha": "675b95208944f783d32447499e58d55a21bf294fdb6d9b618ae46886977e7342",
+  "dhash": "e8900492d280358cd04234cca6346b416a56bb492294a5092516db571556c94d55b2cd4bce00d369990af1b890c0f4e3d9c4e14434b8630013169f008a3a3170dab831d994a4f039a5a43179512c31783014b1b0e6709f24e2200f002392a914c6641e2a9e6e1e222750c4817250d72ab000c573011100000000051100034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p12.jpg",
+ "result": {
+  "title": "Cross products of unit vectors; Example 6.4; angular velocity",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5–6.6 · p. 103",
+  "content_type": "both",
+  "summary": "î × î = 0, î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ (cyclic order positive). a × b can be written as a determinant. Example 6.4 finds a · b and a × b. Every particle of a rotating body moves in a circle (Fig. 6.16).",
+  "key_points": [
+   "î × î = ĵ × ĵ = k̂ × k̂ = 0; î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ; reversed order gives minus signs.",
+   "a × b = (a_y b_z − a_z b_y)î + (a_z bₓ − aₓ b_z)ĵ + (aₓ b_y − a_y bₓ)k̂ = determinant |î ĵ k̂; aₓ a_y a_z; bₓ b_y b_z|.",
+   "Ex 6.4: a = 3î − 4ĵ + 5k̂, b = −2î + ĵ − 3k̂: a · b = −6 − 4 − 15 = −25.",
+   "a × b = 7î − ĵ − 5k̂; b × a = −7î + ĵ + 5k̂.",
+   "Fig. 6.16: a particle P of a body rotating about the fixed z-axis moves in a circle with centre C on the axis."
+  ],
+  "flowchart": {
+   "title": "Computing a × b",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Write the 3×3 determinant",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "î: a_y b_z − a_z b_y",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "ĵ: a_z bₓ − aₓ b_z",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "k̂: aₓ b_y − a_y bₓ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.4 scalar and vector products",
+    "box_2d": [
+     728,
+     105,
+     865,
+     460
+    ],
+    "model": "rotation",
+    "scene": "cross-ex64",
+    "description": "a = 3î − 4ĵ + 5k̂, b = −2î + ĵ − 3k̂.",
+    "labels": []
+   },
+   {
+    "caption": "a × b determinant (Example 6.4 answer)",
+    "box_2d": [
+     130,
+     540,
+     215,
+     780
+    ],
+    "model": "rotation",
+    "scene": "cross-ex64",
+    "description": "a × b = 7î − ĵ − 5k̂.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.16 Rotation about a fixed axis",
+    "box_2d": [
+     445,
+     520,
+     730,
+     805
+    ],
+    "model": "rotation",
+    "scene": "axis-body",
+    "description": "Particle P moves in a circle with centre C on the axis; angle Δθ in time Δt.",
+    "labels": []
+   }
+  ],
+  "page_no": 103
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p04-fig2",
+ "name": "Table: degree and radian measures",
+ "fingerprint": {
+  "sha": "db7ec35ae0bfb6515d0414dbce1148d7c282a64e9d2bd631323a44348342f5dc",
+  "dhash": "808084029111133a531111191151136c9d444666c5444664c5444664c545564c4151133b53111319511113195111131951111319511113191151131951511319531113495151136955444b69554553695545536993111119c5555264c544426ec311169645454364554511295545132b5545436951111329511113191111131a",
+  "aspect": 6.065
+ },
+ "image": "math11-ch3-trigonometry-p04-fig2.jpg",
+ "result": {
+  "title": "Table: degree and radian measures",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.3–3.2.4 · p. 46",
+  "content_type": "diagram",
+  "summary": "Common angles in both units.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table: degree and radian measures",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "radian-table",
+    "description": "Common angles in both units.",
+    "labels": []
+   }
+  ]
+ }
+}

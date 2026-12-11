@@ -1,0 +1,156 @@
+{
+ "id": "kirchhoff-page",
+ "name": "kirchhoff-page",
+ "fingerprint": {
+  "sha": "dbdc7779d034bde36e54a7f28ccd0673477410c4a0eb2989e8182f7107bc10d6",
+  "dhash": "18080000990800001ab000005d0820441d8950b01e99d940370dcc401a5994d01099b80014956cb01c5062c83999d2e01b2d98801ca14b101c49860001a2994805b330e805b862e805a88b4805a3864805af0e4805ae4a4805b6da4805a2ca4805a6da4805a6964805a23a4805a65a4805a68c4819a1630819a0600800020000",
+  "aspect": 0.774
+ },
+ "image": "kirchhoff-page.jpg",
+ "result": {
+  "title": "Kirchhoff's rules and the cube of resistors",
+  "subject": "Physics",
+  "chapter": "Ch. 3 Current Electricity · §3.12, Example 3.5 (p. 98)",
+  "content_type": "both",
+  "summary": "The junction rule follows from conservation of charge and the loop rule from the fact that potential depends only on position. Example 3.5 applies them to a cube of twelve 1 Ω resistors with a 10 V battery across opposite corners.",
+  "key_points": [
+   "Junction rule: at any junction the total current entering equals the total current leaving (no charge piles up).",
+   "It also applies to any point on a wire, not only where several wires meet.",
+   "Loop rule: the algebraic sum of potential changes around any closed loop of resistors and cells is zero.",
+   "Reason: electric potential depends only on position, so returning to the start gives zero total change.",
+   "Fig. 3.15: junction a gives I3 = I1 + I2; loops ahdcba and ahdefga give −30I1 − 41I3 + 45 = 0 and −30I1 + 21I2 − 80 = 0.",
+   "Example 3.5: a 10 V battery across opposite corners of a cube of twelve 1 Ω resistors; symmetry splits the current 3I → I → I/2 → I."
+  ],
+  "flowchart": {
+   "title": "Solving a circuit with Kirchhoff's rules",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Label a current in every branch",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Junction rule at each junction",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Choose closed loops",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Loop rule: sum of ΔV = 0",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Solve the simultaneous equations",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Current negative?",
+     "kind": "decision"
+    },
+    {
+     "id": "g",
+     "label": "Flows opposite to your arrow",
+     "kind": "end"
+    },
+    {
+     "id": "h",
+     "label": "Flows along your arrow",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b"
+    },
+    {
+     "from": "b",
+     "to": "c"
+    },
+    {
+     "from": "c",
+     "to": "d"
+    },
+    {
+     "from": "d",
+     "to": "e"
+    },
+    {
+     "from": "e",
+     "to": "f"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 3.15 Junction and loop rules",
+    "description": "A two-battery circuit (45 V and 80 V) with resistors of 30, 40, 1, 20 and 1 Ω, showing currents I1, I2, I3 at junction a.",
+    "box_2d": [
+     148,
+     118,
+     322,
+     472
+    ],
+    "model": "physics",
+    "scene": "kirchhoff",
+    "labels": [
+     {
+      "name": "Junction a",
+      "description": "I3 = I1 + I2"
+     },
+     {
+      "name": "45 V cell",
+      "description": "Cell in the middle branch (c to d)"
+     },
+     {
+      "name": "80 V cell",
+      "description": "Cell in the bottom branch (g to f)"
+     }
+    ]
+   },
+   {
+    "caption": "Figure 3.16 Cube of resistors",
+    "description": "Twelve 1 Ω resistors on the edges of a cube, with a 10 V battery across corners A and C′. Currents I, I/2 and 3I are marked on the edges.",
+    "box_2d": [
+     553,
+     428,
+     878,
+     750
+    ],
+    "model": "physics",
+    "scene": "cube",
+    "labels": [
+     {
+      "name": "A",
+      "description": "Corner joined to + of battery"
+     },
+     {
+      "name": "C′",
+      "description": "Opposite corner"
+     },
+     {
+      "name": "10 V battery",
+      "description": "Drives the current through the network"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch3-trigonometry-p33",
+ "name": "Trigonometric Functions p.75",
+ "fingerprint": {
+  "sha": "d90530ed03895f64fb4f2d4286b785b386edb6bcb99956c3e0203aa80f541838",
+  "dhash": "0000000500000000000000000000604040206150da4a1960a7ba2a20cb6b0c80a841084012c4829069708de0d93c84e09105368000271e20001e38000038600000e9800000c60000061400000670000001e00000070000000a000000780000006000000020000000000000000000000000140000000000000034000000340005",
+  "aspect": 0.57
+ },
+ "image": "math11-ch3-trigonometry-p33.jpg",
+ "result": {
+  "title": "Historical note (contd.)",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Historical Note · p. 75",
+  "content_type": "text",
+  "summary": "Sir John Herschel (1813) suggested sin⁻¹x for arc sin x. Thales measured a pyramid's height using shadows: H/S = h/s = tan(sun's altitude).",
+  "key_points": [
+   "sin⁻¹x, cos⁻¹x notation: Sir John F. W. Herschel, 1813.",
+   "Thales (about 600 BC) is associated with height and distance problems.",
+   "Height of a pyramid: H/S = h/s = tan(sun's altitude), comparing with a staff (gnomon).",
+   "Similar-triangle height problems also appear in ancient Indian works."
+  ],
+  "flowchart": {
+   "title": "Thales' method",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Measure the pyramid's shadow S",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Measure a staff h and its shadow s",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "H/S = h/s",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "H = S h / s",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 75
+ }
+}

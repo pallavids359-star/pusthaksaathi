@@ -1,0 +1,65 @@
+{
+ "id": "chem11-unit2-atom-p31-fig1",
+ "name": "Fig. 2.15 Boundary surface diagrams of the five 3d orbitals",
+ "fingerprint": {
+  "sha": "4a38591aeb4c97692ebf57aaeaca2c8f6a538613994e2844f1c5ac65a6792409",
+  "dhash": "03200590231001081b6415326644cd647b27ff095b008d0a191c99ce374323100b202f11039013260190012c2370353c0b4cc9789148f1a47701bb13da647970d867612e2350cd170b21333603011338008124d6004b32100086202000c78580002e004000de3e4000e3008000674000811320006a6b30219591cc5c95b44e52",
+  "aspect": 0.471
+ },
+ "image": "chem11-unit2-atom-p31-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.15 Boundary surface diagrams of the five 3d orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 59",
+  "content_type": "diagram",
+  "summary": "d_xy, d_yz, d_xz and d_x²−y² each have four lobes; d_z² has two lobes along z and a ring around the middle.",
+  "key_points": [
+   "d_xy: Lobes between x and y",
+   "d_yz: Lobes between y and z",
+   "d_xz: Lobes between x and z",
+   "d_x²−y²: Lobes along x and y",
+   "d_z²: Two lobes + ring"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.15 Boundary surface diagrams of the five 3d orbitals",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "orbitals-3d",
+    "description": "d_xy, d_yz, d_xz and d_x²−y² each have four lobes; d_z² has two lobes along z and a ring around the middle.",
+    "labels": [
+     {
+      "name": "d_xy",
+      "description": "Lobes between x and y"
+     },
+     {
+      "name": "d_yz",
+      "description": "Lobes between y and z"
+     },
+     {
+      "name": "d_xz",
+      "description": "Lobes between x and z"
+     },
+     {
+      "name": "d_x²−y²",
+      "description": "Lobes along x and y"
+     },
+     {
+      "name": "d_z²",
+      "description": "Two lobes + ring"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "chem11-unit2-atom-p23",
+ "name": "Structure of Atom p.51",
+ "fingerprint": {
+  "sha": "4a14fe3e397fda6431c5cb37dd02912c7f4e458d16bf1329834bca2aa5b31343",
+  "dhash": "48000001a80cd453da10dad5d600cb8b9432a12a4b18e64c4ca895613518d46494e8c79c96ccd15112ece5e33594c5c7a99c911b032add0d9448dcd95190d3c352b0eb6cc58496498c9cfb40a478d3316a60c4114eb06c0c2e640f2a9c8aa13cb2cab4b2b288caa0b4935a329733123200000000800020320006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p23.jpg",
+ "result": {
+  "title": "Uncertainty principle and its significance",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.5.2 · p. 51",
+  "content_type": "text",
+  "summary": "Δx·Δp ≥ h/4π. Measuring an electron's position precisely disturbs its momentum, so definite electron paths (trajectories) cannot exist; the effect matters only for microscopic particles.",
+  "key_points": [
+   "Δx × Δpₓ ≥ h/4π, or Δx × Δvₓ ≥ h/(4πm) (Eq. 2.23).",
+   "If position is known accurately (small Δx), velocity is uncertain (large Δv), and vice versa.",
+   "Analogy: measuring a sheet of paper's thickness with an unmarked metre stick is meaningless.",
+   "To locate an electron we need light of wavelength smaller than the electron; such high-momentum photons change its energy on collision.",
+   "Significance: it rules out definite paths or trajectories of electrons.",
+   "The effect is significant for microscopic objects and negligible for macroscopic ones (e.g. a milligram object)."
+  ],
+  "flowchart": {
+   "title": "Why electrons have no trajectory",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Trajectory needs position and velocity",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Observe electron with short-λ light",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Photon collision changes its momentum",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Cannot know both exactly",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "No definite path: use probability",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 51
+ }
+}

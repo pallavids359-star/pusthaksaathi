@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p13-fig2",
+ "name": "Fig 3.13 y = cosec x",
+ "fingerprint": {
+  "sha": "235b7905934dc38fab4b78766793384019527e26a380acebd1817817a34bb5b1",
+  "dhash": "00a4000010b4306010b0b06010b060601032606010b2606010b140601070d460106490605674b660167636647363367062363a715337326453433265137732685637372414b535a015b4a8a038d438c8197432c41a747252527471685034316410b0b02610b031b4013005481030135005384da0033a6ec00ad4b3005acce980",
+  "aspect": 0.996
+ },
+ "image": "math11-ch3-trigonometry-p13-fig2.jpg",
+ "result": {
+  "title": "Fig 3.13 y = cosec x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 55",
+  "content_type": "diagram",
+  "summary": "cosec x = 1/sin x.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.13 y = cosec x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-cosec",
+    "description": "cosec x = 1/sin x.",
+    "labels": []
+   }
+  ]
+ }
+}

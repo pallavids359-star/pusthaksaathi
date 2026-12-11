@@ -1,0 +1,88 @@
+{
+ "title": "Human excretory system",
+ "chapter": "Life Processes: Excretion",
+ "intro": "Blood is filtered in the two kidneys. Urine flows down the ureters to the bladder and leaves through the urethra.",
+ "tour": [
+  "renal_art",
+  "kidneys",
+  "ureters",
+  "bladder",
+  "urethra"
+ ],
+ "id": "kidneys",
+ "parts": [
+  {
+   "id": "kidneys",
+   "name": "Kidneys",
+   "info": "Bean-shaped organs, each with about a million nephrons. Nephrons filter the blood and remove urea, extra salts and water as urine.",
+   "color": "#9e4034",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 5292
+  },
+  {
+   "id": "adrenal",
+   "name": "Adrenal glands",
+   "info": "Glands sitting on top of each kidney. They release hormones such as adrenaline (not part of excretion).",
+   "color": "#e2a046",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 6290
+  },
+  {
+   "id": "ureters",
+   "name": "Ureters",
+   "info": "Thin tubes that carry urine from each kidney down to the urinary bladder.",
+   "color": "#e8ce78",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 3986
+  },
+  {
+   "id": "bladder",
+   "name": "Urinary bladder",
+   "info": "A muscular bag that stores urine until it is passed out.",
+   "color": "#e8c46e",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 226
+  },
+  {
+   "id": "urethra",
+   "name": "Urethra",
+   "info": "The tube through which urine leaves the body.",
+   "color": "#e2ba68",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 440
+  },
+  {
+   "id": "renal_art",
+   "name": "Renal arteries",
+   "info": "Bring blood containing wastes from the aorta into each kidney to be filtered.",
+   "color": "#cd2828",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 5112
+  },
+  {
+   "id": "aorta",
+   "name": "Abdominal aorta",
+   "info": "The main artery carrying oxygen-rich blood down through the abdomen. The renal arteries branch from it.",
+   "color": "#be282c",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 2270
+  },
+  {
+   "id": "ivc",
+   "name": "Inferior vena cava",
+   "info": "The large vein that returns filtered blood from the kidneys and lower body to the heart.",
+   "color": "#3c5ac8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 2270
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

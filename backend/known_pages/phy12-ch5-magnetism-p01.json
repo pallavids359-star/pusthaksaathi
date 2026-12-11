@@ -1,0 +1,78 @@
+{
+ "id": "phy12-ch5-magnetism-p01",
+ "name": "Magnetism and Matter p.136",
+ "fingerprint": {
+  "sha": "ee37170e7b6dc67bcb8faa3b64f8d15551e7f2d32b90b3dbd2e2486ac958a7e0",
+  "dhash": "00000010000001a000000058200004a8089c048a334205ac3d3325cc0d385a58b4e4b4403ba6b640a5244a80b4a420406ad000c0052823800040c31800018e24000398b400073058001c62200000400000490004006e2ba0006ca2a00075a7300062b52000f1515001eb0d280375066003735440007a69000076e2300076ce70",
+  "aspect": 0.829
+ },
+ "image": "phy12-ch5-magnetism-p01.jpg",
+ "result": {
+  "title": "Introduction to magnetism",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.1 · p. 136",
+  "content_type": "text",
+  "summary": "Magnetism is everywhere, from galaxies to atoms. Moving charges produce magnetic fields (Oersted, Ampere, Biot, Savart). This chapter studies magnetism in its own right, starting from well-known facts about magnets.",
+  "key_points": [
+   "Magnetic fields exist everywhere: galaxies, atoms, living beings; the earth's magnetism predates humans.",
+   "The word 'magnet' comes from Magnesia, an island in Greece with magnetic ore (as early as 600 BC).",
+   "Moving charges / electric currents produce magnetic fields (Chapter 4: Oersted, Ampere, Biot, Savart).",
+   "The earth behaves as a magnet, its field pointing roughly from geographic south to north.",
+   "A freely suspended bar magnet points north–south; the end pointing to geographic north is the north pole."
+  ],
+  "flowchart": {
+   "title": "Known facts about magnets",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Earth behaves as a magnet",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Free magnet points N–S",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Like poles repel, unlike attract",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Poles cannot be isolated",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Magnets made from iron and its alloys",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 136
+ }
+}

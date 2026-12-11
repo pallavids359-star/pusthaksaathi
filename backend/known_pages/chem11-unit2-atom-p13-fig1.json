@@ -1,0 +1,70 @@
+{
+ "id": "chem11-unit2-atom-p13-fig1",
+ "name": "Fig. 2.9 Equipment for studying the photoelectric effect",
+ "fingerprint": {
+  "sha": "bdd9f6968ba0f08751e6f224d2514b5e6bd785aac86461f326151eab20612ffc",
+  "dhash": "4d471a4c0380004c4b9400640390003000c000100160001000b10644000c0d000093294602c188e60024ddb10072646001d86b440a996d9200ad07382daab11b29aa359908884d9129cc21b1786958c516b94805b64ce005b252a005b612d6955c934685295b000528ca088528a4e0012db2e6010599a0000089880000c2c200",
+  "aspect": 1.637
+ },
+ "image": "chem11-unit2-atom-p13-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.9 Equipment for studying the photoelectric effect",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 41",
+  "content_type": "diagram",
+  "summary": "Light strikes a clean metal surface in a vacuum chamber; ejected electrons reach a detector, and an ammeter measures the current.",
+  "key_points": [
+   "Light: Of a chosen frequency",
+   "Metal surface: Emits electrons",
+   "Detector: Counts electrons",
+   "Vacuum chamber: No air",
+   "Ammeter: Measures current",
+   "Battery: Completes the circuit"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.9 Equipment for studying the photoelectric effect",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "photoelectric",
+    "description": "Light strikes a clean metal surface in a vacuum chamber; ejected electrons reach a detector, and an ammeter measures the current.",
+    "labels": [
+     {
+      "name": "Light",
+      "description": "Of a chosen frequency"
+     },
+     {
+      "name": "Metal surface",
+      "description": "Emits electrons"
+     },
+     {
+      "name": "Detector",
+      "description": "Counts electrons"
+     },
+     {
+      "name": "Vacuum chamber",
+      "description": "No air"
+     },
+     {
+      "name": "Ammeter",
+      "description": "Measures current"
+     },
+     {
+      "name": "Battery",
+      "description": "Completes the circuit"
+     }
+    ]
+   }
+  ]
+ }
+}

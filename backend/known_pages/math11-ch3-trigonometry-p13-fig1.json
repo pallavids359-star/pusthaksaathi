@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p13-fig1",
+ "name": "Fig 3.12 y = sec x",
+ "fingerprint": {
+  "sha": "233d39531cbed4e3d60caaaa429eed5e3e7c5e1ab2b25b26ae8156a9d410d5d6",
+  "dhash": "00a4000001370a0001330a0001330a0005b60b4001b60b0001b60b0003b50b2001750aa00965229045734a4439732260513722345b3726644e398b851e71a7905a7392a50d334a8015678a0017778c0006372400023726000b37160003330e0001330a00013302000030000001d0000001b08000010000000094800001cc8000",
+  "aspect": 0.979
+ },
+ "image": "math11-ch3-trigonometry-p13-fig1.jpg",
+ "result": {
+  "title": "Fig 3.12 y = sec x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 55",
+  "content_type": "diagram",
+  "summary": "sec x = 1/cos x.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.12 y = sec x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-sec",
+    "description": "sec x = 1/cos x.",
+    "labels": []
+   }
+  ]
+ }
+}

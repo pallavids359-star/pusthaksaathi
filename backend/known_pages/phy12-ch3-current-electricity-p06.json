@@ -1,0 +1,105 @@
+{
+ "id": "phy12-ch3-current-electricity-p06",
+ "name": "Current Electricity p.86",
+ "fingerprint": {
+  "sha": "9a7234229253d676e25680af42f64f48e3f706eb3b3c810e08bbba2ba9730e26",
+  "dhash": "18080000990800001ab000005d0810481d89a520007976b005641e4000622d4000392000103a0018000b36901b93124031932ac0311b571008938e90199b9cd01a4b5ad002ca72280068ca300167a24000666658006c2038007a001800f232b001f162b003794008023032180072c320007000181870c2d0186cc28000020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p06.jpg",
+ "result": {
+  "title": "Drift velocity, relaxation time and current density",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5 · p. 86",
+  "content_type": "both",
+  "summary": "Averaging over all electrons gives a constant drift velocity v_d = −eEτ/m, where τ is the relaxation time. Electrons in a cylinder of length |v_d|Δt cross area A in time Δt, so I = neAv_d and j = (ne²τ/m)E.",
+  "key_points": [
+   "Average of tᵢ is τ, the relaxation time (average time between collisions).",
+   "Drift velocity v_d = −eEτ/m (Eq. 3.17): constant in time even though electrons accelerate.",
+   "Fig. 3.4: in time Δt all electrons within |v_d|Δt of area A cross it: nAΔt|v_d| electrons.",
+   "I Δt = n e A |v_d| Δt (Eq. 3.18), so I = n e A v_d.",
+   "Substituting v_d: j = (ne²τ/m) E (Eqs. 3.21, 3.22) — exactly Ohm's law."
+  ],
+  "flowchart": {
+   "title": "From drift to Ohm's law",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "v_d = eEτ/m",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Charge crossing A in Δt: neAv_dΔt",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "I = neAv_d",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "j = (ne²τ/m)E",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "σ = ne²τ/m",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.4 Current in a metallic conductor",
+    "box_2d": [
+     335,
+     120,
+     510,
+     440
+    ],
+    "model": "physics",
+    "scene": "drift",
+    "description": "Charge in a cylinder of unit area and length v_d crosses the area each second.",
+    "labels": [
+     {
+      "name": "Δx = v_dΔt",
+      "description": "Distance drifted"
+     },
+     {
+      "name": "E",
+      "description": "Field direction"
+     },
+     {
+      "name": "A",
+      "description": "Area"
+     }
+    ]
+   }
+  ],
+  "page_no": 86
+ }
+}

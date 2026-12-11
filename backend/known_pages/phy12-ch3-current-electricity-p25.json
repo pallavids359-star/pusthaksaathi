@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch3-current-electricity-p25",
+ "name": "Current Electricity p.105",
+ "fingerprint": {
+  "sha": "2a2c9b14273fe95e3b02189006bb26e6e88fecc15d05514b53c5884b3c1a3397",
+  "dhash": "00006003000060020000664008006f3020006d207926a0007d37d000793010007cd6c8007a4d10007c9390407b25186079b531c07ec2d1007cc9c800781a180078273800798c600079c9880079659800792668007d1480007c20580022a3000001e400006b24a8006c0868006db8b800692a68006d22203018d0643000030000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p25.jpg",
+ "result": {
+  "title": "Points to ponder (2–6); Exercises 3.1–3.3",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Points to Ponder · Exercises · p. 105",
+  "content_type": "text",
+  "summary": "V = IR defines resistance for any device; Ohm's law says the I–V plot is linear. Drift comes only from the applied field. Short answers to Exercises 3.1–3.3 are below.",
+  "key_points": [
+   "V = IR defines R for all devices; Ohm's law means R is independent of V (linear I–V plot).",
+   "Strong enough fields cause departures from Ohm's law in all materials.",
+   "Random motion averages to zero; v_d is due only to the applied field. Junction rule holds however wires are bent.",
+   "3.1 I_max = ε/r = 12/0.4 = 30 A.",
+   "3.2 R + r = 10/0.5 = 20 Ω → R = 17 Ω; terminal voltage V = IR = 8.5 V.",
+   "3.3 117 = 100[1 + 1.70×10⁻⁴ ΔT] → ΔT = 1000 °C → T = 1027 °C."
+  ],
+  "flowchart": {
+   "title": "Exercise 3.2",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "I = ε/(R + r)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "R + r = 20 Ω",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "R = 17 Ω",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "V = ε − Ir = 8.5 V",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 105
+ }
+}

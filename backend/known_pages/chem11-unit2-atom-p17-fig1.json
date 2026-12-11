@@ -1,0 +1,70 @@
+{
+ "id": "chem11-unit2-atom-p17-fig1",
+ "name": "Fig. 2.10 (a) Atomic emission (b) Atomic absorption",
+ "fingerprint": {
+  "sha": "3c182f3543603abaf0fab6acaa3430c434bb2b6980b777ef9fae8d78031060e8",
+  "dhash": "49000005280000010000000060000000600000006000300065004000748068007081c1007c01c8986c91a3206ce8c3a464cd8de062d92df160d24df160deedf1648cad716b194344790965c07909e41879c9c36479b6c3a47329ac78776d4c70734b8c707397ac706cd46c7060dc832460b90f046019001c6008000860190008",
+  "aspect": 2.226
+ },
+ "image": "chem11-unit2-atom-p17-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.10 (a) Atomic emission (b) Atomic absorption",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.3 · p. 45",
+  "content_type": "diagram",
+  "summary": "(a) Light from an excited sample through a slit and prism gives bright lines on film. (b) White light through an absorbing sample gives dark lines in a continuous spectrum.",
+  "key_points": [
+   "Excited sample: Emits light",
+   "Prism: Separates wavelengths",
+   "Film or detector: Records the spectrum",
+   "Absorbing sample: Takes out certain wavelengths",
+   "Emission spectrum: Bright lines",
+   "Absorption spectrum: Dark lines"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.10 (a) Atomic emission (b) Atomic absorption",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "spectrum",
+    "description": "(a) Light from an excited sample through a slit and prism gives bright lines on film. (b) White light through an absorbing sample gives dark lines in a continuous spectrum.",
+    "labels": [
+     {
+      "name": "Excited sample",
+      "description": "Emits light"
+     },
+     {
+      "name": "Prism",
+      "description": "Separates wavelengths"
+     },
+     {
+      "name": "Film or detector",
+      "description": "Records the spectrum"
+     },
+     {
+      "name": "Absorbing sample",
+      "description": "Takes out certain wavelengths"
+     },
+     {
+      "name": "Emission spectrum",
+      "description": "Bright lines"
+     },
+     {
+      "name": "Absorption spectrum",
+      "description": "Dark lines"
+     }
+    ]
+   }
+  ]
+ }
+}

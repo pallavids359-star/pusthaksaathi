@@ -1,0 +1,95 @@
+{
+ "id": "phy11-ch6-rotation-p26",
+ "name": "Systems of Particles and Rotational Motion p.117",
+ "fingerprint": {
+  "sha": "ebcffcaf36625e8e034f16b1d4a32e12a24ded944776788c31e185ea128f4ad9",
+  "dhash": "2b5021bcac580f80a94c3fa02aa4b1a9a52a358839147b88304c1ea06a2c2d26a06817068cc42d8c3290c8792732b0e1b28ce385b218ce868b7ace010c826c05c08e7180d446f6e5f042660032ae64c312b4ce19c950d8a5c164b149d386a199d40ca6b1dc0cb1d5d50cc04332a4bc84c9243d24000100008000052000034000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p26.jpg",
+ "result": {
+  "title": "Kinematics of rotation about a fixed axis",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.10 · Examples 6.10–6.11 · p. 117",
+  "content_type": "both",
+  "summary": "Rotation about a fixed axis has one degree of freedom, θ. With constant α: ω = ω₀ + αt, θ = θ₀ + ω₀t + ½αt², ω² = ω₀² + 2α(θ − θ₀) — the analogues of the linear equations.",
+  "key_points": [
+   "Angular position θ of any particle P, measured from a fixed x′ direction (Fig. 6.29).",
+   "ω = dθ/dt, α = dω/dt; θ, ω, α ↔ x, v, a.",
+   "ω = ω₀ + αt (6.36); θ = θ₀ + ω₀t + ½αt² (6.37); ω² = ω₀² + 2α(θ − θ₀) (6.38).",
+   "Ex 6.10: integrate dω/dt = α (constant): ω = αt + c, and ω = ω₀ at t = 0 → ω = ω₀ + αt.",
+   "Ex 6.11: a motor wheel goes from 1200 rpm to 3120 rpm in 16 s; find α and the number of revolutions."
+  ],
+  "flowchart": {
+   "title": "Using the rotational equations",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Convert rpm to rad/s (× 2π/60)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Pick the equation with the known quantities",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Solve for α, ω or θ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Revolutions = θ / 2π",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.29 Specifying the angular position of a rigid body",
+    "box_2d": [
+     130,
+     525,
+     405,
+     810
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "P moves in the x–y plane; θ measured from x′; θ₀ at t = 0.",
+    "labels": []
+   },
+   {
+    "caption": "Example 6.11 Motor wheel 1200 → 3120 rpm",
+    "box_2d": [
+     698,
+     485,
+     805,
+     830
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "Find the angular acceleration and the revolutions in 16 s.",
+    "labels": []
+   }
+  ],
+  "page_no": 117
+ }
+}

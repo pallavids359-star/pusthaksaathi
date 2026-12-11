@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p07-fig1",
+ "name": "Fig. 6.10 Centre of mass of a triangular lamina",
+ "fingerprint": {
+  "sha": "f63689a2d2567a37b9c4d67b140943dfaa311e1fb44419afdd48ce74e01f266d",
+  "dhash": "0001c032000148320002c8d80005a6a800075620000a53300014c930002d89b0009a94a00290828002c08b0002cfbb20039339a0051f24900b5724c0169d26682c31302458c31c7037530d92e40340c94003503cc40a601c10366027001b0001001a000400180001000d0000006700000052000000d8a00000cca00000cea000",
+  "aspect": 1.788
+ },
+ "image": "phy11-ch6-rotation-p07-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.10 Centre of mass of a triangular lamina",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Examples 6.1–6.3 · p. 98",
+  "content_type": "diagram",
+  "summary": "Strips parallel to MN, medians LP, MQ, NR meet at the centroid G.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.10 Centre of mass of a triangular lamina",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-lamina",
+    "description": "Strips parallel to MN, medians LP, MQ, NR meet at the centroid G.",
+    "labels": []
+   }
+  ]
+ }
+}

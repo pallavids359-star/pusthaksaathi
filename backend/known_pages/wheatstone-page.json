@@ -1,0 +1,163 @@
+{
+ "id": "wheatstone-page",
+ "name": "wheatstone-page",
+ "fingerprint": {
+  "sha": "7a8157587cd2133ed18257417ab91539f644b1779b9a4c811a8a3f2664ad988f",
+  "dhash": "00006003000060020000664000116f303884ed206044b18072243360772135b076083560788009e87920099878a00ce078c00380314273003343c800769318006d973000718cc80074ec88001ce3180072ea5200680c9a406a402a406ab04a40698c0a406bb48a406b898a4069a08a4069328a4069b00a7068304a7000020000",
+  "aspect": 0.763
+ },
+ "image": "wheatstone-page.jpg",
+ "result": {
+  "title": "Wheatstone bridge and Example 3.7",
+  "subject": "Physics",
+  "chapter": "Ch. 3 Current Electricity · §3.13 (p. 101)",
+  "content_type": "both",
+  "summary": "Applying Kirchhoff's rules to the Wheatstone bridge gives the balance condition R2/R1 = R4/R3, when no current flows through the galvanometer. This is used to find an unknown resistance; Example 3.7 calculates the galvanometer current for an unbalanced bridge.",
+  "key_points": [
+   "A Wheatstone bridge has four resistors R1, R2, R3, R4, a cell across A and C (battery arm) and a galvanometer G across B and D (galvanometer arm).",
+   "Balanced bridge: no current through G (Ig = 0), so I1 = I3 and I2 = I4.",
+   "Loop rule on ADBA and CBDC gives I1/I2 = R2/R1 and I1/I2 = R4/R3.",
+   "Balance (null deflection) condition: R2/R1 = R4/R3 (Eq. 3.64a).",
+   "To find an unknown R4: keep R1, R2 fixed, vary the standard arm R3 until G shows null, then R4 = R3·R2/R1 (Eq. 3.64b).",
+   "A practical device based on this principle is the meter bridge.",
+   "Example 3.7: AB = 100 Ω, BC = 10 Ω, CD = 5 Ω, DA = 60 Ω, G = 15 Ω, 10 V across AC → Ig = 4.87 mA."
+  ],
+  "flowchart": {
+   "title": "Finding an unknown resistance",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Put unknown resistor in arm R4",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Keep R1 and R2 fixed",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Adjust standard arm R3",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Galvanometer shows zero?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Bridge balanced: R2/R1 = R4/R3",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "R4 = R3 × R2 / R1",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b"
+    },
+    {
+     "from": "b",
+     "to": "c"
+    },
+    {
+     "from": "c",
+     "to": "d"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "e",
+     "to": "f"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 3.18 Wheatstone bridge",
+    "description": "Four resistors form a diamond A-B-C-D with the cell across A and C and a galvanometer G across B and D. R4 is the unknown arm and R3 the standard arm.",
+    "box_2d": [
+     148,
+     642,
+     382,
+     875
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "labels": [
+     {
+      "name": "R1",
+      "description": "Arm AD"
+     },
+     {
+      "name": "R2",
+      "description": "Arm AB"
+     },
+     {
+      "name": "R3 (standard arm)",
+      "description": "Arm DC, varied to balance"
+     },
+     {
+      "name": "R4 (unknown)",
+      "description": "Arm BC"
+     },
+     {
+      "name": "Galvanometer G",
+      "description": "Detects current between B and D"
+     },
+     {
+      "name": "Cell ε",
+      "description": "Battery arm across A and C"
+     }
+    ]
+   },
+   {
+    "caption": "Figure 3.19 Example 3.7 bridge",
+    "description": "An unbalanced bridge with AB = 100 Ω, BC = 10 Ω, CD = 5 Ω, DA = 60 Ω and a 15 Ω galvanometer; 10 V is applied across AC.",
+    "box_2d": [
+     684,
+     240,
+     897,
+     535
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "labels": [
+     {
+      "name": "100 Ω (AB)",
+      "description": "Resistance given in Example 3.7"
+     },
+     {
+      "name": "10 Ω (BC)",
+      "description": "Resistance given in Example 3.7"
+     },
+     {
+      "name": "5 Ω (CD)",
+      "description": "Resistance given in Example 3.7"
+     },
+     {
+      "name": "60 Ω (DA)",
+      "description": "Resistance given in Example 3.7"
+     },
+     {
+      "name": "15 Ω galvanometer",
+      "description": "Resistance given in Example 3.7"
+     }
+    ]
+   }
+  ]
+ }
+}

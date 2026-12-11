@@ -1,0 +1,67 @@
+{
+ "id": "phy12-ch5-magnetism-p18",
+ "name": "Magnetism and Matter p.153",
+ "fingerprint": {
+  "sha": "ee8d426d66be782293f034ed2300807094606af28a63e93a59ee0d1d19e056a9",
+  "dhash": "0000600300006422000078c000007e10044066301dd298006e88c8006d9a18001eb5c8000a1040000000104000000060000001c0000043000001ce000003980000073000001c60000019800000638000006e0000001c00000070000000a000000180000003000000020000000000000000000000000200300000003000060000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p18.jpg",
+ "result": {
+  "title": "Exercises 5.6–5.7",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Exercises · p. 153",
+  "content_type": "text",
+  "summary": "Exercise 5.6: m = 1.28 A m²; in a uniform field the force is zero and the torque is 0.048 N m. Exercise 5.7: B = 0.96 G on the axis and 0.48 G on the equator at 10 cm from a 0.48 J/T magnet.",
+  "key_points": [
+   "5.6 (a) m = NIA = 1.28 A m² along the axis.",
+   "5.6 (b) Uniform field: net force 0; τ = mB sin 30° = 1.28 × 7.5×10⁻² × 0.5 = 0.048 N m.",
+   "5.7 (a) Axis: B = (μ0/4π)(2m/r³) = 10⁻⁷ × 2 × 0.48 / 10⁻³ = 0.96 × 10⁻⁴ T = 0.96 G, along S → N.",
+   "5.7 (b) Equator: B = (μ0/4π)(m/r³) = 0.48 G, along N → S (opposite to m)."
+  ],
+  "flowchart": {
+   "title": "Exercise 5.7",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "m = 0.48 J/T, r = 0.10 m",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "μ0/4π = 10⁻⁷",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Axis: 2m/r³ → 0.96 G",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Equator: m/r³ → 0.48 G, opposite to m",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 153
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "phy12-ch3-current-electricity-p21",
+ "name": "Current Electricity p.101",
+ "fingerprint": {
+  "sha": "7a8157587cd2133ed18257417ab91539f644b1779b9a4c811a8a3f2664ad988f",
+  "dhash": "00006003000060020000664000116f303884ed206044b18072243360772135b076083560788009e87920099878a00ce078c00380314273003343c800769318006d973000718cc80074ec88001ce3180072ea5200680c9a406a402a406ab04a40698c0a406bb48a406b898a4069a08a4069328a4069b00a7068304a7000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p21.jpg",
+ "result": {
+  "title": "Balance condition; meter bridge; Example 3.7",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.13 · Example 3.7 · p. 101",
+  "content_type": "both",
+  "summary": "At balance I₁ = I₃ and I₂ = I₄, and the loop rule gives R₂/R₁ = R₄/R₃. An unknown resistance is R₄ = R₃R₂/R₁. Example 3.7 finds the galvanometer current in an unbalanced bridge.",
+  "key_points": [
+   "Junction rule at B and D with I_g = 0: I₁ = I₃, I₂ = I₄.",
+   "Loop ADBA: −I₁R₁ + I₂R₂ = 0; loop CBDC: I₂R₄ − I₁R₃ = 0.",
+   "Balance condition: R₂/R₁ = R₄/R₃ [Eq. 3.64(a)] — null deflection.",
+   "Unknown resistance: R₄ = R₃ R₂/R₁ [3.64(b)]: vary R₃ until null; the meter bridge uses this principle.",
+   "Ex 3.7: AB = 100 Ω, BC = 10 Ω, CD = 5 Ω, DA = 60 Ω, galvanometer 15 Ω across BD, 10 V across AC (Fig. 3.19)."
+  ],
+  "flowchart": {
+   "title": "Using the Wheatstone bridge",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Put unknown in arm R₄",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Vary R₃",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Galvanometer reads zero?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "R₄ = R₃ R₂/R₁",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "b",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "Yes"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.18 Wheatstone bridge",
+    "box_2d": [
+     145,
+     640,
+     385,
+     875
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "description": "Four arms R₁, R₂, R₃, R₄ with galvanometer G between B and D and cell ε across A and C.",
+    "labels": [
+     {
+      "name": "G",
+      "description": "Galvanometer arm BD"
+     },
+     {
+      "name": "ε",
+      "description": "Battery arm AC"
+     },
+     {
+      "name": "R₄",
+      "description": "Unknown"
+     },
+     {
+      "name": "R₃",
+      "description": "Standard arm"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 3.19 Bridge for Example 3.7",
+    "box_2d": [
+     680,
+     250,
+     885,
+     540
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "description": "AB 100 Ω, BC 10 Ω, CD 5 Ω, DA 60 Ω, 15 Ω galvanometer, 10 V source.",
+    "labels": []
+   }
+  ],
+  "page_no": 101
+ }
+}

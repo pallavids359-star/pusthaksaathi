@@ -1,0 +1,65 @@
+{
+ "id": "chem11-unit2-atom-p03-fig1",
+ "name": "Fig. 2.2 Apparatus to determine e/mₑ",
+ "fingerprint": {
+  "sha": "8b2c6a068a06de00ac349641ee263f55b8c7e59249c570084f4d7e09cb5a9f3f",
+  "dhash": "0031838900929c6c4388d0e4014382d4e71c92f6c663c8c6748c6396cf9a84c6a39819caa3192192bb7909b2a39923f2a59c31cad198f0c27398693625b8e8cead1cb4e64c5a34f460581ccc842c9864801698a9000b48f0000594300005d4400002c5960002f4940003b4000002d80002112a80000003004a90a56c0a9aa5a4",
+  "aspect": 1.814
+ },
+ "image": "chem11-unit2-atom-p03-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.2 Apparatus to determine e/mₑ",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1.1–2.1.3 · p. 31",
+  "content_type": "diagram",
+  "summary": "Cathode ray tube with electric plates and a magnet; electrons strike a fluorescent screen at A (electric field), C (magnetic field) or B (balanced).",
+  "key_points": [
+   "Cathode: Emits electrons",
+   "Anode: Accelerates them",
+   "Electric plates: + above, − below",
+   "Magnet (N, S): Magnetic field",
+   "A, B, C: Spots on the fluorescent screen"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.2 Apparatus to determine e/mₑ",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "cathode-em",
+    "description": "Cathode ray tube with electric plates and a magnet; electrons strike a fluorescent screen at A (electric field), C (magnetic field) or B (balanced).",
+    "labels": [
+     {
+      "name": "Cathode",
+      "description": "Emits electrons"
+     },
+     {
+      "name": "Anode",
+      "description": "Accelerates them"
+     },
+     {
+      "name": "Electric plates",
+      "description": "+ above, − below"
+     },
+     {
+      "name": "Magnet (N, S)",
+      "description": "Magnetic field"
+     },
+     {
+      "name": "A, B, C",
+      "description": "Spots on the fluorescent screen"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "phy12-ch5-magnetism-p17",
+ "name": "Magnetism and Matter p.152",
+ "fingerprint": {
+  "sha": "5bdec78796c1f23b790c185a0cb24dd65bad98e6ec5864c7df1a8e4b388556a0",
+  "dhash": "18080000990800001ab000005d0800001d88000800714ab00575591000736d1000710290007c9880007a58c0007246c000728380000043000000c800005b9850005b3090005a6d20001a8120005b9260007c36500058919000732d1000d9b440019930d0031f32c002589140001e9a3000000000180200001800000000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p17.jpg",
+ "result": {
+  "title": "Superconductors, other magnets; Exercises 5.1–5.6",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Points to Ponder · Exercises · p. 152",
+  "content_type": "text",
+  "summary": "A superconductor is a perfect diamagnet (χ = −1, μr = 0) and a perfect conductor, explained by BCS theory. Diamagnetism is universal. Exercises 5.1–5.6 with answers.",
+  "key_points": [
+   "Superconductor: χ = −1, μr = 0, μ = 0; field totally expelled; BCS theory (1957), Nobel Prize 1972.",
+   "Other types: ferrimagnetic, antiferromagnetic, spin glass.",
+   "5.1 m = τ/(B sin θ) = 4.5×10⁻²/(0.25 × 0.5) = 0.36 J/T.",
+   "5.2 Stable: m ∥ B, U = −mB = −0.048 J; unstable: m antiparallel, U = +0.048 J.",
+   "5.3 m = NIA = 800 × 3.0 × 2.5×10⁻⁴ = 0.60 J/T, along the axis (current-sense rule); it acts like a bar magnet.",
+   "5.4 (the solenoid of 5.3) τ = mB sin 30° = 0.60 × 0.25 × 0.5 = 7.5×10⁻² N m.",
+   "5.5 (a) W = mB(1 − cos θ): (i) 0.33 J, (ii) 0.66 J. (b) τ = mB sin θ: (i) 0.33 N m, (ii) 0.",
+   "5.6 (a) m = 2000 × 1.6×10⁻⁴ × 4.0 = 1.28 A m² (see next page)."
+  ],
+  "flowchart": {
+   "title": "Exercise 5.5",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "W = mB(cos θ₁ − cos θ₂)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "0° → 90°: mB = 0.33 J",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "0° → 180°: 2mB = 0.66 J",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "τ = mB sin θ: 0.33 N m, then 0",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 152
+ }
+}

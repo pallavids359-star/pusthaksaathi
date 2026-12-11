@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p26-fig2",
+ "name": "Reactions with PCl₅, PCl₃ and SOCl₂",
+ "fingerprint": {
+  "sha": "3dba163e4eb2e096e9ad7452000bd8c9701447b859ad4640c217baf203cf56e5",
+  "dhash": "74da000068da00002c320000243b0000346b68c3101b0000706568c76864e9c669a7a94a68b7a9636870e8f70858001028d86092004800000040000080400000826224406464ece464a7a964e4a7a9646470e4d4e67264d0c0108050c32024008300000087202041028000002c3068c768f3a9cbeda3a94a68e0a9ca686168c7",
+  "aspect": 5.075
+ },
+ "image": "chem12-unit8-carbonyl-p26-fig2.jpg",
+ "result": {
+  "title": "Reactions with PCl₅, PCl₃ and SOCl₂",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2 · p. 252",
+  "content_type": "diagram",
+  "summary": "–OH replaced by –Cl.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Reactions with PCl₅, PCl₃ and SOCl₂",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-socl2",
+    "description": "–OH replaced by –Cl.",
+    "labels": []
+   }
+  ]
+ }
+}

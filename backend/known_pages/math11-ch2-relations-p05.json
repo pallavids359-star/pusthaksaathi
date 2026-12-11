@@ -1,0 +1,83 @@
+{
+ "id": "math11-ch2-relations-p05",
+ "name": "Relations and Functions p.28",
+ "fingerprint": {
+  "sha": "15f67d50ae5b844531988d8ff9fc010e15c7b153a610d8f6d3d8592c800ab39b",
+  "dhash": "400000000000000000000000370000003602256215934433350dd8003441bd643ec262bc388cd9393da4b92c36a6493c3c2563383d70b0a0394db1c23843c72436cf5c283114211b3933626536f50226382e0d133930235935d4894e03cc58203f34db3001d4b4401155650039d9400000b49000000000000001a0004001a000",
+  "aspect": 0.586
+ },
+ "image": "math11-ch2-relations-p05.jpg",
+ "result": {
+  "title": "Exercise 2.1 Q10; relations",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.3 · p. 28",
+  "content_type": "both",
+  "summary": "A relation from A to B is a subset of A × B described by a rule; the second element is the image of the first. Domain = first elements, range = second elements, codomain = whole of B (Fig 2.4 arrow diagram).",
+  "key_points": [
+   "Q10: A = {−1, 0, 1}; remaining pairs (−1,−1), (−1,1), (0,−1), (0,0), (1,−1), (1,0), (1,1).",
+   "P = {a, b, c}, Q = {Ali, Bhanu, Binoy, Chandra, Divya}: P × Q has 15 pairs.",
+   "R = {(x, y): x is the first letter of name y} = {(a, Ali), (b, Bhanu), (b, Binoy), (c, Chandra)}.",
+   "Definition 2: a relation R from A to B is a subset of A × B; the second element is the image.",
+   "Definitions 3, 4: domain = set of first elements; range = set of second elements; codomain = B; range ⊂ codomain.",
+   "A relation can be written in roster or set-builder form; an arrow diagram shows it visually."
+  ],
+  "flowchart": {
+   "title": "Describing a relation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Rule linking x and y",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Pick pairs of A × B obeying it",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Roster / set-builder / arrow diagram",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Domain, range, codomain",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.4 Arrow diagram: first letter of the name",
+    "box_2d": [
+     240,
+     470,
+     395,
+     870
+    ],
+    "model": "maths",
+    "scene": "arrow-names",
+    "description": "b has two images, so this relation is not a function.",
+    "labels": []
+   }
+  ],
+  "page_no": 28
+ }
+}

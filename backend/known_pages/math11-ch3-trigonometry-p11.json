@@ -1,0 +1,83 @@
+{
+ "id": "math11-ch3-trigonometry-p11",
+ "name": "Trigonometric Functions p.53",
+ "fingerprint": {
+  "sha": "8ff7a3d1db77db21b58fedad0887f02dd4fb64344e6cfa7475f44733449029c9",
+  "dhash": "00000005000000000000000000106440000068c8c9309860d704dc704862db2022344a609b742d40d0c5696080c948e054a6328091cb3e10234a38c0497c718058e5c450466304405932a5d25332249251e20c02539624924d122c4258060c12d1120c12550294908550c8c0294c2470290420e000000000001a0000001a0005",
+  "aspect": 0.586
+ },
+ "image": "math11-ch3-trigonometry-p11.jpg",
+ "result": {
+  "title": "Domains, ranges and behaviour",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 53",
+  "content_type": "both",
+  "summary": "cosec: x ≠ nπ, range |y| ≥ 1; sec: x ≠ (2n + 1)π/2, range |y| ≥ 1; tan: x ≠ (2n + 1)π/2, range R; cot: x ≠ nπ, range R. Table of how each function increases or decreases in each quadrant.",
+  "key_points": [
+   "cosec x: domain {x ≠ nπ}, range y ≤ −1 or y ≥ 1.",
+   "sec x: domain {x ≠ (2n + 1)π/2}, range y ≤ −1 or y ≥ 1.",
+   "tan x: domain {x ≠ (2n + 1)π/2}, range R; cot x: domain {x ≠ nπ}, range R.",
+   "sin: increases 0 → 1 (I), decreases 1 → 0 (II), 0 → −1 (III), increases −1 → 0 (IV).",
+   "cos: decreases 1 → 0 → −1 (I, II), increases −1 → 0 → 1 (III, IV).",
+   "tan increases in every quadrant: 0 → ∞, −∞ → 0, 0 → ∞, −∞ → 0."
+  ],
+  "flowchart": {
+   "title": "Behaviour of sin x",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "I: 0 → 1",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "II: 1 → 0",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "III: 0 → −1",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "IV: −1 → 0",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table: behaviour of the six functions in each quadrant",
+    "box_2d": [
+     560,
+     125,
+     782,
+     870
+    ],
+    "model": "maths",
+    "scene": "trig-sin",
+    "description": "Trace each graph from the unit circle.",
+    "labels": []
+   }
+  ],
+  "page_no": 53
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "chem11-unit2-atom-p13",
+ "name": "Structure of Atom p.41",
+ "fingerprint": {
+  "sha": "2677c92b7b975779915ed3348391b51e99aabe47f1d97d3e58b107eee20c48d1",
+  "dhash": "484800314716c9482cb6c944a658d9246672f92ca8a4f956466ec656492ac4747338c20c7122c25ae49ee2738c96e6d3c224c216432cbc2bc8903113c6f871956d94b0c465d6b0e4b2d4b29bb248b98b197038a8beb070d3eea2392465a669461998f36d12c4d42c3254ccd53896d4b300000000028000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p13.jpg",
+ "result": {
+  "title": "Planck's quantum theory and the photoelectric effect",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 41",
+  "content_type": "both",
+  "summary": "Planck proposed that energy is emitted or absorbed only in discrete quanta, E = hν. Hertz's photoelectric experiment showed electrons are ejected from metals by light only above a threshold frequency.",
+  "key_points": [
+   "Planck: atoms and molecules emit or absorb energy only in discrete quantities called quanta.",
+   "Energy of a quantum E = hν (Eq. 2.6); Planck's constant h = 6.626 × 10⁻³⁴ J s.",
+   "Quantisation is like standing on a staircase: E can be 0, hν, 2hν, 3hν … but nothing in between.",
+   "Photoelectric effect (Hertz, 1887): light ejects electrons from metals such as potassium, rubidium and caesium.",
+   "(i) Electrons are ejected immediately, with no time lag.",
+   "(ii) The number of electrons is proportional to the intensity (brightness) of light.",
+   "(iii) Each metal has a threshold frequency ν₀ below which no electrons come out; above it, kinetic energy increases with frequency."
+  ],
+  "flowchart": {
+   "title": "Photoelectric effect",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Light strikes metal surface",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Is ν above threshold ν₀?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "No electrons, however bright",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Electrons ejected at once",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Brighter light → more electrons",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Higher ν → more kinetic energy",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "No"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.9 Equipment for studying the photoelectric effect",
+    "box_2d": [
+     630,
+     125,
+     790,
+     495
+    ],
+    "model": "atom",
+    "scene": "photoelectric",
+    "description": "Light strikes a clean metal surface in a vacuum chamber; ejected electrons reach a detector, and an ammeter measures the current.",
+    "labels": [
+     {
+      "name": "Light",
+      "description": "Of a chosen frequency"
+     },
+     {
+      "name": "Metal surface",
+      "description": "Emits electrons"
+     },
+     {
+      "name": "Detector",
+      "description": "Counts electrons"
+     },
+     {
+      "name": "Vacuum chamber",
+      "description": "No air"
+     },
+     {
+      "name": "Ammeter",
+      "description": "Measures current"
+     },
+     {
+      "name": "Battery",
+      "description": "Completes the circuit"
+     }
+    ]
+   }
+  ],
+  "page_no": 41
+ }
+}

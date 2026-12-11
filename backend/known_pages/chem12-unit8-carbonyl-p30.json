@@ -1,0 +1,106 @@
+{
+ "id": "chem12-unit8-carbonyl-p30",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.256",
+ "fingerprint": {
+  "sha": "1ed434a0dd20bb3100764cfbb2f8b09c105139af8040fb4e2ae9a59cd43ae398",
+  "dhash": "39449ac11e8907b11d9549611974490b1c1ea110374681743a4d47493a268f6819d490941dab323619e522311a4bd2d53a8646050d98a92a1f44148b1e92b0401eeaa74d1a714aac1cad6aa81aa82a941b6a92691e00d0801e92d8821c7330ae3c303cb4351c241934cd64001d00518016bcd900a001000020800800000d0000",
+  "aspect": 0.624
+ },
+ "image": "chem12-unit8-carbonyl-p30.jpg",
+ "result": {
+  "title": "Exercises 8.6–8.16",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Exercises · p. 256",
+  "content_type": "both",
+  "summary": "Exercises on predicting products, aldol and Cannizzaro reactions, conversions, chemical tests and syntheses. Short answers are below.",
+  "key_points": [
+   "8.6 Cyclohexanecarbaldehyde with (i) PhMgBr, H₃O⁺ → cyclohexyl(phenyl)methanol (ii) Tollens' → cyclohexanecarboxylate (acid) (iii) semicarbazide → semicarbazone (iv) excess ethanol, acid → diethyl acetal (v) Zn–Hg/HCl → methylcyclohexane.",
+   "8.7 Aldol: 2-methylpentanal, cyclohexanone, 1-phenylpropanone, phenylacetaldehyde. Cannizzaro: methanal, benzaldehyde, 2,2-dimethylbutanal. Neither: benzophenone, butan-1-ol.",
+   "8.8 Ethanal → (dil. NaOH) 3-hydroxybutanal → (i) NaBH₄: butane-1,3-diol (ii) heat: but-2-enal (iii) but-2-enal + Tollens': but-2-enoic acid.",
+   "8.9 3-Hydroxy-2-methylpentanal (propanal + propanal), 2-ethyl-3-hydroxyhexanal (butanal + butanal), 3-hydroxy-2-methylhexanal (propanal nucleophile, butanal electrophile), 2-ethyl-3-hydroxypentanal (butanal nucleophile, propanal electrophile).",
+   "8.10 C₉H₁₀O: 2-ethylbenzaldehyde (Tollens' +, Cannizzaro, gives phthalic acid). 8.11 A = butyl butanoate, B = butanoic acid, C = butan-1-ol.",
+   "8.12 (i) di-tert-butyl ketone < methyl tert-butyl ketone < acetone < acetaldehyde (ii) (CH₃)₂CHCOOH < CH₃CH₂CH₂COOH < CH₃CH(Br)CH₂COOH < CH₃CH₂CH(Br)COOH (iii) 4-methoxybenzoic < benzoic < 4-nitrobenzoic < 3,4-dinitrobenzoic acid.",
+   "8.13 Tollens': propanal (i), benzaldehyde (vi). Iodoform: acetophenone (ii), pentan-2-one (v), ethanal (vii). NaHCO₃: benzoic acid (iii, iv).",
+   "8.14 From benzene via toluene (CH₃Cl/AlCl₃): (i) KMnO₄ → benzoic acid → CH₃OH/H⁺ (ii) benzoic acid + HNO₃/H₂SO₄ (iii) nitrate toluene, oxidise p-nitrotoluene (iv) Cl₂/hν → KCN → H₃O⁺ (v) p-nitrotoluene + CrO₂Cl₂, H₃O⁺.",
+   "8.15 (i) NaBH₄ then conc. H₂SO₄ (ii) SOCl₂ then H₂/Pd–BaSO₄ (iii) PCC then dil. NaOH (iv) CH₃COCl/AlCl₃ then HNO₃/H₂SO₄ (v) C₆H₅MgBr/H₃O⁺ then PCC (vi) Mg/ether then CH₃CHO, H₃O⁺ (vii) CH₃CHO/dil. NaOH, Δ then H₂/Pd (viii) HCN then H₃O⁺ (ix) HNO₃/H₂SO₄ then B₂H₆."
+  ],
+  "flowchart": {
+   "title": "Exercise 8.13: which test?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Pair of compounds",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "One is an aldehyde?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Tollens' test",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "One has CH₃CO–?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Iodoform test",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "NaHCO₃ test (–COOH)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Exercise 8.13: chemical tests",
+    "box_2d": [
+     554,
+     140,
+     627,
+     930
+    ],
+    "model": "carbonyl",
+    "scene": "tests-tollens",
+    "description": "Distinguish pairs of compounds with Tollens', iodoform and NaHCO₃ tests.",
+    "labels": []
+   }
+  ],
+  "page_no": 256
+ }
+}

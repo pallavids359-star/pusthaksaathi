@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p13-fig2",
+ "name": "Fig. 6.17(b) v = ω × r",
+ "fingerprint": {
+  "sha": "6667f7a96b77c250f45d5e43cb8350aaff3cd4bd9157f8aa6fca24e302168fe1",
+  "dhash": "0338000001b80000049c00004c4800006b280000318c826419ac8124492806a06638166436a80b20300805a01bf800a0b6e9e0c1c3e9df402ff9cfc33ff9ef67bff9ffc1c3bbfc903edbc1200388024010080c80004819000008b200000968000008ca0000098000001b2800000a40000038800000b900000018000000080000",
+  "aspect": 1.233
+ },
+ "image": "phy11-ch6-rotation-p13-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.17(b) v = ω × r",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.6 · p. 104",
+  "content_type": "diagram",
+  "summary": "ω along the fixed axis; v is perpendicular to ω and r, tangent to the circle.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.17(b) v = ω × r",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-vector",
+    "description": "ω along the fixed axis; v is perpendicular to ω and r, tangent to the circle.",
+    "labels": []
+   }
+  ]
+ }
+}

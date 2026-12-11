@@ -1,0 +1,55 @@
+{
+ "id": "chem11-unit2-atom-p35-fig1",
+ "name": "Orbital diagrams of Li to Ne",
+ "fingerprint": {
+  "sha": "8ee6937aea9d131ff6cf132152e59c23f2f59187e83ec586c4281a8fbd8772b2",
+  "dhash": "6a54d4a5699684216cd494a5e84cd00068f694a109b28421acd094a5e24ccc2169f6b4a56992b4a56c54d4616a54f5a54992b5a16cf4b4a5764cc8426a74f5ad49b2b5ad6c50f4a5764cda5268f4a5ad6992b5ad6c50f4a56244cc2569b2a5256dd2b5a5e64cd4e76a54e52d29b2a5ac2cd2b5a4624ccc63083001002c328180",
+  "aspect": 1.34
+ },
+ "image": "chem11-unit2-atom-p35-fig1.jpg",
+ "result": {
+  "title": "Orbital diagrams of Li to Ne",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.4–2.6.5 · p. 63",
+  "content_type": "diagram",
+  "summary": "Boxes for 1s, 2s and the three 2p orbitals with arrows showing electrons for Li, Be, B, C, N, O, F and Ne.",
+  "key_points": [
+   "1s: Always full from He on",
+   "2s: Fills at Li and Be",
+   "2p: Fills B to Ne, singly first"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Orbital diagrams of Li to Ne",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "Boxes for 1s, 2s and the three 2p orbitals with arrows showing electrons for Li, Be, B, C, N, O, F and Ne.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "Always full from He on"
+     },
+     {
+      "name": "2s",
+      "description": "Fills at Li and Be"
+     },
+     {
+      "name": "2p",
+      "description": "Fills B to Ne, singly first"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "chem11-unit2-atom-p03",
+ "name": "Structure of Atom p.31",
+ "fingerprint": {
+  "sha": "33590787eea898acdff6f54ec8ac0c153fce17b98bd292add5275627bc4195e3",
+  "dhash": "490a9945c56ca526c95234b864b06ce49298d98a5934cb26596cca626c3a994354c2d54c9354c62844b6c4e29c62e3803124a28676acce155348f2cb5258d4c9d2b0d331d598a63045927713ca68b9c31c8f87a01ccc0ea45e6c66a459cce324191f33c00023d3800004f020318c0c201088a100000000000006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p03.jpg",
+ "result": {
+  "title": "Charge-to-mass ratio and charge of the electron",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1.1–2.1.3 · p. 31",
+  "content_type": "both",
+  "summary": "Cathode ray properties do not depend on the electrodes or the gas, so electrons are in all atoms. Thomson measured e/mₑ and Millikan measured e, which together give the electron's mass.",
+  "key_points": [
+   "Characteristics of cathode rays do not depend on the electrode material or the gas → electrons are basic constituents of all atoms.",
+   "J. J. Thomson (1897) applied electric and magnetic fields perpendicular to each other and to the electron path (Fig. 2.2).",
+   "Electric field only → electrons hit point A; magnetic field only → point C; balanced fields → back to point B.",
+   "Deflection increases with the magnitude of charge, decreases with mass, and increases with field strength (or voltage).",
+   "e/mₑ = 1.758820 × 10¹¹ C kg⁻¹ (Eq. 2.1).",
+   "Millikan's oil drop experiment (1906–14): charge on the electron = −1.6 × 10⁻¹⁹ C (accepted value −1.602176 × 10⁻¹⁹ C).",
+   "mₑ = e / (e/mₑ) = 9.1094 × 10⁻³¹ kg (Eq. 2.2)."
+  ],
+  "flowchart": {
+   "title": "Finding the mass of an electron",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Thomson: balance E and B fields",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "e/mₑ = 1.758820 × 10¹¹ C/kg",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Millikan: oil drop experiment",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "e = 1.602176 × 10⁻¹⁹ C",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "mₑ = e ÷ (e/mₑ)",
+     "kind": "step"
+    },
+    {
+     "id": "5",
+     "label": "mₑ = 9.1094 × 10⁻³¹ kg",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.2 Apparatus to determine e/mₑ",
+    "box_2d": [
+     646,
+     182,
+     885,
+     951
+    ],
+    "model": "atom",
+    "scene": "cathode-em",
+    "description": "Cathode ray tube with electric plates and a magnet; electrons strike a fluorescent screen at A (electric field), C (magnetic field) or B (balanced).",
+    "labels": [
+     {
+      "name": "Cathode",
+      "description": "Emits electrons"
+     },
+     {
+      "name": "Anode",
+      "description": "Accelerates them"
+     },
+     {
+      "name": "Electric plates",
+      "description": "+ above, − below"
+     },
+     {
+      "name": "Magnet (N, S)",
+      "description": "Magnetic field"
+     },
+     {
+      "name": "A, B, C",
+      "description": "Spots on the fluorescent screen"
+     }
+    ]
+   }
+  ],
+  "page_no": 31
+ }
+}

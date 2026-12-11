@@ -1,0 +1,74 @@
+{
+ "id": "chem11-unit2-atom-p10-fig1",
+ "name": "Fig. 2.7 The electromagnetic spectrum and visible spectrum",
+ "fingerprint": {
+  "sha": "3c6f4ca87ecb05b72e7fb2ff5ac020e233a0fbebaa20839da8b1a3cfec748c48",
+  "dhash": "6ab554a9eaa554a8d34a3a17c34938054b3a1214f7d4b2a8f751a6e8cb7918d4d369184cd56a875b4aab556a56a8554801c7000047a1f00818e43e00107400805a71f1205871f1205831f1205871f1205871f1201871f1201871f1205871f1205871f1205871f5201a4925800ebca30052c32d8052432c8001b0000011c62480",
+  "aspect": 2.178
+ },
+ "image": "chem11-unit2-atom-p10-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.7 The electromagnetic spectrum and visible spectrum",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.1 · p. 38",
+  "content_type": "diagram",
+  "summary": "From γ-rays and X-rays through UV, visible, IR and microwaves to radio waves; the visible spectrum runs from 400 nm (violet) to 750 nm (red).",
+  "key_points": [
+   "γ-rays: Shortest wavelength",
+   "X-rays: Very short wavelength",
+   "UV: Ultraviolet",
+   "Visible: 400–750 nm",
+   "IR: Infrared",
+   "Microwave: Radar"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.7 The electromagnetic spectrum and visible spectrum",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "emwave",
+    "description": "From γ-rays and X-rays through UV, visible, IR and microwaves to radio waves; the visible spectrum runs from 400 nm (violet) to 750 nm (red).",
+    "labels": [
+     {
+      "name": "γ-rays",
+      "description": "Shortest wavelength"
+     },
+     {
+      "name": "X-rays",
+      "description": "Very short wavelength"
+     },
+     {
+      "name": "UV",
+      "description": "Ultraviolet"
+     },
+     {
+      "name": "Visible",
+      "description": "400–750 nm"
+     },
+     {
+      "name": "IR",
+      "description": "Infrared"
+     },
+     {
+      "name": "Microwave",
+      "description": "Radar"
+     },
+     {
+      "name": "Radio waves",
+      "description": "FM, AM, long radio waves"
+     }
+    ]
+   }
+  ]
+ }
+}

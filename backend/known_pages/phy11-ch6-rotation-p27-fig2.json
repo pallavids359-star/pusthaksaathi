@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p27-fig2",
+ "name": "Fig. 6.30 Work done by a force on a rotating body",
+ "fingerprint": {
+  "sha": "d67c029c629d253db154352e92f6ad044771e37437f9e7af79c14136dfbb978b",
+  "dhash": "b20000003a0000001a0200001a0000001a0a40001a0b00001a05a0301a02c0001a0164b41a0060b01a00b0681a0032601a0051d01a0032801a00aa881a005d391a0135201a02c8881a099c201a1633001a4ec6001ab20e801a68a68018d086003bc602041e4002006c400a1473100116300000021aa88c493a5111002b551171",
+  "aspect": 1.509
+ },
+ "image": "phy11-ch6-rotation-p27-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.30 Work done by a force on a rotating body",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.11 · §6.11 · p. 118",
+  "content_type": "diagram",
+  "summary": "Force F₁ at P₁; the particle moves through ds₁ = r₁ dθ about C.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.30 Work done by a force on a rotating body",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "Force F₁ at P₁; the particle moves through ds₁ = r₁ dθ about C.",
+    "labels": []
+   }
+  ]
+ }
+}

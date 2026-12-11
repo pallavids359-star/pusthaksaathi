@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p21-fig2",
+ "name": "Hydrolysis of anhydrides",
+ "fingerprint": {
+  "sha": "afce65bc97a2e5f4efd1a26e3f50362f30932dc2e307116c4d06cc02974f2d05",
+  "dhash": "4164000000e00000e467b800d4eab000d59ab000e60f9000e681000009082000000000012d06da01ae931201e9179200cc0790000000000249111002000000060030000500b0000583319c65b713996e9364d9669324d9668b0188764082001a8600481b080104c92905acc98e05a8f3cc05cce100020024ad034476e8820050",
+  "aspect": 3.804
+ },
+ "image": "chem12-unit8-carbonyl-p21-fig2.jpg",
+ "result": {
+  "title": "Hydrolysis of anhydrides",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 247",
+  "content_type": "diagram",
+  "summary": "Benzoic anhydride → benzoic acid.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Hydrolysis of anhydrides",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-anhydride-hydrolysis",
+    "description": "Benzoic anhydride → benzoic acid.",
+    "labels": []
+   }
+  ]
+ }
+}

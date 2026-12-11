@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p07-fig1",
+ "name": "Fig. 5.5 Magnetic flux through an area element ΔS",
+ "fingerprint": {
+  "sha": "8084dc2ee975d69dd32fe2d96e76d0db88670db9cff57090da67009b31b70f15",
+  "dhash": "800648000002224400066921000adb6c000a96c9000b2493000a58360016da6c002cb2c9002b6c92005a493400b69360016d32c802da6c90039e4da005998c400a683a8016d364002da64900396c92005249b400a69368006d36c000da6c900096c92000259b400069368000d36c000032c90400480000000263b5000175b500",
+  "aspect": 1.222
+ },
+ "image": "phy12-ch5-magnetism-p07-fig1.jpg",
+ "result": {
+  "title": "Fig. 5.5 Magnetic flux through an area element ΔS",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.2 · §5.3 · p. 142",
+  "content_type": "diagram",
+  "summary": "Move a closed surface around a magnet: the lines entering always equal the lines leaving.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.5 Magnetic flux through an area element ΔS",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "gauss",
+    "description": "Move a closed surface around a magnet: the lines entering always equal the lines leaving.",
+    "labels": []
+   }
+  ]
+ }
+}

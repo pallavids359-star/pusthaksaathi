@@ -1,0 +1,121 @@
+{
+ "id": "chem12-unit8-carbonyl-p16",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.242",
+ "fingerprint": {
+  "sha": "ab78cd0cff0cd4455ec6b7aebf461aa330c21bf99dde6f451e08572dccf33419",
+  "dhash": "0f4c65a7036e364ed336335ce3c78334ed432210506436c800e33f100017b00000b69ef8001b0cb001b8cd8000e36310022d28040b903c5235696a5135ea6445015687001c8c03b01ce4c64d0fe9d62d03a28d4a1b26e3a82c169850e636da5060001898c00494e4a9254dd6c12388c4d0019864002400000000902400240000",
+  "aspect": 0.585
+ },
+ "image": "chem12-unit8-carbonyl-p16.jpg",
+ "result": {
+  "title": "Cross aldol condensation and Cannizzaro reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+  "content_type": "both",
+  "summary": "Aldol condensation between two different carbonyl compounds is cross aldol; if both have α-H, four products form. Aldehydes without α-H undergo the Cannizzaro reaction with concentrated alkali: one molecule is reduced to an alcohol, the other oxidised to a carboxylate.",
+  "key_points": [
+   "Cross aldol of ethanal + propanal → but-2-enal and 2-methylpent-2-enal (self) + 2-methylbut-2-enal and pent-2-enal (cross).",
+   "Ketones can be one partner: benzaldehyde + acetophenone (OH⁻, 293 K) → 1,3-diphenylprop-2-en-1-one (benzalacetophenone).",
+   "Cannizzaro: aldehydes with no α-H + concentrated alkali, heat → self oxidation–reduction (disproportionation).",
+   "2 HCHO + conc. KOH → CH₃OH + HCOOK.",
+   "2 C₆H₅CHO + conc. NaOH → C₆H₅CH₂OH + C₆H₅COONa."
+  ],
+  "flowchart": {
+   "title": "Aldol or Cannizzaro?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Aldehyde + base",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Has an α-hydrogen?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Dilute alkali: aldol condensation",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Concentrated alkali: Cannizzaro",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Cross aldol condensation of ethanal and propanal",
+    "box_2d": [
+     175,
+     250,
+     405,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-cross-aldol",
+    "description": "Four products: two self and two cross aldol products.",
+    "labels": []
+   },
+   {
+    "caption": "Cross aldol of benzaldehyde and acetophenone",
+    "box_2d": [
+     475,
+     295,
+     570,
+     960
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-claisen-schmidt",
+    "description": "Gives benzalacetophenone (major product).",
+    "labels": []
+   },
+   {
+    "caption": "Cannizzaro reaction of formaldehyde",
+    "box_2d": [
+     690,
+     215,
+     775,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-cannizzaro",
+    "description": "2 HCHO + conc. KOH → methanol + potassium formate.",
+    "labels": []
+   },
+   {
+    "caption": "Cannizzaro reaction of benzaldehyde",
+    "box_2d": [
+     795,
+     215,
+     860,
+     890
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-cannizzaro-phcho",
+    "description": "2 C₆H₅CHO + conc. NaOH → benzyl alcohol + sodium benzoate.",
+    "labels": []
+   }
+  ],
+  "page_no": 242
+ }
+}

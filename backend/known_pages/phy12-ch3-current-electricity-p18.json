@@ -1,0 +1,129 @@
+{
+ "id": "phy12-ch3-current-electricity-p18",
+ "name": "Current Electricity p.98",
+ "fingerprint": {
+  "sha": "dbdc7779d034bde36e54a7f28ccd0673477410c4a0eb2989e8182f7107bc10d6",
+  "dhash": "18080000990800001ab000005d0820441d8950b01e99d940370dcc401a5994d01099b80014956cb01c5062c83999d2e01b2d98801ca14b101c49860001a2994805b330e805b862e805a88b4805a3864805af0e4805ae4a4805b6da4805a2ca4805a6da4805a6964805a23a4805a65a4805a68c4819a1630819a0600800020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p18.jpg",
+ "result": {
+  "title": "Loop rule; Example 3.5 cube of resistors",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.12 · Example 3.5 · p. 98",
+  "content_type": "both",
+  "summary": "The algebraic sum of potential changes around any closed loop is zero, because potential depends only on position. Example 3.5: a 10 V battery across diagonally opposite corners of a cube of twelve 1 Ω resistors.",
+  "key_points": [
+   "Junction rule follows from no accumulation of charge in steady state (also true at a point on a wire).",
+   "Loop rule: Σ(changes in potential) = 0 around a closed loop.",
+   "Fig. 3.15: at junction a, I₃ = I₁ + I₂; loops ahdcba and ahdefga give −30I₁ − 41I₃ + 45 = 0 and −30I₁ + 21I₂ − 80 = 0.",
+   "Ex 3.5: twelve 1 Ω resistors on cube edges, 10 V across A and C′ (Fig. 3.16).",
+   "By symmetry the three edges from A each carry I; currents split as I/2 at the next corners."
+  ],
+  "flowchart": {
+   "title": "Kirchhoff's two rules",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Junction: Σ I_in = Σ I_out (charge conservation)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Loop: Σ ΔV = 0 (potential depends on position)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Write one equation per unknown",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Solve",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.15 Junction and loop rules",
+    "box_2d": [
+     145,
+     115,
+     310,
+     480
+    ],
+    "model": "physics",
+    "scene": "kirchhoff",
+    "description": "Circuit with 30 Ω, 40 Ω, 1 Ω, 20 Ω resistors and 45 V and 80 V cells; junction a and loops ahdcba, ahdefga.",
+    "labels": [
+     {
+      "name": "a",
+      "description": "Junction: I₃ = I₁ + I₂"
+     },
+     {
+      "name": "h",
+      "description": "Point: same current in and out"
+     },
+     {
+      "name": "45 V, 80 V",
+      "description": "Cells"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 3.16 Cube of twelve 1 Ω resistors",
+    "box_2d": [
+     550,
+     415,
+     855,
+     750
+    ],
+    "model": "physics",
+    "scene": "cube",
+    "description": "Battery E (10 V) across A and C′; currents I, I/2 and 3I marked on the edges.",
+    "labels": [
+     {
+      "name": "A",
+      "description": "Battery corner"
+     },
+     {
+      "name": "C′",
+      "description": "Opposite corner"
+     },
+     {
+      "name": "I",
+      "description": "Edges from A"
+     },
+     {
+      "name": "I/2",
+      "description": "Middle edges"
+     },
+     {
+      "name": "3I",
+      "description": "Total current"
+     }
+    ]
+   }
+  ],
+  "page_no": 98
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "chem11-unit2-atom-p30",
+ "name": "Structure of Atom p.58",
+ "fingerprint": {
+  "sha": "ed6bd2a181cd8a378edcd76ce3b56abdd55d9d15447ce3c9b4d9cbb819038f54",
+  "dhash": "26bc0006864c3870cd8878eca5b4f86c10d83870318839712b2cf46c2a0c746894d089322cccce992d940e49276cef0a849483185256da296a3838582a3af87c3638d9794fcc9a8a2998458084d8c7405ba6d5824a86cc912664cc8b760ad25b4884c90dc4a4cce2ce92aad1ca0aa91501050000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p30.jpg",
+ "result": {
+  "title": "Probability density, boundary surfaces and s/p orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 58",
+  "content_type": "both",
+  "summary": "Charge-cloud diagrams show probability density as dots; boundary surface diagrams enclose about 90% probability and show orbital shapes. s orbitals are spherical; p orbitals have two lobes.",
+  "key_points": [
+   "Charge cloud diagrams: density of dots shows electron probability density (Fig. 2.13a).",
+   "A boundary surface of constant |ψ|² enclosing about 90% probability represents an orbital's shape.",
+   "A 100% boundary is impossible because |ψ|² never becomes exactly zero at a finite distance.",
+   "s orbitals are spherically symmetric; size increases 4s > 3s > 2s > 1s.",
+   "Each 2p orbital has two lobes on either side of a plane through the nucleus (Fig. 2.14)."
+  ],
+  "flowchart": {
+   "title": "Drawing an orbital shape",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Compute |ψ|² everywhere",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Choose surface of constant |ψ|²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Make it enclose ~90% probability",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Boundary surface diagram",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.13 Probability density plots and boundary surfaces of 1s and 2s",
+    "box_2d": [
+     96,
+     513,
+     375,
+     940
+    ],
+    "model": "atom",
+    "scene": "orbitals-1s",
+    "description": "(a) dot-density pictures of 1s and 2s; (b) their spherical boundary surface diagrams.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "Smaller sphere"
+     },
+     {
+      "name": "2s",
+      "description": "Larger sphere with a node"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 2.14 Boundary surface diagrams of the three 2p orbitals",
+    "box_2d": [
+     399,
+     513,
+     670,
+     940
+    ],
+    "model": "atom",
+    "scene": "orbitals-2p",
+    "description": "2pₓ, 2p_y and 2p_z: two lobes each, along the x, y and z axes.",
+    "labels": [
+     {
+      "name": "2pₓ",
+      "description": "Lobes along x"
+     },
+     {
+      "name": "2p_y",
+      "description": "Lobes along y"
+     },
+     {
+      "name": "2p_z",
+      "description": "Lobes along z"
+     }
+    ]
+   }
+  ],
+  "page_no": 58
+ }
+}

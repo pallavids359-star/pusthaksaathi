@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p07-fig1",
+ "name": "Fig 3.6 P(cos x, sin x) on the unit circle",
+ "fingerprint": {
+  "sha": "f5869bbdb00702b63acbec298efd3165a3d8a0a5a4385b615feff18449a563f2",
+  "dhash": "00160000000680000016400000062000000688000062220000be2a400162f10002c660000516ec002b46a6100686a605b486a25014072751244e2325142ca30d148ea20006860e050a46b48005168900038632000062e400016e0800016e200000060000002e80000016000000160000001600000002000000199000001c9000",
+  "aspect": 0.976
+ },
+ "image": "math11-ch3-trigonometry-p07-fig1.jpg",
+ "result": {
+  "title": "Fig 3.6 P(cos x, sin x) on the unit circle",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.1 · §3.3 · p. 49",
+  "content_type": "diagram",
+  "summary": "OM = cos x, MP = sin x.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.6 P(cos x, sin x) on the unit circle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "unit-circle",
+    "description": "OM = cos x, MP = sin x.",
+    "labels": []
+   }
+  ]
+ }
+}

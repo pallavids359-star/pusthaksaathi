@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p20-fig3",
+ "name": "Nitrile → amide → acid",
+ "fingerprint": {
+  "sha": "df531598a677eb9c64051ca1037b345fd8e6f6805097881de37ad6ce1308b2ad",
+  "dhash": "34942000362c2000130c20009a15b0009914b200c914b300b984db009c8c5d2b4db5dd363841dac56bd48cf56434a433243dac00662d0c20362d2c00326400001566000000620000002d0000003500000010000020514808005800009c58ed0cdcba672c5c36672cc20b532e42b81003149908080699c648ae40e8c8f648f488",
+  "aspect": 3.07
+ },
+ "image": "chem12-unit8-carbonyl-p20-fig3.jpg",
+ "result": {
+  "title": "Nitrile → amide → acid",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 246",
+  "content_type": "diagram",
+  "summary": "R–CN → R–CONH₂ → R–COOH.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Nitrile → amide → acid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-nitrile-hydrolysis",
+    "description": "R–CN → R–CONH₂ → R–COOH.",
+    "labels": []
+   }
+  ]
+ }
+}

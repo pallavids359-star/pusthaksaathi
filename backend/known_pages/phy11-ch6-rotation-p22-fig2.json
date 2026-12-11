@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p22-fig2",
+ "name": "Fig. 6.27 Example 6.9: ladder against a wall",
+ "fingerprint": {
+  "sha": "21fd38829d536f7f2330f7c366d8db27af49484be14c773bc7c692a94d43c1d2",
+  "dhash": "000000a0000000a0000260a4000080a0000b24ac000b456c000002a00002052400000a2000002ca0000059200000b2a000d964a00002c8a102d990a000db00a9001690a8486e80a0085280a4cc2680a0c84e00a0499688a05b2680a0524680a0648680a0690680a0600680a4681640a9d99650d8101b2020099239c8059431d8",
+  "aspect": 0.337
+ },
+ "image": "phy11-ch6-rotation-p22-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.27 Example 6.9: ladder against a wall",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · Examples 6.8–6.9 · p. 113",
+  "content_type": "diagram",
+  "summary": "Ladder AB, wall reaction F₁, floor reaction F₂ (N and friction F), weight W at D.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.27 Example 6.9: ladder against a wall",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "lever-ladder",
+    "description": "Ladder AB, wall reaction F₁, floor reaction F₂ (N and friction F), weight W at D.",
+    "labels": []
+   }
+  ]
+ }
+}

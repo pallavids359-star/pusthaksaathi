@@ -1,0 +1,107 @@
+{
+ "id": "chem11-unit2-atom-p34",
+ "name": "Structure of Atom p.62",
+ "fingerprint": {
+  "sha": "583ee965098edcc600088a5245ad8860bd9f278b5cdff9547df32ec0bcf1844b",
+  "dhash": "2800a64c0496d9952948a3345334edad9ab4eccd5aacf2a6d504e9ab6cc4e624ca98d6564cd8ca7981c4e8c0e226c782493ace333006dcd57219f98db438e2ad748191327482a92574b4cdc674a1e54b76a0e6657684c8c43681dd647621e1d77600ccc8680092946531ac536590d46e00024004200000000006800000068000",
+  "aspect": 0.631
+ },
+ "image": "chem11-unit2-atom-p34.jpg",
+ "result": {
+  "title": "Aufbau principle, order of filling and Pauli exclusion",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.4 · p. 62",
+  "content_type": "both",
+  "summary": "In the ground state, orbitals fill in order of increasing energy. Pauli's principle allows at most two electrons per orbital, with opposite spins.",
+  "key_points": [
+   "Aufbau ('building up'): in the ground state, orbitals are filled in order of increasing energy.",
+   "Useful order: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s …",
+   "Fig. 2.17: follow the diagonal arrows from top right to bottom left to remember the order.",
+   "The order is a rough guide; exceptions can occur when orbitals are close in energy.",
+   "Pauli exclusion principle: no two electrons in an atom can have the same set of four quantum numbers.",
+   "Only two electrons can occupy an orbital, and they must have opposite spins.",
+   "Maximum electrons: s 2, p 6, d 10; a shell with principal quantum number n holds 2n²."
+  ],
+  "flowchart": {
+   "title": "Filling electrons",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Take next electron",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Lowest-energy free orbital (aufbau)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Max 2 per orbital, opposite spins (Pauli)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Singly first in equal orbitals (Hund)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Repeat until all placed",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.17 Order of filling of orbitals",
+    "box_2d": [
+     465,
+     180,
+     865,
+     430
+    ],
+    "model": "atom",
+    "scene": "aufbau-26",
+    "description": "Orbitals written in rows (1s; 2s 2p; 3s 3p 3d …) with diagonal arrows giving the filling order.",
+    "labels": [
+     {
+      "name": "1s → 2s → 2p → 3s",
+      "description": "First orbitals"
+     },
+     {
+      "name": "3p → 4s → 3d → 4p",
+      "description": "4s before 3d"
+     },
+     {
+      "name": "5s → 4d → 5p → 6s → 4f",
+      "description": "Later orbitals"
+     }
+    ]
+   }
+  ],
+  "page_no": 62
+ }
+}

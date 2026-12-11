@@ -1,0 +1,136 @@
+{
+ "id": "chem12-unit8-carbonyl-p04",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.230",
+ "fingerprint": {
+  "sha": "70995b79b5594b45bfa41b26b5a80bc2f2abd9a7cb0a169821e3bd48e2e43627",
+  "dhash": "03558d600354cd680060029402c0554000c0d44006488e800748d44e4bd1844a01b52d9963397470ae0b35b0d11fd197c0e09a00c1f09801dc9c388969fa48ac74f19cc1d0c1180151843101e1b838a951103518e1c6384447c43c4145003005d4c8390150443709a16530a150c81c0148c8de519104000410000000000d0000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p04.jpg",
+ "result": {
+  "title": "Table 8.1 Common and IUPAC names",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · Table 8.1 · p. 230",
+  "content_type": "both",
+  "summary": "More IUPAC examples and Table 8.1, which lists the common and IUPAC names of common aldehydes and ketones.",
+  "key_points": [
+   "3-Oxopentanal and 2,4-dimethylpentan-3-one; 4-nitrobenzaldehyde (4-nitrobenzenecarbaldehyde).",
+   "Propane-1,2,3-tricarbaldehyde: when CHO groups are treated alike, name with the parent chain + carbaldehyde.",
+   "HCHO methanal (formaldehyde), CH₃CHO ethanal (acetaldehyde), (CH₃)₂CHCHO 2-methylpropanal (isobutyraldehyde).",
+   "CH₃CH(OCH₃)CHO 2-methoxypropanal; CH₃(CH₂)₃CHO pentanal (valeraldehyde); CH₂=CHCHO prop-2-enal (acrolein).",
+   "Phthaldehyde = benzene-1,2-dicarbaldehyde; m-bromobenzaldehyde = 3-bromobenzaldehyde.",
+   "Ketones: pentan-2-one (methyl n-propyl ketone), 2,4-dimethylpentan-3-one (diisopropyl ketone), 2-methylcyclohexanone, 4-methylpent-3-en-2-one (mesityl oxide)."
+  ],
+  "flowchart": {
+   "title": "Common → IUPAC",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Formaldehyde → methanal",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Acetaldehyde → ethanal",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Acetone → propanone",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Acrolein → prop-2-enal",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Mesityl oxide → 4-methylpent-3-en-2-one",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "IUPAC examples",
+    "box_2d": [
+     96,
+     270,
+     313,
+     900
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "3-Oxopentanal, 2,4-dimethylpentan-3-one, 4-nitrobenzaldehyde and propane-1,2,3-tricarbaldehyde.",
+    "labels": [
+     {
+      "name": "3-Oxopentanal",
+      "description": "Aldehyde + ketone"
+     },
+     {
+      "name": "4-Nitrobenzaldehyde",
+      "description": "NO₂ para to CHO"
+     }
+    ]
+   },
+   {
+    "caption": "Table 8.1 Common and IUPAC names of some aldehydes and ketones",
+    "box_2d": [
+     359,
+     125,
+     877,
+     900
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-table81",
+    "description": "Structures with common and IUPAC names for 9 aldehydes and 4 ketones.",
+    "labels": [
+     {
+      "name": "Methanal",
+      "description": "Formaldehyde"
+     },
+     {
+      "name": "Ethanal",
+      "description": "Acetaldehyde"
+     },
+     {
+      "name": "Prop-2-enal",
+      "description": "Acrolein"
+     },
+     {
+      "name": "Pentan-2-one",
+      "description": "Methyl n-propyl ketone"
+     },
+     {
+      "name": "4-Methylpent-3-en-2-one",
+      "description": "Mesityl oxide"
+     }
+    ]
+   }
+  ],
+  "page_no": 230
+ }
+}

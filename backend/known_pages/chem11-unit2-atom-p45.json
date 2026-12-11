@@ -1,0 +1,68 @@
+{
+ "id": "chem11-unit2-atom-p45",
+ "name": "Structure of Atom p.73",
+ "fingerprint": {
+  "sha": "15ff039d1e0ebf304be60501409e7ae1eefb0cd6ec689dc67fd207b5e438abaf",
+  "dhash": "20000000592488825934000059649d8a694305b266a5223a6a8d4e48619b142765991a0a4089300c000040600001c36000078700000e8c00003a38000070f00002634000060d00000328000000f00000028000000b00000038000000f0000000c00000000000000000000000000000000005000000000000000d0000000d0000",
+  "aspect": 0.541
+ },
+ "image": "chem11-unit2-atom-p45.jpg",
+ "result": {
+  "title": "Exercises 2.62–2.67",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Exercises · p. 73",
+  "content_type": "text",
+  "summary": "Exercises on effective nuclear charge, unpaired electrons and subshell counts. Short answers are below.",
+  "key_points": [
+   "2.63 The 4p electron of bromine experiences the lowest effective nuclear charge (farthest from the nucleus).",
+   "2.64 Larger Z_eff: (i) 2s (ii) 4d (iii) 3p.",
+   "2.65 Si's 3p electron experiences more Z_eff than Al's (higher nuclear charge).",
+   "2.66 Unpaired electrons: P 3, Si 2, Cr 6, Fe 4, Kr 0.",
+   "2.67 (a) n = 4 has 4 subshells (4s, 4p, 4d, 4f) (b) 16 electrons with mₛ = −½."
+  ],
+  "flowchart": {
+   "title": "Counting unpaired electrons",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Write the configuration",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Draw orbital boxes",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Fill singly first (Hund)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Count single arrows",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 73
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "math11-ch3-trigonometry-p04",
+ "name": "Trigonometric Functions p.46",
+ "fingerprint": {
+  "sha": "13cd4d2f7c0d53243a5fac904bf53664d96cda99d33863c61bfa4001e1634da4",
+  "dhash": "40000000000000000000000037000002370000003644b88a3aca5c02324ad4ca3350e50e3ad92a6a346b7526344a559e32522cfa39613472346a70e33644a3053b49ce4905ca6c12367464a336b3a2e536d7000001da580011f9c01231cb2b0035c654db3310545b3cab9536352ac5b23caad532136644c9000000000005a000",
+  "aspect": 0.6
+ },
+ "image": "math11-ch3-trigonometry-p04.jpg",
+ "result": {
+  "title": "Radians and real numbers; degree ↔ radian",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.3–3.2.4 · p. 46",
+  "content_type": "both",
+  "summary": "Wrapping the real number line onto the unit circle matches every real number with a radian measure (Fig 3.5). 2π radian = 360°, so π radian = 180°; 1 radian ≈ 57°16′ and 1° ≈ 0.01746 radian.",
+  "key_points": [
+   "Tangent line PAQ at A; A = 0, AP positive, AQ negative (Fig 3.5).",
+   "Roping AP anticlockwise and AQ clockwise onto the circle: radian measures ↔ real numbers.",
+   "2π radian = 360° ⇒ π radian = 180°.",
+   "1 radian = 180°/π ≈ 57°16′; 1° = π/180 ≈ 0.01746 radian.",
+   "30°, 45°, 60°, 90°, 180°, 270°, 360° = π/6, π/4, π/3, π/2, π, 3π/2, 2π."
+  ],
+  "flowchart": {
+   "title": "Converting",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "π rad = 180°",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Degrees → radians: × π/180",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Radians → degrees: × 180/π",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.5 The real line wrapped on the unit circle",
+    "box_2d": [
+     150,
+     625,
+     440,
+     875
+    ],
+    "model": "maths",
+    "scene": "radian-wrap",
+    "description": "Each real number lands at the point with that arc length.",
+    "labels": []
+   },
+   {
+    "caption": "Table: degree and radian measures",
+    "box_2d": [
+     785,
+     130,
+     878,
+     870
+    ],
+    "model": "maths",
+    "scene": "radian-table",
+    "description": "Common angles in both units.",
+    "labels": []
+   }
+  ],
+  "page_no": 46
+ }
+}

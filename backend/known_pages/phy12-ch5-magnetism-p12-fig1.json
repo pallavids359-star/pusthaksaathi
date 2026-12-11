@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p12-fig1",
+ "name": "Example 5.5 solution",
+ "fingerprint": {
+  "sha": "8480a14a4788d6d81af538ea027dca28eb28d895a51c34105a153b9966ad1f33",
+  "dhash": "2c0000005220008052162d4c755356b055cb52a0212e994c2921902054562000564c8000323160002c6880001952b2003c52b2001c8b0c00253420005234800039242800319256001b492900196529001a945e001a8a23245599d0d354d3549a325312b43465da14329af5633adab553353731a43645b1c2094cca512422208c",
+  "aspect": 1.795
+ },
+ "image": "phy12-ch5-magnetism-p12-fig1.jpg",
+ "result": {
+  "title": "Example 5.5 solution",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.5 · §5.5 · p. 147",
+  "content_type": "diagram",
+  "summary": "H, B, M and the magnetising current for μr = 400, I = 2 A.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.5 solution",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "magnetisation",
+    "description": "H, B, M and the magnetising current for μr = 400, I = 2 A.",
+    "labels": []
+   }
+  ]
+ }
+}

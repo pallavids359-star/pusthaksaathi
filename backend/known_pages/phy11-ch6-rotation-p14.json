@@ -1,0 +1,69 @@
+{
+ "id": "phy11-ch6-rotation-p14",
+ "name": "Systems of Particles and Rotational Motion p.105",
+ "fingerprint": {
+  "sha": "a5814aa27d1c5da039164e25649283097fd011a53de6291325b02094720c8017",
+  "dhash": "9a946b2d9e98ea25ca81f11ba59470033182b5385148f34b492ac24a9960ca51e620cea662a492640b2ce34dc54ee5413324c5c628e4c4aba5a6cc2e1546d86659dae9214a56c6972621d5d4452cd2944cb4d64db4c0d4653b24e8668b84fd97cc4ce6a50cccc5499448d324e404eae4e00ccc51000000002000084000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p14.jpg",
+ "result": {
+  "title": "v = ω × r; angular acceleration; torque",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.6–6.7 · p. 105",
+  "content_type": "text",
+  "summary": "ω × r = ω × CP, whose magnitude is ωr⊥ along the tangent: v = ω × r. Angular acceleration α = dω/dt. To rotate a door, where and how the force is applied matters: the rotational analogue of force is torque.",
+  "key_points": [
+   "ω × OC = 0 (OC along ω), so ω × r = ω × CP, magnitude ωr⊥, along the tangent → v = ω × r (Eq. 6.20).",
+   "v = ω × r also holds for rotation with one point fixed (a top), with r measured from that point.",
+   "For a fixed axis the direction of ω is fixed; only its magnitude can change.",
+   "Angular acceleration α = dω/dt (Eqs. 6.21, 6.22), analogous to a = dv/dt.",
+   "A force on the hinge line cannot rotate a door; a force at right angles at the outer edge is most effective.",
+   "The rotational analogue of force is the moment of force, also called torque or couple."
+  ],
+  "flowchart": {
+   "title": "Linear ↔ rotational",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Displacement s ↔ angle θ",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Velocity v ↔ angular velocity ω",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Acceleration a ↔ angular acceleration α",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Force F ↔ torque τ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 105
+ }
+}

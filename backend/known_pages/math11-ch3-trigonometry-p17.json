@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p17",
+ "name": "Trigonometric Functions p.59",
+ "fingerprint": {
+  "sha": "6f5836e3dbf453aeaa9706ad1206eb280dff277ec7197dc662fca1ac7572780c",
+  "dhash": "0000000500000000000000000000604824966cc824d200000d54c2004a5a0000c7114000d14a4000e2000060661040e06d194380e31b9e00e21e1800423c7000b331c000e3560000c2140000533020004b772000430600000d2a80004cb4000063864270d48aca50f10e2000e10c6400c91c600000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p17.jpg",
+ "result": {
+  "title": "Identities 4–9",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 59",
+  "content_type": "text",
+  "summary": "Since P₁P₃ = P₂P₄, cos(x + y) follows. Replacing y by −y gives cos(x − y). Then cos(π/2 − x) = sin x, sin(π/2 − x) = cos x, and sin(x ± y).",
+  "key_points": [
+   "cos(x − y) = cos x cos y + sin x sin y (Identity 4).",
+   "cos(π/2 − x) = sin x; sin(π/2 − x) = cos x (5, 6).",
+   "sin(x + y) = sin x cos y + cos x sin y (7).",
+   "sin(x − y) = sin x cos y − cos x sin y (8).",
+   "cos(π/2 + x) = −sin x, sin(π/2 + x) = cos x; cos(π − x) = −cos x, sin(π − x) = sin x."
+  ],
+  "flowchart": {
+   "title": "Deriving sin(x + y)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "sin(x + y) = cos(π/2 − (x + y))",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "= cos((π/2 − x) − y)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Use Identity 4",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "= sin x cos y + cos x sin y",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 59
+ }
+}

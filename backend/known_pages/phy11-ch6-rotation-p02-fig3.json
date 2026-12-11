@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p02-fig3",
+ "name": "Fig. 6.3(a) A ceiling fan",
+ "fingerprint": {
+  "sha": "3d0c71be381253e0824c296eafeeb6847a70d210e7723d8637dc3fbd01ba5f19",
+  "dhash": "00b510000001000000251000000510000005100000051000c005100002051000e1051001c045100c80251063800b010fe04604787c1601e087ce0700607c0600020700a800160201002c1000002c908e005890c900f890e800b080310160819c0160230600f00673001886c80020a708001e2030c00b2860400186400002a300",
+  "aspect": 0.746
+ },
+ "image": "phy11-ch6-rotation-p02-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.3(a) A ceiling fan",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 93",
+  "content_type": "diagram",
+  "summary": "Rotation about a fixed vertical axis.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.3(a) A ceiling fan",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-fan",
+    "description": "Rotation about a fixed vertical axis.",
+    "labels": []
+   }
+  ]
+ }
+}

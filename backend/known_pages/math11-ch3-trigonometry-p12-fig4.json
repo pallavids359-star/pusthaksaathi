@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p12-fig4",
+ "name": "Fig 3.11 y = cot x",
+ "fingerprint": {
+  "sha": "18b63411c45aa017e570aa16c4435425d3a7cfd574e8c1e7524bb06ed4fa666c",
+  "dhash": "08062020005000000852b5680c72b4681c72b4681c52b4681c5030681cd030681890b1680ab170684ab131200ab19b246a3489a06b1685b049b332652e60b1651e54d1a02a74c2a90a7442a8087462e8087162e0087062c0087160c0087260c008b060c008b260c00852204000200000007028c00010000000ec2d4802dc4ec8",
+  "aspect": 1.051
+ },
+ "image": "math11-ch3-trigonometry-p12-fig4.jpg",
+ "result": {
+  "title": "Fig 3.11 y = cot x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+  "content_type": "diagram",
+  "summary": "Period π; asymptotes at multiples of π.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.11 y = cot x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-cot",
+    "description": "Period π; asymptotes at multiples of π.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p11-fig1",
+ "name": "Fig 2.11 f(x) = x³",
+ "fingerprint": {
+  "sha": "93fe9095754b296f81be2b18c883b38ecfaaa878d97a74112f765417277722cb",
+  "dhash": "000528002005a0000001ba0000169a0000069200000190000016b0000001b4000006a4000006a0000007a800a806a8050001c000b52da5bdb52d85b5196ca5b280958a060815805b0005a9640059a0720039a9990169a4a000c99ad005c9a924036ba48005999b4039c1a5001a65a400648cd900c60b6800d7042400448e4800",
+  "aspect": 0.925
+ },
+ "image": "math11-ch2-relations-p11-fig1.jpg",
+ "result": {
+  "title": "Fig 2.11 f(x) = x³",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 34",
+  "content_type": "diagram",
+  "summary": "Odd function through the origin.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.11 f(x) = x³",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-cube",
+    "description": "Odd function through the origin.",
+    "labels": []
+   }
+  ]
+ }
+}

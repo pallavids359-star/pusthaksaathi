@@ -1,0 +1,83 @@
+{
+ "id": "phy11-ch6-rotation-p24",
+ "name": "Systems of Particles and Rotational Motion p.115",
+ "fingerprint": {
+  "sha": "0103dc136448e90d29e6b615d061c762969b4a17266ec3801756883f28a9b3ce",
+  "dhash": "6a54ca26e2a4c622f7148a9ccc54d994ec009556c096d209d300c8dc0301aee39305c2460300ea498104baa8d32ca2b1c728cb8d54b4ca44b32a8a42353c9d56846ce884dae4eaadb4c6992ad8ccf87598a4bccd5450e944c260ea683594e0d20624d6b48ea4ce25d298d925a668caa2296ccb4a000100000000000000034000",
+  "aspect": 0.659
+ },
+ "image": "phy11-ch6-rotation-p24.jpg",
+ "result": {
+  "title": "Ring, two masses on a rod; radius of gyration",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.9 · p. 115",
+  "content_type": "both",
+  "summary": "A thin ring rotating about its centre has I = MR². Two masses M/2 on a light rod of length l about the centre: I = Ml²/4. Any I can be written Mk², where k is the radius of gyration. Flywheels use a large I to smooth motion.",
+  "key_points": [
+   "Ring: every element at distance R, speed Rω → K = ½MR²ω² → I = MR².",
+   "Fig. 6.28: each mass M/2 at l/2 → I = 2(M/2)(l/2)² = Ml²/4.",
+   "I is a measure of rotational inertia; it depends on mass, shape, size, mass distribution and the axis.",
+   "Radius of gyration: I = Mk² — the distance at which all the mass would give the same I.",
+   "Rod about the perpendicular axis at its midpoint: k = L/√12; disc about a diameter: k = R/2.",
+   "Dimensions ML², unit kg m². Flywheels resist sudden changes of speed in engines."
+  ],
+  "flowchart": {
+   "title": "Radius of gyration",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find I about the axis",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "I = Mk²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "k = √(I/M)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Point mass M at k has the same I",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.28 Two masses on a light rod rotating about its centre",
+    "box_2d": [
+     288,
+     130,
+     465,
+     465
+    ],
+    "model": "rotation",
+    "scene": "inertia-dumbbell",
+    "description": "Masses M/2 at ±l/2; I = Ml²/4.",
+    "labels": []
+   }
+  ],
+  "page_no": 115
+ }
+}

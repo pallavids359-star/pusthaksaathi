@@ -1,0 +1,68 @@
+{
+ "id": "phy12-ch3-current-electricity-p24",
+ "name": "Current Electricity p.104",
+ "fingerprint": {
+  "sha": "7378071a5e548f0e2fd92789f1a574148962d91ddec1d9fecad56c495f23d2af",
+  "dhash": "18080000990800001a3000005d4800001d88000003ba450007bc252007bc8da007be810007b8bb4007b9155003b890e01b2221803a4cee703d164f003c170d403d170f403c9647c03c1787903c064fd03c164f803a1647d03c164e503d1607803c968e901b164f100061d8901179c8a0017a2680197894501978903000020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p24.jpg",
+ "result": {
+  "title": "Summary (12–13), quantities and points to ponder",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Summary · Points to Ponder · p. 104",
+  "content_type": "text",
+  "summary": "Kirchhoff's rules and the Wheatstone bridge null condition close the summary. A table lists symbols, dimensions and SI units. Current is a scalar even though drawn with an arrow.",
+  "key_points": [
+   "12. Junction rule: currents in = currents out; loop rule: Σ potential changes around a loop = 0.",
+   "13. Wheatstone bridge null point: R₁/R₂ = R₃/R₄.",
+   "Units: I in A (SI base unit); V and ε in V; R in Ω; ρ in Ω m; σ in S; E in V m⁻¹; v_d in m s⁻¹; τ in s; j in A m⁻²; μ in m² V⁻¹ s⁻¹.",
+   "Dimensions: R [M L² T⁻³ A⁻²], ρ [M L³ T⁻³ A⁻²], μ [M⁻¹ T² A].",
+   "Point 1: current is a scalar; I = j · ΔS (scalar product of two vectors)."
+  ],
+  "flowchart": {
+   "title": "Units check",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "V = IR → Ω = V/A",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "ρ = RA/l → Ω m",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "σ = 1/ρ → S/m",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "μ = v_d/E → m²/(V s)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 104
+ }
+}

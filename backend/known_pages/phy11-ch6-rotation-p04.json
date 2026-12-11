@@ -1,0 +1,109 @@
+{
+ "id": "phy11-ch6-rotation-p04",
+ "name": "Systems of Particles and Rotational Motion p.95",
+ "fingerprint": {
+  "sha": "c2116bdb6093ee122de8f65f93d6d670a79b6901628f3a3f9f80003c6a2ec26e",
+  "dhash": "249c848549a4f8149294d32da824c1c91ce8a1199d2ccf59d9ace2c5d274ecaa0e01d2579650d11c8031e6f80118d6b15954cb0a9c01e70a0706ae35d6069818c078a32c805cc6b562c6d22558aa2444584c20012ad035801d80e4924508e492229620a05d6823004b642304ce48fcd0d7189d71000100000000001000034000",
+  "aspect": 0.659
+ },
+ "image": "phy11-ch6-rotation-p04.jpg",
+ "result": {
+  "title": "Translation plus rotation; centre of mass of two particles",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1–6.2 · p. 95",
+  "content_type": "both",
+  "summary": "A free rigid body moves either in pure translation or in translation plus rotation; a pivoted body only rotates. The centre of mass of two particles is the mass-weighted mean of their positions.",
+  "key_points": [
+   "In more general rotation (top, pedestal fan) one point, not one line, is fixed; the axis always passes through it.",
+   "Rolling = rotation about an axis + translation: the 'something else' is rotation.",
+   "Fig. 6.6(a): pure translation — O and P have the same velocity and OP keeps its orientation (α₁ = α₂ = α₃).",
+   "Fig. 6.6(b): translation + rotation — O and P have different velocities and α changes.",
+   "This chapter considers rotation about a fixed axis only.",
+   "Centre of mass of two particles on the x-axis (Fig. 6.7): see Eq. (6.1) on the next page."
+  ],
+  "flowchart": {
+   "title": "Classifying motion of a rigid body",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Not pivoted: pure translation or translation + rotation",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Pivoted: rotation",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Fixed axis (ceiling fan)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Moving axis (table fan)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.6(a) Pure translation",
+    "box_2d": [
+     315,
+     105,
+     440,
+     440
+    ],
+    "model": "rotation",
+    "scene": "motion-compare",
+    "description": "The orientation of OP stays fixed along trajectory Tr₁.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.6(b) Translation plus rotation",
+    "box_2d": [
+     460,
+     105,
+     605,
+     440
+    ],
+    "model": "rotation",
+    "scene": "motion-compare",
+    "description": "O and P move differently; the body turns as it moves along Tr₂.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.7 Two particles on the x-axis",
+    "box_2d": [
+     630,
+     490,
+     805,
+     825
+    ],
+    "model": "rotation",
+    "scene": "com-two",
+    "description": "Masses m₁, m₂ at x₁, x₂; the centre of mass C is at X.",
+    "labels": []
+   }
+  ],
+  "page_no": 95
+ }
+}

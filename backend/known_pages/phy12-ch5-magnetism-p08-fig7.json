@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig7",
+ "name": "Fig. 5.6(g) Field between pole pieces",
+ "fingerprint": {
+  "sha": "06ed9796ac174a1b882e8f4248c583175c3aa37565f4aed4f526c1ff0b975269",
+  "dhash": "342d8013c0b5923c88b592e6302d84e36000001d4824000540000017400000174000001740000017400000174000001740000017400000174000001740000017400000174000001740000017400000174000001740000017480000052000001db0000072c800006c60000039b80000224405400c1002a000000b1000000b0000",
+  "aspect": 1.301
+ },
+ "image": "phy12-ch5-magnetism-p08-fig7.jpg",
+ "result": {
+  "title": "Fig. 5.6(g) Field between pole pieces",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Wrong: some fringing at the edges is inevitable.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(g) Field between pole pieces",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-g",
+    "description": "Wrong: some fringing at the edges is inevitable.",
+    "labels": []
+   }
+  ]
+ }
+}

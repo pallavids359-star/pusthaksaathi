@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p02-fig2",
+ "name": "Fig 3.3 Angles of 360°, 180°, 270°, 420°, −30°, −420°",
+ "fingerprint": {
+  "sha": "da033379fcd0a91091463e0b0e313607afd83cd46c146b9c2a0cf504002b9658",
+  "dhash": "11818090e7248464428c0180149e4993969a4d8a0634028006940882001802800068028000e0028001d0028005a0028001a0028002c00290160002900e000290390000005a00000036000000b4000000e800000044080020d2000180c15a65cac65da1d2560500d08016416a020b40a0800580b40000c0500002c05800020019",
+  "aspect": 1.722
+ },
+ "image": "math11-ch3-trigonometry-p02-fig2.jpg",
+ "result": {
+  "title": "Fig 3.3 Angles of 360°, 180°, 270°, 420°, −30°, −420°",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2–3.2.1 · p. 44",
+  "content_type": "diagram",
+  "summary": "Positive and negative angles, more than one turn.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.3 Angles of 360°, 180°, 270°, 420°, −30°, −420°",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "angle-units",
+    "description": "Positive and negative angles, more than one turn.",
+    "labels": []
+   }
+  ]
+ }
+}

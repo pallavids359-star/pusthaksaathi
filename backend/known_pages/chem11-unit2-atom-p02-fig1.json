@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p02-fig1",
+ "name": "Fig. 2.1(a) A cathode ray discharge tube",
+ "fingerprint": {
+  "sha": "f58f5b37280a05fea08db237adc010a5ce22ea552da05a011b00bc3ad6157506",
+  "dhash": "005ab900005aa90000010000000d000010070010020b2000580300341b0b80b0a804c1d5aa000065d2008152ba0000738c000143a680008ba0000003a6000003a000004380000003800008c2d0000cc20000048080001480000015800000178000000b0000002ca400000ee02405000800000040654d0a186589695c759b25d8",
+  "aspect": 1.78
+ },
+ "image": "chem11-unit2-atom-p02-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.1(a) A cathode ray discharge tube",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1–2.1.1 · p. 30",
+  "content_type": "diagram",
+  "summary": "Glass tube with a cathode and an anode connected to a high voltage and to a vacuum pump.",
+  "key_points": [
+   "Cathode: Negative electrode",
+   "Anode: Positive electrode",
+   "To vacuum pump: Lowers the gas pressure",
+   "High voltage: Drives the discharge"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.1(a) A cathode ray discharge tube",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "cathode",
+    "description": "Glass tube with a cathode and an anode connected to a high voltage and to a vacuum pump.",
+    "labels": [
+     {
+      "name": "Cathode",
+      "description": "Negative electrode"
+     },
+     {
+      "name": "Anode",
+      "description": "Positive electrode"
+     },
+     {
+      "name": "To vacuum pump",
+      "description": "Lowers the gas pressure"
+     },
+     {
+      "name": "High voltage",
+      "description": "Drives the discharge"
+     }
+    ]
+   }
+  ]
+ }
+}

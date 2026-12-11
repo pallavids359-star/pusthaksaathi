@@ -1,0 +1,86 @@
+{
+ "id": "bio11-ch16-excretory-p03-fig2",
+ "name": "Figure 16.3 Nephron with blood vessels, duct and tubule",
+ "fingerprint": {
+  "sha": "380822acb7e5b2a760627c6e549aa2b32a98fa36d805defb78b71fd1e2da923a",
+  "dhash": "00634ec600eb468a002d960001c39a8000f392000323100003ced20805c2d270003326e900871670000f62b000036a00005b0c6400172ce20ef32ce00e6366600f33068089934600918b46000b0346808ea7c6802f636680082126800c036600044126880169c6a00025860000018680000000003210a094934d8cc994a00ca1",
+  "aspect": 1.291
+ },
+ "image": "bio11-ch16-excretory-p03-fig2.jpg",
+ "result": {
+  "title": "Figure 16.3 Nephron with blood vessels, duct and tubule",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 207",
+  "content_type": "diagram",
+  "summary": "A nephron: glomerulus inside Bowman's capsule, PCT, Henle's loop (descending and ascending limbs), DCT and collecting duct, with the afferent and efferent arterioles and the vasa recta.",
+  "key_points": [
+   "Afferent arteriole: Brings blood to the glomerulus",
+   "Efferent arteriole: Takes blood away",
+   "Glomerulus: Capillary tuft",
+   "Bowman's capsule: Cup around glomerulus",
+   "Proximal convoluted tubule: Main site of reabsorption",
+   "Distal convoluted tubule: Conditional reabsorption"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.3 Nephron with blood vessels, duct and tubule",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "excretory",
+    "scene": "nephron",
+    "description": "A nephron: glomerulus inside Bowman's capsule, PCT, Henle's loop (descending and ascending limbs), DCT and collecting duct, with the afferent and efferent arterioles and the vasa recta.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Brings blood to the glomerulus"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Takes blood away"
+     },
+     {
+      "name": "Glomerulus",
+      "description": "Capillary tuft"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Cup around glomerulus"
+     },
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "Main site of reabsorption"
+     },
+     {
+      "name": "Distal convoluted tubule",
+      "description": "Conditional reabsorption"
+     },
+     {
+      "name": "Descending limb of loop of Henle",
+      "description": "Permeable to water"
+     },
+     {
+      "name": "Ascending limb of loop of Henle",
+      "description": "Impermeable to water"
+     },
+     {
+      "name": "Vasa recta",
+      "description": "U-shaped vessel along the loop"
+     },
+     {
+      "name": "Collecting duct",
+      "description": "Receives many DCTs"
+     }
+    ]
+   }
+  ]
+ }
+}

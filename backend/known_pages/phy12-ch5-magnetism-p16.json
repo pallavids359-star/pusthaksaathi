@@ -1,0 +1,79 @@
+{
+ "id": "phy12-ch5-magnetism-p16",
+ "name": "Magnetism and Matter p.151",
+ "fingerprint": {
+  "sha": "3fa096ade1d97c4cae65c0e92a128a61909593ff6b762adf9960ec7274273eb9",
+  "dhash": "000060030000642200007a8000007e1000006610759276627898184070189c4074183c407618b8507498bc007418b8c07418b8c07098561070189c1074189c40711c3890721c700072ccc8007cc61800796a38007adc28007972c8007933a8007984b0007a0a28007e0b08007cb698007a1468007919e0303820483000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p16.jpg",
+ "result": {
+  "title": "Points to ponder; table of quantities",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Points to Ponder · p. 151",
+  "content_type": "text",
+  "summary": "Technology used magnets long before the science was understood. Monopoles do not exist, so B lines are closed loops. A tiny change in χ (−10⁻⁵ vs +10⁻⁵) separates dia- and paramagnetism. Table of quantities: μ0, B, m, φ_B, M, H, χ, μr, μ.",
+  "key_points": [
+   "Use of magnets predates the scientific understanding (after 1800 AD) by about 2000 years.",
+   "No monopoles: a cut magnet gives two magnets; electric charge exists and is quantised (|e| = 1.6 × 10⁻¹⁹ C).",
+   "Consequence: B lines are continuous closed loops; E lines start on + and end on − charge.",
+   "χ ≈ −10⁻⁵ (dia) vs +10⁻⁵ (para): a tiny difference, radically different behaviour.",
+   "μ0/4π = 10⁻⁷ T m A⁻¹; B in tesla (1 T = 10⁴ G); m in A m²; φ_B in weber (Wb = T m²).",
+   "M and H in A m⁻¹; χ and μr dimensionless; μ in T m A⁻¹ (N A⁻²)."
+  ],
+  "flowchart": {
+   "title": "Units at a glance",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "B: tesla (10⁴ G)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "m: A m²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "φ_B: weber = T m²",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "M, H: A m⁻¹",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "χ, μr: no units",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 151
+ }
+}

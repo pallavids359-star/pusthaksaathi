@@ -1,0 +1,93 @@
+{
+ "id": "phy11-ch6-rotation-p18",
+ "name": "Systems of Particles and Rotational Motion p.109",
+ "fingerprint": {
+  "sha": "452323043aa209e7ab4e1c4fa79cca2a6e81f79e7b3515814a32973c39a68d90",
+  "dhash": "b4a4c26514acac5150c86282203062a7e9c06955c71078accc00a8d56044b70066006706b60ceabd829ee5750a4cd5e1ee28e8cbccb8e213d022ae464946d4da58a0e22b5144ec8da52ac69aaf4acac28ac4eac96d52cd883b4464a62a92ccc9b714ca9546364dc2ca1acdc38928e28cb574c58c000100000544010800034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p18.jpg",
+ "result": {
+  "title": "Example 6.6; equilibrium of a rigid body",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.6 · §6.8 · p. 109",
+  "content_type": "both",
+  "summary": "For a particle moving with constant velocity, l = mvr sin θ = mv(OM) and its direction are fixed, so l is conserved — no external torque. A rigid body is in mechanical equilibrium when both ΣF = 0 and Στ = 0.",
+  "key_points": [
+   "Ex 6.6: OM = r sin θ stays constant along the straight line; l is into the page, unchanged (Fig. 6.19).",
+   "External forces change both the linear momentum (6.17) and, through torque, the angular momentum (6.28b).",
+   "Mechanical equilibrium: no linear and no angular acceleration.",
+   "Translational equilibrium: ΣFᵢ = 0 (6.30a); rotational equilibrium: Στᵢ = 0 (6.30b).",
+   "If ΣF = 0, the rotational condition does not depend on the origin chosen.",
+   "Six scalar conditions: ΣFₓ = ΣF_y = ΣF_z = 0 (6.31a) and Στₓ = Στ_y = Στ_z = 0 (6.31b)."
+  ],
+  "flowchart": {
+   "title": "Is the body in equilibrium?",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Sum all external forces",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "ΣF = 0? (translational)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Sum torques about any point",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Στ = 0? (rotational)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Both → mechanical equilibrium",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.19 Angular momentum of a particle moving in a straight line",
+    "box_2d": [
+     200,
+     135,
+     350,
+     430
+    ],
+    "model": "rotation",
+    "scene": "angmom",
+    "description": "OM = r sin θ is constant, so l = r × mv is constant.",
+    "labels": []
+   }
+  ],
+  "page_no": 109
+ }
+}

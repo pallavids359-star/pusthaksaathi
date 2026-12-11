@@ -1,0 +1,142 @@
+{
+ "id": "chem12-unit8-carbonyl-p06",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.232",
+ "fingerprint": {
+  "sha": "ed140b207a0c509da2888da5cd2d4ef00957d8bf65e3b7962d520aa386fc8d70",
+  "dhash": "07966a2907c6a1910194ed212749a82427db6d25c010056101c1cba003cdc382074003880f7594b007764b3103ea2b040649cd0003772491073810c90ae8a00000c9ca001b47c4a91f30c498029156680396e2280f0ce61816288d463365a650e1932488c5d52ce9058d6d0101ecd65240cd344dc000000080404000001a0000",
+  "aspect": 0.612
+ },
+ "image": "chem12-unit8-carbonyl-p06.jpg",
+ "result": {
+  "title": "Preparation of aldehydes: Rosenmund, Stephen, DIBAL-H",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.1–8.2.2 · p. 232",
+  "content_type": "both",
+  "summary": "Alkynes are hydrated to carbonyl compounds. Aldehydes are made from acyl chlorides by Rosenmund reduction, from nitriles by the Stephen reaction or DIBAL-H, and from esters by DIBAL-H.",
+  "key_points": [
+   "Hydration of alkynes: ethyne + H₂O (H₂SO₄, HgSO₄) → acetaldehyde; all other alkynes give ketones.",
+   "Rosenmund reduction: acyl chloride + H₂ over Pd–BaSO₄ → aldehyde (e.g. benzoyl chloride → benzaldehyde).",
+   "Stephen reaction: RCN + SnCl₂ + HCl → RCH=NH (imine) → hydrolysis → RCHO.",
+   "DIBAL-H [AlH(i-Bu)₂] reduces nitriles selectively to imines, then H₂O gives aldehydes; a C=C bond is not affected.",
+   "Esters are also reduced to aldehydes with DIBAL-H: CH₃(CH₂)₉COOC₂H₅ → CH₃(CH₂)₉CHO.",
+   "Aromatic aldehydes come from aromatic hydrocarbons (next page)."
+  ],
+  "flowchart": {
+   "title": "Which method for an aldehyde?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Starting compound",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Acyl chloride?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Rosenmund: H₂, Pd–BaSO₄",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Nitrile?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Stephen (SnCl₂/HCl) or DIBAL-H, then H₂O",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Ester: DIBAL-H, then H₂O",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Rosenmund reduction",
+    "box_2d": [
+     240,
+     330,
+     340,
+     895
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-rosenmund",
+    "description": "Benzoyl chloride + H₂ over Pd–BaSO₄ → benzaldehyde.",
+    "labels": []
+   },
+   {
+    "caption": "Stephen reaction",
+    "box_2d": [
+     415,
+     330,
+     445,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-stephen",
+    "description": "RCN + SnCl₂ + HCl → RCH=NH → RCHO.",
+    "labels": []
+   },
+   {
+    "caption": "Nitrile → aldehyde with DIBAL-H",
+    "box_2d": [
+     528,
+     300,
+     600,
+     905
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-dibal-nitrile",
+    "description": "R–CN → R–CHO; CH₃CH=CHCH₂CH₂CN → CH₃CH=CHCH₂CH₂CHO.",
+    "labels": []
+   },
+   {
+    "caption": "Ester → aldehyde with DIBAL-H",
+    "box_2d": [
+     624,
+     330,
+     684,
+     905
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-dibal-ester",
+    "description": "CH₃(CH₂)₉COOC₂H₅ → CH₃(CH₂)₉CHO.",
+    "labels": []
+   }
+  ],
+  "page_no": 232
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p31-fig1",
+ "name": "Answers to Intext 8.1 structures",
+ "fingerprint": {
+  "sha": "4644fbc9047419724ab87b2a3ee07b7fba0a1e8fb14bd01aa6b6165df918add6",
+  "dhash": "16a680041622000c9731000c21a4002401a4000434a00135b4d805b5b4d805b126c8010801a0002505948000059480030194800b05940003018400032c97018324d105b5b49905b4200801ba05040000020000a01e400006290000000b40001661e000a66364000d690005a80e0005b82200058d0a00000d0b0000950b000016",
+  "aspect": 2.124
+ },
+ "image": "chem12-unit8-carbonyl-p31-fig1.jpg",
+ "result": {
+  "title": "Answers to Intext 8.1 structures",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Exercises · p. 257",
+  "content_type": "diagram",
+  "summary": "Structures of the intext 8.1 compounds.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Answers to Intext 8.1 structures",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "Structures of the intext 8.1 compounds.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p12-fig2",
+ "name": "Fig 2.13 f(x) = |x|",
+ "fingerprint": {
+  "sha": "d393ce007345c7dcbe466417c1bc40186b52aa157cc68e72d7072377072a07d3",
+  "dhash": "3ec520001305200069012020a60721488b562290d1a1252022d72a40814f248080a72900005312000029240050162800000300004b6924947249949132c924904001080432d5249000054800000500000005480000050000000528000005080000050000000520000001000000166400000c640000000000000ca000000e2400",
+  "aspect": 0.821
+ },
+ "image": "math11-ch2-relations-p12-fig2.jpg",
+ "result": {
+  "title": "Fig 2.13 f(x) = |x|",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 35",
+  "content_type": "diagram",
+  "summary": "Modulus function.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.13 f(x) = |x|",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-modulus",
+    "description": "Modulus function.",
+    "labels": []
+   }
+  ]
+ }
+}

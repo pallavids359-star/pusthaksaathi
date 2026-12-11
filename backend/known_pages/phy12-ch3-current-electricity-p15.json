@@ -1,0 +1,95 @@
+{
+ "id": "phy12-ch3-current-electricity-p15",
+ "name": "Current Electricity p.95",
+ "fingerprint": {
+  "sha": "ac194f6d834ed32675ded7e3cad84322ab7c64b1b6ad1ffed0580b6a7d6d7331",
+  "dhash": "00006003000060020000664005006f3012006d203000080014842c0073ad2000658b800064cb04006a74484067640860052381c034aa0b003025880034d3980079b3380078b860007ad8c8006a6690003d4e0800711c000035400c007260d8007c1500001f154c0077250c0074680c0078480c007016ac3071555830649b1800",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p15.jpg",
+ "result": {
+  "title": "Maximum current; cells in series",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.10–3.11 · p. 95",
+  "content_type": "both",
+  "summary": "Combining V = IR with V = ε − Ir gives I = ε/(R + r). Two cells in series add their emfs and internal resistances.",
+  "key_points": [
+   "IR = ε − Ir, so I = ε/(R + r) (Eq. 3.40).",
+   "Maximum current I_max = ε/r for R = 0; cells are usually limited to much less to avoid damage.",
+   "Fig. 3.13: cells ε₁, r₁ and ε₂, r₂ in series between A and C.",
+   "V_AB = ε₁ − Ir₁, V_BC = ε₂ − Ir₂, so V_AC = (ε₁ + ε₂) − I(r₁ + r₂) (Eq. 3.43).",
+   "Equivalent cell: ε_eq = ε₁ + ε₂ (3.45), r_eq = r₁ + r₂ (3.46)."
+  ],
+  "flowchart": {
+   "title": "Cells in series",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Join − of first to + of second",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "V_AC = (ε₁+ε₂) − I(r₁+r₂)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "ε_eq = ε₁ + ε₂",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "r_eq = r₁ + r₂",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.13 Two cells in series",
+    "box_2d": [
+     350,
+     105,
+     460,
+     690
+    ],
+    "model": "physics",
+    "scene": "cells",
+    "description": "Cells ε₁ (r₁) and ε₂ (r₂) between A and C replaced by one cell ε_eq, r_eq.",
+    "labels": [
+     {
+      "name": "ε₁, r₁",
+      "description": "First cell"
+     },
+     {
+      "name": "ε₂, r₂",
+      "description": "Second cell"
+     },
+     {
+      "name": "ε_eq, r_eq",
+      "description": "Equivalent cell"
+     }
+    ]
+   }
+  ],
+  "page_no": 95
+ }
+}

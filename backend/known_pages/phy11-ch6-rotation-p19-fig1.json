@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p19-fig1",
+ "name": "Fig. 6.20(b) A couple on a rod",
+ "fingerprint": {
+  "sha": "a9a6b181fe84404d313eed9e3abb34e08f45dd691a733b74ae16fc801da4601c",
+  "dhash": "0000000c0000000e0000000300000001000000140000001400000014000000000000001400000014008002140000001460d0021400800204a292c616e8652108e88522084005200040030000400300004001000040000000480100004000000000000000480000004800000040000000400000000000000080000000c8001000",
+  "aspect": 2.11
+ },
+ "image": "phy11-ch6-rotation-p19-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.20(b) A couple on a rod",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8 · p. 110",
+  "content_type": "diagram",
+  "summary": "Equal and opposite forces at A and B: rotation without translation.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.20(b) A couple on a rod",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "couple-b",
+    "description": "Equal and opposite forces at A and B: rotation without translation.",
+    "labels": []
+   }
+  ]
+ }
+}

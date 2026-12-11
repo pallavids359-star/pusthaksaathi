@@ -1,0 +1,60 @@
+{
+ "id": "bio11-ch16-excretory-p04-fig1",
+ "name": "Figure 16.4 Malpighian body (renal corpuscle)",
+ "fingerprint": {
+  "sha": "2d28ec98af3556b676b381cbdf605b414bc8f63f9538a87228529977c86c6c7e",
+  "dhash": "0f2d900003ca80402c8060002c1300c43f04e4e407a3c04c09d30adc06ea08000068404005ec30d40b6e097c16d304742da4b2002f0cd2400b4d72401ac932405b2cb2405acd52401b6926402d8544802ce50c80166939000b1ee20005e184a0027d0000011e24a0002e07a0002e32b4044e36a800000000054454a3c5597536",
+  "aspect": 0.922
+ },
+ "image": "bio11-ch16-excretory-p04-fig1.jpg",
+ "result": {
+  "title": "Figure 16.4 Malpighian body (renal corpuscle)",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1–16.2 · p. 208",
+  "content_type": "diagram",
+  "summary": "The glomerulus, fed by a wide afferent arteriole and drained by a narrower efferent arteriole, sits inside the double-walled Bowman's capsule, which leads into the proximal convoluted tubule.",
+  "key_points": [
+   "Afferent arteriole: Wider vessel bringing blood in",
+   "Efferent arteriole: Narrower vessel taking blood out",
+   "Bowman's capsule: Double-walled cup",
+   "Proximal convoluted tubule: Carries the filtrate onward"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.4 Malpighian body (renal corpuscle)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "excretory",
+    "scene": "corpuscle",
+    "description": "The glomerulus, fed by a wide afferent arteriole and drained by a narrower efferent arteriole, sits inside the double-walled Bowman's capsule, which leads into the proximal convoluted tubule.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Wider vessel bringing blood in"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Narrower vessel taking blood out"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Double-walled cup"
+     },
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "Carries the filtrate onward"
+     }
+    ]
+   }
+  ]
+ }
+}

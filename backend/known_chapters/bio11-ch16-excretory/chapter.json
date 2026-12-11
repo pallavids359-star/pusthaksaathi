@@ -1,0 +1,1504 @@
+{
+ "id": "bio11-ch16-excretory",
+ "name": "Biology XI · Ch. 16 Excretory Products and their Elimination",
+ "title": "Excretory Products and their Elimination",
+ "subject": "Biology",
+ "class": "XI",
+ "chapter_no": 16,
+ "summary": "Animals remove nitrogenous wastes as ammonia, urea or uric acid depending on water availability. In humans, a pair of kidneys made of about a million nephrons each forms urine by glomerular filtration, reabsorption and secretion; Henle's loop and the vasa recta concentrate it by a counter-current mechanism. Hormones (ADH, renin–angiotensin–aldosterone, ANF) regulate the kidneys, urine is released by the micturition reflex, and lungs, liver and skin also help excretion.",
+ "key_points": [
+  "Ammonia (ammonotelic) → urea (ureotelic) → uric acid (uricotelic): decreasing toxicity and water needed.",
+  "Human excretory system: kidneys, ureters, urinary bladder, urethra.",
+  "Nephron = glomerulus + renal tubule (Bowman's capsule, PCT, Henle's loop, DCT) → collecting duct.",
+  "Urine formation: filtration (GFR 125 ml/min, 180 L/day), reabsorption (~99%), secretion (H⁺, K⁺, NH₃).",
+  "Counter-current mechanism keeps a 300 → 1200 mOsmol L⁻¹ medullary gradient → urine up to 4× concentrated.",
+  "Regulation: ADH (hypothalamus), renin–angiotensin (JGA), ANF (heart).",
+  "Disorders: uremia (haemodialysis, transplantation), renal calculi, glomerulonephritis."
+ ],
+ "flowchart": {
+  "title": "Chapter 16 at a glance",
+  "nodes": [
+   {
+    "id": "a",
+    "label": "Nitrogenous wastes formed",
+    "kind": "start"
+   },
+   {
+    "id": "b",
+    "label": "Kidneys filter blood (glomerulus)",
+    "kind": "step"
+   },
+   {
+    "id": "c",
+    "label": "Reabsorption and secretion in tubule",
+    "kind": "step"
+   },
+   {
+    "id": "d",
+    "label": "Counter current concentrates urine",
+    "kind": "step"
+   },
+   {
+    "id": "e",
+    "label": "Hormones regulate (ADH, renin, ANF)",
+    "kind": "step"
+   },
+   {
+    "id": "f",
+    "label": "Urine stored in bladder",
+    "kind": "step"
+   },
+   {
+    "id": "g",
+    "label": "Micturition reflex",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "a",
+    "to": "b",
+    "label": ""
+   },
+   {
+    "from": "b",
+    "to": "c",
+    "label": ""
+   },
+   {
+    "from": "c",
+    "to": "d",
+    "label": ""
+   },
+   {
+    "from": "e",
+    "to": "c",
+    "label": ""
+   },
+   {
+    "from": "d",
+    "to": "f",
+    "label": ""
+   },
+   {
+    "from": "f",
+    "to": "g",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Nitrogenous wastes: ammonotelism, ureotelism, uricotelism",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · p. 205",
+   "content_type": "text",
+   "summary": "Animals accumulate wastes such as ammonia, urea, uric acid, CO₂, water and ions, which must be removed. The form of nitrogenous waste an animal excretes depends mainly on how much water it can afford to lose.",
+   "key_points": [
+    "Animals accumulate ammonia, urea, uric acid, CO₂, water and ions (Na⁺, K⁺, Cl⁻, phosphate, sulphate) through metabolism or excess ingestion.",
+    "Ammonia, urea and uric acid are the major nitrogenous wastes.",
+    "Ammonia is the most toxic and needs a large amount of water to remove; uric acid is the least toxic and needs the least water.",
+    "Ammonotelism (excreting ammonia): many bony fishes, aquatic amphibians and aquatic insects. Ammonia diffuses out across body surfaces or gills as ammonium ions; kidneys play no significant role.",
+    "Ureotelism (excreting urea): mammals, many terrestrial amphibians and marine fishes. Ammonia is converted to urea in the liver, released into blood and filtered out by the kidneys.",
+    "Some urea may be retained in the kidney matrix to maintain a desired osmolarity.",
+    "Uricotelism (excreting uric acid as pellet or paste): reptiles, birds, land snails and insects, with minimum loss of water.",
+    "Terrestrial adaptation required less toxic wastes (urea, uric acid) to conserve water."
+   ],
+   "flowchart": {
+    "title": "Which nitrogenous waste?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Ammonia formed by metabolism",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Plenty of water available?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Excrete ammonia (ammonotelic)",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Liver converts ammonia to urea",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Some water available?",
+      "kind": "decision"
+     },
+     {
+      "id": "f",
+      "label": "Excrete urea (ureotelic)",
+      "kind": "end"
+     },
+     {
+      "id": "g",
+      "label": "Excrete uric acid (uricotelic)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes: aquatic"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": "Yes: mammals"
+     },
+     {
+      "from": "e",
+      "to": "g",
+      "label": "Very little: birds, reptiles"
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 205
+  },
+  {
+   "title": "Excretory structures and the human excretory system",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 206",
+   "content_type": "both",
+   "summary": "Invertebrates have simple tubular excretory structures while vertebrates have kidneys. In humans the excretory system consists of a pair of kidneys, a pair of ureters, a urinary bladder and a urethra.",
+   "key_points": [
+    "Protonephridia (flame cells): Platyhelminthes (e.g. Planaria), rotifers, some annelids and Amphioxus; mainly for osmoregulation.",
+    "Nephridia: earthworms and other annelids; remove nitrogenous wastes and keep fluid and ionic balance.",
+    "Malpighian tubules: most insects including cockroaches; remove nitrogenous wastes and osmoregulate.",
+    "Antennal glands (green glands): crustaceans such as prawns.",
+    "Human excretory system: a pair of kidneys, one pair of ureters, a urinary bladder and a urethra (Fig. 16.1).",
+    "Kidneys are reddish-brown and bean-shaped, between the last thoracic and third lumbar vertebrae, close to the dorsal inner wall of the abdominal cavity.",
+    "Each adult kidney: 10–12 cm long, 5–7 cm wide, 2–3 cm thick, 120–170 g.",
+    "Hilum: notch on the inner concave surface where ureter, blood vessels and nerves enter; inside it is the renal pelvis with projections called calyces.",
+    "Kidney has a tough outer capsule, an outer cortex and an inner medulla divided into medullary pyramids."
+   ],
+   "flowchart": {
+    "title": "Path of urine in the human excretory system",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Renal artery brings blood to kidney",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Kidney filters blood, forms urine",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Renal pelvis collects urine",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Ureter carries urine down",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Urinary bladder stores urine",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Urethra releases urine",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Figure 16.1 Human urinary system",
+     "box_2d": [
+      506,
+      134,
+      818,
+      524
+     ],
+     "model": "kidneys",
+     "scene": null,
+     "description": "The pair of kidneys with adrenal glands on top, connected to the dorsal aorta (renal artery) and inferior vena cava (renal vein); ureters lead to the urinary bladder and urethra.",
+     "labels": [
+      {
+       "name": "Kidney",
+       "description": "Bean-shaped organ that filters blood"
+      },
+      {
+       "name": "Adrenal gland",
+       "description": "Sits on top of each kidney"
+      },
+      {
+       "name": "Renal artery",
+       "description": "Brings blood from the dorsal aorta"
+      },
+      {
+       "name": "Renal vein",
+       "description": "Returns blood to the inferior vena cava"
+      },
+      {
+       "name": "Ureter",
+       "description": "Carries urine to the bladder"
+      },
+      {
+       "name": "Urinary bladder",
+       "description": "Stores urine"
+      },
+      {
+       "name": "Urethra",
+       "description": "Releases urine"
+      },
+      {
+       "name": "Dorsal aorta",
+       "description": "Main artery"
+      },
+      {
+       "name": "Inferior vena cava",
+       "description": "Main vein"
+      },
+      {
+       "name": "Cortex / Medulla / Pelvis",
+       "description": "Zones seen in the cut kidney"
+      }
+     ]
+    }
+   ],
+   "page_no": 206
+  },
+  {
+   "title": "Kidney structure and the nephron",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 207",
+   "content_type": "both",
+   "summary": "The cortex extends between the medullary pyramids as the Columns of Bertini. Each kidney has nearly one million nephrons, the functional units, each made of a glomerulus and a renal tubule.",
+   "key_points": [
+    "Cortex extends between the medullary pyramids as renal columns called Columns of Bertini (Fig. 16.2).",
+    "Each kidney has nearly one million nephrons, the functional units of the kidney (Fig. 16.3).",
+    "A nephron has two parts: the glomerulus and the renal tubule.",
+    "Glomerulus: a tuft of capillaries formed by the afferent arteriole, a fine branch of the renal artery.",
+    "Blood from the glomerulus is carried away by the efferent arteriole.",
+    "The renal tubule begins with a double-walled cup, Bowman's capsule, which encloses the glomerulus.",
+    "Glomerulus + Bowman's capsule = Malpighian body or renal corpuscle (Fig. 16.4).",
+    "The tubule continues as a highly coiled proximal convoluted tubule (PCT)."
+   ],
+   "flowchart": {
+    "title": "Parts of a nephron",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Nephron (functional unit)",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Glomerulus: tuft of capillaries",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Renal tubule",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Afferent arteriole brings blood in",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Efferent arteriole takes blood out",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Bowman's capsule encloses glomerulus",
+      "kind": "step"
+     },
+     {
+      "id": "g",
+      "label": "Malpighian body (renal corpuscle)",
+      "kind": "end"
+     },
+     {
+      "id": "h",
+      "label": "Continues as PCT",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "f",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "f",
+      "to": "h",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Figure 16.2 Longitudinal section of kidney",
+     "box_2d": [
+      148,
+      476,
+      439,
+      877
+     ],
+     "model": "excretory",
+     "scene": "kidney-ls",
+     "description": "Cut kidney showing the renal capsule, cortex, medullary pyramids, renal columns, calyces and renal pelvis, with the renal artery, renal vein and ureter at the hilum.",
+     "labels": [
+      {
+       "name": "Medullary pyramid",
+       "description": "Conical mass of the medulla"
+      },
+      {
+       "name": "Renal column",
+       "description": "Cortex between pyramids (Bertini)"
+      },
+      {
+       "name": "Calyx",
+       "description": "Receives urine from a pyramid"
+      },
+      {
+       "name": "Renal artery",
+       "description": "Brings blood in"
+      },
+      {
+       "name": "Renal vein",
+       "description": "Takes blood out"
+      },
+      {
+       "name": "Renal pelvis",
+       "description": "Funnel-shaped space"
+      },
+      {
+       "name": "Ureter",
+       "description": "Carries urine away"
+      },
+      {
+       "name": "Cortex",
+       "description": "Outer zone"
+      },
+      {
+       "name": "Renal capsule",
+       "description": "Tough outer layer"
+      }
+     ]
+    },
+    {
+     "caption": "Figure 16.3 Nephron with blood vessels, duct and tubule",
+     "box_2d": [
+      510,
+      118,
+      885,
+      749
+     ],
+     "model": "excretory",
+     "scene": "nephron",
+     "description": "A nephron: glomerulus inside Bowman's capsule, PCT, Henle's loop (descending and ascending limbs), DCT and collecting duct, with the afferent and efferent arterioles and the vasa recta.",
+     "labels": [
+      {
+       "name": "Afferent arteriole",
+       "description": "Brings blood to the glomerulus"
+      },
+      {
+       "name": "Efferent arteriole",
+       "description": "Takes blood away"
+      },
+      {
+       "name": "Glomerulus",
+       "description": "Capillary tuft"
+      },
+      {
+       "name": "Bowman's capsule",
+       "description": "Cup around glomerulus"
+      },
+      {
+       "name": "Proximal convoluted tubule",
+       "description": "Main site of reabsorption"
+      },
+      {
+       "name": "Distal convoluted tubule",
+       "description": "Conditional reabsorption"
+      },
+      {
+       "name": "Descending limb of loop of Henle",
+       "description": "Permeable to water"
+      },
+      {
+       "name": "Ascending limb of loop of Henle",
+       "description": "Impermeable to water"
+      },
+      {
+       "name": "Vasa recta",
+       "description": "U-shaped vessel along the loop"
+      },
+      {
+       "name": "Collecting duct",
+       "description": "Receives many DCTs"
+      }
+     ]
+    }
+   ],
+   "page_no": 207
+  },
+  {
+   "title": "Renal tubule, types of nephrons and glomerular filtration",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1–16.2 · p. 208",
+   "content_type": "both",
+   "summary": "The tubule continues as Henle's loop, DCT and collecting duct. Urine formation involves filtration, reabsorption and secretion; glomerular filtration is an ultrafiltration through three layers.",
+   "key_points": [
+    "Henle's loop is hairpin-shaped with a descending and an ascending limb; the ascending limb continues as the coiled distal convoluted tubule (DCT).",
+    "DCTs of many nephrons open into a collecting duct; collecting ducts open into the renal pelvis through the medullary pyramids in the calyces.",
+    "Malpighian corpuscle, PCT and DCT lie in the cortex; the loop of Henle dips into the medulla.",
+    "Cortical nephrons: short loop of Henle (most nephrons). Juxta medullary nephrons: very long loop running deep into the medulla.",
+    "The efferent arteriole forms the peritubular capillaries; a minute vessel runs parallel to Henle's loop as the U-shaped vasa recta (absent or reduced in cortical nephrons).",
+    "Urine formation = glomerular filtration + reabsorption + secretion.",
+    "Kidneys filter 1100–1200 ml of blood per minute, about 1/5 of the blood pumped by each ventricle per minute.",
+    "Filtration is through 3 layers: glomerular endothelium, basement membrane and Bowman's capsule epithelium; podocytes leave filtration slits (slit pores).",
+    "All plasma constituents except proteins pass into Bowman's capsule, so it is called ultrafiltration."
+   ],
+   "flowchart": {
+    "title": "Path of the filtrate through the nephron",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Glomerulus filters blood",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Bowman's capsule",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Proximal convoluted tubule",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Descending limb of Henle's loop",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Ascending limb of Henle's loop",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Distal convoluted tubule",
+      "kind": "step"
+     },
+     {
+      "id": "g",
+      "label": "Collecting duct",
+      "kind": "step"
+     },
+     {
+      "id": "h",
+      "label": "Renal pelvis (via pyramids and calyces)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "f",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "g",
+      "to": "h",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Figure 16.4 Malpighian body (renal corpuscle)",
+     "box_2d": [
+      144,
+      160,
+      447,
+      535
+     ],
+     "model": "excretory",
+     "scene": "corpuscle",
+     "description": "The glomerulus, fed by a wide afferent arteriole and drained by a narrower efferent arteriole, sits inside the double-walled Bowman's capsule, which leads into the proximal convoluted tubule.",
+     "labels": [
+      {
+       "name": "Afferent arteriole",
+       "description": "Wider vessel bringing blood in"
+      },
+      {
+       "name": "Efferent arteriole",
+       "description": "Narrower vessel taking blood out"
+      },
+      {
+       "name": "Bowman's capsule",
+       "description": "Double-walled cup"
+      },
+      {
+       "name": "Proximal convoluted tubule",
+       "description": "Carries the filtrate onward"
+      }
+     ]
+    }
+   ],
+   "page_no": 208
+  },
+  {
+   "title": "GFR, JGA, reabsorption, secretion and functions of PCT, loop and DCT",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.2–16.3 · p. 209",
+   "content_type": "text",
+   "summary": "The kidneys form about 180 L of filtrate a day but only about 1.5 L of urine, so nearly 99% is reabsorbed. Each segment of the tubule has a specific job in reabsorption and secretion.",
+   "key_points": [
+    "Glomerular filtration rate (GFR): filtrate formed per minute ≈ 125 ml/min, i.e. 180 litres per day.",
+    "Juxtaglomerular apparatus (JGA): special region where the DCT and the afferent arteriole touch. A fall in GFR makes JG cells release renin, which brings GFR back to normal.",
+    "180 L/day filtrate vs 1.5 L/day urine → nearly 99% of the filtrate is reabsorbed by the tubules.",
+    "Glucose, amino acids and Na⁺ are reabsorbed actively; nitrogenous wastes passively; water passively in the initial segments.",
+    "Tubular secretion of H⁺, K⁺ and ammonia keeps ionic and acid–base balance.",
+    "PCT: simple cuboidal brush-border epithelium; reabsorbs nearly all essential nutrients and 70–80% of electrolytes and water; secretes H⁺ and ammonia, absorbs HCO₃⁻.",
+    "Henle's loop: minimum reabsorption in the ascending limb, but keeps the medullary interstitial fluid highly osmolar.",
+    "Descending limb: permeable to water, almost impermeable to electrolytes → filtrate concentrates. Ascending limb: impermeable to water, electrolytes leave → filtrate dilutes.",
+    "DCT: conditional reabsorption of Na⁺ and water; reabsorbs HCO₃⁻; secretes H⁺, K⁺ and NH₃."
+   ],
+   "flowchart": {
+    "title": "Urine formation and GFR control",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Blood reaches glomerulus",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Glomerular filtration: 125 ml/min",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Is GFR falling?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "JG cells release renin",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "GFR back to normal",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Filtrate: 180 L per day",
+      "kind": "step"
+     },
+     {
+      "id": "g",
+      "label": "Reabsorption of ~99%",
+      "kind": "step"
+     },
+     {
+      "id": "h",
+      "label": "Secretion of H⁺, K⁺, NH₃",
+      "kind": "step"
+     },
+     {
+      "id": "i",
+      "label": "Urine: ~1.5 L per day",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "f",
+      "label": "No"
+     },
+     {
+      "from": "f",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "g",
+      "to": "h",
+      "label": ""
+     },
+     {
+      "from": "h",
+      "to": "i",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 209
+  },
+  {
+   "title": "Collecting duct and reabsorption/secretion along the nephron",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.3–16.4 · p. 210",
+   "content_type": "both",
+   "summary": "The collecting duct reabsorbs large amounts of water to make concentrated urine. Figure 16.5 shows which substances are reabsorbed or secreted in each part of the nephron.",
+   "key_points": [
+    "Collecting duct extends from the cortex to the inner medulla.",
+    "Large amounts of water can be reabsorbed here to produce concentrated urine.",
+    "It lets small amounts of urea into the medullary interstitium to keep up the osmolarity.",
+    "It secretes H⁺ and K⁺ to maintain pH and ionic balance of blood.",
+    "Fig. 16.5: PCT reabsorbs HCO₃⁻, NaCl, H₂O, nutrients and K⁺, and secretes H⁺ and NH₃.",
+    "Fig. 16.5: descending limb loses H₂O; ascending limb loses NaCl; urea enters the thin ascending limb.",
+    "Fig. 16.5: DCT reabsorbs NaCl, H₂O and HCO₃⁻ and secretes K⁺ and H⁺; collecting duct loses H₂O and urea.",
+    "Mammals can produce concentrated urine; Henle's loop and vasa recta play a significant role (§16.4).",
+    "Filtrate flows in opposite directions in the two limbs of Henle's loop, forming a counter current."
+   ],
+   "flowchart": {
+    "title": "What each segment does",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "PCT: nutrients, 70–80% water and salts out",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Descending limb: water out → concentrates",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Ascending limb: salts out → dilutes",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "DCT: conditional Na⁺ and water out",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Collecting duct: much water out",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Concentrated urine",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Figure 16.5 Reabsorption and secretion along the nephron",
+     "box_2d": [
+      152,
+      198,
+      658,
+      856
+     ],
+     "model": "excretory",
+     "scene": "reabsorb",
+     "description": "The nephron drawn across the cortex and medulla, with arrows showing substances reabsorbed from (out of) or secreted into each segment.",
+     "labels": [
+      {
+       "name": "Proximal convoluted tubule",
+       "description": "HCO₃⁻, NaCl, H₂O, nutrients, K⁺ out; H⁺, NH₃ in"
+      },
+      {
+       "name": "Distal convoluted tubule",
+       "description": "NaCl, H₂O, HCO₃⁻ out; K⁺, H⁺ in"
+      },
+      {
+       "name": "Descending limb",
+       "description": "H₂O out"
+      },
+      {
+       "name": "Thick ascending limb",
+       "description": "NaCl out"
+      },
+      {
+       "name": "Thin ascending limb",
+       "description": "NaCl out; urea in"
+      },
+      {
+       "name": "Collecting duct",
+       "description": "H₂O and urea out"
+      },
+      {
+       "name": "Cortex",
+       "description": "Upper zone"
+      },
+      {
+       "name": "Medulla",
+       "description": "Lower zone"
+      }
+     ]
+    }
+   ],
+   "page_no": 210
+  },
+  {
+   "title": "Counter-current mechanism",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.4 · p. 211",
+   "content_type": "both",
+   "summary": "Counter-current flow in Henle's loop and the vasa recta keeps the medullary interstitium increasingly concentrated, from 300 mOsmol L⁻¹ in the cortex to about 1200 mOsmol L⁻¹ in the inner medulla.",
+   "key_points": [
+    "Blood also flows in a counter-current pattern in the two limbs of the vasa recta.",
+    "The closeness of Henle's loop and vasa recta and the counter currents keep an increasing osmolarity towards the inner medulla: 300 → about 1200 mOsmol L⁻¹.",
+    "This gradient is mainly caused by NaCl and urea.",
+    "NaCl transported out of the ascending limb is exchanged with the descending limb of the vasa recta, and returned to the interstitium by the ascending vasa recta.",
+    "Small amounts of urea enter the thin ascending limb and are transported back to the interstitium by the collecting tubule.",
+    "This special arrangement and transport is called the counter-current mechanism (Fig. 16.6); it maintains the concentration gradient in the medullary interstitium."
+   ],
+   "flowchart": {
+    "title": "Counter-current mechanism",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Filtrate flows opposite ways in loop limbs",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Ascending limb pumps NaCl out",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Descending vasa recta picks up NaCl",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Ascending vasa recta returns NaCl",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Urea cycles: thin limb ↔ collecting tubule",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Gradient 300 → 1200 mOsmol/L kept",
+      "kind": "step"
+     },
+     {
+      "id": "g",
+      "label": "Water leaves collecting duct",
+      "kind": "step"
+     },
+     {
+      "id": "h",
+      "label": "Concentrated urine",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "f",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "g",
+      "to": "h",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Figure 16.6 Nephron and vasa recta: counter-current mechanism",
+     "box_2d": [
+      363,
+      112,
+      893,
+      818
+     ],
+     "model": "excretory",
+     "scene": "counter",
+     "description": "The vasa recta and a nephron side by side across the cortex, outer and inner medulla, with osmolarity values (300 → 1200 mOsmol L⁻¹) and movements of NaCl, water and urea.",
+     "labels": [
+      {
+       "name": "Afferent arteriole",
+       "description": "Brings blood in"
+      },
+      {
+       "name": "Efferent arteriole",
+       "description": "Leads to the vasa recta"
+      },
+      {
+       "name": "Bowman's capsule",
+       "description": "Starts the tubule"
+      },
+      {
+       "name": "Glomerulus",
+       "description": "Filters blood"
+      },
+      {
+       "name": "Vasa recta",
+       "description": "Counter-current blood flow"
+      },
+      {
+       "name": "Nephron",
+       "description": "Counter-current filtrate flow"
+      },
+      {
+       "name": "300 → 1200 mOsmol L⁻¹",
+       "description": "Medullary gradient"
+      },
+      {
+       "name": "NaCl",
+       "description": "Leaves ascending limb"
+      },
+      {
+       "name": "H₂O",
+       "description": "Leaves descending limb and collecting duct"
+      },
+      {
+       "name": "Urea",
+       "description": "Leaves collecting duct"
+      }
+     ]
+    }
+   ],
+   "page_no": 211
+  },
+  {
+   "title": "Regulation of kidney function",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.4–16.6 · p. 212",
+   "content_type": "text",
+   "summary": "Kidney function is controlled by hormonal feedback involving the hypothalamus (ADH), the JGA (renin–angiotensin) and the heart (ANF).",
+   "key_points": [
+    "The medullary gradient lets water leave the collecting tubule easily; human kidneys make urine nearly four times more concentrated than the initial filtrate.",
+    "Kidney function is regulated by hormonal feedback involving the hypothalamus, JGA and, to some extent, the heart.",
+    "Osmoreceptors respond to changes in blood volume, body fluid volume and ionic concentration.",
+    "Excess fluid loss → osmoreceptors stimulate the hypothalamus → ADH (vasopressin) released from the neurohypophysis → more water reabsorbed from the later parts of the tubule → prevents diuresis.",
+    "More body fluid switches off the osmoreceptors and suppresses ADH (feedback). ADH also constricts blood vessels, raising blood pressure and GFR.",
+    "Renin–angiotensin: a fall in glomerular blood flow/pressure/GFR → JG cells release renin → angiotensinogen → angiotensin I → angiotensin II.",
+    "Angiotensin II is a powerful vasoconstrictor (raises glomerular BP and GFR) and makes the adrenal cortex release aldosterone (Na⁺ and water reabsorption from the distal tubule).",
+    "More blood to the heart's atria → Atrial Natriuretic Factor (ANF) → vasodilation → lower blood pressure; ANF checks the renin–angiotensin mechanism.",
+    "Micturition: urine is stored in the bladder until the CNS gives a voluntary signal, triggered by stretching of the bladder."
+   ],
+   "flowchart": {
+    "title": "Hormonal regulation of the kidney",
+    "nodes": [
+     {
+      "id": "s",
+      "label": "What has changed?",
+      "kind": "decision"
+     },
+     {
+      "id": "a1",
+      "label": "Osmoreceptors → hypothalamus",
+      "kind": "step"
+     },
+     {
+      "id": "a2",
+      "label": "ADH released",
+      "kind": "step"
+     },
+     {
+      "id": "a3",
+      "label": "More water reabsorbed (no diuresis)",
+      "kind": "end"
+     },
+     {
+      "id": "b1",
+      "label": "JG cells release renin",
+      "kind": "step"
+     },
+     {
+      "id": "b2",
+      "label": "Angiotensinogen → angiotensin I → II",
+      "kind": "step"
+     },
+     {
+      "id": "b3",
+      "label": "Vasoconstriction + aldosterone",
+      "kind": "step"
+     },
+     {
+      "id": "b4",
+      "label": "BP and GFR rise",
+      "kind": "end"
+     },
+     {
+      "id": "c1",
+      "label": "Atria release ANF",
+      "kind": "step"
+     },
+     {
+      "id": "c2",
+      "label": "Vasodilation: BP falls",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "a1",
+      "label": "Fluid loss"
+     },
+     {
+      "from": "a1",
+      "to": "a2",
+      "label": ""
+     },
+     {
+      "from": "a2",
+      "to": "a3",
+      "label": ""
+     },
+     {
+      "from": "s",
+      "to": "b1",
+      "label": "GFR falls"
+     },
+     {
+      "from": "b1",
+      "to": "b2",
+      "label": ""
+     },
+     {
+      "from": "b2",
+      "to": "b3",
+      "label": ""
+     },
+     {
+      "from": "b3",
+      "to": "b4",
+      "label": ""
+     },
+     {
+      "from": "s",
+      "to": "c1",
+      "label": "More blood to atria"
+     },
+     {
+      "from": "c1",
+      "to": "c2",
+      "label": ""
+     },
+     {
+      "from": "c2",
+      "to": "b4",
+      "label": "checks"
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 212
+  },
+  {
+   "title": "Micturition, urine, other excretory organs and uremia",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.6–16.8 · p. 213",
+   "content_type": "text",
+   "summary": "Release of urine is a reflex controlled by the CNS. Lungs, liver and skin also help excretion, and kidney failure leads to uremia, treated by haemodialysis.",
+   "key_points": [
+    "Micturition: the CNS sends motor messages that contract the bladder's smooth muscles and relax the urethral sphincter; the neural mechanism is the micturition reflex.",
+    "An adult excretes 1–1.5 litres of urine per day: light yellow, watery, slightly acidic (pH 6.0), with a characteristic odour.",
+    "25–30 g of urea is excreted per day on average.",
+    "Urine analysis helps diagnose disorders: glucose (glycosuria) and ketone bodies (ketonuria) indicate diabetes mellitus.",
+    "Lungs remove about 200 ml CO₂ per minute and significant amounts of water.",
+    "Liver secretes bile containing bilirubin, biliverdin, cholesterol, degraded steroid hormones, vitamins and drugs, which leave with digestive wastes.",
+    "Sweat (NaCl, small amounts of urea, lactic acid) mainly cools the body; sebum (sterols, hydrocarbons, waxes) forms a protective oily covering. Saliva can remove small amounts of nitrogenous waste.",
+    "Uremia: urea accumulates in blood due to kidney malfunction; can lead to kidney failure. Urea is removed by haemodialysis."
+   ],
+   "flowchart": {
+    "title": "Micturition reflex",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Bladder fills with urine",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Bladder wall stretches",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Stretch receptors signal the CNS",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "CNS sends motor messages",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Bladder muscles contract, sphincter relaxes",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Urine released (micturition)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 213
+  },
+  {
+   "title": "Haemodialysis, kidney transplantation and disorders; summary",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · §16.8, Summary · p. 214",
+   "content_type": "text",
+   "summary": "An artificial kidney removes urea from the blood by diffusion through cellophane; kidney transplantation is the ultimate correction of kidney failure. The summary recaps nitrogenous wastes, excretory organs and the nephron.",
+   "key_points": [
+    "Haemodialysis: blood from an artery is mixed with an anticoagulant (heparin) and pumped into a dialysing unit (artificial kidney).",
+    "The unit has a coiled cellophane tube in dialysing fluid with the same composition as plasma, except nitrogenous wastes.",
+    "Wastes diffuse out through the porous cellophane along the concentration gradient; cleared blood gets anti-heparin and returns through a vein.",
+    "Kidney transplantation is the ultimate treatment for acute renal failure; a donor (preferably a close relative) reduces rejection by the immune system.",
+    "Renal calculi: stones of crystallised salts (oxalates etc.) in the kidney. Glomerulonephritis: inflammation of the glomeruli.",
+    "Summary: the type of nitrogenous waste depends mainly on habitat (water availability); excretory organs include protonephridia, nephridia, Malpighian tubules, green glands and kidneys.",
+    "Summary: about 1200 ml of blood is filtered per minute to form 125 ml of filtrate (non-selective filtration by glomerular blood pressure)."
+   ],
+   "flowchart": {
+    "title": "Haemodialysis (artificial kidney)",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Blood drained from an artery",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Heparin added (anticoagulant)",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Through cellophane tube in dialysing fluid",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Nitrogenous wastes diffuse out",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Anti-heparin added",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Clean blood returned through a vein",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 214
+  },
+  {
+   "title": "Summary and exercises 1–7",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · Summary, Exercises · p. 215",
+   "content_type": "text",
+   "summary": "The rest of the summary covers GFR regulation, reabsorption, the counter-current mechanism and micturition, followed by exercises 1–7. Short answers from the chapter are given below.",
+   "key_points": [
+    "JGA regulates GFR; nearly 99% of the filtrate is reabsorbed; PCT is the major site of reabsorption and selective secretion.",
+    "Henle's loop maintains the 300–1200 mOsmol L⁻¹ gradient; DCT and collecting duct reabsorb much water and some electrolytes; H⁺, K⁺ and NH₃ are secreted.",
+    "Filtrate is concentrated about four times (300 → 1200 mOsmol L⁻¹), an excellent way to conserve water.",
+    "Q1 GFR: amount of filtrate formed by the kidneys per minute (≈125 ml/min).",
+    "Q2 Autoregulation of GFR: a fall in GFR activates JG cells → renin → angiotensin II raises glomerular pressure → GFR restored.",
+    "Q3 True/False: (a) True (b) False – ADH increases water reabsorption, making urine concentrated (c) True (d) True (e) True.",
+    "Q7 Match: Ammonotelism – bony fish; Bowman's capsule – renal tubule; Micturition – urinary bladder; Uricotelism – birds; ADH – water reabsorption."
+   ],
+   "flowchart": {
+    "title": "From blood to urine: the whole chapter",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Glomerular filtration",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Reabsorption (~99%)",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Tubular secretion",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Concentration by counter current",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Storage in urinary bladder",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Micturition",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 215
+  },
+  {
+   "title": "Exercises 8–12",
+   "subject": "Biology",
+   "chapter": "Ch. 16 Excretory Products and their Elimination · Exercises · p. 216",
+   "content_type": "text",
+   "summary": "Exercises 8–12 on osmoregulation, nitrogenous wastes, the JGA and naming/filling in key terms. Short answers from the chapter are given below.",
+   "key_points": [
+    "Q8 Osmoregulation: regulation of the ionic and fluid volume (water and salt balance) of body fluids.",
+    "Q9 Terrestrial animals must conserve water; ammonia is very toxic and needs a lot of water to remove, so they excrete less toxic urea or uric acid.",
+    "Q10 JGA: senses a fall in GFR/blood pressure and releases renin (renin–angiotensin–aldosterone), restoring GFR and blood pressure.",
+    "Q11 (a) Amphioxus (b) Columns of Bertini (c) Vasa recta.",
+    "Q12 (a) impermeable; permeable (b) ADH (c) nitrogenous wastes (d) 25–30 g."
+   ],
+   "flowchart": {
+    "title": "Q9: why terrestrial animals are not ammonotelic",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Living on land",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Water must be conserved",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Ammonia: most toxic, needs much water",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Convert to less toxic wastes",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Ureotelic or uricotelic",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 216
+  }
+ ],
+ "fingerprint": {
+  "sha": "9d026ee91d3787c85ab1241c594463a8714e3a79b7515ead3e584a155c885cb3",
+  "text": "excretory products their elimination animals accumulate ammonia urea uric acid carbon dioxide water ions like phosphate sulphate either metabolic activities other means like excess ingestion these substances have removed totally partially this chapter will lear mechanisms elimination these substances with special emphasis common nitrogenous wastes ammonia urea uric acid major forms nitrogenous wastes excreted animals ammonia most toxic form requires large amount water elimination whereas uric acid being least toxic removed with minimum loss water process excreting ammonia ammonotelism many bony fishes aquatic amphibians aquatic insects ammonotelicammonotelicammonotelicammonotelicammonotelic nature ammonia readily soluble generally excreted diffusion across body surfaces through gill surfaces fish ammonium ions kidneys play significant role removal terrestrial adaptation necessitated production lesser toxic nitrogenous wastes like urea uric acid conservation water mammals many terr estrial amphibians marine fishes mainly excrete urea called ureotelic ureotelicureotelic ureotelicureotelic animals ammonia produced metabolism converted into urea liver these animals released into blood which filtered excreted kidneys some amount urea retained kidney matrix some these animals maintain desired osmolarity reptiles birds land snails insects excrete nitrogenous wastes uric acid form pellet paste with minimum loss water called uricotelicuricotelicuricotelicuricotelicuricotelic animals excretory products their elimination chapter human excretory system urine formation function tubules mechanism concentration ofthe filtrate regulation kidney function micturition role other organs excretion disorders excretory system reprint biology survey animal kingdom presents variety excretory structures most invertebrates these structures simple tubular forms whereas vertebrates have complex tubular organs called kidneys some these structures mentioned here protonephridia flame cells excretory structures platyhelminthes flatworms planaria rotifers some annelids cephalochordate amphioxus protonephridia primarily concerned with ionic fluid volume regulation osmoregulation nephridia tubular excretory structures earthworms other annelids nephridia help remove nitrogenous wastes maintain fluid ionic balance malpighian tubules excretory structures most insects including cockroaches malpighian tubules help removal nitrogenous wastes osmoregulation antennal glands green glands perform excretory function crustaceans like prawns human excretory system humans excretory system consists pair kidneys pair ureters urinary bladder urethra figure kidneys reddish brown bean shaped structures situated between levels last thoracic third lumbar vertebra close dorsal inner wall abdominal cavity each kidney adult human measures length width thickness with average weight towards centre inner concave surface kidney notch called hilum through which ureter blood vessels nerves enter inner hilum broad funnel shaped space called renal pelvis with projections called calyces outer layer kidney tough capsule inside kidney there zones outer cortex inner medulla medulla divided into conical masses medullary pyramids projecting"
+ }
+}

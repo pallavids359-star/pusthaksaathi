@@ -1,0 +1,95 @@
+{
+ "id": "math11-ch2-relations-p10",
+ "name": "Relations and Functions p.33",
+ "fingerprint": {
+  "sha": "30c24a2a67dd3dc2bad8f6093c1bed0a58a3e2999959e50f8a7d476fed18af2e",
+  "dhash": "0000000500000000000000000000c4100000d4904b212aa06925241074b35ba06ab20b604c8f1b20a294c9605a164ae019964ec0303527004a555a00691c7880acb4e200e8f31a0083436a30031c26600374000000b40000039c00000d3c10003ba4a00020040000120c800000040000001cc000001ac00000000000001a0000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch2-relations-p10.jpg",
+ "result": {
+  "title": "Polynomial functions; Example 13",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 33",
+  "content_type": "both",
+  "summary": "A polynomial function has non-negative integer powers: x³ − x² + 2 and x⁴ + √2 x are polynomials, x^(2/3) + 2x is not. Example 13: f(x) = x² with domain R and range the non-negative reals (Fig 2.10).",
+  "key_points": [
+   "f(x) = a₀ + a₁x + … + aₙxⁿ, n a non-negative integer.",
+   "h(x) = x^(2/3) + 2x is not a polynomial (fractional power).",
+   "Ex 13 table: x = −4, −3, −2, −1, 0, 1, 2, 3, 4 → 16, 9, 4, 1, 0, 1, 4, 9, 16.",
+   "Domain of f = R; range = {x² : x ∈ R} = [0, ∞).",
+   "The graph of x² is a parabola, symmetric about the y-axis."
+  ],
+  "flowchart": {
+   "title": "Example 13",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Square each x",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Fill the table",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Plot the parabola",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Range: y ≥ 0",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 13 table of f(x) = x²",
+    "box_2d": [
+     405,
+     135,
+     555,
+     790
+    ],
+    "model": "maths",
+    "scene": "fn-square",
+    "description": "x and x² for x = −4 … 4.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 2.10 f(x) = x²",
+    "box_2d": [
+     580,
+     305,
+     875,
+     680
+    ],
+    "model": "maths",
+    "scene": "fn-square",
+    "description": "A parabola opening upwards.",
+    "labels": []
+   }
+  ],
+  "page_no": 33
+ }
+}

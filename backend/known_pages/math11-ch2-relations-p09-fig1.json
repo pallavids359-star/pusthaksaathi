@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p09-fig1",
+ "name": "Fig 2.8 Identity function f(x) = x",
+ "fingerprint": {
+  "sha": "9115d6d2b7328fa4e27a5bd37c9610924973dfd74f061392ae47f8fec2b4593e",
+  "dhash": "00060000000e404000064000002e0048000e00c0002e0b00002e164000022c80002e5900000a2000124e4a48000e800056d25a4856d65a4a34b35a40a4b29a4000662c0002ca990001929202160a28020c8e8c0d390aa256320ab10b0406894c102e6076001a21520066c06c014a813400d90392034cce44032c99200d920d80",
+  "aspect": 0.95
+ },
+ "image": "math11-ch2-relations-p09-fig1.jpg",
+ "result": {
+  "title": "Fig 2.8 Identity function f(x) = x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 32",
+  "content_type": "diagram",
+  "summary": "A line through the origin.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.8 Identity function f(x) = x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-identity",
+    "description": "A line through the origin.",
+    "labels": []
+   }
+  ]
+ }
+}

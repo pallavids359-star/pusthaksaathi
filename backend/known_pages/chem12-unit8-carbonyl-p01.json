@@ -1,0 +1,124 @@
+{
+ "id": "chem12-unit8-carbonyl-p01",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.227",
+ "fingerprint": {
+  "sha": "72efdd737c5e6fb94948a53ba273540b6f77925492ab7c8cffee633f569bfebd",
+  "dhash": "1f1931a02c1911a02f190da01e1c07a000584e40c01c9938605d191a1049c6602ca992e4243e96e0232c638824ad8f30224c8e50298f2db024ab33902629d11024ae91602a4b1752228dd720224dd5302b59335200faca80015a6290030410600e1c30e00c0e3990000512c800030600000e4700000c66000000000000052200",
+  "aspect": 0.792
+ },
+ "image": "chem12-unit8-carbonyl-p01.jpg",
+ "result": {
+  "title": "Aldehydes, ketones and carboxylic acids: introduction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Objectives · p. 227",
+  "content_type": "both",
+  "summary": "This unit studies compounds with the carbon–oxygen double bond (>C=O), the carbonyl group. The family includes aldehydes, ketones, carboxylic acids and their derivatives: acyl halides, amides, esters and anhydrides.",
+  "key_points": [
+   "Carbonyl compounds are found in fabrics, flavourings, plastics and drugs.",
+   "Aldehyde: the carbonyl carbon is bonded to a carbon and a hydrogen (R–CHO). Ketone: it is bonded to two carbons (R–CO–R′).",
+   "Carboxylic acid: the carbonyl carbon carries an –OH group (R–COOH).",
+   "Amide: the carbonyl carbon carries –NH₂ (R–CONH₂). Acyl halide: it carries a halogen (R–COX).",
+   "Esters (R–COOR′) and anhydrides (R–CO–O–CO–R′) are derivatives of carboxylic acids.",
+   "Objectives: nomenclature, structures, preparation, reactions and mechanisms, acidity, and uses."
+  ],
+  "flowchart": {
+   "title": "What is attached to the C=O?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": ">C=O group",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "H and R → aldehyde",
+     "kind": "end"
+    },
+    {
+     "id": "c",
+     "label": "Two R → ketone",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "OH → carboxylic acid",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "NH₂ → amide",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "X → acyl halide",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "General formulas of carbonyl compounds",
+    "box_2d": [
+     705,
+     410,
+     895,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-classes",
+    "description": "Aldehyde, ketone, carboxylic acid, acyl halide and amide, each built on the C=O group.",
+    "labels": [
+     {
+      "name": "Aldehyde",
+      "description": "R–CHO"
+     },
+     {
+      "name": "Ketone",
+      "description": "R–CO–R′"
+     },
+     {
+      "name": "Carboxylic acid",
+      "description": "R–COOH"
+     },
+     {
+      "name": "Acyl halide",
+      "description": "R–COX"
+     },
+     {
+      "name": "Amide",
+      "description": "R–CONH₂"
+     }
+    ]
+   }
+  ],
+  "page_no": 227
+ }
+}

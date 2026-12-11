@@ -1,0 +1,143 @@
+{
+ "id": "bio11-ch16-excretory-p04",
+ "name": "Excretory Products and their Elimination p.208",
+ "fingerprint": {
+  "sha": "49b24cbd9898d66450addb5edefe8e94ac8d181cd354cf9469c40eee14d39572",
+  "dhash": "498092623603652065336b207233cbd0183b64a278135ad0f5036570fd033a9078033290780353901cc36e402cc33840295b4a300c7f65902ebb40900ecb24500d8821300c5891300ca400000dc2a2502d0153000f16e4b01eab8cb03cb64520ecceb5504e65da900e346a902c1066500e254490000640000002200000380000",
+  "aspect": 0.709
+ },
+ "image": "bio11-ch16-excretory-p04.jpg",
+ "result": {
+  "title": "Renal tubule, types of nephrons and glomerular filtration",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1–16.2 · p. 208",
+  "content_type": "both",
+  "summary": "The tubule continues as Henle's loop, DCT and collecting duct. Urine formation involves filtration, reabsorption and secretion; glomerular filtration is an ultrafiltration through three layers.",
+  "key_points": [
+   "Henle's loop is hairpin-shaped with a descending and an ascending limb; the ascending limb continues as the coiled distal convoluted tubule (DCT).",
+   "DCTs of many nephrons open into a collecting duct; collecting ducts open into the renal pelvis through the medullary pyramids in the calyces.",
+   "Malpighian corpuscle, PCT and DCT lie in the cortex; the loop of Henle dips into the medulla.",
+   "Cortical nephrons: short loop of Henle (most nephrons). Juxta medullary nephrons: very long loop running deep into the medulla.",
+   "The efferent arteriole forms the peritubular capillaries; a minute vessel runs parallel to Henle's loop as the U-shaped vasa recta (absent or reduced in cortical nephrons).",
+   "Urine formation = glomerular filtration + reabsorption + secretion.",
+   "Kidneys filter 1100–1200 ml of blood per minute, about 1/5 of the blood pumped by each ventricle per minute.",
+   "Filtration is through 3 layers: glomerular endothelium, basement membrane and Bowman's capsule epithelium; podocytes leave filtration slits (slit pores).",
+   "All plasma constituents except proteins pass into Bowman's capsule, so it is called ultrafiltration."
+  ],
+  "flowchart": {
+   "title": "Path of the filtrate through the nephron",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Glomerulus filters blood",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Bowman's capsule",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Proximal convoluted tubule",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Descending limb of Henle's loop",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Ascending limb of Henle's loop",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Distal convoluted tubule",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Collecting duct",
+     "kind": "step"
+    },
+    {
+     "id": "h",
+     "label": "Renal pelvis (via pyramids and calyces)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.4 Malpighian body (renal corpuscle)",
+    "box_2d": [
+     144,
+     160,
+     447,
+     535
+    ],
+    "model": "excretory",
+    "scene": "corpuscle",
+    "description": "The glomerulus, fed by a wide afferent arteriole and drained by a narrower efferent arteriole, sits inside the double-walled Bowman's capsule, which leads into the proximal convoluted tubule.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Wider vessel bringing blood in"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Narrower vessel taking blood out"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Double-walled cup"
+     },
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "Carries the filtrate onward"
+     }
+    ]
+   }
+  ],
+  "page_no": 208
+ }
+}

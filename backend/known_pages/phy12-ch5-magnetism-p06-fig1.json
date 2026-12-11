@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p06-fig1",
+ "name": "Table 5.1 The dipole analogy",
+ "fingerprint": {
+  "sha": "db1ae5801b476ebd2f3a0793dcbd9ec924e0ed980e201b5cbcc496cc0f5a5a63",
+  "dhash": "804c440280932002809d4682808c4e028032a002800804028016030280163b2e80164b928016c2d28016cbc280161b2e8007231080058368800593642606d3248906a360d9069364d1169364b8a5eb38e4a30bd2d4a352c02aae6a8cf2c30bd0d2c31bd025b7438e90059376ca059364ea45035c9486d3b4ca259360eb259360",
+  "aspect": 3.45
+ },
+ "image": "phy12-ch5-magnetism-p06-fig1.jpg",
+ "result": {
+  "title": "Table 5.1 The dipole analogy",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.4 · Example 5.2 · p. 141",
+  "content_type": "diagram",
+  "summary": "Electric and magnetic dipoles side by side: fields, torque and energy.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 5.1 The dipole analogy",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "analogy",
+    "description": "Electric and magnetic dipoles side by side: fields, torque and energy.",
+    "labels": []
+   }
+  ]
+ }
+}

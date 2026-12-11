@@ -1,0 +1,13 @@
+# secrets
+.env
+*.env
+# dependencies and builds
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# local data
+backend/data/
+*.log

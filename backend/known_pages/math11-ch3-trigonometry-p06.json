@@ -1,0 +1,57 @@
+{
+ "id": "math11-ch3-trigonometry-p06",
+ "name": "Trigonometric Functions p.48",
+ "fingerprint": {
+  "sha": "86839f1dd6daae6892335a83423e7cafd2950b58b8e2714469075e45588fcf49",
+  "dhash": "40000000000000000000000037002000368000003934a1003b24a100312800003922200200f7280035a99d4a3c9994263b5524bc3ca9d2e53a9579803ad4a38801de4f603d9e1c243a9431a439728a800159a000115a50003368d24034904b500388d00033a85200302328002693084c3ce8e6880c24c200000000000001a000",
+  "aspect": 0.597
+ },
+ "image": "math11-ch3-trigonometry-p06.jpg",
+ "result": {
+  "title": "Examples 3–5; Exercise 3.1 Q1",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2 · Exercise 3.1 · p. 48",
+  "content_type": "text",
+  "summary": "Example 3: r = 35.7 cm. Example 4: a 1.5 cm minute hand moves 6.28 cm in 40 minutes. Example 5: equal arcs subtending 65° and 110° give r₁ : r₂ = 22 : 13.",
+  "key_points": [
+   "Ex 3: θ = π/3, r = l/θ = 37.4 × 3 × 7/22 = 35.7 cm.",
+   "Ex 4: 40 min = 2/3 revolution = 4π/3 rad; l = 1.5 × 4π/3 = 2π = 6.28 cm.",
+   "Ex 5: r₁(13π/36) = r₂(22π/36) ⇒ r₁ : r₂ = 22 : 13.",
+   "3.1 Q1: (i) 25° = 5π/36; (ii) −47°30′ = −19π/72; (iii) 240° = 4π/3; (iv) 520° = 26π/9."
+  ],
+  "flowchart": {
+   "title": "Using l = rθ",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Convert θ to radians",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Substitute in l = rθ",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Solve for the unknown",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 48
+ }
+}

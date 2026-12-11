@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch3-current-electricity-p11",
+ "name": "Current Electricity p.91",
+ "fingerprint": {
+  "sha": "bb81c079d76c0a5c3165f587c391158a5789f1ee3131227bed7ab0fea0cb7458",
+  "dhash": "0000600300006002000066400410ef3010456d207a64a00076232000734548001c100c00788d200073893840738c50607d4531c074d1450072a6c40068879a406ad73a406954aa4068d98a4068c38a40637a6a406a982a406a732a406af26a406c900a406e110a406b440a406b000a406e514a4062d22a7060a0f27000020200",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p11.jpg",
+ "result": {
+  "title": "Why resistivity depends on temperature; Example 3.3",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.8 · Example 3.3 · p. 91",
+  "content_type": "text",
+  "summary": "ρ = m/(ne²τ). In metals heating shortens τ, so ρ rises; in semiconductors and insulators n rises faster, so ρ falls. Example 3.3 finds a toaster element at 847 °C.",
+  "key_points": [
+   "ρ = 1/σ = m/(ne²τ) (Eq. 3.27): depends inversely on n and τ.",
+   "Hotter → electrons faster → more frequent collisions → τ decreases.",
+   "Metals: n almost constant, so ρ increases with temperature.",
+   "Semiconductors/insulators: n increases more than enough to offset τ, so ρ decreases.",
+   "Ex 3.3: R₁ = 75.3 Ω at 27 °C; at 230 V current settles at 2.68 A → R₂ = 85.8 Ω.",
+   "T₂ − T₁ = (85.8 − 75.3)/(75.3 × 1.70×10⁻⁴) = 820 °C → T₂ = 847 °C."
+  ],
+  "flowchart": {
+   "title": "Example 3.3",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "R₂ = 230/2.68 = 85.8 Ω",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "R₂ = R₁[1 + α(T₂ − T₁)]",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "ΔT = 820 °C",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "T₂ = 847 °C",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 91
+ }
+}

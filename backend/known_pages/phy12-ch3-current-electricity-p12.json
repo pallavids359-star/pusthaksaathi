@@ -1,0 +1,68 @@
+{
+ "id": "phy12-ch3-current-electricity-p12",
+ "name": "Current Electricity p.92",
+ "fingerprint": {
+  "sha": "5f9e03ef2a2e528d149445f338ed9a61b7d5ab07e8364906ca9a2f4051a97944",
+  "dhash": "18080000990800001ab000005d0800001d48000001b2842805b0916805b5599805b2561805a6300805ac214805ac044805ac47880190990800648c200167b828007e3280006c6640006d8290007ca458006a363000688c180060001800a0225801f76550036a9550026e0d500074ca00006810b018621bb018700018000600a0",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p12.jpg",
+ "result": {
+  "title": "Example 3.4; electrical energy and power",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.8–3.9 · p. 92",
+  "content_type": "text",
+  "summary": "A platinum resistance thermometer gives 345.65 °C. When charge moves through a conductor the energy it gains is shared with the ions in collisions, heating the conductor: power P = IV.",
+  "key_points": [
+   "Ex 3.4: t = (R_t − R₀)/(R₁₀₀ − R₀) × 100 = (5.795 − 5)/(5.23 − 5) × 100 = 345.65 °C.",
+   "Charge ΔQ = IΔt moves from A to B: ΔU_pot = −IVΔt (Eq. 3.28).",
+   "Without collisions the kinetic energy would grow by IVΔt (Eqs. 3.29–3.30).",
+   "With collisions the energy goes to the atoms, which vibrate more: the conductor heats up.",
+   "Heat produced ΔW = IVΔt (Eq. 3.31); power P = IV (Eq. 3.32)."
+  ],
+  "flowchart": {
+   "title": "Where the energy goes",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Charge falls through potential V",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Loses potential energy IVΔt",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Collisions pass energy to ions",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Conductor heats: P = IV",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 92
+ }
+}

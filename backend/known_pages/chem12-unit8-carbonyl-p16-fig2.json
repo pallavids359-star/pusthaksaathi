@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p16-fig2",
+ "name": "Cross aldol of benzaldehyde and acetophenone",
+ "fingerprint": {
+  "sha": "8a345c91f9ec8d4eb219af912590f7e7432954f73e10f4088c04393c43d21d94",
+  "dhash": "012ad0309588d936858159368581b9364941a4354341a435796da541686db7896a6586a9696f45494363940d4f51942d4753950d4756950d8f92991e8e9258160c1300008d0d1806052d0400140d000012053c941a1e3eca181a3eca1c1a168a1a320d201a3a2d6408322e2808322f280c7408620c74022804780b6204580b62",
+  "aspect": 4.763
+ },
+ "image": "chem12-unit8-carbonyl-p16-fig2.jpg",
+ "result": {
+  "title": "Cross aldol of benzaldehyde and acetophenone",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+  "content_type": "diagram",
+  "summary": "Gives benzalacetophenone (major product).",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Cross aldol of benzaldehyde and acetophenone",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-claisen-schmidt",
+    "description": "Gives benzalacetophenone (major product).",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p04-fig1",
+ "name": "Example 5.1 Cutting a bar magnet; needle vs iron nail",
+ "fingerprint": {
+  "sha": "e69a0a4523516739153adb6f37375d8bcc1711278b19ce668c83be9208dcf85b",
+  "dhash": "600000001c0000005640000072400000524000005228501865c5a225655735227736559c5614d52946766b6279cc9410765390003e771000365110804a5b606442b5af9b5e619db8596510a4596518a50d9a9b66646466db32535aec32d74acc72564a41599b115878dd52c8324d306c34cd316c722040644800000840000000",
+  "aspect": 4.5
+ },
+ "image": "phy12-ch5-magnetism-p04-fig1.jpg",
+ "result": {
+  "title": "Example 5.1 Cutting a bar magnet; needle vs iron nail",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.2–5.2.3 · p. 139",
+  "content_type": "diagram",
+  "summary": "Cutting across or along the length gives two magnets, each with N and S.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.1 Cutting a bar magnet; needle vs iron nail",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "cut-across",
+    "description": "Cutting across or along the length gives two magnets, each with N and S.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "phy12-ch5-magnetism-p08",
+ "name": "Magnetism and Matter p.143",
+ "fingerprint": {
+  "sha": "0f898cb1621e8c8cab14365538d365169bee4640b417a223e2655acf85b4f761",
+  "dhash": "0000600300006422000078c01000fe10225166307991100079aac800649260006141300076a4a20069755a406a354a606a220a40690f0a406f1a8a406f1b9a4069071a40691c62406e498a406b278a406b2e0a406f1c0a406ec30a406ce70a406cc92a406f070a406b296a406da06a406d216a4069350a706830ea7000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p08.jpg",
+ "result": {
+  "title": "No monopoles; Example 5.3",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "both",
+  "summary": "Gauss's law for magnetism differs from electrostatics because isolated magnetic poles do not exist: there are no sources or sinks of B. Example 5.3 asks which field-line diagrams in Fig. 5.6 are wrong.",
+  "key_points": [
+   "Isolated poles (monopoles) are not known to exist; there are no sources or sinks of B.",
+   "The simplest magnetic element is a dipole or a current loop.",
+   "All magnetic phenomena can be explained by arrangements of dipoles and/or current loops.",
+   "Gauss's law for magnetism: the net magnetic flux through any closed surface is zero.",
+   "Example 5.3: seven field-line pictures (a)–(g); find the wrong ones and those that are correct electrostatic fields."
+  ],
+  "flowchart": {
+   "title": "Checking a field-line picture",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Do lines start or end at a point?",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Do lines cross?",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Does a closed loop enclose a current?",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Is the net flux through every closed surface zero?",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(a) Lines from a long wire",
+    "box_2d": [
+     379,
+     198,
+     514,
+     332
+    ],
+    "model": "magnetism",
+    "scene": "wrong-a",
+    "description": "Wrong for B: this is the E field of a charged wire; B circles the wire.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(e) Bar magnet",
+    "box_2d": [
+     379,
+     380,
+     514,
+     620
+    ],
+    "model": "magnetism",
+    "scene": "wrong-e",
+    "description": "Right: closed loops outside and inside the magnet.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(b) Crossing lines in empty space",
+    "box_2d": [
+     522,
+     203,
+     626,
+     337
+    ],
+    "model": "magnetism",
+    "scene": "wrong-b",
+    "description": "Wrong: lines never cross, and closed B loops need an enclosed current.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(f) Lines from charged plates",
+    "box_2d": [
+     566,
+     412,
+     718,
+     588
+    ],
+    "model": "magnetism",
+    "scene": "wrong-f",
+    "description": "Wrong for B: these are E lines of a charged capacitor.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(c) Toroid",
+    "box_2d": [
+     634,
+     166,
+     805,
+     358
+    ],
+    "model": "magnetism",
+    "scene": "wrong-c",
+    "description": "Right: B is completely confined within the toroid.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(d) Solenoid with straight lines",
+    "box_2d": [
+     809,
+     160,
+     881,
+     385
+    ],
+    "model": "magnetism",
+    "scene": "wrong-d",
+    "description": "Wrong: the lines must curve out at the ends and close.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.6(g) Field between pole pieces",
+    "box_2d": [
+     777,
+     412,
+     881,
+     588
+    ],
+    "model": "magnetism",
+    "scene": "wrong-g",
+    "description": "Wrong: some fringing at the edges is inevitable.",
+    "labels": []
+   }
+  ],
+  "page_no": 143
+ }
+}

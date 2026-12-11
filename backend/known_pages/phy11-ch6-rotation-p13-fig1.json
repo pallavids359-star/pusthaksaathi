@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p13-fig1",
+ "name": "Fig. 6.17(a) Direction of the angular velocity vector",
+ "fingerprint": {
+  "sha": "d2ba47d1a991a03d4d8f11607463cdd1801733a89660ce7499c290ee0baa5521",
+  "dhash": "28000b1040001680b000164869002c6064802c24e6002c34c2402c12c3482c12c1222c99c1282d0bc99a6c28d0b66c29c2866c09c2902c35c0962c24c1502cd4c2402c94cc486d14c9480e14d1494e04e1494e0461494a24e048062462485f0462480b04f8480b04b0480b04b048058db048058d584002c958d003d22c900164",
+  "aspect": 2.444
+ },
+ "image": "phy11-ch6-rotation-p13-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.17(a) Direction of the angular velocity vector",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.6 · p. 104",
+  "content_type": "diagram",
+  "summary": "A right-handed screw turning with the body advances along ω.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.17(a) Direction of the angular velocity vector",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-vector",
+    "description": "A right-handed screw turning with the body advances along ω.",
+    "labels": []
+   }
+  ]
+ }
+}

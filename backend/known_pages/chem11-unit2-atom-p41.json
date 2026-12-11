@@ -1,0 +1,70 @@
+{
+ "id": "chem11-unit2-atom-p41",
+ "name": "Structure of Atom p.69",
+ "fingerprint": {
+  "sha": "c9f890a394d133639be16bf28fac3d0258943c35c0e347c4133a4afa025ba407",
+  "dhash": "9000000048cb2b6e59d230370098d56d408005ff00064004282644982a5aa4192a524a8a3c564a1e38b52a703b35c5403373c345318e5611248918003528506734b594272f5880002aa869ab34395a8b32a55c2b36c75b79b64222cdb4462cc5315b2967b1935a6cb512b196b2e6e8960000000010100a100006800000068000",
+  "aspect": 0.56
+ },
+ "image": "chem11-unit2-atom-p41.jpg",
+ "result": {
+  "title": "Summary (part 2) and Exercises 2.1–2.13",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Summary, Exercises · p. 69",
+  "content_type": "text",
+  "summary": "Electrons occupy shells, subshells and orbitals, filled by energy following the (n + l) rule, Pauli and Hund. Short answers to exercises 2.1–2.13 are below.",
+  "key_points": [
+   "In multi-electron atoms energy depends on n and l: lower (n + l) first; for equal (n + l), lower n first. Filling follows Pauli and Hund.",
+   "2.1 (i) 1 g of electrons = 1.098 × 10²⁷ electrons. (ii) 1 mol of electrons: mass 5.486 × 10⁻⁷ kg, charge 9.65 × 10⁴ C.",
+   "2.3 ¹³C: 6p, 7n · ¹⁶O: 8p, 8n · ²⁴Mg: 12p, 12n · ⁵⁶Fe: 26p, 30n · ⁸⁸Sr: 38p, 50n.",
+   "2.4 ³⁵₁₇Cl, ²³³₉₂U, ⁹₄Be.",
+   "2.5 580 nm: ν = 5.17 × 10¹⁴ Hz, ν̄ = 1.72 × 10⁶ m⁻¹.",
+   "2.6 (i) 1.988 × 10⁻¹⁸ J (ii) 3.98 × 10⁻¹⁵ J. 2.7 ν = 5 × 10⁹ Hz, λ = 0.06 m, ν̄ = 16.67 m⁻¹. 2.8 2.01 × 10¹⁶ photons.",
+   "2.9 3.10 eV; KE 0.97 eV; v = 5.85 × 10⁵ m s⁻¹. 2.10 494 kJ mol⁻¹. 2.11 7.17 × 10¹⁹ s⁻¹. 2.12 ν₀ = 4.41 × 10¹⁴ Hz, W₀ = 2.92 × 10⁻¹⁹ J. 2.13 486 nm."
+  ],
+  "flowchart": {
+   "title": "Approach for photon numericals",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Convert λ to metres",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "E = hc/λ",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Number = total energy ÷ E",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Per mole: × 6.022 × 10²³",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 69
+ }
+}

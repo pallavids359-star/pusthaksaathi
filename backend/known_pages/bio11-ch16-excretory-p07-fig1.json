@@ -1,0 +1,86 @@
+{
+ "id": "bio11-ch16-excretory-p07-fig1",
+ "name": "Figure 16.6 Nephron and vasa recta: counter-current mechanism",
+ "fingerprint": {
+  "sha": "15fdf2c40382f06abe43807b76feb29d367b664b6e82a5f1d91886693a2c0aac",
+  "dhash": "0452781e06319814073674b000b611b2043718b20719163200774fb00ca64cc20166e662284fcc701c530c727631cc703670cc701632cc321632cc725632ccb07632cc320632cc321630ccf24670ccf11e72cc307630c6a4f633c6250633c6e01e30c4e40b616c6433847960308031600760186401801860644c294665259957",
+  "aspect": 1.012
+ },
+ "image": "bio11-ch16-excretory-p07-fig1.jpg",
+ "result": {
+  "title": "Figure 16.6 Nephron and vasa recta: counter-current mechanism",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.4 · p. 211",
+  "content_type": "diagram",
+  "summary": "The vasa recta and a nephron side by side across the cortex, outer and inner medulla, with osmolarity values (300 → 1200 mOsmol L⁻¹) and movements of NaCl, water and urea.",
+  "key_points": [
+   "Afferent arteriole: Brings blood in",
+   "Efferent arteriole: Leads to the vasa recta",
+   "Bowman's capsule: Starts the tubule",
+   "Glomerulus: Filters blood",
+   "Vasa recta: Counter-current blood flow",
+   "Nephron: Counter-current filtrate flow"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.6 Nephron and vasa recta: counter-current mechanism",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "excretory",
+    "scene": "counter",
+    "description": "The vasa recta and a nephron side by side across the cortex, outer and inner medulla, with osmolarity values (300 → 1200 mOsmol L⁻¹) and movements of NaCl, water and urea.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Brings blood in"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Leads to the vasa recta"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Starts the tubule"
+     },
+     {
+      "name": "Glomerulus",
+      "description": "Filters blood"
+     },
+     {
+      "name": "Vasa recta",
+      "description": "Counter-current blood flow"
+     },
+     {
+      "name": "Nephron",
+      "description": "Counter-current filtrate flow"
+     },
+     {
+      "name": "300 → 1200 mOsmol L⁻¹",
+      "description": "Medullary gradient"
+     },
+     {
+      "name": "NaCl",
+      "description": "Leaves ascending limb"
+     },
+     {
+      "name": "H₂O",
+      "description": "Leaves descending limb and collecting duct"
+     },
+     {
+      "name": "Urea",
+      "description": "Leaves collecting duct"
+     }
+    ]
+   }
+  ]
+ }
+}

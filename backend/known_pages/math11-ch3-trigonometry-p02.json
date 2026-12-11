@@ -1,0 +1,94 @@
+{
+ "id": "math11-ch3-trigonometry-p02",
+ "name": "Trigonometric Functions p.44",
+ "fingerprint": {
+  "sha": "1a5d351018bfd75d2346cfad76a13294cbb5da1815fb5881b3c415900c9bdb6a",
+  "dhash": "400000000000000000000000370000003600000039bac96439a68a3e3db28ad3354a89d3352ca1c1390cc52a3d835eca3564493c3354517136aa71c4345aa2843856ce2633ce1954362c75563c7386e230d796c2000a0040083884c209c00040030000001e0220ce384710ca1081c0300000e01800018004000000000001a000",
+  "aspect": 0.6
+ },
+ "image": "math11-ch3-trigonometry-p02.jpg",
+ "result": {
+  "title": "Degree measure",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2–3.2.1 · p. 44",
+  "content_type": "both",
+  "summary": "One complete revolution is a natural unit (Fig 3.2). 1° is 1/360 of a revolution; 1° = 60′ and 1′ = 60″. Fig 3.3 shows 360°, 180°, 270°, 420°, −30° and −420°.",
+  "key_points": [
+   "The measure of an angle is the amount of rotation from the initial side.",
+   "One complete revolution (Fig 3.2), useful for large angles (e.g. 15 revolutions per second).",
+   "1° = 1/360 of a revolution; 1° = 60′ (minutes), 1′ = 60″ (seconds).",
+   "Fig 3.3: 360°, 180°, 270°, 420° (one revolution + 60°), −30°, −420°."
+  ],
+  "flowchart": {
+   "title": "Units of angle",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Revolution",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Degree = 1/360 revolution",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Minute = 1/60 degree",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Second = 1/60 minute",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.2 One complete revolution",
+    "box_2d": [
+     215,
+     540,
+     305,
+     875
+    ],
+    "model": "maths",
+    "scene": "angle-units",
+    "description": "Terminal side returns to the initial side.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.3 Angles of 360°, 180°, 270°, 420°, −30°, −420°",
+    "box_2d": [
+     575,
+     125,
+     880,
+     870
+    ],
+    "model": "maths",
+    "scene": "angle-units",
+    "description": "Positive and negative angles, more than one turn.",
+    "labels": []
+   }
+  ],
+  "page_no": 44
+ }
+}

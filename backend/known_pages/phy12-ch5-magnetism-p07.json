@@ -1,0 +1,93 @@
+{
+ "id": "phy12-ch5-magnetism-p07",
+ "name": "Magnetism and Matter p.142",
+ "fingerprint": {
+  "sha": "7b16c7b4ee596ada8a5dadbc9b43f59677ac50944fedccdd06e0582e3fc269c8",
+  "dhash": "18080000990800001a3000005d4800041d88000801ba422805b64b2815b4548805b354c831ba87283782b520372356e036625a903662d7103633de50363358a034d35190363264a03632a12036310e0036f25c00372038003670f40036c0c80033805800037635501265241000721218007a04501865b5001870000000260400",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p07.jpg",
+ "result": {
+  "title": "Example 5.2 answer; Gauss's law for magnetism",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.2 · §5.3 · p. 142",
+  "content_type": "both",
+  "summary": "Q₃ is stable because m_Q is parallel to B_P on the bisector. Answers: PQ₁, PQ₂ not in equilibrium; PQ₃, PQ₆ stable; PQ₅, PQ₄ unstable; PQ₆ lowest energy. For magnetic fields, as many lines leave any closed surface as enter it.",
+  "key_points": [
+   "(a) PQ₁ and PQ₂: not in equilibrium (m_Q ⊥ B_P).",
+   "(b) Stable: PQ₃, PQ₆; unstable: PQ₅, PQ₄.",
+   "(c) Lowest potential energy: PQ₆ (on the axis the field is twice as strong).",
+   "Electric dipole (Fig. 5.2c): surface i has zero net flux; surface ii enclosing +q has net outward flux.",
+   "Magnetic fields (Fig. 5.2a, b): lines are closed loops, so net flux through surfaces i and ii is zero.",
+   "Flux through an element: Δφ_B = B·ΔS (Fig. 5.5); total φ_B = ΣB·ΔS = 0 (5.6); compare ΣE·ΔS = q/ε0."
+  ],
+  "flowchart": {
+   "title": "Gauss's law for magnetism",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Divide a closed surface into elements ΔS",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Flux through each: B·ΔS",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Add over all elements",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Lines in = lines out",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Net flux = 0",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.5 Magnetic flux through an area element ΔS",
+    "box_2d": [
+     560,
+     525,
+     745,
+     820
+    ],
+    "model": "magnetism",
+    "scene": "gauss",
+    "description": "Move a closed surface around a magnet: the lines entering always equal the lines leaving.",
+    "labels": []
+   }
+  ],
+  "page_no": 142
+ }
+}

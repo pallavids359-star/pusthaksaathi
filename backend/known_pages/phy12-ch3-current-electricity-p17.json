@@ -1,0 +1,79 @@
+{
+ "id": "phy12-ch3-current-electricity-p17",
+ "name": "Current Electricity p.97",
+ "fingerprint": {
+  "sha": "0eb2d5442dcce2acf073a7d0679a9f69e3d61201bdeac7cd6a7f7f8d3bd5725e",
+  "dhash": "0000600300006002000066000000ef2000006d303801be123401bd1214a5b99272d5bd927650bc12712dbd92734eb912711d36d270c27b121a01b5123103b4121105b892756072926521b2927ae6900074a6b010749c300072f2280078e1980065c658007728d0006a5ad0006904b00038955800788268301888483000060000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p17.jpg",
+ "result": {
+  "title": "n cells in parallel; Kirchhoff's rules",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.11–3.12 · p. 97",
+  "content_type": "text",
+  "summary": "For n cells in parallel, 1/r_eq = Σ1/rᵢ and ε_eq/r_eq = Σεᵢ/rᵢ. Kirchhoff's rules handle circuits that series/parallel formulas cannot: label currents, then apply the junction and loop rules.",
+  "key_points": [
+   "1/r_eq = 1/r₁ + 1/r₂ (3.56); ε_eq/r_eq = ε₁/r₁ + ε₂/r₂ (3.57); extends to n cells (3.58–3.59).",
+   "If a cell is reversed, replace ε₂ by −ε₂.",
+   "Label each resistor current with a symbol and an arrow; a negative answer means the current flows opposite to the arrow.",
+   "For a cell, V = V(P) − V(N) = ε − Ir when I flows N → P inside it; going P → N, V = ε + Ir (Eq. 3.60).",
+   "Junction rule: at any junction, sum of currents in = sum of currents out (Fig. 3.15).",
+   "Gustav Kirchhoff (1824–1887): known for spectroscopy and his circuit rules."
+  ],
+  "flowchart": {
+   "title": "Solving a circuit with Kirchhoff",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Label branch currents with arrows",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Junction rule at nodes",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Loop rule around closed loops",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Solve the equations",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Negative answer = opposite direction",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 97
+ }
+}

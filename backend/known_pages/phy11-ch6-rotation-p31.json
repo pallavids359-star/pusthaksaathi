@@ -1,0 +1,105 @@
+{
+ "id": "phy11-ch6-rotation-p31",
+ "name": "Systems of Particles and Rotational Motion p.122",
+ "fingerprint": {
+  "sha": "4a96eda4ab2e9818776548a1ee026622ecbf57c98af8ff2fcece5fcf7b411c65",
+  "dhash": "b552ec49eb34e9094b24d24a56d6eb254a2cd9534920f452800cd094c00ceb0d422ecb79196ae8f98b28d6ab4929d7250a2ecd5b2c9895d62016f89d2330eb65cd64e33401a218000b185b1403280f007e9006006d9016000c800a603c400a7073900262329000da4c48a0305b30c56619440d000001000000000400000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p31.jpg",
+ "result": {
+  "title": "Conservation of angular momentum",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.12–6.12.1 · p. 122",
+  "content_type": "both",
+  "summary": "dL_z/dt = τ k̂ and dL⊥/dt = 0, so d(Iω)/dt = τ (and τ = Iα for constant I). With zero external torque Iω is constant: stretching the arms on a swivel chair slows you down; pulling them in speeds you up.",
+  "key_points": [
+   "Only torque components along the fixed axis count: dL_z/dt = τ k̂ (6.43a); dL⊥/dt = 0 (6.43b).",
+   "d(Iω)/dt = τ (6.43c); for constant I, τ = Iα (6.41) again.",
+   "τ_ext = 0 → L_z = Iω = constant (6.44).",
+   "Swivel chair: stretch the arms → I increases → ω decreases; pull them in → ω increases (Fig. 6.32a).",
+   "Acrobats, divers, skaters and dancers doing a pirouette use this principle (Fig. 6.32b)."
+  ],
+  "flowchart": {
+   "title": "Swivel chair experiment",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Spin with arms folded",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "No external torque: Iω constant",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Stretch arms: I up",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "ω goes down",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Fold arms: ω goes up",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.32(a) A girl on a swivel chair",
+    "box_2d": [
+     592,
+     205,
+     815,
+     470
+    ],
+    "model": "rotation",
+    "scene": "skater",
+    "description": "Stretching or folding the arms changes I, so ω changes with Iω constant.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.32(b) An acrobat using conservation of angular momentum",
+    "box_2d": [
+     570,
+     590,
+     820,
+     815
+    ],
+    "model": "rotation",
+    "scene": "skater",
+    "description": "Tucking in reduces I and increases the spin rate.",
+    "labels": []
+   }
+  ],
+  "page_no": 122
+ }
+}

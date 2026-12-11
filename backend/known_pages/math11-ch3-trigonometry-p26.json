@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p26",
+ "name": "Trigonometric Functions p.68",
+ "fingerprint": {
+  "sha": "e44e973faf4b6f313a62a81a14f9fc5e6f25b7ba47ee20456ee435c06047a8e9",
+  "dhash": "4000000000000000000000003600000036040020352da80034cc346834ec846834ccc80000159c003cd4a51a3240ac063ba2503c31aab0703198a1c035b0a38032b3460031b6180031b6b00031b9a00031b7100031b2001032f0265535ca6c9403c5b1d43e51a9d41df596003195a6043940000000010000000000000001a000",
+  "aspect": 0.597
+ },
+ "image": "math11-ch3-trigonometry-p26.jpg",
+ "result": {
+  "title": "Exercise 3.3 Q22–25; Example 18",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.3 · Miscellaneous · p. 68",
+  "content_type": "text",
+  "summary": "Q22–25 use cot 3x = cot(2x + x) and double angles. Example 18: sin x = 3/5, cos y = −12/13, both in quadrant II ⇒ sin(x + y) = −56/65.",
+  "key_points": [
+   "Q22: cot 3x = cot(2x + x) ⇒ cot x cot 2x − cot 2x cot 3x − cot 3x cot x = 1.",
+   "Q23: tan 4x = 2tan 2x/(1 − tan²2x) with tan 2x = 2tan x/(1 − tan²x).",
+   "Q24: cos 4x = 1 − 2sin²2x = 1 − 8 sin²x cos²x. Q25: cos 6x = 2cos²3x − 1 with cos 3x = 4cos³x − 3cos x.",
+   "Ex 18: cos x = −4/5 (II), sin y = 5/13 (II).",
+   "sin(x + y) = (3/5)(−12/13) + (−4/5)(5/13) = −36/65 − 20/65 = −56/65."
+  ],
+  "flowchart": {
+   "title": "Example 18",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "cos x = −4/5",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "sin y = 5/13",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "sin(x + y) = sin x cos y + cos x sin y",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "= −56/65",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 68
+ }
+}

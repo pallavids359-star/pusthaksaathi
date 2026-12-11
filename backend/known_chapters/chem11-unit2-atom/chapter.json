@@ -1,0 +1,3959 @@
+{
+ "id": "chem11-unit2-atom",
+ "name": "Chemistry XI · Unit 2 Structure of Atom",
+ "title": "Structure of Atom",
+ "subject": "Chemistry",
+ "class": "XI",
+ "chapter_no": 2,
+ "summary": "Experiments with discharge tubes, oil drops and α-particles showed atoms contain electrons, protons and neutrons, with a tiny dense nucleus. Planck's quanta, the photoelectric effect and line spectra led to Bohr's model of fixed orbits, which de Broglie's matter waves and Heisenberg's uncertainty principle replaced with the quantum mechanical model: orbitals described by quantum numbers and filled by the aufbau principle, Pauli's exclusion principle and Hund's rule.",
+ "key_points": [
+  "Electron (Thomson e/mₑ, Millikan e), proton (canal rays) and neutron (Chadwick) are the fundamental particles.",
+  "Thomson's plum pudding model → Rutherford's nuclear model (α-scattering) → Bohr's model → quantum mechanical model.",
+  "Light has dual nature: waves (c = νλ) and photons (E = hν); photoelectric effect: ½mₑv² = h(ν − ν₀).",
+  "Hydrogen spectrum: ν̄ = 109,677 (1/n₁² − 1/n₂²) cm⁻¹; Bohr: Eₙ = −2.18 × 10⁻¹⁸/n² J, rₙ = 52.9 n² pm.",
+  "de Broglie λ = h/mv; Heisenberg Δx·Δp ≥ h/4π → no definite electron paths.",
+  "Quantum numbers n, l, mₗ, mₛ; orbital shapes s (sphere), p (two lobes), d (four lobes); nodes = n − 1.",
+  "Filling: aufbau ((n + l) rule), Pauli (≤ 2 electrons, opposite spins), Hund (singly first); half-filled/full subshells are extra stable."
+ ],
+ "flowchart": {
+  "title": "Unit 2 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Discovery of sub-atomic particles",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Thomson and Rutherford models",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Quantum theory and spectra",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Bohr's model",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Dual nature and uncertainty",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Quantum mechanical model",
+    "kind": "step"
+   },
+   {
+    "id": "6",
+    "label": "Orbitals and electronic configuration",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   },
+   {
+    "from": "5",
+    "to": "6",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Structure of atom: introduction",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Objectives · p. 29",
+   "content_type": "text",
+   "summary": "Differences in the internal structure of atoms explain the different chemical behaviour of elements. The idea of atoms is ancient, but the first scientific atomic theory was Dalton's (1808).",
+   "key_points": [
+    "The unit covers sub-atomic particles, the Thomson, Rutherford and Bohr models, the quantum mechanical model, Planck's theory, the photoelectric effect, spectra, de Broglie and Heisenberg, quantum numbers, aufbau, Pauli, Hund and electronic configurations.",
+    "Early Indian and Greek philosophers (400 B.C.) thought matter was made of indivisible atoms; 'atom' comes from the Greek 'a-tomio', meaning uncut-able.",
+    "These early ideas were speculations that could not be tested and stayed dormant until the 19th century.",
+    "John Dalton (1808) gave the first scientific atomic theory: the atom is the ultimate particle of matter.",
+    "Dalton's theory explained the laws of conservation of mass, constant composition and multiple proportions.",
+    "It failed to explain why glass or ebonite gets charged when rubbed with silk or fur.",
+    "Experiments around 1900 showed atoms are made of electrons, protons and neutrons."
+   ],
+   "flowchart": {
+    "title": "From idea to sub-atomic particles",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Philosophers: indivisible atoms (400 B.C.)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Dalton's atomic theory (1808)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Explains laws of chemical combination",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Fails to explain charging by rubbing",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Discharge-tube experiments",
+      "kind": "step"
+     },
+     {
+      "id": "5",
+      "label": "Atoms contain electrons, protons, neutrons",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 29
+  },
+  {
+   "title": "Discovery of the electron: cathode rays",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.1–2.1.1 · p. 30",
+   "content_type": "both",
+   "summary": "Electrical discharge through gases at very low pressure and very high voltage produces cathode rays travelling from the cathode to the anode; they turn out to be negatively charged electrons.",
+   "key_points": [
+    "Basic rule: like charges repel, unlike charges attract.",
+    "Faraday (1830): electricity passed through an electrolyte causes reactions at the electrodes, suggesting electricity is particulate.",
+    "Cathode ray discharge tube: a glass tube with two metal electrodes, partly evacuated; discharge is seen only at very low pressure and very high voltage.",
+    "A stream of particles flows from the cathode (−) to the anode (+): cathode rays.",
+    "With a hole in the anode and a zinc sulphide coating behind it, a bright spot appears where the rays strike (Fig. 2.1b).",
+    "Cathode rays are invisible but make fluorescent/phosphorescent materials glow (TV picture tubes).",
+    "Without fields they travel in straight lines; in electric or magnetic fields they behave like negatively charged particles: electrons."
+   ],
+   "flowchart": {
+    "title": "How electrons were found",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "High voltage across gas at low pressure",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Particles stream from cathode to anode",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Pass through hole in anode",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Hit ZnS coating: bright spot",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Bend in fields like negative charges",
+      "kind": "step"
+     },
+     {
+      "id": "5",
+      "label": "Cathode rays are electrons",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.1(a) A cathode ray discharge tube",
+     "box_2d": [
+      130,
+      510,
+      285,
+      875
+     ],
+     "model": "atom",
+     "scene": "cathode",
+     "description": "Glass tube with a cathode and an anode connected to a high voltage and to a vacuum pump.",
+     "labels": [
+      {
+       "name": "Cathode",
+       "description": "Negative electrode"
+      },
+      {
+       "name": "Anode",
+       "description": "Positive electrode"
+      },
+      {
+       "name": "To vacuum pump",
+       "description": "Lowers the gas pressure"
+      },
+      {
+       "name": "High voltage",
+       "description": "Drives the discharge"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 2.1(b) Discharge tube with perforated anode",
+     "box_2d": [
+      305,
+      510,
+      465,
+      875
+     ],
+     "model": "atom",
+     "scene": "cathode",
+     "description": "The anode has a hole; rays passing through it strike a fluorescent coating and make a bright spot.",
+     "labels": [
+      {
+       "name": "Perforated anode",
+       "description": "Lets the rays through"
+      },
+      {
+       "name": "Fluorescent coating",
+       "description": "ZnS glows where rays strike"
+      }
+     ]
+    }
+   ],
+   "page_no": 30
+  },
+  {
+   "title": "Charge-to-mass ratio and charge of the electron",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.1.1–2.1.3 · p. 31",
+   "content_type": "both",
+   "summary": "Cathode ray properties do not depend on the electrodes or the gas, so electrons are in all atoms. Thomson measured e/mₑ and Millikan measured e, which together give the electron's mass.",
+   "key_points": [
+    "Characteristics of cathode rays do not depend on the electrode material or the gas → electrons are basic constituents of all atoms.",
+    "J. J. Thomson (1897) applied electric and magnetic fields perpendicular to each other and to the electron path (Fig. 2.2).",
+    "Electric field only → electrons hit point A; magnetic field only → point C; balanced fields → back to point B.",
+    "Deflection increases with the magnitude of charge, decreases with mass, and increases with field strength (or voltage).",
+    "e/mₑ = 1.758820 × 10¹¹ C kg⁻¹ (Eq. 2.1).",
+    "Millikan's oil drop experiment (1906–14): charge on the electron = −1.6 × 10⁻¹⁹ C (accepted value −1.602176 × 10⁻¹⁹ C).",
+    "mₑ = e / (e/mₑ) = 9.1094 × 10⁻³¹ kg (Eq. 2.2)."
+   ],
+   "flowchart": {
+    "title": "Finding the mass of an electron",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Thomson: balance E and B fields",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "e/mₑ = 1.758820 × 10¹¹ C/kg",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Millikan: oil drop experiment",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "e = 1.602176 × 10⁻¹⁹ C",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "mₑ = e ÷ (e/mₑ)",
+      "kind": "step"
+     },
+     {
+      "id": "5",
+      "label": "mₑ = 9.1094 × 10⁻³¹ kg",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.2 Apparatus to determine e/mₑ",
+     "box_2d": [
+      646,
+      182,
+      885,
+      951
+     ],
+     "model": "atom",
+     "scene": "cathode-em",
+     "description": "Cathode ray tube with electric plates and a magnet; electrons strike a fluorescent screen at A (electric field), C (magnetic field) or B (balanced).",
+     "labels": [
+      {
+       "name": "Cathode",
+       "description": "Emits electrons"
+      },
+      {
+       "name": "Anode",
+       "description": "Accelerates them"
+      },
+      {
+       "name": "Electric plates",
+       "description": "+ above, − below"
+      },
+      {
+       "name": "Magnet (N, S)",
+       "description": "Magnetic field"
+      },
+      {
+       "name": "A, B, C",
+       "description": "Spots on the fluorescent screen"
+      }
+     ]
+    }
+   ],
+   "page_no": 31
+  },
+  {
+   "title": "Protons, neutrons and Millikan's method",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.1.4–2.2 · p. 32",
+   "content_type": "both",
+   "summary": "Canal rays in a modified discharge tube revealed positive particles; the lightest, from hydrogen, is the proton. Chadwick discovered the neutron. Millikan's method showed charge always comes in multiples of e.",
+   "key_points": [
+    "Canal rays carry positively charged particles; unlike cathode rays, their mass depends on the gas (they are positive gaseous ions).",
+    "Their charge-to-mass ratio depends on the gas, some carry multiples of the unit charge, and they deflect opposite to electrons.",
+    "The smallest, lightest positive ion (from hydrogen) is the proton, characterised in 1919.",
+    "Chadwick (1932) bombarded beryllium with α-particles and found neutral particles slightly heavier than protons: neutrons.",
+    "Millikan: oil drops from an atomiser enter between charged plates; X-rays ionise the air and the drops pick up charge.",
+    "By adjusting the voltage a drop can be slowed, sped up or held stationary; charge q = n e (n = 1, 2, 3 …).",
+    "After the particles were found, scientists had to explain atomic stability, element behaviour, molecule formation and emission/absorption of radiation."
+   ],
+   "flowchart": {
+    "title": "Millikan's oil drop method",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Atomiser sprays oil droplets",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Drops enter between charged plates",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "X-rays ionise air; drops get charge",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Adjust voltage to stop a drop",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Calculate the charge q",
+      "kind": "step"
+     },
+     {
+      "id": "5",
+      "label": "q is always n × e",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.3 Millikan oil drop apparatus",
+     "box_2d": [
+      500,
+      520,
+      770,
+      875
+     ],
+     "model": "atom",
+     "scene": "millikan",
+     "description": "Oil droplets fall between a positive and a negative plate; X-rays charge them and a telescope watches one drop.",
+     "labels": [
+      {
+       "name": "Atomiser",
+       "description": "Makes the oil mist"
+      },
+      {
+       "name": "Charged plate (+)",
+       "description": "Upper plate with a small hole"
+      },
+      {
+       "name": "Charged plate (−)",
+       "description": "Lower plate"
+      },
+      {
+       "name": "X-rays",
+       "description": "Ionise the air"
+      },
+      {
+       "name": "Telescope",
+       "description": "Watches a droplet"
+      }
+     ]
+    }
+   ],
+   "page_no": 32
+  },
+  {
+   "title": "Fundamental particles and the Thomson model",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.2.1 · p. 33",
+   "content_type": "both",
+   "summary": "Table 2.1 lists the charges and masses of the electron, proton and neutron. Thomson's plum pudding model pictured the atom as a sphere of positive charge with electrons embedded in it.",
+   "key_points": [
+    "Electron: charge −1.602176 × 10⁻¹⁹ C, mass 9.109382 × 10⁻³¹ kg (0.00054 u).",
+    "Proton: charge +1.602176 × 10⁻¹⁹ C, mass 1.6726216 × 10⁻²⁷ kg (1.00727 u). Neutron: no charge, 1.674927 × 10⁻²⁷ kg (1.00867 u).",
+    "Thomson (1898): a spherical atom (radius ≈ 10⁻¹⁰ m) with uniformly distributed positive charge and electrons embedded for the most stable arrangement.",
+    "Also called plum pudding, raisin pudding or watermelon model; mass is spread uniformly over the atom.",
+    "It explained the neutrality of the atom but not later experiments.",
+    "Röntgen (1895) discovered X-rays: produced when electrons strike a dense metal target, not deflected by fields, highly penetrating, wavelength ≈ 0.1 nm.",
+    "Becquerel discovered radioactivity; α-particles are helium nuclei (charge +2, mass 4 u), β-rays are like electrons."
+   ],
+   "flowchart": {
+    "title": "Thomson model",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Sphere of positive charge (≈10⁻¹⁰ m)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Electrons embedded in it",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Mass spread uniformly",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Explains neutrality",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Fails Rutherford's test",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.4 Thomson model of atom",
+     "box_2d": [
+      555,
+      140,
+      700,
+      480
+     ],
+     "model": "atom",
+     "scene": "thomson",
+     "description": "A positively charged sphere with electrons embedded in it like plums in a pudding.",
+     "labels": [
+      {
+       "name": "Positive sphere",
+       "description": "Uniform positive charge"
+      },
+      {
+       "name": "Electron",
+       "description": "Embedded negative particle"
+      }
+     ]
+    }
+   ],
+   "page_no": 33
+  },
+  {
+   "title": "Rutherford's α-particle scattering experiment",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.2.2 · p. 34",
+   "content_type": "both",
+   "summary": "Rutherford, Geiger and Marsden fired α-particles at a thin gold foil. Most went straight through, some were deflected and very few bounced back — contradicting Thomson's model.",
+   "key_points": [
+    "γ-rays are neutral high-energy radiation like X-rays. Penetrating power: α < β (100×) < γ (1000×).",
+    "A beam of high-energy α-particles was aimed at a gold foil about 100 nm thick, surrounded by a circular ZnS screen that flashes when hit.",
+    "Thomson's model predicted the particles would pass through with only small deflections.",
+    "Observed: (i) most α-particles passed through undeflected.",
+    "(ii) a small fraction were deflected by small angles.",
+    "(iii) very few (about 1 in 20,000) bounced back, i.e. were deflected by nearly 180°.",
+    "Conclusions: most of the atom is empty space; the positive charge is concentrated in a very small volume that repels α-particles."
+   ],
+   "flowchart": {
+    "title": "Rutherford's observations",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "α-particles hit thin gold foil",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "What happens?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Most pass straight: atom mostly empty",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Some deflected: positive charge concentrated",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "~1 in 20,000 bounce back: tiny dense nucleus",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "most"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "few"
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": "very few"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.5 A. Rutherford's scattering experiment",
+     "box_2d": [
+      370,
+      115,
+      525,
+      505
+     ],
+     "model": "atom",
+     "scene": "rutherford",
+     "description": "α-particles from a source pass a lead plate and hit a gold foil inside a circular photographic/ZnS screen.",
+     "labels": [
+      {
+       "name": "Source of α-particles",
+       "description": "Radioactive source"
+      },
+      {
+       "name": "Lead plate",
+       "description": "Narrows the beam"
+      },
+      {
+       "name": "Gold foil",
+       "description": "Very thin target"
+      },
+      {
+       "name": "Photographic plate",
+       "description": "Records where particles land"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 2.5 B. Schematic molecular view of the gold foil",
+     "box_2d": [
+      555,
+      115,
+      785,
+      510
+     ],
+     "model": "atom",
+     "scene": "rutherford",
+     "description": "A beam of α-particles passing gold atoms: most go straight, a few are deflected by the tiny nuclei.",
+     "labels": [
+      {
+       "name": "Thin gold foil",
+       "description": "Rows of gold atoms"
+      },
+      {
+       "name": "Deflected α-particle",
+       "description": "Repelled by a nucleus"
+      }
+     ]
+    }
+   ],
+   "page_no": 34
+  },
+  {
+   "title": "Nuclear model, atomic number, mass number, isotopes",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.2.2–2.2.4 · p. 35",
+   "content_type": "text",
+   "summary": "Rutherford's nuclear model places the positive charge and most of the mass in a tiny nucleus with electrons orbiting it. Atomic number counts protons; mass number counts protons plus neutrons.",
+   "key_points": [
+    "Radius of atom ≈ 10⁻¹⁰ m, nucleus ≈ 10⁻¹⁵ m: if the nucleus were a cricket ball, the atom would be about 5 km in radius.",
+    "Nuclear model: positive charge and most mass in the nucleus; electrons move round it at high speed in circular orbits (like a solar system); held by electrostatic attraction.",
+    "Atomic number Z = number of protons = number of electrons in a neutral atom (H: 1, Na: 11).",
+    "Mass number A = protons + neutrons (nucleons).",
+    "Isobars: same A, different Z (e.g. ¹⁴C and ¹⁴N). Isotopes: same Z, different A (different number of neutrons).",
+    "Hydrogen isotopes: protium ¹H (99.985%), deuterium ²D (0.015%), tritium ³T (trace). Carbon: ¹²C, ¹³C, ¹⁴C; chlorine: ³⁵Cl, ³⁷Cl.",
+    "Chemical properties depend on electrons (set by protons), so all isotopes of an element behave the same chemically."
+   ],
+   "flowchart": {
+    "title": "Isotopes or isobars?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Compare two atoms",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Same atomic number Z?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Isotopes: differ in neutrons",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Same mass number A?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Isobars",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Different elements",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 35
+  },
+  {
+   "title": "Problems 2.1–2.2 and drawbacks of Rutherford's model",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.2.4–2.2.5 · p. 36",
+   "content_type": "text",
+   "summary": "Worked problems count protons, neutrons and electrons. Rutherford's model cannot explain why an orbiting electron does not radiate energy and fall into the nucleus.",
+   "key_points": [
+    "Problem 2.1: ⁸⁰₃₅Br has 35 protons, 35 electrons and 80 − 35 = 45 neutrons.",
+    "Problem 2.2: 18 electrons, 16 protons, 16 neutrons → Z = 16 (sulphur), A = 32, charge 2− → ³²₁₆S²⁻.",
+    "Neutrons are always A − Z; for ions compare protons and electrons (more protons → cation, fewer → anion).",
+    "Classical mechanics predicts well-defined planetary orbits; the Coulomb force is mathematically like gravity.",
+    "But a charged particle moving in an orbit is accelerating and, by Maxwell's theory, must emit radiation.",
+    "The orbit would shrink and the electron would spiral into the nucleus in about 10⁻⁸ s — this does not happen, so the model cannot explain stability."
+   ],
+   "flowchart": {
+    "title": "Why Rutherford's model fails",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Electron orbits the nucleus",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Circular motion = acceleration",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Accelerating charge radiates energy (Maxwell)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Orbit shrinks",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Electron should fall in within 10⁻⁸ s",
+      "kind": "step"
+     },
+     {
+      "id": "5",
+      "label": "Atoms are stable: model fails",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 36
+  },
+  {
+   "title": "Towards Bohr's model; wave nature of radiation",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.2.5–2.3.1 · p. 37",
+   "content_type": "both",
+   "summary": "Rutherford's model also says nothing about the energies of electrons. Bohr used two developments — the dual nature of radiation and atomic spectra. Maxwell showed light is an electromagnetic wave.",
+   "key_points": [
+    "If electrons were stationary they would be pulled into the nucleus (a mini Thomson atom).",
+    "Rutherford's model says nothing about the distribution and energies of electrons.",
+    "Bohr improved on it using (i) the dual (wave and particle) character of radiation and (ii) atomic spectra.",
+    "Thermal radiation from heated objects consists of electromagnetic waves of many frequencies.",
+    "Maxwell (1870): an accelerating charged particle produces alternating electric and magnetic fields transmitted as electromagnetic waves; confirmed by Hertz.",
+    "Light was first thought to be particles (Newton); its wave nature was established in the 19th century.",
+    "Light waves have oscillating electric and magnetic components (Fig. 2.6)."
+   ],
+   "flowchart": {
+    "title": "What led to Bohr's model",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Rutherford model: unstable, no energies",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Dual nature of radiation",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Atomic (line) spectra",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Bohr's model (1913)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.6 Electric and magnetic components of an EM wave",
+     "box_2d": [
+      540,
+      505,
+      715,
+      880
+     ],
+     "model": "atom",
+     "scene": "emwave",
+     "description": "Electric and magnetic fields oscillate in two perpendicular planes, both perpendicular to the direction of propagation.",
+     "labels": [
+      {
+       "name": "Electric field component",
+       "description": "Oscillates in one plane"
+      },
+      {
+       "name": "Magnetic field component",
+       "description": "Oscillates in the perpendicular plane"
+      },
+      {
+       "name": "Direction of propagation",
+       "description": "Perpendicular to both"
+      }
+     ]
+    }
+   ],
+   "page_no": 37
+  },
+  {
+   "title": "Electromagnetic spectrum",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.1 · p. 38",
+   "content_type": "both",
+   "summary": "Electromagnetic waves need no medium, travel at c = 3.0 × 10⁸ m s⁻¹ in vacuum and differ only in wavelength and frequency, forming the electromagnetic spectrum.",
+   "key_points": [
+    "The electric and magnetic fields are perpendicular to each other and to the direction of propagation.",
+    "EM waves do not need a medium and can travel in vacuum.",
+    "Regions: radio ~10⁶ Hz (broadcasting), microwave ~10¹⁰ Hz (radar), infrared ~10¹³ Hz (heating), visible ~10¹⁵ Hz, ultraviolet ~10¹⁶ Hz.",
+    "Only the visible part (about 400–750 nm) can be seen by our eyes.",
+    "Frequency ν: number of waves passing a point per second, unit hertz (Hz, s⁻¹). Wavelength λ: unit metre.",
+    "All EM radiation travels at the speed of light c = 3.0 × 10⁸ m s⁻¹ (2.997925 × 10⁸) in vacuum.",
+    "c = νλ (Eq. 2.5)."
+   ],
+   "flowchart": {
+    "title": "Using c = νλ",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Know the wavelength λ",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "ν = c / λ",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Wavenumber = 1 / λ",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Find the region of the spectrum",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.7 The electromagnetic spectrum and visible spectrum",
+     "box_2d": [
+      575,
+      110,
+      845,
+      890
+     ],
+     "model": "atom",
+     "scene": "emwave",
+     "description": "From γ-rays and X-rays through UV, visible, IR and microwaves to radio waves; the visible spectrum runs from 400 nm (violet) to 750 nm (red).",
+     "labels": [
+      {
+       "name": "γ-rays",
+       "description": "Shortest wavelength"
+      },
+      {
+       "name": "X-rays",
+       "description": "Very short wavelength"
+      },
+      {
+       "name": "UV",
+       "description": "Ultraviolet"
+      },
+      {
+       "name": "Visible",
+       "description": "400–750 nm"
+      },
+      {
+       "name": "IR",
+       "description": "Infrared"
+      },
+      {
+       "name": "Microwave",
+       "description": "Radar"
+      },
+      {
+       "name": "Radio waves",
+       "description": "FM, AM, long radio waves"
+      }
+     ]
+    }
+   ],
+   "page_no": 38
+  },
+  {
+   "title": "Wavenumber, Problems 2.3–2.5 and Planck's quantum theory begins",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.1–2.3.2 · p. 39",
+   "content_type": "text",
+   "summary": "Wavenumber is the number of wavelengths per unit length. Worked problems convert between frequency and wavelength. Some observations could not be explained by the wave theory of light.",
+   "key_points": [
+    "Wavenumber ν̄ = 1/λ; SI unit m⁻¹ (commonly cm⁻¹).",
+    "Problem 2.3: 1368 kHz radio → λ = c/ν = 219.3 m, a radio wave.",
+    "Problem 2.4: violet 400 nm → 7.50 × 10¹⁴ Hz; red 750 nm → 4.00 × 10¹⁴ Hz.",
+    "Problem 2.5: yellow light 5800 Å → ν̄ = 1.724 × 10⁶ m⁻¹ and ν = 5.172 × 10¹⁴ Hz.",
+    "Diffraction and interference are explained by the wave nature of light.",
+    "Not explained by classical physics: black-body radiation, the photoelectric effect, heat capacity of solids vs temperature, and line spectra of atoms."
+   ],
+   "flowchart": {
+    "title": "Wave theory: what it can and cannot explain",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Wave theory of light",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Explains diffraction and interference",
+      "kind": "end"
+     },
+     {
+      "id": "c",
+      "label": "Fails: black-body radiation",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Fails: photoelectric effect",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Fails: line spectra",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Need quantum theory",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 39
+  },
+  {
+   "title": "Black body radiation",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 40",
+   "content_type": "both",
+   "summary": "A black body absorbs and emits all frequencies. Its emitted intensity rises with wavelength to a maximum and then falls; the maximum shifts to shorter wavelengths as temperature increases.",
+   "key_points": [
+    "These phenomena show a system can take energy only in discrete amounts; Planck gave the first explanation (1900).",
+    "A heated iron rod glows dull red, then redder, then white and finally blue as its temperature rises.",
+    "An ideal body that emits and absorbs all frequencies uniformly is a black body; carbon black is close to one.",
+    "A good model is a cavity with a tiny hole: any ray entering is reflected inside and absorbed (Fig. 2.8a).",
+    "A black body is in thermal equilibrium: it radiates as much energy as it absorbs.",
+    "Intensity vs wavelength rises to a maximum and then falls; at higher temperature the peak shifts to shorter wavelength (Fig. 2.8).",
+    "The wave theory of light could not explain this curve."
+   ],
+   "flowchart": {
+    "title": "Heating a body",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Low temperature: dull red",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Hotter: bright red",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Hotter: white",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Very hot: blue",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Peak shifts to shorter λ",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.8 Wavelength–intensity relationship",
+     "box_2d": [
+      486,
+      513,
+      710,
+      791
+     ],
+     "model": "atom",
+     "scene": "blackbody",
+     "description": "Intensity against wavelength for two temperatures; the hotter curve (T₂) is higher and peaks at a shorter wavelength.",
+     "labels": [
+      {
+       "name": "T₂ > T₁",
+       "description": "Hotter curve"
+      },
+      {
+       "name": "Intensity",
+       "description": "Energy emitted"
+      },
+      {
+       "name": "Wavelength",
+       "description": "Horizontal axis"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 2.8(a) Black body",
+     "box_2d": [
+      718,
+      513,
+      893,
+      737
+     ],
+     "model": "atom",
+     "scene": "blackbody",
+     "description": "A cavity with a tiny hole: a ray entering it is reflected again and again and finally absorbed.",
+     "labels": [
+      {
+       "name": "Cavity",
+       "description": "Inside walls absorb"
+      },
+      {
+       "name": "Tiny hole",
+       "description": "Ray enters and cannot escape"
+      }
+     ]
+    }
+   ],
+   "page_no": 40
+  },
+  {
+   "title": "Planck's quantum theory and the photoelectric effect",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 41",
+   "content_type": "both",
+   "summary": "Planck proposed that energy is emitted or absorbed only in discrete quanta, E = hν. Hertz's photoelectric experiment showed electrons are ejected from metals by light only above a threshold frequency.",
+   "key_points": [
+    "Planck: atoms and molecules emit or absorb energy only in discrete quantities called quanta.",
+    "Energy of a quantum E = hν (Eq. 2.6); Planck's constant h = 6.626 × 10⁻³⁴ J s.",
+    "Quantisation is like standing on a staircase: E can be 0, hν, 2hν, 3hν … but nothing in between.",
+    "Photoelectric effect (Hertz, 1887): light ejects electrons from metals such as potassium, rubidium and caesium.",
+    "(i) Electrons are ejected immediately, with no time lag.",
+    "(ii) The number of electrons is proportional to the intensity (brightness) of light.",
+    "(iii) Each metal has a threshold frequency ν₀ below which no electrons come out; above it, kinetic energy increases with frequency."
+   ],
+   "flowchart": {
+    "title": "Photoelectric effect",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Light strikes metal surface",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Is ν above threshold ν₀?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "No electrons, however bright",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Electrons ejected at once",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Brighter light → more electrons",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Higher ν → more kinetic energy",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "No"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.9 Equipment for studying the photoelectric effect",
+     "box_2d": [
+      630,
+      125,
+      790,
+      495
+     ],
+     "model": "atom",
+     "scene": "photoelectric",
+     "description": "Light strikes a clean metal surface in a vacuum chamber; ejected electrons reach a detector, and an ammeter measures the current.",
+     "labels": [
+      {
+       "name": "Light",
+       "description": "Of a chosen frequency"
+      },
+      {
+       "name": "Metal surface",
+       "description": "Emits electrons"
+      },
+      {
+       "name": "Detector",
+       "description": "Counts electrons"
+      },
+      {
+       "name": "Vacuum chamber",
+       "description": "No air"
+      },
+      {
+       "name": "Ammeter",
+       "description": "Measures current"
+      },
+      {
+       "name": "Battery",
+       "description": "Completes the circuit"
+      }
+     ]
+    }
+   ],
+   "page_no": 41
+  },
+  {
+   "title": "Einstein's explanation and dual behaviour of light",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 42",
+   "content_type": "text",
+   "summary": "Einstein explained the photoelectric effect with photons: a photon of energy hν gives its energy to one electron, which needs at least hν₀ to escape. Light therefore has both wave and particle character.",
+   "key_points": [
+    "Red light (4.3–4.6 × 10¹⁴ Hz) of any brightness ejects no electrons from potassium, but weak yellow light (5.1–5.2 × 10¹⁴ Hz) does; ν₀ for potassium = 5.0 × 10¹⁴ Hz.",
+    "Einstein (1905): light is a stream of photons; a photon transfers its energy to an electron instantly.",
+    "Minimum energy to eject an electron = hν₀ = work function W₀.",
+    "Kinetic energy of the photoelectron: ½mₑv² = hν − hν₀ (Eq. 2.7).",
+    "A more intense beam has more photons, so more electrons are ejected.",
+    "Work functions (eV): Li 2.42, Na 2.3, K 2.25, Mg 3.7, Cu 4.8, Ag 4.3 (Table 2.2).",
+    "Dual behaviour: light behaves as particles when it interacts with matter and as waves when it propagates (interference, diffraction)."
+   ],
+   "flowchart": {
+    "title": "Einstein's photoelectric equation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Photon energy hν arrives",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "hν₀ used to free the electron (W₀)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Remaining energy hν − hν₀",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Becomes kinetic energy ½mₑv²",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 42
+  },
+  {
+   "title": "Problems 2.6–2.9: photon calculations",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 43",
+   "content_type": "text",
+   "summary": "Worked problems apply E = hν, E = hc/λ and the photoelectric equation.",
+   "key_points": [
+    "Problem 2.6: ν = 5 × 10¹⁴ Hz → E = 3.313 × 10⁻¹⁹ J per photon; one mole of photons = 199.51 kJ mol⁻¹.",
+    "Problem 2.7: 100 W bulb at 400 nm → E = 4.969 × 10⁻¹⁹ J per photon → 2.012 × 10²⁰ photons per second.",
+    "Problem 2.8: 300 nm on sodium (KE 1.68 × 10⁵ J mol⁻¹) → photon energy 3.99 × 10⁵ J mol⁻¹, minimum energy 2.31 × 10⁵ J mol⁻¹ (3.84 × 10⁻¹⁹ J per electron), maximum wavelength 517 nm (green).",
+    "Problem 2.9: ν₀ = 7.0 × 10¹⁴ s⁻¹ and ν = 1.0 × 10¹⁵ s⁻¹ → KE = h(ν − ν₀) = 1.988 × 10⁻¹⁹ J.",
+    "Energy per mole of photons = energy per photon × 6.022 × 10²³."
+   ],
+   "flowchart": {
+    "title": "Solving a photoelectric problem",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Find photon energy: hν or hc/λ",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Subtract work function hν₀",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Get kinetic energy",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Multiply by Nₐ for per mole",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 43
+  },
+  {
+   "title": "Atomic spectra: emission and absorption",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.3 · p. 44",
+   "content_type": "text",
+   "summary": "A prism spreads white light into a continuous spectrum. Excited atoms emit, and cold atoms absorb, only specific wavelengths, giving line spectra that identify each element like a fingerprint.",
+   "key_points": [
+    "Light bends (refracts) on passing between media; shorter wavelengths bend more — violet most, red least.",
+    "White light gives a continuous spectrum from violet (7.50 × 10¹⁴ Hz) to red (4 × 10¹⁴ Hz), like a rainbow.",
+    "Emission spectrum: radiation given out by a substance that has absorbed energy (excited atoms).",
+    "Absorption spectrum: a continuum passed through a sample shows dark lines where wavelengths are absorbed — the photographic negative of the emission spectrum.",
+    "Atoms in the gas phase give line (atomic) spectra: bright lines at specific wavelengths with dark spaces between.",
+    "Each element has a unique line spectrum, used like fingerprints; Bunsen pioneered this. Rb, Cs, Tl, In, Ga and Sc were discovered this way; helium was found in the sun.",
+    "Electric discharge through H₂ gives excited H atoms that emit discrete frequencies."
+   ],
+   "flowchart": {
+    "title": "Emission or absorption spectrum?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Atoms and light",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Are the atoms excited (heated/discharge)?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Emit specific wavelengths",
+      "kind": "step"
+     },
+     {
+      "id": "d",
+      "label": "Bright lines: emission spectrum",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "White light passes through atoms",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Dark lines: absorption spectrum",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": "No"
+     },
+     {
+      "from": "e",
+      "to": "f",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 44
+  },
+  {
+   "title": "Line spectrum of hydrogen",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.3 · p. 45",
+   "content_type": "both",
+   "summary": "Hydrogen's visible lines follow Balmer's formula; Rydberg generalised it to all series. The series with n₁ = 1 to 5 are Lyman, Balmer, Paschen, Brackett and Pfund.",
+   "key_points": [
+    "Balmer (1885): ν̄ = 109,677 (1/2² − 1/n²) cm⁻¹ with n = 3, 4, 5 … (Eq. 2.8); these are the only lines in the visible region.",
+    "Rydberg: ν̄ = 109,677 (1/n₁² − 1/n₂²) cm⁻¹, n₂ = n₁ + 1, n₁ + 2 … (Eq. 2.9).",
+    "109,677 cm⁻¹ is the Rydberg constant for hydrogen.",
+    "Lyman (n₁ = 1): ultraviolet. Balmer (n₁ = 2): visible. Paschen (3), Brackett (4), Pfund (5): infrared (Table 2.3).",
+    "Fig. 2.10(a): light from excited hydrogen passed through a prism gives a line emission spectrum.",
+    "Fig. 2.10(b): white light through unexcited hydrogen gives dark lines at the same wavelengths (absorption)."
+   ],
+   "flowchart": {
+    "title": "Naming a hydrogen line",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Electron falls to level n₁",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "n₁ = 1: Lyman (UV)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "n₁ = 2: Balmer (visible)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "n₁ = 3, 4, 5: Paschen, Brackett, Pfund (IR)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.10 (a) Atomic emission (b) Atomic absorption",
+     "box_2d": [
+      96,
+      107,
+      367,
+      940
+     ],
+     "model": "atom",
+     "scene": "spectrum",
+     "description": "(a) Light from an excited sample through a slit and prism gives bright lines on film. (b) White light through an absorbing sample gives dark lines in a continuous spectrum.",
+     "labels": [
+      {
+       "name": "Excited sample",
+       "description": "Emits light"
+      },
+      {
+       "name": "Prism",
+       "description": "Separates wavelengths"
+      },
+      {
+       "name": "Film or detector",
+       "description": "Records the spectrum"
+      },
+      {
+       "name": "Absorbing sample",
+       "description": "Takes out certain wavelengths"
+      },
+      {
+       "name": "Emission spectrum",
+       "description": "Bright lines"
+      },
+      {
+       "name": "Absorption spectrum",
+       "description": "Dark lines"
+      }
+     ]
+    }
+   ],
+   "page_no": 45
+  },
+  {
+   "title": "Bohr's model for the hydrogen atom: postulates",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.3.3–2.4 · p. 46",
+   "content_type": "both",
+   "summary": "Bohr (1913) used Planck's quantisation to explain the hydrogen atom: electrons move in fixed orbits of definite energy and emit or absorb radiation only when they jump between orbits.",
+   "key_points": [
+    "Line spectra are unique to each element and show regularity — clues to electronic structure.",
+    "Postulate 1: the electron moves in circular orbits of fixed radius and energy (stationary states), arranged concentrically.",
+    "Postulate 2: energy does not change in an orbit; the electron jumps up by absorbing and down by emitting energy, not continuously.",
+    "Postulate 3: frequency of radiation ν = ΔE/h = (E₂ − E₁)/h (Bohr's frequency rule, Eq. 2.10).",
+    "Postulate 4: angular momentum is quantised: mₑvr = n h/2π, n = 1, 2, 3 … (Eq. 2.11).",
+    "Angular momentum = Iω = mₑr²(v/r) = mₑvr.",
+    "Fig. 2.11 shows Lyman, Balmer and Paschen transitions on the energy level diagram."
+   ],
+   "flowchart": {
+    "title": "Bohr's postulates",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Electron in fixed circular orbit",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "No energy change while in orbit",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Jump between orbits: ΔE = hν",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Angular momentum mvr = nh/2π",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.11 Transitions of the electron in the hydrogen atom",
+     "box_2d": [
+      96,
+      107,
+      534,
+      491
+     ],
+     "model": "atom",
+     "scene": "bohr",
+     "description": "Energy levels n = 1 to ∞ with downward arrows for the Lyman (ultraviolet), Balmer (visible) and Paschen (infrared) series.",
+     "labels": [
+      {
+       "name": "n = 1",
+       "description": "Ground state"
+      },
+      {
+       "name": "Lyman series",
+       "description": "Ends on n = 1 (UV)"
+      },
+      {
+       "name": "Balmer series",
+       "description": "Ends on n = 2 (visible)"
+      },
+      {
+       "name": "Paschen series",
+       "description": "Ends on n = 3 (IR)"
+      }
+     ]
+    }
+   ],
+   "page_no": 46
+  },
+  {
+   "title": "Bohr orbits: radius and energy",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.4 · p. 47",
+   "content_type": "text",
+   "summary": "Only orbits whose angular momentum is a multiple of h/2π are allowed. Bohr's theory gives orbit radii rₙ = n²a₀ and energies Eₙ = −R_H/n².",
+   "key_points": [
+    "Only orbits with angular momentum an integral multiple of h/2π are allowed.",
+    "Stationary states are numbered n = 1, 2, 3 … — the principal quantum number.",
+    "rₙ = n² a₀ with a₀ = 52.9 pm (Eq. 2.12); the first orbit (52.9 pm) is the Bohr orbit.",
+    "Eₙ = −R_H (1/n²), R_H = 2.18 × 10⁻¹⁸ J (Eq. 2.13). E₁ = −2.18 × 10⁻¹⁸ J; E₂ = −0.545 × 10⁻¹⁸ J.",
+    "A free electron (n = ∞) has zero energy; the ionised hydrogen atom.",
+    "The negative sign means the bound electron has lower energy than a free electron; n = 1 is the most stable (ground) state."
+   ],
+   "flowchart": {
+    "title": "Energy of the electron",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Free electron at rest: E = 0 (n = ∞)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Attracted into an orbit",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Energy released",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Eₙ = −2.18 × 10⁻¹⁸/n² J",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "n = 1 most negative: ground state",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 47
+  },
+  {
+   "title": "Hydrogen-like ions and explaining the line spectrum",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.4–2.4.1 · p. 48",
+   "content_type": "text",
+   "summary": "Bohr's theory also applies to one-electron ions. The energy difference between two orbits gives the frequency and wavenumber of each spectral line, matching Rydberg's formula.",
+   "key_points": [
+    "Hydrogen-like species (He⁺, Li²⁺, Be³⁺): Eₙ = −2.18 × 10⁻¹⁸ (Z²/n²) J (Eq. 2.14), rₙ = 52.9 (n²/Z) pm (Eq. 2.15).",
+    "Higher Z: energy more negative and radius smaller → electron more tightly bound.",
+    "Electron velocity increases with nuclear charge and decreases with n.",
+    "Absorption: electron moves to a higher n; emission: to a lower n. ΔE = E_f − E_i (Eq. 2.16).",
+    "ΔE = 2.18 × 10⁻¹⁸ (1/nᵢ² − 1/n_f²) J; ν = 3.29 × 10¹⁵ (1/nᵢ² − 1/n_f²) Hz; ν̄ = 1.09677 × 10⁷ (1/nᵢ² − 1/n_f²) m⁻¹.",
+    "Absorption: n_f > nᵢ, energy absorbed; emission: nᵢ > n_f, ΔE negative, energy released.",
+    "Line brightness depends on how many photons of that wavelength are emitted or absorbed."
+   ],
+   "flowchart": {
+    "title": "Predicting a spectral line",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Choose nᵢ and n_f",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "ΔE = 2.18×10⁻¹⁸ (1/nᵢ² − 1/n_f²) J",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "ν = |ΔE| / h",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "λ = c / ν",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Name the series from the lower n",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 48
+  },
+  {
+   "title": "Problems 2.10–2.11, limitations of Bohr's model",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.4.1–2.5.1 · p. 49",
+   "content_type": "text",
+   "summary": "Worked problems apply Bohr's equations. Bohr's model fails for multi-electron atoms, fine structure, Zeeman and Stark effects and chemical bonding, leading to the quantum mechanical model.",
+   "key_points": [
+    "Problem 2.10: n = 5 → 2 (Balmer, visible): ΔE = −4.58 × 10⁻¹⁹ J, ν = 6.91 × 10¹⁴ Hz, λ = 434 nm.",
+    "Problem 2.11: He⁺ first orbit: E₁ = −8.72 × 10⁻¹⁸ J, r = 0.02645 nm.",
+    "Bohr's model explains the stability and line spectra of hydrogen and hydrogen-like ions.",
+    "It fails to explain doublets (fine lines), spectra of other atoms (even helium), and the Zeeman (magnetic) and Stark (electric) effects.",
+    "It cannot explain how atoms form molecules by chemical bonds.",
+    "Two developments led to a better model: the dual behaviour of matter and Heisenberg's uncertainty principle.",
+    "de Broglie (1924): matter, like radiation, has both particle and wave properties."
+   ],
+   "flowchart": {
+    "title": "Bohr's model: successes and failures",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Bohr's model",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Explains H atom stability",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Explains H line spectrum",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Fails: multi-electron spectra",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Fails: Zeeman/Stark, doublets",
+      "kind": "step"
+     },
+     {
+      "id": "f",
+      "label": "Fails: chemical bonding",
+      "kind": "step"
+     },
+     {
+      "id": "g",
+      "label": "Quantum mechanical model needed",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "d",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "e",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "f",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "f",
+      "to": "g",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 49
+  },
+  {
+   "title": "de Broglie relation and Heisenberg's principle",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.5.1–2.5.2 · p. 50",
+   "content_type": "text",
+   "summary": "de Broglie related a particle's wavelength to its momentum, λ = h/mv; electron diffraction confirmed it. Heisenberg stated that exact position and momentum cannot be known together.",
+   "key_points": [
+    "de Broglie relation: λ = h/mv = h/p (Eq. 2.22).",
+    "Electron beams show diffraction, a wave property; used in the electron microscope (magnification about 15 million).",
+    "Every moving object has a wave character, but for ordinary objects λ is too small to detect.",
+    "Problem 2.12: 0.1 kg ball at 10 m s⁻¹ → λ = 6.626 × 10⁻³⁴ m.",
+    "Problem 2.13: electron with KE 3.0 × 10⁻²⁵ J → v = 812 m s⁻¹, λ = 896.7 nm.",
+    "Problem 2.14: photon of 3.6 Å → mass = h/(λc) = 6.135 × 10⁻²⁹ kg.",
+    "Heisenberg (1927): it is impossible to determine simultaneously the exact position and exact momentum (velocity) of an electron."
+   ],
+   "flowchart": {
+    "title": "de Broglie wavelength",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Mass m and speed v",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Momentum p = mv",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "λ = h / p",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Tiny mass → measurable λ",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Large mass → negligible λ",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 50
+  },
+  {
+   "title": "Uncertainty principle and its significance",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.5.2 · p. 51",
+   "content_type": "text",
+   "summary": "Δx·Δp ≥ h/4π. Measuring an electron's position precisely disturbs its momentum, so definite electron paths (trajectories) cannot exist; the effect matters only for microscopic particles.",
+   "key_points": [
+    "Δx × Δpₓ ≥ h/4π, or Δx × Δvₓ ≥ h/(4πm) (Eq. 2.23).",
+    "If position is known accurately (small Δx), velocity is uncertain (large Δv), and vice versa.",
+    "Analogy: measuring a sheet of paper's thickness with an unmarked metre stick is meaningless.",
+    "To locate an electron we need light of wavelength smaller than the electron; such high-momentum photons change its energy on collision.",
+    "Significance: it rules out definite paths or trajectories of electrons.",
+    "The effect is significant for microscopic objects and negligible for macroscopic ones (e.g. a milligram object)."
+   ],
+   "flowchart": {
+    "title": "Why electrons have no trajectory",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Trajectory needs position and velocity",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Observe electron with short-λ light",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Photon collision changes its momentum",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Cannot know both exactly",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "No definite path: use probability",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 51
+  },
+  {
+   "title": "Uncertainty examples and failure of the Bohr model",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.5.2 · p. 52",
+   "content_type": "text",
+   "summary": "For an electron the uncertainty is huge, so fixed Bohr orbits cannot be true. Bohr's model ignores the wave nature of the electron and contradicts the uncertainty principle.",
+   "key_points": [
+    "For a milligram object Δv·Δx ≈ 10⁻²⁸ m² s⁻¹: insignificant.",
+    "For an electron Δv·Δx ≈ 10⁻⁴ m² s⁻¹: locating it to 10⁻⁸ m makes Δv ≈ 10⁴ m s⁻¹, too large for fixed orbits.",
+    "Exact statements of position and momentum are replaced by probabilities in the quantum mechanical model.",
+    "Problem 2.15: locating an electron within 0.1 Å → Δv = 5.79 × 10⁶ m s⁻¹.",
+    "Problem 2.16: 40 g golf ball at 45 m/s with 2% speed accuracy → Δx = 1.46 × 10⁻³³ m (meaningless for large bodies).",
+    "Bohr's model ignores the dual behaviour of matter and contradicts Heisenberg's principle — the reasons it fails."
+   ],
+   "flowchart": {
+    "title": "Why Bohr's model fails",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Bohr: electron as particle in fixed orbit",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Ignores wave nature of electron",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Fixed orbit needs exact position and velocity",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Contradicts uncertainty principle",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Replaced by quantum mechanics",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 52
+  },
+  {
+   "title": "Quantum mechanical model; Schrödinger equation",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6 · p. 53",
+   "content_type": "text",
+   "summary": "Quantum mechanics, developed by Heisenberg and Schrödinger in 1926, describes microscopic particles with wave and particle properties. Solving Schrödinger's equation for hydrogen gives quantised energies and wave functions.",
+   "key_points": [
+    "Classical (Newtonian) mechanics works for macroscopic objects but fails for electrons, atoms and molecules.",
+    "Quantum mechanics deals with microscopic objects that have both wave-like and particle-like properties; for large objects it gives classical results.",
+    "Developed in 1926 by Werner Heisenberg and Erwin Schrödinger; Schrödinger won the 1933 Nobel Prize.",
+    "Schrödinger equation: Ĥψ = Eψ, where Ĥ (Hamiltonian) includes kinetic energies and attractive and repulsive potentials.",
+    "Solving it gives the energies E and the wave functions ψ.",
+    "For hydrogen, the solutions are described by three quantum numbers: n, l and mₗ."
+   ],
+   "flowchart": {
+    "title": "From Schrödinger equation to orbitals",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Write total energy (Hamiltonian Ĥ)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Solve Ĥψ = Eψ",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Allowed energies E",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Wave functions ψ",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Labelled by n, l, mₗ",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 53
+  },
+  {
+   "title": "Atomic orbitals and features of the quantum mechanical model",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6 · p. 54",
+   "content_type": "text",
+   "summary": "One-electron wave functions are atomic orbitals. ψ has no physical meaning, but |ψ|² gives the probability density of finding the electron.",
+   "key_points": [
+    "Wave functions of one-electron systems are called atomic orbitals; ψ depends on the electron's coordinates.",
+    "Probability of finding the electron at a point ∝ |ψ|² at that point.",
+    "Schrödinger's equation cannot be solved exactly for multi-electron atoms; approximate methods show their orbitals resemble hydrogen's but are contracted.",
+    "In multi-electron atoms orbital energies depend on both n and l.",
+    "Features: (1) electron energy in atoms is quantised; (2) quantised levels come from the wave nature of electrons.",
+    "(3) Exact position and velocity cannot be known together; only probabilities are given.",
+    "(4) An orbital holds at most two electrons, filled in order of increasing energy. (5) |ψ|² is the probability density, always positive."
+   ],
+   "flowchart": {
+    "title": "Reading an orbital",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Wave function ψ (no physical meaning)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Square it: |ψ|²",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Probability density at each point",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Region where electron is most likely",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 54
+  },
+  {
+   "title": "Quantum numbers n, l and mₗ",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.1 · p. 55",
+   "content_type": "text",
+   "summary": "Orbitals are distinguished by size, shape and orientation, given by the principal (n), azimuthal (l) and magnetic (mₗ) quantum numbers.",
+   "key_points": [
+    "Principal quantum number n = 1, 2, 3 …: decides size and mostly energy; identifies the shell (K, L, M, N); n² orbitals per shell.",
+    "For H and H-like species, energy and size depend only on n; size and energy increase with n.",
+    "Azimuthal quantum number l = 0 to n − 1: defines the 3-D shape; number of subshells in a shell = n.",
+    "l = 0, 1, 2, 3, 4, 5 → s, p, d, f, g, h subshells.",
+    "Magnetic quantum number mₗ = −l … 0 … +l: 2l + 1 values, giving the orbital's orientation.",
+    "l = 0 → one s orbital; l = 1 → three p orbitals; l = 2 → five d orbitals.",
+    "Table 2.4: 1s; 2s 2p; 3s 3p 3d; 4s 4p 4d 4f."
+   ],
+   "flowchart": {
+    "title": "Labelling an orbital",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Pick n (shell, size)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "l = 0 … n − 1 (shape: s p d f)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "mₗ = −l … +l (orientation)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "One orbital = one set (n, l, mₗ)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 55
+  },
+  {
+   "title": "Electron spin and the four quantum numbers",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.1 · p. 56",
+   "content_type": "text",
+   "summary": "A fourth quantum number, spin mₛ = ±½, was needed to explain doublets in spectra. Together the four quantum numbers describe every electron. An orbit (Bohr) is not the same as an orbital.",
+   "key_points": [
+    "Orbitals per subshell: s 1, p 3, d 5, f 7, g 9, h 11.",
+    "Uhlenbeck and Goudsmit (1925): electron spin quantum number mₛ = +½ (↑) or −½ (↓).",
+    "An orbital holds at most two electrons, and they must have opposite spins.",
+    "n: shell, size and energy. l: subshell and shape (n subshells in the nth shell). mₗ: orientation (2l + 1 values). mₛ: spin orientation.",
+    "An orbit (Bohr) is a definite circular path, which cannot exist by the uncertainty principle.",
+    "An orbital is the one-electron wave function ψ; |ψ|² × volume element gives the probability of finding the electron there."
+   ],
+   "flowchart": {
+    "title": "Four quantum numbers",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "n: which shell",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "l: which subshell (shape)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "mₗ: which orbital (orientation)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "mₛ: which spin (+½ or −½)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 56
+  },
+  {
+   "title": "Problems 2.17–2.18 and shapes of orbitals",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.1–2.6.2 · p. 57",
+   "content_type": "both",
+   "summary": "Worked problems count orbitals and name them. Plots of ψ and ψ² against distance differ for 1s and 2s; regions where the probability density is zero are nodes.",
+   "key_points": [
+    "Problem 2.17: n = 3 has one 3s, three 3p and five 3d orbitals = 9 = n².",
+    "Problem 2.18: (2, 1) → 2p; (4, 0) → 4s; (5, 3) → 5f; (3, 2) → 3d.",
+    "ψ itself has no physical meaning; its plots against r differ for 1s and 2s (Fig. 2.12a).",
+    "Max Born: ψ² at a point gives the probability density there (Fig. 2.12b).",
+    "1s: probability density is maximum at the nucleus and falls sharply.",
+    "2s: falls to zero, rises to a small maximum, then approaches zero again.",
+    "Regions of zero probability density are nodes; an ns orbital has (n − 1) nodes."
+   ],
+   "flowchart": {
+    "title": "Nodes in s orbitals",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Plot ψ² against r",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Find where ψ² = 0",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "These are nodal surfaces",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "ns has n − 1 nodes (2s: 1, 3s: 2)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.12 Plots of ψ(r) and ψ²(r) for 1s and 2s orbitals",
+     "box_2d": [
+      96,
+      513,
+      399,
+      940
+     ],
+     "model": "atom",
+     "scene": "orbitals-2s",
+     "description": "(a) the wave function ψ and (b) the probability density ψ² against distance r for the 1s and 2s orbitals.",
+     "labels": [
+      {
+       "name": "1s",
+       "description": "Highest at the nucleus"
+      },
+      {
+       "name": "2s",
+       "description": "Has one node"
+      },
+      {
+       "name": "ψ(r)",
+       "description": "Wave function"
+      },
+      {
+       "name": "ψ²(r)",
+       "description": "Probability density"
+      }
+     ]
+    }
+   ],
+   "page_no": 57
+  },
+  {
+   "title": "Probability density, boundary surfaces and s/p orbitals",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 58",
+   "content_type": "both",
+   "summary": "Charge-cloud diagrams show probability density as dots; boundary surface diagrams enclose about 90% probability and show orbital shapes. s orbitals are spherical; p orbitals have two lobes.",
+   "key_points": [
+    "Charge cloud diagrams: density of dots shows electron probability density (Fig. 2.13a).",
+    "A boundary surface of constant |ψ|² enclosing about 90% probability represents an orbital's shape.",
+    "A 100% boundary is impossible because |ψ|² never becomes exactly zero at a finite distance.",
+    "s orbitals are spherically symmetric; size increases 4s > 3s > 2s > 1s.",
+    "Each 2p orbital has two lobes on either side of a plane through the nucleus (Fig. 2.14)."
+   ],
+   "flowchart": {
+    "title": "Drawing an orbital shape",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Compute |ψ|² everywhere",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Choose surface of constant |ψ|²",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Make it enclose ~90% probability",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Boundary surface diagram",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.13 Probability density plots and boundary surfaces of 1s and 2s",
+     "box_2d": [
+      96,
+      513,
+      375,
+      940
+     ],
+     "model": "atom",
+     "scene": "orbitals-1s",
+     "description": "(a) dot-density pictures of 1s and 2s; (b) their spherical boundary surface diagrams.",
+     "labels": [
+      {
+       "name": "1s",
+       "description": "Smaller sphere"
+      },
+      {
+       "name": "2s",
+       "description": "Larger sphere with a node"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 2.14 Boundary surface diagrams of the three 2p orbitals",
+     "box_2d": [
+      399,
+      513,
+      670,
+      940
+     ],
+     "model": "atom",
+     "scene": "orbitals-2p",
+     "description": "2pₓ, 2p_y and 2p_z: two lobes each, along the x, y and z axes.",
+     "labels": [
+      {
+       "name": "2pₓ",
+       "description": "Lobes along x"
+      },
+      {
+       "name": "2p_y",
+       "description": "Lobes along y"
+      },
+      {
+       "name": "2p_z",
+       "description": "Lobes along z"
+      }
+     ]
+    }
+   ],
+   "page_no": 58
+  },
+  {
+   "title": "p and d orbitals and nodes",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 59",
+   "content_type": "both",
+   "summary": "The three p orbitals differ only in orientation. There are five d orbitals (from n = 3). Orbitals have radial nodes (n − l − 1) and angular nodes (l), n − 1 nodes in total.",
+   "key_points": [
+    "The p lobes touch at a nodal plane; the three p orbitals have the same size, shape and energy but different orientation (pₓ, p_y, p_z).",
+    "p orbitals grow in size and energy with n: 4p > 3p > 2p; radial nodes n − 2 (3p: 1, 4p: 2).",
+    "d orbitals (l = 2) start at n = 3; five mₗ values give five d orbitals: d_xy, d_yz, d_xz, d_x²−y², d_z².",
+    "d_z² has a different shape from the other four, but all five 3d orbitals have equal energy.",
+    "Angular nodes = l (p: 1 plane, d: 2 planes); e.g. the xy-plane is a nodal plane of p_z.",
+    "Total nodes = n − 1 = l angular + (n − l − 1) radial."
+   ],
+   "flowchart": {
+    "title": "Counting nodes",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Total nodes = n − 1",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Angular nodes = l",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Radial nodes = n − l − 1",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Example 3p: 2 total, 1 angular, 1 radial",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.15 Boundary surface diagrams of the five 3d orbitals",
+     "box_2d": [
+      303,
+      107,
+      885,
+      502
+     ],
+     "model": "atom",
+     "scene": "orbitals-3d",
+     "description": "d_xy, d_yz, d_xz and d_x²−y² each have four lobes; d_z² has two lobes along z and a ring around the middle.",
+     "labels": [
+      {
+       "name": "d_xy",
+       "description": "Lobes between x and y"
+      },
+      {
+       "name": "d_yz",
+       "description": "Lobes between y and z"
+      },
+      {
+       "name": "d_xz",
+       "description": "Lobes between x and z"
+      },
+      {
+       "name": "d_x²−y²",
+       "description": "Lobes along x and y"
+      },
+      {
+       "name": "d_z²",
+       "description": "Two lobes + ring"
+      }
+     ]
+    }
+   ],
+   "page_no": 59
+  },
+  {
+   "title": "Energies of orbitals",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.3 · p. 60",
+   "content_type": "both",
+   "summary": "In hydrogen, orbital energy depends only on n, so orbitals of the same shell are degenerate. In multi-electron atoms energy depends on n and l because inner electrons shield the nucleus.",
+   "key_points": [
+    "Hydrogen: 1s < 2s = 2p < 3s = 3p = 3d < 4s = 4p = 4d = 4f (Fig. 2.16a).",
+    "Orbitals with the same energy are degenerate; 1s is the ground state, higher orbitals are excited states.",
+    "Multi-electron atoms: energy depends on n and l; within a shell s < p < d < f.",
+    "Subshell energies can overlap: 4s < 3d, 6s < 5d, 4f < 6p.",
+    "Cause: repulsion between electrons in addition to attraction to the nucleus.",
+    "Inner electrons shield outer ones; the net positive charge felt is the effective nuclear charge Z_eff.",
+    "Attraction to outer electrons still increases with nuclear charge."
+   ],
+   "flowchart": {
+    "title": "Does energy depend on l?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Orbital energy",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Only one electron (H, He⁺)?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Depends only on n (degenerate shell)",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Shielding by inner electrons",
+      "kind": "step"
+     },
+     {
+      "id": "e",
+      "label": "Depends on n and l: s < p < d < f",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.16 Energy level diagrams: (a) hydrogen (b) multi-electron atoms",
+     "box_2d": [
+      391,
+      107,
+      710,
+      502
+     ],
+     "model": "atom",
+     "scene": "aufbau-10",
+     "description": "(a) In hydrogen, all subshells of a shell have the same energy. (b) In multi-electron atoms they split: s < p < d, and 4s lies below 3d.",
+     "labels": [
+      {
+       "name": "(a) Hydrogen atom",
+       "description": "Energy depends on n only"
+      },
+      {
+       "name": "(b) Multi-electron atom",
+       "description": "Energy depends on n and l"
+      }
+     ]
+    }
+   ],
+   "page_no": 60
+  },
+  {
+   "title": "(n + l) rule and filling of orbitals",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.3–2.6.4 · p. 61",
+   "content_type": "both",
+   "summary": "For a given shell, Z_eff decreases as l increases, so s is lower than p and p lower than d. The (n + l) rule gives the order of orbital energies.",
+   "key_points": [
+    "Orbital energy decreases (becomes more negative) as atomic number Z increases.",
+    "s electrons shield outer electrons more effectively than p, and p more than d.",
+    "Within a shell, s electrons spend more time near the nucleus than p, and p more than d, so Z_eff: s > p > d.",
+    "(n + l) rule: the lower the value of (n + l), the lower the energy; for equal (n + l), lower n has lower energy (Table 2.5).",
+    "Example: 4s (4 + 0 = 4) is lower than 3d (3 + 2 = 5); 3d (5) is lower than 4p (4 + 1 = 5) because n is smaller.",
+    "Energy of the same orbital falls with Z: E₂ₛ(H) > E₂ₛ(Li) > E₂ₛ(Na) > E₂ₛ(K).",
+    "Filling follows the aufbau principle, Pauli's exclusion principle, Hund's rule and relative orbital energies."
+   ],
+   "flowchart": {
+    "title": "(n + l) rule",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Compare two orbitals",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Different n + l?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Lower n + l is lower in energy",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Lower n is lower in energy",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No (equal)"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table 2.5 Arrangement of orbitals with increasing energy ((n + l) rule)",
+     "box_2d": [
+      72,
+      513,
+      640,
+      940
+     ],
+     "model": "atom",
+     "scene": "aufbau-10",
+     "description": "Values of n, l and n + l for 1s, 2s, 2p, 3s, 3p, 4s, 3d and 4p, showing which has lower energy.",
+     "labels": [
+      {
+       "name": "1s",
+       "description": "n + l = 1"
+      },
+      {
+       "name": "2s",
+       "description": "n + l = 2"
+      },
+      {
+       "name": "2p, 3s",
+       "description": "n + l = 3"
+      },
+      {
+       "name": "3p, 4s",
+       "description": "n + l = 4"
+      },
+      {
+       "name": "3d, 4p",
+       "description": "n + l = 5"
+      }
+     ]
+    }
+   ],
+   "page_no": 61
+  },
+  {
+   "title": "Aufbau principle, order of filling and Pauli exclusion",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.4 · p. 62",
+   "content_type": "both",
+   "summary": "In the ground state, orbitals fill in order of increasing energy. Pauli's principle allows at most two electrons per orbital, with opposite spins.",
+   "key_points": [
+    "Aufbau ('building up'): in the ground state, orbitals are filled in order of increasing energy.",
+    "Useful order: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s …",
+    "Fig. 2.17: follow the diagonal arrows from top right to bottom left to remember the order.",
+    "The order is a rough guide; exceptions can occur when orbitals are close in energy.",
+    "Pauli exclusion principle: no two electrons in an atom can have the same set of four quantum numbers.",
+    "Only two electrons can occupy an orbital, and they must have opposite spins.",
+    "Maximum electrons: s 2, p 6, d 10; a shell with principal quantum number n holds 2n²."
+   ],
+   "flowchart": {
+    "title": "Filling electrons",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Take next electron",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Lowest-energy free orbital (aufbau)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Max 2 per orbital, opposite spins (Pauli)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Singly first in equal orbitals (Hund)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Repeat until all placed",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.17 Order of filling of orbitals",
+     "box_2d": [
+      465,
+      180,
+      865,
+      430
+     ],
+     "model": "atom",
+     "scene": "aufbau-26",
+     "description": "Orbitals written in rows (1s; 2s 2p; 3s 3p 3d …) with diagonal arrows giving the filling order.",
+     "labels": [
+      {
+       "name": "1s → 2s → 2p → 3s",
+       "description": "First orbitals"
+      },
+      {
+       "name": "3p → 4s → 3d → 4p",
+       "description": "4s before 3d"
+      },
+      {
+       "name": "5s → 4d → 5p → 6s → 4f",
+       "description": "Later orbitals"
+      }
+     ]
+    }
+   ],
+   "page_no": 62
+  },
+  {
+   "title": "Hund's rule and writing electronic configurations",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.4–2.6.5 · p. 63",
+   "content_type": "both",
+   "summary": "Electrons enter degenerate orbitals singly before pairing (Hund's rule). Configurations are written as sᵃpᵇdᶜ or as orbital box diagrams; H to Ne fill 1s, 2s and 2p.",
+   "key_points": [
+    "Hund's rule of maximum multiplicity: pairing in p, d or f orbitals does not start until each orbital of the subshell has one electron.",
+    "Pairing starts with the 4th electron in p, 6th in d and 8th in f orbitals.",
+    "Half-filled and fully filled degenerate orbitals are extra stable.",
+    "Electronic configuration: distribution of electrons into orbitals, written as sᵃpᵇdᶜ … or as an orbital diagram with ↑/↓ arrows in boxes.",
+    "H: 1s¹; He: 1s²; Li: 1s²2s¹; Be: 1s²2s².",
+    "B 1s²2s²2p¹, C 2p², N 2p³, O 2p⁴, F 2p⁵, Ne 2p⁶ — 2p fills progressively.",
+    "Orbital diagrams show all four quantum numbers, an advantage over the sᵃpᵇ notation."
+   ],
+   "flowchart": {
+    "title": "Filling 2p (Hund's rule)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "B: one electron in 2p",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "C: two unpaired in 2p",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "N: three unpaired (half-filled)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "O: first pairing",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Ne: 2p⁶ full",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Orbital diagrams of Li to Ne",
+     "box_2d": [
+      512,
+      505,
+      725,
+      882
+     ],
+     "model": "atom",
+     "scene": "aufbau-10",
+     "description": "Boxes for 1s, 2s and the three 2p orbitals with arrows showing electrons for Li, Be, B, C, N, O, F and Ne.",
+     "labels": [
+      {
+       "name": "1s",
+       "description": "Always full from He on"
+      },
+      {
+       "name": "2s",
+       "description": "Fills at Li and Be"
+      },
+      {
+       "name": "2p",
+       "description": "Fills B to Ne, singly first"
+      }
+     ]
+    }
+   ],
+   "page_no": 63
+  },
+  {
+   "title": "Configurations from Na onwards and stability of half-filled subshells",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.5–2.6.6 · p. 64",
+   "content_type": "text",
+   "summary": "Na to Ar repeat the Li–Ne pattern in the third shell. 4s fills before 3d; Cr and Cu are exceptions because half-filled and full d subshells are more stable.",
+   "key_points": [
+    "Na ([Ne]3s¹) to Ar ([Ne]3s²3p⁶) follow the Li–Ne pattern.",
+    "Electrons in completely filled shells are core electrons; those in the outermost shell are valence electrons.",
+    "K and Ca: 4s (lower than 3d) gets 1 and 2 electrons.",
+    "Sc to Zn: 3d fills. Cr is 3d⁵4s¹ and Cu is 3d¹⁰4s¹ (not 3d⁴4s² and 3d⁹4s²) because half-filled and full subshells are more stable.",
+    "Ga to Kr fill 4p; Rb to Xe repeat with 5s, 4d, 5p; Cs, Ba fill 6s; La to Hg fill 4f and 5d; then 6p, 7s, 5f, 6d.",
+    "Elements after uranium are short-lived and made artificially.",
+    "Electronic configuration explains bonding, metals vs non-metals, and why noble gases are unreactive and halogens reactive."
+   ],
+   "flowchart": {
+    "title": "Fourth period",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "K, Ca: fill 4s",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Sc–Zn: fill 3d",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Cr: 3d⁵4s¹ (half-filled)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Cu: 3d¹⁰4s¹ (full)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Ga–Kr: fill 4p",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 64
+  },
+  {
+   "title": "Causes of extra stability of half-filled and filled subshells",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · §2.6.6 · p. 65",
+   "content_type": "both",
+   "summary": "Completely filled and half-filled subshells are more stable because of the symmetrical distribution of electrons and the larger exchange energy.",
+   "key_points": [
+    "Symmetry leads to stability: filled or half-filled subshells have a symmetrical distribution of electrons.",
+    "Electrons in the same subshell shield each other relatively little, so they are held more strongly by the nucleus.",
+    "Exchange energy: electrons with the same spin in degenerate orbitals exchange positions, releasing energy.",
+    "The number of exchanges is maximum for half-filled or full subshells, so exchange energy and stability are maximum.",
+    "For d⁵: electron 1 has 4 exchanges, electron 2 has 3, electron 3 has 2, electron 4 has 1 — 10 in all (Fig. 2.18).",
+    "Exchange energy is the basis of Hund's rule (parallel spins as far as possible).",
+    "Extra stability comes from (i) small shielding, (ii) smaller coulombic repulsion and (iii) larger exchange energy."
+   ],
+   "flowchart": {
+    "title": "Why d⁵ and d¹⁰ are stable",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Symmetrical distribution of electrons",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Little mutual shielding",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Many parallel-spin exchanges",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Large exchange energy",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Extra stability (Cr, Cu)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 2.18 Possible exchanges for a d⁵ configuration",
+     "box_2d": [
+      72,
+      85,
+      686,
+      951
+     ],
+     "model": "atom",
+     "scene": "aufbau-24",
+     "description": "Five d boxes with parallel-spin electrons; arrows show 4, 3, 2 and 1 exchanges by electrons 1 to 4.",
+     "labels": [
+      {
+       "name": "4 exchanges by electron 1",
+       "description": ""
+      },
+      {
+       "name": "3 exchanges by electron 2",
+       "description": ""
+      },
+      {
+       "name": "2 exchanges by electron 3",
+       "description": ""
+      },
+      {
+       "name": "1 exchange by electron 4",
+       "description": "Total 10"
+      }
+     ]
+    }
+   ],
+   "page_no": 65
+  },
+  {
+   "title": "Table 2.6 Electronic configurations (Z = 1–54)",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 66",
+   "content_type": "both",
+   "summary": "The number of electrons in each subshell for hydrogen to xenon. Elements marked * have exceptional configurations.",
+   "key_points": [
+    "H 1s¹ and He 1s² fill the first shell; Li to Ne fill 2s and 2p.",
+    "Na to Ar fill 3s and 3p; K and Ca fill 4s before 3d.",
+    "Exceptions marked *: Cr (3d⁵4s¹) and Cu (3d¹⁰4s¹).",
+    "Ga to Kr fill 4p; Rb and Sr fill 5s; Y to Cd fill 4d.",
+    "More exceptions in period 5: Nb, Mo, Ru, Rh, Pd (4d¹⁰5s⁰) and Ag (4d¹⁰5s¹).",
+    "In to Xe fill 5p; Xe ends with 5s²5p⁶."
+   ],
+   "flowchart": {
+    "title": "Using Table 2.6",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Find the element and Z",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Read electrons in each subshell",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Check for * (exception)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Write the configuration",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table 2.6 Electronic configurations of the elements (H to Xe)",
+     "box_2d": [
+      70,
+      75,
+      930,
+      925
+     ],
+     "model": "atom",
+     "scene": "aufbau-24",
+     "description": "Electrons in each subshell (1s to 7s) for Z = 1 to 54; starred elements are exceptions.",
+     "labels": [
+      {
+       "name": "Cr*",
+       "description": "3d⁵ 4s¹"
+      },
+      {
+       "name": "Cu*",
+       "description": "3d¹⁰ 4s¹"
+      },
+      {
+       "name": "Pd*",
+       "description": "4d¹⁰ 5s⁰"
+      },
+      {
+       "name": "Ag*",
+       "description": "4d¹⁰ 5s¹"
+      }
+     ]
+    }
+   ],
+   "page_no": 66
+  },
+  {
+   "title": "Table 2.6 Electronic configurations (Z = 55–111)",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 67",
+   "content_type": "both",
+   "summary": "Electronic configurations from caesium onwards, where 6s, 4f, 5d, 6p, 7s, 5f and 6d are filled. Starred elements are exceptions.",
+   "key_points": [
+    "Cs and Ba fill 6s; La to Lu fill 4f (with 5d¹ in some).",
+    "Exceptions marked *: La (5d¹), Ce, Gd (4f⁷5d¹6s²), Pt (5d⁹6s¹), Au (5d¹⁰6s¹).",
+    "Hf to Hg fill 5d; Tl to Rn fill 6p.",
+    "Fr and Ra fill 7s; Ac onwards fill 5f and 6d.",
+    "Elements with atomic number 112 and above were reported but not fully authenticated and named (at the time of the table)."
+   ],
+   "flowchart": {
+    "title": "Heavier elements",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "6s (Cs, Ba)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "4f (lanthanoids)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "5d (Hf–Hg)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "6p (Tl–Rn)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "7s, 5f, 6d",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table 2.6 Electronic configurations of the elements (Cs onwards)",
+     "box_2d": [
+      70,
+      75,
+      930,
+      925
+     ],
+     "model": "atom",
+     "scene": "aufbau-79",
+     "description": "Electrons in each subshell for Z = 55 to 111; starred elements are exceptions.",
+     "labels": [
+      {
+       "name": "La*",
+       "description": "5d¹ 6s²"
+      },
+      {
+       "name": "Gd*",
+       "description": "4f⁷ 5d¹ 6s²"
+      },
+      {
+       "name": "Pt*",
+       "description": "5d⁹ 6s¹"
+      },
+      {
+       "name": "Au*",
+       "description": "5d¹⁰ 6s¹"
+      }
+     ]
+    }
+   ],
+   "page_no": 67
+  },
+  {
+   "title": "Summary (part 1)",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Summary · p. 68",
+   "content_type": "text",
+   "summary": "From Dalton's indivisible atom to Thomson, Rutherford and Bohr, and finally Schrödinger's quantum mechanical model with quantised energies and wave functions.",
+   "key_points": [
+    "Atoms are the smallest parts of an element that take part in chemical reactions; Dalton (1808) thought them indivisible.",
+    "Experiments showed atoms consist of electrons, protons and neutrons.",
+    "Thomson (1898): uniform sphere of positive charge with embedded electrons — disproved by Rutherford's α-scattering (1909).",
+    "Rutherford: tiny positive nucleus with electrons in circular orbits; could not explain stability or electron energies.",
+    "Bohr (1913): only certain orbits with fixed energies; explained hydrogen spectra but not multi-electron atoms.",
+    "Bohr's model ignores the wave nature of the electron and contradicts Heisenberg's uncertainty principle.",
+    "Schrödinger (1926): equation consistent with de Broglie and Heisenberg; solutions give quantised energies and wave functions labelled by n, l, mₗ."
+   ],
+   "flowchart": {
+    "title": "Models of the atom",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Dalton: indivisible atom",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Thomson: plum pudding",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Rutherford: nuclear model",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Bohr: fixed orbits",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Schrödinger: quantum mechanical model",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 68
+  },
+  {
+   "title": "Summary (part 2) and Exercises 2.1–2.13",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Summary, Exercises · p. 69",
+   "content_type": "text",
+   "summary": "Electrons occupy shells, subshells and orbitals, filled by energy following the (n + l) rule, Pauli and Hund. Short answers to exercises 2.1–2.13 are below.",
+   "key_points": [
+    "In multi-electron atoms energy depends on n and l: lower (n + l) first; for equal (n + l), lower n first. Filling follows Pauli and Hund.",
+    "2.1 (i) 1 g of electrons = 1.098 × 10²⁷ electrons. (ii) 1 mol of electrons: mass 5.486 × 10⁻⁷ kg, charge 9.65 × 10⁴ C.",
+    "2.3 ¹³C: 6p, 7n · ¹⁶O: 8p, 8n · ²⁴Mg: 12p, 12n · ⁵⁶Fe: 26p, 30n · ⁸⁸Sr: 38p, 50n.",
+    "2.4 ³⁵₁₇Cl, ²³³₉₂U, ⁹₄Be.",
+    "2.5 580 nm: ν = 5.17 × 10¹⁴ Hz, ν̄ = 1.72 × 10⁶ m⁻¹.",
+    "2.6 (i) 1.988 × 10⁻¹⁸ J (ii) 3.98 × 10⁻¹⁵ J. 2.7 ν = 5 × 10⁹ Hz, λ = 0.06 m, ν̄ = 16.67 m⁻¹. 2.8 2.01 × 10¹⁶ photons.",
+    "2.9 3.10 eV; KE 0.97 eV; v = 5.85 × 10⁵ m s⁻¹. 2.10 494 kJ mol⁻¹. 2.11 7.17 × 10¹⁹ s⁻¹. 2.12 ν₀ = 4.41 × 10¹⁴ Hz, W₀ = 2.92 × 10⁻¹⁹ J. 2.13 486 nm."
+   ],
+   "flowchart": {
+    "title": "Approach for photon numericals",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Convert λ to metres",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "E = hc/λ",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Number = total energy ÷ E",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Per mole: × 6.022 × 10²³",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 69
+  },
+  {
+   "title": "Exercises 2.14–2.30",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Exercises · p. 70",
+   "content_type": "text",
+   "summary": "Exercises on Bohr energies, de Broglie wavelengths, configurations and quantum numbers. Short answers are below.",
+   "key_points": [
+    "2.14 Ionising H from n = 5 needs 8.72 × 10⁻²⁰ J, 1/25 of the ground-state ionisation energy.",
+    "2.15 n = 6 → ground state: up to 15 emission lines [n(n − 1)/2]. 2.16 E₅ = −8.72 × 10⁻²⁰ J; r₅ = 1322.5 pm.",
+    "2.17 Longest Balmer line (3 → 2): ν̄ = 15,233 cm⁻¹. 2.18 ΔE (1 → 5) = 2.09 × 10⁻¹⁸ J; λ = 95 nm. 2.19 5.45 × 10⁻¹⁹ J; λ = 3.65 × 10⁻⁵ cm.",
+    "2.20 λ = 3.55 × 10⁻¹¹ m. 2.21 λ = 896.7 nm.",
+    "2.22 Isoelectronic: Na⁺ and Mg²⁺ (10 e⁻); K⁺, Ca²⁺, S²⁻ and Ar (18 e⁻).",
+    "2.23 H⁻ 1s²; Na⁺, O²⁻, F⁻ 1s²2s²2p⁶ · 3s¹ → Z = 11, 2p³ → 7, 3p⁵ → 17 · [He]2s¹ Li, [Ne]3s²3p³ P, [Ar]4s²3d¹ Sc.",
+    "2.24 g orbitals first at n = 5. 2.25 3d: n = 3, l = 2, mₗ = −2 … +2. 2.26 29 protons; [Ar]3d¹⁰4s¹ (copper).",
+    "2.28 n = 3: l = 0, 1, 2; 1p and 3f are impossible, 2s and 2p possible. 2.29 1s, 3p, 4d, 4f. 2.30 Not possible: (a) n = 0, (c) l = 1 with n = 1, (e) l = 3 with n = 3."
+   ],
+   "flowchart": {
+    "title": "Is a set of quantum numbers allowed?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Given n, l, mₗ, mₛ",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "n ≥ 1?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "0 ≤ l ≤ n − 1?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "|mₗ| ≤ l and mₛ = ±½?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Allowed",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Not allowed",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "f",
+      "label": "No"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "Yes"
+     },
+     {
+      "from": "c",
+      "to": "f",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 70
+  },
+  {
+   "title": "Exercises 2.30–2.47",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Exercises · p. 71",
+   "content_type": "text",
+   "summary": "Exercises on counting electrons, Bohr theory for He⁺, atom sizes, Millikan charges, isotope symbols and photon energies. Short answers are below.",
+   "key_points": [
+    "2.31 (a) n = 4, mₛ = −½: 16 electrons (b) n = 3, l = 0: 2 electrons.",
+    "2.32 Bohr: mvr = nh/2π and λ = h/mv give 2πr = nλ — the orbit circumference holds a whole number of de Broglie wavelengths.",
+    "2.33 He⁺ (4 → 2) has the same wavelength as hydrogen 2 → 1 (Z² = 4). 2.34 He⁺ → He²⁺ needs 8.72 × 10⁻¹⁸ J.",
+    "2.35 1.33 × 10⁹ carbon atoms. 2.36 radius 6.0 × 10⁻¹¹ m (60 pm). 2.37 130 pm; 6.15 × 10⁷ atoms.",
+    "2.38 1560 electrons. 2.39 8 electrons.",
+    "2.40 Light nuclei (Al) have smaller positive charge, so fewer α-particles are deflected strongly or bounce back.",
+    "2.41 ⁷⁹₃₅Br and ⁷⁹Br are fine (the symbol fixes Z); ³⁵₇₉Br (Z > A) and ³⁵Br (no mass number) are not acceptable.",
+    "2.42 ⁸¹₃₅Br. 2.43 ³⁷₁₇Cl⁻. 2.44 ⁵⁶₂₆Fe³⁺. 2.45 FM radio < microwave < amber light < X-rays < cosmic rays.",
+    "2.46 Energy = 3.30 × 10⁶ J. 2.47 616 nm: ν = 4.87 × 10¹⁴ Hz, 9.0 × 10⁹ m in 30 s, E = 3.23 × 10⁻¹⁹ J, 6.2 × 10¹⁸ quanta in 2 J."
+   ],
+   "flowchart": {
+    "title": "Finding an ion's symbol (2.42–2.44)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Write n in terms of electrons or protons",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Use A = p + n",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Solve for p (= Z)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Charge = p − e",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Write ᴬ_Z X with charge",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 71
+  },
+  {
+   "title": "Exercises 2.48–2.62",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Exercises · p. 72",
+   "content_type": "text",
+   "summary": "Exercises on photon counts, the photoelectric effect, spectral series, de Broglie wavelengths and the uncertainty principle. Short answers are below.",
+   "key_points": [
+    "2.48 About 10 photons (9.5). 2.49 Energy = 8.28 × 10⁻¹⁰ J.",
+    "2.50 589 nm: 5.093 × 10¹⁴ Hz; 589.6 nm: 5.088 × 10¹⁴ Hz; ΔE = 3.43 × 10⁻²² J.",
+    "2.51 Cs: λ₀ = 653 nm, ν₀ = 4.59 × 10¹⁴ Hz; at 500 nm KE = 9.3 × 10⁻²⁰ J, v = 4.5 × 10⁵ m s⁻¹.",
+    "2.53 Photon 4.83 eV − 0.35 eV → W₀(Ag) = 4.48 eV. 2.54 Binding energy = 1.22 × 10⁻¹⁵ J (≈ 7.6 keV).",
+    "2.55 n = 5, infrared (Paschen). 2.56 n = 5 → 2 (Balmer), λ = 434 nm, visible.",
+    "2.57 455 pm. 2.58 494 m s⁻¹. 2.59 332 pm. 2.60 1.52 × 10⁻³⁸ m.",
+    "2.61 Δp ≥ 2.64 × 10⁻²³ kg m s⁻¹.",
+    "2.62 Order: 3p (5) < 3d (2 = 4, same energy) < 4p (3 = 6, same energy) < 4d (1)."
+   ],
+   "flowchart": {
+    "title": "Solving de Broglie problems",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Get mass m and velocity v",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "If KE given: v = √(2KE/m)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "λ = h / (m v)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Express in pm or nm",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 72
+  },
+  {
+   "title": "Exercises 2.62–2.67",
+   "subject": "Chemistry",
+   "chapter": "Unit 2 Structure of Atom · Exercises · p. 73",
+   "content_type": "text",
+   "summary": "Exercises on effective nuclear charge, unpaired electrons and subshell counts. Short answers are below.",
+   "key_points": [
+    "2.63 The 4p electron of bromine experiences the lowest effective nuclear charge (farthest from the nucleus).",
+    "2.64 Larger Z_eff: (i) 2s (ii) 4d (iii) 3p.",
+    "2.65 Si's 3p electron experiences more Z_eff than Al's (higher nuclear charge).",
+    "2.66 Unpaired electrons: P 3, Si 2, Cr 6, Fe 4, Kr 0.",
+    "2.67 (a) n = 4 has 4 subshells (4s, 4p, 4d, 4f) (b) 16 electrons with mₛ = −½."
+   ],
+   "flowchart": {
+    "title": "Counting unpaired electrons",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Write the configuration",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Draw orbital boxes",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Fill singly first (Hund)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Count single arrows",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 73
+  }
+ ],
+ "fingerprint": {
+  "sha": "068596155f1fd5e4056aef3d4ca7d63d2e1b6618e9eebac4ab285fded1f1ed6e",
+  "text": "rich diversity chemical behaviour different elements traced differences internal structure atoms these elements unit structure atom after studying this unit will able know about discovery electron proton neutron their characteristics describe thomson rutherford bohr atomic models understand important features quan mechanical model atom understand natur electromagnetic radiation planck quantum theory explain phot oelectric effect describe features atomic spectra state broglie relation heisenberg uncertainty principle define atomic orbital terms quantum numbers state aufbau inciple pauli exclusion principle hund rule maximum multiplicity write electronic configurations atoms existence atoms been proposed since time early indian greek philosophers were view that atoms fundamental building blocks matter according them continued subdivisions matter would ultimately yield atoms which would further divisible word atom been derived from greek word tomio which means uncut able divisible these earlier ideas were mere speculations there test them experimentally these ideas remained dormant very long time were revived again scientists nineteenth century atomic theory matter first proposed firm scientific basis john dalton british school eacher theory called dalton atomic theory regarded atom ultimate particle matter unit dalton atomic theory able explain conservation mass constant composition multiple proportion very successfully however failed explain results many experiments example known that substances like glass ebonite when rubbed with silk electrically charged this unit start with experimental observations made scientists towards nineteenth beginning twentieth century these established that atoms made atomic particles electrons protons neutrons concept very different from that dalton objectives unit indd reprint chemistry discovery atomic particles insight into structure atom obtained from experiments electrical discharge through gases before discuss these results need keep mind basic rule regarding behaviour charged particles like charges repel each other unlike charges attract each other discovery electron mich faraday showed that electricity passed through solution electrolyte chemical reactions occurred electrodes which resulted liberation deposition matter electrodes formulated certain laws which will study class these results suggested particulate nature electricity many scientists mainly faraday began study electrical discharge partially evacuated tubes known cathode discharge tubes depicted cathode tube made glass containing thin pieces metal called electrodes sealed electrical discharge through gases could observed only very pressures very high voltages pressure different gases could adjusted evacuation glass tubes when sufficiently high voltage applied across electrodes current starts flowing through stream particles moving tube from negative electrode cathode positive electrode anode these were called cathode rays cathode particles flow current from cathode anode further checked making hole anode coating tube"
+ }
+}

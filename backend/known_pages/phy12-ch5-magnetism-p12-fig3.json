@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p12-fig3",
+ "name": "Fig. 5.7(a) Field lines near a diamagnetic substance",
+ "fingerprint": {
+  "sha": "3c3a9f2f0de87734d2a49696887e7e57649d7b4bb6f92f3a076101fc255e7f64",
+  "dhash": "0c7a604003807c102c0003884c7c80e631c0fc30650a0f0a8d001e6631003e3263003e5acb007e460300fe025300fe4bdb00fe4b1b00fe030700fe4a8b007e5763003e4e33043e308d805e67e41e078e33807e184c78e0622c0103c803807e1004f7204003070100005030000001000000068000000690000007100000071000",
+  "aspect": 1.619
+ },
+ "image": "phy12-ch5-magnetism-p12-fig3.jpg",
+ "result": {
+  "title": "Fig. 5.7(a) Field lines near a diamagnetic substance",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.5 · §5.5 · p. 147",
+  "content_type": "diagram",
+  "summary": "Lines are pushed out; the field inside is reduced.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.7(a) Field lines near a diamagnetic substance",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "materials",
+    "description": "Lines are pushed out; the field inside is reduced.",
+    "labels": []
+   }
+  ]
+ }
+}

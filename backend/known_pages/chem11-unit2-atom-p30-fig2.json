@@ -1,0 +1,55 @@
+{
+ "id": "chem11-unit2-atom-p30-fig2",
+ "name": "Fig. 2.14 Boundary surface diagrams of the three 2p orbitals",
+ "fingerprint": {
+  "sha": "296910196f3528e333323acb28808e73109f8f31fe4dec9844a0cd8d10807cc5",
+  "dhash": "6692eaccc6d8b2a986ca4309675d200030366208181b4000026d20406756c580169a0590224901a0562205a20e8401b106da05863ab2418c79060f316648ed36a668e9f6b24e0d85f99077188ea2e72016c099a0e68361a0068b21000105200002092a0000170400000cd900002cc30000cccc0002c6c400001ccb0000bcc800",
+  "aspect": 0.954
+ },
+ "image": "chem11-unit2-atom-p30-fig2.jpg",
+ "result": {
+  "title": "Fig. 2.14 Boundary surface diagrams of the three 2p orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 58",
+  "content_type": "diagram",
+  "summary": "2pₓ, 2p_y and 2p_z: two lobes each, along the x, y and z axes.",
+  "key_points": [
+   "2pₓ: Lobes along x",
+   "2p_y: Lobes along y",
+   "2p_z: Lobes along z"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.14 Boundary surface diagrams of the three 2p orbitals",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "orbitals-2p",
+    "description": "2pₓ, 2p_y and 2p_z: two lobes each, along the x, y and z axes.",
+    "labels": [
+     {
+      "name": "2pₓ",
+      "description": "Lobes along x"
+     },
+     {
+      "name": "2p_y",
+      "description": "Lobes along y"
+     },
+     {
+      "name": "2p_z",
+      "description": "Lobes along z"
+     }
+    ]
+   }
+  ]
+ }
+}

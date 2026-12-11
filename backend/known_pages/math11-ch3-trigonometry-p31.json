@@ -1,0 +1,69 @@
+{
+ "id": "math11-ch3-trigonometry-p31",
+ "name": "Trigonometric Functions p.73",
+ "fingerprint": {
+  "sha": "5d3ff74ca172dad7274640b2a09ad37d86d912a369b33f96280248464f0b685c",
+  "dhash": "0000000500000000000000000000414001006150440402204c5000001d5118004a4ea000ca5e8010925982608a2cb1e0524b6f0054872e20969e38800c986100168988005ec70900941466001e12900014804600532dbc801a45980018e4460060e00800189800001220000019000000098000000000000000b4000000340005",
+  "aspect": 0.566
+ },
+ "image": "math11-ch3-trigonometry-p31.jpg",
+ "result": {
+  "title": "Summary of identities",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Summary · p. 73",
+  "content_type": "text",
+  "summary": "Allied-angle results, tan(x ± y), cot(x ± y), and the double-angle formulas.",
+  "key_points": [
+   "sin(π/2 − x) = cos x; sin(x ± y) = sin x cos y ± cos x sin y.",
+   "cos(π/2 + x) = −sin x, sin(π/2 + x) = cos x; cos(π ± x) = −cos x; sin(π − x) = sin x, sin(π + x) = −sin x.",
+   "tan(x ± y) = (tan x ± tan y)/(1 ∓ tan x tan y).",
+   "cot(x ± y) = (cot x cot y ∓ 1)/(cot y ± cot x).",
+   "cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x = (1 − tan²x)/(1 + tan²x); sin 2x = 2sin x cos x; tan 2x = 2tan x/(1 − tan²x).",
+   "sin 3x = 3 sin x − 4 sin³x; cos 3x = 4cos³x − 3cos x."
+  ],
+  "flowchart": {
+   "title": "Identity families",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Pythagorean",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Allied angles",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Sum and difference",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Double and triple angles",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 73
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "chem12-unit8-carbonyl-p04-fig1",
+ "name": "IUPAC examples",
+ "fingerprint": {
+  "sha": "0c45c68333f7c7eaf856054b4409e949f0438dc12e3b66f4f65603842d29168a",
+  "dhash": "1692000096d02d4006102d40b6940d4092d46d5098416cd031406558bc9008003d803d0c000035ac0200000019001000190000001000000050045080b00000002806a5802406b58028002000b80431005208320050100000525aec20181cb5210800000083889005b3490001934db33a301db33c101ea9b2ac4ea132da080001",
+  "aspect": 2.209
+ },
+ "image": "chem12-unit8-carbonyl-p04-fig1.jpg",
+ "result": {
+  "title": "IUPAC examples",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · Table 8.1 · p. 230",
+  "content_type": "diagram",
+  "summary": "3-Oxopentanal, 2,4-dimethylpentan-3-one, 4-nitrobenzaldehyde and propane-1,2,3-tricarbaldehyde.",
+  "key_points": [
+   "3-Oxopentanal: Aldehyde + ketone",
+   "4-Nitrobenzaldehyde: NO₂ para to CHO"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "IUPAC examples",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "3-Oxopentanal, 2,4-dimethylpentan-3-one, 4-nitrobenzaldehyde and propane-1,2,3-tricarbaldehyde.",
+    "labels": [
+     {
+      "name": "3-Oxopentanal",
+      "description": "Aldehyde + ketone"
+     },
+     {
+      "name": "4-Nitrobenzaldehyde",
+      "description": "NO₂ para to CHO"
+     }
+    ]
+   }
+  ]
+ }
+}

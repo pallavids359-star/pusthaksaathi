@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch5-magnetism-p13",
+ "name": "Magnetism and Matter p.148",
+ "fingerprint": {
+  "sha": "3a69cdb31ac0c6d55e3fa48f1868e7230acfd780754340d05619cf82c151c9f4",
+  "dhash": "18080000990800001ab000005d0802041d890920007b75b005685590006b2d5001714430006a4d10006c8950006113c00075a3900066cb50006b8a50006698b0006d39a8007c235001698b5000661850006ea890006ca9500160752000e46a2001cb287003664c90026a4690007462c0006d3540180000001828200000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p13.jpg",
+ "result": {
+  "title": "Diamagnetism, superconductors and paramagnetism",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.5.1–5.5.2 · p. 148",
+  "content_type": "text",
+  "summary": "In diamagnetic atoms the net moment is zero; an applied field speeds up some orbiting electrons and slows others (Lenz's law), giving a moment opposite to B. Superconductors are perfect diamagnets (Meissner effect). Paramagnetic atoms have permanent moments that partly align with the field.",
+  "key_points": [
+   "Orbiting electrons act as current loops; in diamagnetic atoms the resultant moment is zero.",
+   "An applied field speeds up or slows down electrons (Lenz's law) → a net moment opposite to B → repulsion.",
+   "Diamagnetic: Bi, Cu, Pb, Si, N₂ (STP), water, NaCl. Diamagnetism is present in all substances but is weak.",
+   "Superconductors: perfect conductivity and perfect diamagnetism, χ = −1, μr = 0 — field completely expelled (Meissner effect); used in maglev trains.",
+   "Paramagnetic: atoms have permanent moments; random thermal motion cancels them; a strong field at low temperature aligns them.",
+   "Paramagnetic: Al, Na, Ca, O₂ (STP), CuCl₂; χ depends on temperature; magnetisation saturates when all dipoles align."
+  ],
+  "flowchart": {
+   "title": "Dia or para?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Atom in a magnetic field",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Permanent atomic moment?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Diamagnetic: induced moment opposite to B, repelled",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Paramagnetic: moments align with B, weakly attracted",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "No"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "Yes"
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 148
+ }
+}

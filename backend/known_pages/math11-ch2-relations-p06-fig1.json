@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p06-fig1",
+ "name": "Fig 2.5 R = {(x, y): y = x + 1}",
+ "fingerprint": {
+  "sha": "d1452ccb4e3e04fb27b1064503c8792cba5ba91bc90372f1987f3cf247d663da",
+  "dhash": "b9000172640002c94e80029cda4105b4920685b2b7011932b979034a9107235235013f133781035309bd026d1383721334811e93378102f148bf02ed58837a1936810e9333a1027309bf026f31817e13b7010353b3310372ad0f016a93017f12b34a81b2d24139b44e8002cde40001c8b9002172420cc804300e4820000e0800",
+  "aspect": 1.965
+ },
+ "image": "math11-ch2-relations-p06-fig1.jpg",
+ "result": {
+  "title": "Fig 2.5 R = {(x, y): y = x + 1}",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.3 · Exercise 2.2 · p. 29",
+  "content_type": "diagram",
+  "summary": "6 has no image, so R is not a function on A.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.5 R = {(x, y): y = x + 1}",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "arrow-plus1",
+    "description": "6 has no image, so R is not a function on A.",
+    "labels": []
+   }
+  ]
+ }
+}

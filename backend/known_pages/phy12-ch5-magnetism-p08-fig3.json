@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig3",
+ "name": "Fig. 5.6(b) Crossing lines in empty space",
+ "fingerprint": {
+  "sha": "8815293701de763a794ee3d0e8fe38544cd0d03034e5dde6eab3e220ede7f6c2",
+  "dhash": "0020048000405c60036cb39005f265900259cb080b2d2cb235965935926db2d85cb2cdb3ce69b627334e18b37396589a1269b66da4b2c992d969b2c834ce19602b262c91165996430cb2c9060364308600d85a0600a02c0408000006030d2a060c925583295592432b4dda410548d58002b12200004680000016900000169000",
+  "aspect": 0.934
+ },
+ "image": "phy12-ch5-magnetism-p08-fig3.jpg",
+ "result": {
+  "title": "Fig. 5.6(b) Crossing lines in empty space",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Wrong: lines never cross, and closed B loops need an enclosed current.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(b) Crossing lines in empty space",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-b",
+    "description": "Wrong: lines never cross, and closed B loops need an enclosed current.",
+    "labels": []
+   }
+  ]
+ }
+}

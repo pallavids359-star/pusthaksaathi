@@ -1,0 +1,89 @@
+{
+ "id": "chem11-unit2-atom-p08",
+ "name": "Structure of Atom p.36",
+ "fingerprint": {
+  "sha": "e8c49e7e1b8c0af5d530bc77162a95753f1e144531697095e03a77dabe4d95eb",
+  "dhash": "1004d14ec318da93ab24c6568424d46cc5b8e494c594e18a8854c8a7c214c445a224e98e9cccd299840ccb70a710c38ad070cf15db26cc5688c8d55b9a70f23999a8cb239aa4d92992d4e92dd5d0cf56c9e4d369ad34ea95ca34f2cb9830d1997ad0d1352a4accada342a4859113363500000000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p08.jpg",
+ "result": {
+  "title": "Problems 2.1–2.2 and drawbacks of Rutherford's model",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.4–2.2.5 · p. 36",
+  "content_type": "text",
+  "summary": "Worked problems count protons, neutrons and electrons. Rutherford's model cannot explain why an orbiting electron does not radiate energy and fall into the nucleus.",
+  "key_points": [
+   "Problem 2.1: ⁸⁰₃₅Br has 35 protons, 35 electrons and 80 − 35 = 45 neutrons.",
+   "Problem 2.2: 18 electrons, 16 protons, 16 neutrons → Z = 16 (sulphur), A = 32, charge 2− → ³²₁₆S²⁻.",
+   "Neutrons are always A − Z; for ions compare protons and electrons (more protons → cation, fewer → anion).",
+   "Classical mechanics predicts well-defined planetary orbits; the Coulomb force is mathematically like gravity.",
+   "But a charged particle moving in an orbit is accelerating and, by Maxwell's theory, must emit radiation.",
+   "The orbit would shrink and the electron would spiral into the nucleus in about 10⁻⁸ s — this does not happen, so the model cannot explain stability."
+  ],
+  "flowchart": {
+   "title": "Why Rutherford's model fails",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Electron orbits the nucleus",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Circular motion = acceleration",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Accelerating charge radiates energy (Maxwell)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Orbit shrinks",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Electron should fall in within 10⁻⁸ s",
+     "kind": "step"
+    },
+    {
+     "id": "5",
+     "label": "Atoms are stable: model fails",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 36
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p19-fig3",
+ "name": "Fig. 6.21(a) Fingers apply a couple to turn the lid",
+ "fingerprint": {
+  "sha": "ce9edc491222a055c6de664543795fd9496853772e2c0264eb1e1e25ebd1e3ac",
+  "dhash": "00b8cf8a036131e406c630d201928048030c534d0a4d036444bc20164c6e005348c6100b59961169539f4ac99a998bc952d6c781538654ad5201dc8854d2cc90596cd0901904d2804ca692a04c0191016d0792006ccc90004c32b400bc03b0806481a480ca83a48080cbca00a0cd430008008340080001000800010008000180",
+  "aspect": 1.648
+ },
+ "image": "phy11-ch6-rotation-p19-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.21(a) Fingers apply a couple to turn the lid",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8 · p. 110",
+  "content_type": "diagram",
+  "summary": "Two opposite tangential forces turn the lid.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.21(a) Fingers apply a couple to turn the lid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "couple-lid",
+    "description": "Two opposite tangential forces turn the lid.",
+    "labels": []
+   }
+  ]
+ }
+}

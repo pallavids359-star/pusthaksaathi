@@ -1,0 +1,132 @@
+{
+ "id": "chem12-unit8-carbonyl-p15",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.241",
+ "fingerprint": {
+  "sha": "3043f02ab8dbb4a32ad8cddbb68347b366fe8d1ff6e70e1c1965c957ec6fe697",
+  "dhash": "a4f89ab31ce595b300e818030118260beaa708000f1084281681b55a07672b6b0771a26c0696345801ac1551036593c007a58f4203ec8e9e013218240eb1eb50060383680223c0c2020a40c036e22c8c30e62d6c1a8643a10be6130018d64c4d71508dbc61988d2c034962b603ca45060000c5400006c4bb00000000000d0000",
+  "aspect": 0.615
+ },
+ "image": "chem12-unit8-carbonyl-p15.jpg",
+ "result": {
+  "title": "Reactions due to α-hydrogen: aldol condensation",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 241",
+  "content_type": "both",
+  "summary": "α-Hydrogens of aldehydes and ketones are acidic because the carbonyl group withdraws electrons and the conjugate base (enolate) is resonance-stabilised. With dilute alkali, compounds with an α-H give aldols or ketols, which lose water to give α,β-unsaturated carbonyl compounds.",
+  "key_points": [
+   "Ex 8.4 reactions: acetophenone + NaOH/I₂ → sodium benzoate + CHI₃; acetophenone + H₂CrO₄ → benzoic acid.",
+   "α-H acidity: strong electron withdrawal by C=O + resonance stabilisation of the conjugate base.",
+   "Aldol reaction: with dilute alkali, two molecules (at least one α-H) give a β-hydroxy aldehyde (aldol) or β-hydroxy ketone (ketol).",
+   "2 CH₃CHO (dil. NaOH) ⇌ 3-hydroxybutanal (aldol) → Δ, −H₂O → but-2-enal.",
+   "2 propanone (Ba(OH)₂) ⇌ 4-hydroxy-4-methylpentan-2-one (ketol) → Δ, −H₂O → 4-methylpent-3-en-2-one.",
+   "Aldol = aldehyde + alcohol; losing water gives the α,β-unsaturated product: aldol condensation (name used for ketones too)."
+  ],
+  "flowchart": {
+   "title": "Aldol condensation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Aldehyde with α-H + dil. NaOH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Enolate (carbanion) forms",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Attacks second C=O",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "β-Hydroxy aldehyde (aldol)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Heat: −H₂O → α,β-unsaturated aldehyde",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 8.4 reactions",
+    "box_2d": [
+     100,
+     110,
+     200,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex84-iodoform",
+    "description": "Acetophenone → benzoic acid (H₂CrO₄) and → sodium benzoate + CHI₃ (NaOH/I₂).",
+    "labels": []
+   },
+   {
+    "caption": "Acidity of α-hydrogen: resonance of the conjugate base",
+    "box_2d": [
+     350,
+     320,
+     425,
+     745
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-enolate",
+    "description": "Removing an α-H gives a carbanion stabilised by resonance with C=O.",
+    "labels": []
+   },
+   {
+    "caption": "Aldol condensation of ethanal",
+    "box_2d": [
+     500,
+     295,
+     590,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-aldol",
+    "description": "2 CH₃CHO → 3-hydroxybutanal → but-2-enal.",
+    "labels": []
+   },
+   {
+    "caption": "Aldol condensation of propanone",
+    "box_2d": [
+     605,
+     225,
+     705,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ketol",
+    "description": "2 propanone → ketol → 4-methylpent-3-en-2-one.",
+    "labels": []
+   }
+  ],
+  "page_no": 241
+ }
+}

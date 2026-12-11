@@ -1,0 +1,79 @@
+{
+ "id": "phy12-ch3-current-electricity-p02",
+ "name": "Current Electricity p.82",
+ "fingerprint": {
+  "sha": "d4f9fe0498a646ca029f66b832782fc6e058e829d08bf1bbb58381b9a3149d93",
+  "dhash": "18080000990800001ab000005d0800001dc80000006000180575265800625b5000724b500064c450006c96e000604ac800382598006b4b10006dca20006a98b000751900007ce520006d91b000658990006644c0007926d000752ad000e2574001ea9250036564500264d5300068906000798c5018669cf01865526000020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p02.jpg",
+ "result": {
+  "title": "Electric current and currents in conductors",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.2–3.3 · p. 82",
+  "content_type": "text",
+  "summary": "Current is the net charge crossing an area per unit time, I = q/t, or I = dQ/dt in the limit. In metals some electrons are free to move; without a field their random thermal motion gives no net current.",
+  "key_points": [
+   "I = q/t (Eq. 3.1); a negative value means current in the backward direction.",
+   "For unsteady currents: I(t) = lim(ΔQ/Δt) as Δt → 0 (Eq. 3.2).",
+   "SI unit: ampere (A), defined through magnetic effects. Appliances ~1 A; lightning ~10⁴ A; nerves ~μA.",
+   "In atoms electrons are bound; in metals some electrons are practically free → conductors.",
+   "In solid conductors current is carried by electrons against a background of fixed positive ions; in electrolytes both ions move.",
+   "With no field, electrons collide with ions and move randomly: no preferred direction, so no net current."
+  ],
+  "flowchart": {
+   "title": "Current in a metal",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Free electrons in a metal",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Random thermal motion",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "No field: no net flow",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Apply a field: drift",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Net current",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 82
+ }
+}

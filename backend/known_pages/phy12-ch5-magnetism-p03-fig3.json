@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p03-fig3",
+ "name": "Fig. 5.2(c) Field lines of an electric dipole",
+ "fingerprint": {
+  "sha": "5b23eeefcf88bc7b7427766190fb31b3f75fe39de24ba675d2031850c624bddd",
+  "dhash": "000b00100003000000462230021990b244c9b6220345a680db1ea392cce68c6603ba9080466e816e0b6b950e21eb90065e65ac20b1c9b73c4b69131696513b4b9651334bcb51371661c927391ccd6c6247f682040ac32240ecdd804ccdaa8200edccce4ca955564ca2cd6e808ad936649c711040331d0200e0e1000070258800",
+  "aspect": 0.491
+ },
+ "image": "phy12-ch5-magnetism-p03-fig3.jpg",
+ "result": {
+  "title": "Fig. 5.2(c) Field lines of an electric dipole",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "diagram",
+  "summary": "Lines start on +q and end on −q; inside, they point from + to −.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.2(c) Field lines of an electric dipole",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "lines-dipole",
+    "description": "Lines start on +q and end on −q; inside, they point from + to −.",
+    "labels": []
+   }
+  ]
+ }
+}

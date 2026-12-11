@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p18",
+ "name": "Trigonometric Functions p.60",
+ "fingerprint": {
+  "sha": "955dd22f81fec2b901afff52d691965919e5f0879fa87b4863c29fee614e6098",
+  "dhash": "4000000000000000000000001700000032800000045860803d58eac6382e8d33165132d416568ac40096c001129b44b73699a4b6343699700096b5c03596d3003d2f290000973c20019630800034a000003e8000108e00003196c80036d9400007c6cd0003068d003653361016d707500096800000001000008000000001b000",
+  "aspect": 0.583
+ },
+ "image": "math11-ch3-trigonometry-p18.jpg",
+ "result": {
+  "title": "Allied angles; tan(x ± y)",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 60",
+  "content_type": "text",
+  "summary": "cos(π + x) = −cos x, sin(π + x) = −sin x, cos(2π − x) = cos x, sin(2π − x) = −sin x. tan(x + y) = (tan x + tan y)/(1 − tan x tan y); tan(x − y) = (tan x − tan y)/(1 + tan x tan y).",
+  "key_points": [
+   "cos(π + x) = −cos x; sin(π + x) = −sin x.",
+   "cos(2π − x) = cos x; sin(2π − x) = −sin x.",
+   "tan(x + y) = (tan x + tan y)/(1 − tan x tan y), divide sin(x + y)/cos(x + y) by cos x cos y.",
+   "tan(x − y) = (tan x − tan y)/(1 + tan x tan y).",
+   "cot(x + y) = (cot x cot y − 1)/(cot y + cot x) if x, y, x + y are not multiples of π."
+  ],
+  "flowchart": {
+   "title": "tan(x + y)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "sin(x + y)/cos(x + y)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Expand both",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Divide by cos x cos y",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "(tan x + tan y)/(1 − tan x tan y)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 60
+ }
+}

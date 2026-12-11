@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p04-fig1",
+ "name": "Fig. 6.6(a) Pure translation",
+ "fingerprint": {
+  "sha": "e264d204b0224421411207e5615dd98a65ff8b48063fb9ee2f60a488c7437c8d",
+  "dhash": "000b000000060000000680000006800000069000001d800000271000009ec4201172620002c7192039972ca06323126466000740448205a0e90002c05a00015250000162f00000f0f20000f1e80001686900017044000172d000001880000029a000000da0000014200000160000000b00000003002040030000000028825255",
+  "aspect": 2.181
+ },
+ "image": "phy11-ch6-rotation-p04-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.6(a) Pure translation",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1–6.2 · p. 95",
+  "content_type": "diagram",
+  "summary": "The orientation of OP stays fixed along trajectory Tr₁.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.6(a) Pure translation",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "motion-compare",
+    "description": "The orientation of OP stays fixed along trajectory Tr₁.",
+    "labels": []
+   }
+  ]
+ }
+}

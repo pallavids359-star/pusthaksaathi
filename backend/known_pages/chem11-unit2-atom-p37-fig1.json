@@ -1,0 +1,57 @@
+{
+ "id": "chem11-unit2-atom-p37-fig1",
+ "name": "Fig. 2.18 Possible exchanges for a d⁵ configuration",
+ "fingerprint": {
+  "sha": "7a6d235e237c9a1562881bcc7bcd21bcc99645a538464197f588f9ea005d6f4c",
+  "dhash": "480000010622a01859cc5aa41c8c52c4515081a07454269064a08c5262a0b5524d64b831e214baa072b4de44d4a482f0e4a001dc6364875a66d0b450f0583ab1eb2cfac0490ccee4f998a7506d748e92c9248d525bad3d50eea830a9ca7cfa8069b8de626a954060e11480525b94bad2eb54352166b4baa066c89e4269445254",
+  "aspect": 0.963
+ },
+ "image": "chem11-unit2-atom-p37-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.18 Possible exchanges for a d⁵ configuration",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.6 · p. 65",
+  "content_type": "diagram",
+  "summary": "Five d boxes with parallel-spin electrons; arrows show 4, 3, 2 and 1 exchanges by electrons 1 to 4.",
+  "key_points": [
+   "1 exchange by electron 4: Total 10"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.18 Possible exchanges for a d⁵ configuration",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-24",
+    "description": "Five d boxes with parallel-spin electrons; arrows show 4, 3, 2 and 1 exchanges by electrons 1 to 4.",
+    "labels": [
+     {
+      "name": "4 exchanges by electron 1",
+      "description": ""
+     },
+     {
+      "name": "3 exchanges by electron 2",
+      "description": ""
+     },
+     {
+      "name": "2 exchanges by electron 3",
+      "description": ""
+     },
+     {
+      "name": "1 exchange by electron 4",
+      "description": "Total 10"
+     }
+    ]
+   }
+  ]
+ }
+}

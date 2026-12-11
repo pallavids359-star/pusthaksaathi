@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p31-fig1",
+ "name": "Fig. 6.32(a) A girl on a swivel chair",
+ "fingerprint": {
+  "sha": "5684d8e70aeb0fce5eb15e856927b1ce067af9acdc844ecd371349da6844a9dd",
+  "dhash": "000a4806002b9006012788130017813d00364d8600ace4ca024d7066084c12380678d018e3313124493133287b353319c0a559a3e1755928196d221000a3f900116374002362160400b4b6400274570032d95b2069a94b204b334d2473356584f99575085c96d63b7c06da7b6d1d5120312b11781816185e2d36a60010e42784",
+  "aspect": 0.984
+ },
+ "image": "phy11-ch6-rotation-p31-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.32(a) A girl on a swivel chair",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.12–6.12.1 · p. 122",
+  "content_type": "diagram",
+  "summary": "Stretching or folding the arms changes I, so ω changes with Iω constant.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.32(a) A girl on a swivel chair",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "skater",
+    "description": "Stretching or folding the arms changes I, so ω changes with Iω constant.",
+    "labels": []
+   }
+  ]
+ }
+}

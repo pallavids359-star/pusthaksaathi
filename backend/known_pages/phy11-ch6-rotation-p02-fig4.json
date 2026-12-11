@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p02-fig4",
+ "name": "Fig. 6.3(b) A potter's wheel",
+ "fingerprint": {
+  "sha": "11dfe7caf385a8a44a46f88840128c01da640335685ba7f99114e89b555f41b4",
+  "dhash": "0c232000d34300009985000084030000cc05c0007016d000580b00008805200000052000000520000005000000110800030f03001879202027f920089ff130027fa31801fc852c40f30937b2e84d35c964ed2cc4647138c5681d21c9b1ad0f33de613ec6e7992018387d00e19f013f0223fd2008093fc1200285c48000169100",
+  "aspect": 0.689
+ },
+ "image": "phy11-ch6-rotation-p02-fig4.jpg",
+ "result": {
+  "title": "Fig. 6.3(b) A potter's wheel",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 93",
+  "content_type": "diagram",
+  "summary": "Rotation about a fixed axis.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.3(b) A potter's wheel",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-wheel",
+    "description": "Rotation about a fixed axis.",
+    "labels": []
+   }
+  ]
+ }
+}

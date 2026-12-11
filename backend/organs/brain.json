@@ -1,0 +1,108 @@
+{
+ "title": "Human brain",
+ "chapter": "Control and Coordination",
+ "intro": "The cerebrum is divided into lobes, each with its own jobs. The cerebellum and brainstem sit below it. Lobes are coloured as in textbooks.",
+ "tour": [
+  "frontal",
+  "parietal",
+  "temporal",
+  "occipital",
+  "cerebellum",
+  "brainstem",
+  "ventricles"
+ ],
+ "id": "brain",
+ "parts": [
+  {
+   "id": "ventricles",
+   "name": "Ventricles of the brain",
+   "info": "Connected cavities filled with cerebrospinal fluid (CSF), which cushions the brain and carries nutrients.",
+   "color": "#50c8e6",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "diencephalon",
+   "name": "Thalamus and hypothalamus",
+   "info": "Deep relay centre. The thalamus passes sensory signals to the cortex; the hypothalamus controls hunger, thirst, body temperature and the pituitary gland.",
+   "color": "#ec96c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 6648
+  },
+  {
+   "id": "frontal",
+   "name": "Frontal lobe",
+   "info": "Thinking, planning, decision making, speech and voluntary movement (the motor cortex).",
+   "color": "#6496e6",
+   "opacity": 1,
+   "xray": 0.25,
+   "faces": 30000
+  },
+  {
+   "id": "parietal",
+   "name": "Parietal lobe",
+   "info": "Receives touch, pain, temperature and body position signals, and helps with spatial awareness.",
+   "color": "#ecc85a",
+   "opacity": 1,
+   "xray": 0.25,
+   "faces": 30000
+  },
+  {
+   "id": "temporal",
+   "name": "Temporal lobe",
+   "info": "Hearing, understanding language and forming memories.",
+   "color": "#78c478",
+   "opacity": 1,
+   "xray": 0.25,
+   "faces": 15762
+  },
+  {
+   "id": "occipital",
+   "name": "Occipital lobe",
+   "info": "The vision centre. It processes signals coming from the eyes.",
+   "color": "#e26e6e",
+   "opacity": 1,
+   "xray": 0.25,
+   "faces": 8954
+  },
+  {
+   "id": "limbic",
+   "name": "Limbic lobe and insula",
+   "info": "Deeper parts of the cerebrum involved in emotion, memory and taste.",
+   "color": "#c8aac8",
+   "opacity": 1,
+   "xray": 0.3,
+   "faces": 11658
+  },
+  {
+   "id": "cerebellum",
+   "name": "Cerebellum",
+   "info": "Coordinates movement and keeps balance and posture, for example when you ride a bicycle.",
+   "color": "#a078d2",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "brainstem",
+   "name": "Brainstem (midbrain, pons, medulla)",
+   "info": "Connects the brain to the spinal cord. The medulla controls involuntary actions such as heartbeat, breathing, swallowing and vomiting.",
+   "color": "#ec9c50",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "spinal",
+   "name": "Spinal cord",
+   "info": "Carries messages between the brain and the body and controls reflex actions.",
+   "color": "#f0dcaa",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 728
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

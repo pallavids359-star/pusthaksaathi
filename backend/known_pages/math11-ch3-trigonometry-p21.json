@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p21",
+ "name": "Trigonometric Functions p.63",
+ "fingerprint": {
+  "sha": "6a7b2ce31c671b9e16925cbf79423a88801de754c59046de5990fe5577a68d40",
+  "dhash": "0000000500000000000000000a456048000068c07b4d80001ccf00005655000056530000d6690000d6d60060d6d600e0d6d20380332b1e00336a388032a8718033a58390354a018033080180b33a018039e201801f4000005d05d0003cd9900032510000b2798000326a800036f1000036d1000000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p21.jpg",
+ "result": {
+  "title": "Sum-to-product formulas",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 63",
+  "content_type": "text",
+  "summary": "tan 3x completed. Adding and subtracting the expansions of cos(x ± y) and sin(x ± y) gives cos x + cos y = 2cos((x + y)/2)cos((x − y)/2) and three similar formulas.",
+  "key_points": [
+   "cos x + cos y = 2 cos((x + y)/2) cos((x − y)/2).",
+   "cos x − cos y = −2 sin((x + y)/2) sin((x − y)/2).",
+   "sin x + sin y = 2 sin((x + y)/2) cos((x − y)/2).",
+   "sin x − sin y = 2 cos((x + y)/2) sin((x − y)/2).",
+   "Derived by putting x + y = θ, x − y = φ in the sums and differences."
+  ],
+  "flowchart": {
+   "title": "Sum to product",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "cos(x + y) + cos(x − y) = 2cos x cos y",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Put x + y = θ, x − y = φ",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "x = (θ + φ)/2, y = (θ − φ)/2",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cos θ + cos φ = 2cos((θ+φ)/2)cos((θ−φ)/2)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 63
+ }
+}

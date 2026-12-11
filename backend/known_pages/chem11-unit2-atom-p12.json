@@ -1,0 +1,129 @@
+{
+ "id": "chem11-unit2-atom-p12",
+ "name": "Structure of Atom p.40",
+ "fingerprint": {
+  "sha": "b24dfb403b182dcee3175d7f3944a6ae8b3d0f392d679b2b61a7f419dc9ab1dc",
+  "dhash": "12a4c14ed72cd551d60cda964894ed5b952ce89a265cca493334d06992a4ccf4d2bcc49c4c54d769a8ccd2c65252e684949ac72d252e8c4d2b9430a458b072e43348e41c2984218c18d6736408a8326835646648aa94650a4e280f001cf2591099a633302ca6113025ac198055140d5000008410000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p12.jpg",
+ "result": {
+  "title": "Black body radiation",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 40",
+  "content_type": "both",
+  "summary": "A black body absorbs and emits all frequencies. Its emitted intensity rises with wavelength to a maximum and then falls; the maximum shifts to shorter wavelengths as temperature increases.",
+  "key_points": [
+   "These phenomena show a system can take energy only in discrete amounts; Planck gave the first explanation (1900).",
+   "A heated iron rod glows dull red, then redder, then white and finally blue as its temperature rises.",
+   "An ideal body that emits and absorbs all frequencies uniformly is a black body; carbon black is close to one.",
+   "A good model is a cavity with a tiny hole: any ray entering is reflected inside and absorbed (Fig. 2.8a).",
+   "A black body is in thermal equilibrium: it radiates as much energy as it absorbs.",
+   "Intensity vs wavelength rises to a maximum and then falls; at higher temperature the peak shifts to shorter wavelength (Fig. 2.8).",
+   "The wave theory of light could not explain this curve."
+  ],
+  "flowchart": {
+   "title": "Heating a body",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Low temperature: dull red",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Hotter: bright red",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Hotter: white",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Very hot: blue",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Peak shifts to shorter λ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.8 Wavelength–intensity relationship",
+    "box_2d": [
+     486,
+     513,
+     710,
+     791
+    ],
+    "model": "atom",
+    "scene": "blackbody",
+    "description": "Intensity against wavelength for two temperatures; the hotter curve (T₂) is higher and peaks at a shorter wavelength.",
+    "labels": [
+     {
+      "name": "T₂ > T₁",
+      "description": "Hotter curve"
+     },
+     {
+      "name": "Intensity",
+      "description": "Energy emitted"
+     },
+     {
+      "name": "Wavelength",
+      "description": "Horizontal axis"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 2.8(a) Black body",
+    "box_2d": [
+     718,
+     513,
+     893,
+     737
+    ],
+    "model": "atom",
+    "scene": "blackbody",
+    "description": "A cavity with a tiny hole: a ray entering it is reflected again and again and finally absorbed.",
+    "labels": [
+     {
+      "name": "Cavity",
+      "description": "Inside walls absorb"
+     },
+     {
+      "name": "Tiny hole",
+      "description": "Ray enters and cannot escape"
+     }
+    ]
+   }
+  ],
+  "page_no": 40
+ }
+}

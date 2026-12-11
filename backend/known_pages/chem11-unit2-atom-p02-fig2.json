@@ -1,0 +1,50 @@
+{
+ "id": "chem11-unit2-atom-p02-fig2",
+ "name": "Fig. 2.1(b) Discharge tube with perforated anode",
+ "fingerprint": {
+  "sha": "52496d25538e7fa0455c3af6edb1994d9a39aa9572e4d6d6fe8c489a0eec60c7",
+  "dhash": "000ea6000003ba4000004040000349600001cd4020c0ce900100cf587640b3407110b0d03b40015a31100698314006da358005d034408ec034000ec834409bc030005140300044c018014c8030006c002000cd006001f90060097800d00dc100900dce403936e642881260002d6968639d6925778c4db564b1d64000133b4844",
+  "aspect": 1.774
+ },
+ "image": "chem11-unit2-atom-p02-fig2.jpg",
+ "result": {
+  "title": "Fig. 2.1(b) Discharge tube with perforated anode",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1–2.1.1 · p. 30",
+  "content_type": "diagram",
+  "summary": "The anode has a hole; rays passing through it strike a fluorescent coating and make a bright spot.",
+  "key_points": [
+   "Perforated anode: Lets the rays through",
+   "Fluorescent coating: ZnS glows where rays strike"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.1(b) Discharge tube with perforated anode",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "cathode",
+    "description": "The anode has a hole; rays passing through it strike a fluorescent coating and make a bright spot.",
+    "labels": [
+     {
+      "name": "Perforated anode",
+      "description": "Lets the rays through"
+     },
+     {
+      "name": "Fluorescent coating",
+      "description": "ZnS glows where rays strike"
+     }
+    ]
+   }
+  ]
+ }
+}

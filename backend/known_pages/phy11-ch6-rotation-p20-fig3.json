@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p20-fig3",
+ "name": "Fig. 6.23 Principle of moments for a lever",
+ "fingerprint": {
+  "sha": "23067d843df2184a54dafe3ce1a9e74a303fd7271049a16e49a430dfe61624be",
+  "dhash": "00b2000000b2000000b2000000a0000040a000040020080062a45a1c62a04a1c6630180c80180002aca21208e8040008c00000044000001440000014400000144000001440000014400000144000001440000015d000000dd000000d4800000d6800000f00000003c800002cc000001c000980108059481a005d4818005dc80c",
+  "aspect": 2.614
+ },
+ "image": "phy11-ch6-rotation-p20-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.23 Principle of moments for a lever",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8–6.8.1 · p. 111",
+  "content_type": "diagram",
+  "summary": "Load F₁ at d₁, effort F₂ at d₂, reaction R at the fulcrum O.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.23 Principle of moments for a lever",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "lever-seesaw",
+    "description": "Load F₁ at d₁, effort F₂ at d₂, reaction R at the fulcrum O.",
+    "labels": []
+   }
+  ]
+ }
+}

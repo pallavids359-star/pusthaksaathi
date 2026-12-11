@@ -1,0 +1,104 @@
+{
+ "id": "chem11-unit2-atom-p31",
+ "name": "Structure of Atom p.59",
+ "fingerprint": {
+  "sha": "a7e996eb88ab350d899d9eeb998a15943de8a24745cad35574f6b591ac49fe6e",
+  "dhash": "4820b1d516aabb030998b2454718ec95895ccab5a94ccd6d1758d59620a2c9142428c82caac0cd72e3e0c9d3e0e4ed92a5a48e212566d625b468b43b31b8c155f1e38234e0c8e24c652cc89e2268c8c50ae4c8c61680e5721640d5921e48dad55a24f351a610d2405948b9915c48d67100000000100010080006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p31.jpg",
+ "result": {
+  "title": "p and d orbitals and nodes",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.2 · p. 59",
+  "content_type": "both",
+  "summary": "The three p orbitals differ only in orientation. There are five d orbitals (from n = 3). Orbitals have radial nodes (n − l − 1) and angular nodes (l), n − 1 nodes in total.",
+  "key_points": [
+   "The p lobes touch at a nodal plane; the three p orbitals have the same size, shape and energy but different orientation (pₓ, p_y, p_z).",
+   "p orbitals grow in size and energy with n: 4p > 3p > 2p; radial nodes n − 2 (3p: 1, 4p: 2).",
+   "d orbitals (l = 2) start at n = 3; five mₗ values give five d orbitals: d_xy, d_yz, d_xz, d_x²−y², d_z².",
+   "d_z² has a different shape from the other four, but all five 3d orbitals have equal energy.",
+   "Angular nodes = l (p: 1 plane, d: 2 planes); e.g. the xy-plane is a nodal plane of p_z.",
+   "Total nodes = n − 1 = l angular + (n − l − 1) radial."
+  ],
+  "flowchart": {
+   "title": "Counting nodes",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Total nodes = n − 1",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Angular nodes = l",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Radial nodes = n − l − 1",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Example 3p: 2 total, 1 angular, 1 radial",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.15 Boundary surface diagrams of the five 3d orbitals",
+    "box_2d": [
+     303,
+     107,
+     885,
+     502
+    ],
+    "model": "atom",
+    "scene": "orbitals-3d",
+    "description": "d_xy, d_yz, d_xz and d_x²−y² each have four lobes; d_z² has two lobes along z and a ring around the middle.",
+    "labels": [
+     {
+      "name": "d_xy",
+      "description": "Lobes between x and y"
+     },
+     {
+      "name": "d_yz",
+      "description": "Lobes between y and z"
+     },
+     {
+      "name": "d_xz",
+      "description": "Lobes between x and z"
+     },
+     {
+      "name": "d_x²−y²",
+      "description": "Lobes along x and y"
+     },
+     {
+      "name": "d_z²",
+      "description": "Two lobes + ring"
+     }
+    ]
+   }
+  ],
+  "page_no": 59
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p20-fig5",
+ "name": "Grignard reagent + CO₂",
+ "fingerprint": {
+  "sha": "154137faac9ddbcab3bf68d0ce542db37d45d82e0e35c2fb8e8b00569b52f3c2",
+  "dhash": "91589000bb5c90002a5a90003a7a80000000180011085800000058000000580000005a0000005a000000520000005200002452c000b412c800b432c800b632c022b492cbb6d494dbc659947acb7624e3cb41e4bac301943a46c0941948011000420090080000500000005000000053000000590000005e4000001e4000001e40",
+  "aspect": 7.235
+ },
+ "image": "chem12-unit8-carbonyl-p20-fig5.jpg",
+ "result": {
+  "title": "Grignard reagent + CO₂",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.7 · p. 246",
+  "content_type": "diagram",
+  "summary": "R–MgX + CO₂ → R–COOMgX → RCOOH.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Grignard reagent + CO₂",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-grignard-co2",
+    "description": "R–MgX + CO₂ → R–COOMgX → RCOOH.",
+    "labels": []
+   }
+  ]
+ }
+}

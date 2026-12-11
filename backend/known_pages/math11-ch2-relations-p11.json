@@ -1,0 +1,94 @@
+{
+ "id": "math11-ch2-relations-p11",
+ "name": "Relations and Functions p.34",
+ "fingerprint": {
+  "sha": "bb3ebd0782eadcf50da7479f50c5275499d01200da8a833365dfe809f21999b9",
+  "dhash": "40000000000000000000000012000000378a9601399a9617320c8d5834c896991c400c0000000c0000032e1a00038e500000ce3c00013a700000f6800001ce0014274c00344632cc0d33a2003db38a8538ce13a73df02a1418d4aad412d6aa941a56aa94194985a812daa5a81ad6a4b8184ba488000000000005a0004001a000",
+  "aspect": 0.58
+ },
+ "image": "math11-ch2-relations-p11.jpg",
+ "result": {
+  "title": "Cube function; rational functions",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 34",
+  "content_type": "both",
+  "summary": "f(x) = x³: f(2) = 8, f(−2) = −8, f(3) = 27 (Fig 2.11). Rational functions are f(x)/g(x) with g(x) ≠ 0. Example 15 tabulates 1/x.",
+  "key_points": [
+   "Ex 14: f(0) = 0, f(±1) = ±1, f(±2) = ±8, f(±3) = ±27; f = {(x, x³) : x ∈ R}.",
+   "Rational function: f(x)/g(x), f and g polynomials, g(x) ≠ 0.",
+   "Ex 15: f(x) = 1/x on R − {0}.",
+   "Table: −2 → −0.5, −1.5 → −0.67, −1 → −1, −0.5 → −2, 0.25 → 4, 0.5 → 2, 1 → 1, 1.5 → 0.67, 2 → 0.5."
+  ],
+  "flowchart": {
+   "title": "Example 15",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "x ≠ 0",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "y = 1/x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Small |x| → large |y|",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Domain = range = R − {0}",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.11 f(x) = x³",
+    "box_2d": [
+     225,
+     410,
+     520,
+     795
+    ],
+    "model": "maths",
+    "scene": "fn-cube",
+    "description": "Odd function through the origin.",
+    "labels": []
+   },
+   {
+    "caption": "Example 15 table of 1/x",
+    "box_2d": [
+     680,
+     135,
+     880,
+     850
+    ],
+    "model": "maths",
+    "scene": "fn-reciprocal",
+    "description": "Values of 1/x.",
+    "labels": []
+   }
+  ],
+  "page_no": 34
+ }
+}

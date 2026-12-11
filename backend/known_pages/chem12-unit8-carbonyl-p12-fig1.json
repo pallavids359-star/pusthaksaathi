@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p12-fig1",
+ "name": "Addition of ammonia derivatives",
+ "fingerprint": {
+  "sha": "0971284f307a559ac1acc19b8d052db3a684c442fa1e5ef54e714a5a01f1cc91",
+  "dhash": "0014100000145000000410000004100000041000000410000004100000041000000450000004c0000004c0004004c3000004c3402206c100004e9112a7089100c66913b3ce691ac3cb495ca3a60556d5260512b3060f11b3000e9101400691104006e3010014e3400004c300000440000004e0000004e0000004100000045000",
+  "aspect": 6.718
+ },
+ "image": "chem12-unit8-carbonyl-p12-fig1.jpg",
+ "result": {
+  "title": "Addition of ammonia derivatives",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · Table 8.2 · p. 238",
+  "content_type": "diagram",
+  "summary": ">C=O + H₂N–Z ⇌ intermediate → >C=N–Z + H₂O.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Addition of ammonia derivatives",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-oxime",
+    "description": ">C=O + H₂N–Z ⇌ intermediate → >C=N–Z + H₂O.",
+    "labels": []
+   }
+  ]
+ }
+}

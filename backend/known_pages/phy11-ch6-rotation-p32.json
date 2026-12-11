@@ -1,0 +1,90 @@
+{
+ "id": "phy11-ch6-rotation-p32",
+ "name": "Systems of Particles and Rotational Motion p.123",
+ "fingerprint": {
+  "sha": "25eb8b2ad196b92b16a57049670ca6e0a401f5381635b123d5806b9719eaad80",
+  "dhash": "cc8c65452daac94a1498ccba4d38d829c0670080d2971a24f234d96cf432312cfc445030f5052a4cf2292d2cf0e53564f50ae394f3132718f2b68c98f54eb088f9386128fcc4c054d4e30a90f25e28b4f0b43654f8f0d320fd219304ed0000d4fcb334c4f8902084f3ad9b50f0889930d0912804000000000000000000034000",
+  "aspect": 0.654
+ },
+ "image": "phy11-ch6-rotation-p32.jpg",
+ "result": {
+  "title": "Summary (1–10)",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Summary · p. 123",
+  "content_type": "text",
+  "summary": "Key results: rigid bodies, translation and rotation, angular velocity as a vector, the vector product, v = ω × r, centre of mass, V = P/M, and angular momentum and torque of a system.",
+  "key_points": [
+   "1–2. A rigid body keeps the distances between its particles; fixed at a point or line it only rotates.",
+   "3–4. Fixed axis: every particle moves in a circle with the same ω; pure translation: same velocity everywhere.",
+   "5–6. ω is a vector along the axis (ω = dθ/dt); |a × b| = ab sin θ, direction by the right-hand rule.",
+   "7. v = ω × r (also with one point fixed).",
+   "8. R = Σmᵢrᵢ/M.",
+   "9. V = P/M; the CM moves as if all mass and external forces were at it; F_ext = 0 → P constant.",
+   "10. L = Σrᵢ × pᵢ; τ = Σrᵢ × Fᵢ; τ_int = 0 → dL/dt = τ_ext."
+  ],
+  "flowchart": {
+   "title": "Chapter 6 big ideas",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Centre of mass and its motion",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Linear momentum",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Vector product",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Torque and angular momentum",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Equilibrium",
+     "kind": "step"
+    },
+    {
+     "id": "5",
+     "label": "Moment of inertia and rotational dynamics",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 123
+ }
+}

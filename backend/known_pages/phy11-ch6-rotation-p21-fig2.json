@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p21-fig2",
+ "name": "Fig. 6.25 Determining the centre of gravity of an irregular body",
+ "fingerprint": {
+  "sha": "3732a9b528a1f4d1f41eb485008bdd281083849ac56be67bdc120b978b6127af",
+  "dhash": "35812200d9058800600100002001000080210000408f20000271080009c14200070b30401c231c2070802390a4010848a88102a0a91100e43401076231c11c19a039206c48870256d439e00bc1c19c49cc0107e64c0100eca6010132190102c32c0811901603062009f11c80020cc10000810200000900000001000000010000",
+  "aspect": 0.764
+ },
+ "image": "phy11-ch6-rotation-p21-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.25 Determining the centre of gravity of an irregular body",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · p. 112",
+  "content_type": "diagram",
+  "summary": "Verticals through the suspension points A, B, C meet at G.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.25 Determining the centre of gravity of an irregular body",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-cardboard",
+    "description": "Verticals through the suspension points A, B, C meet at G.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "phy11-ch6-rotation-p10",
+ "name": "Systems of Particles and Rotational Motion p.101",
+ "fingerprint": {
+  "sha": "ed6d15a24940ac60b27761d0a8a246abd0ad3442febc31694182a27e3fd89f08",
+  "dhash": "885015206a44e4068e446cccb00c6c9c9c2a8c2648328d9949101c92164c1d92020c8492b72cf69e970ccab90d25d2750c04c9846b40c68d5a428a263b48d25378bcf3421940d5c29d62c4b51364d5136b54d5d66adad3252acad8b152dae5921614ba554d2cf2515144e2945aacc81542ece400000100000220140000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p10.jpg",
+ "result": {
+  "title": "Radioactive decay, binary stars; vector product begins",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.4–6.5 · p. 101",
+  "content_type": "both",
+  "summary": "P = constant gives three scalar equations. A moving radium nucleus decays into radon and an α-particle; their CM continues uniformly. A binary star's CM moves like a free particle while the stars circle it.",
+  "key_points": [
+   "Pₓ = c₁, P_y = c₂, P_z = c₃ (6.18b).",
+   "Fig. 6.13(a): Ra → Rn + α; only internal forces → the CM keeps moving along the original path.",
+   "Fig. 6.13(b): in the CM frame the products fly back to back with the CM at rest.",
+   "Fig. 6.14: binary stars — complicated paths in our frame = uniform CM motion + circular orbits about the CM, stars diametrically opposite.",
+   "Separating motion of the CM from motion about the CM is a very useful technique.",
+   "Vector product: a second product of vectors, used for torque and angular momentum."
+  ],
+  "flowchart": {
+   "title": "Use the CM frame",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find the CM motion (uniform if F_ext = 0)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Go to the frame where the CM is at rest",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Motion becomes simple (back to back, circles)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Add the CM motion back",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.13 Decay of a radium nucleus",
+    "box_2d": [
+     295,
+     105,
+     440,
+     470
+    ],
+    "model": "rotation",
+    "scene": "decay",
+    "description": "(a) CM in uniform motion; (b) CM at rest — Rn and α fly back to back.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.14 Trajectories of a binary star",
+    "box_2d": [
+     120,
+     485,
+     235,
+     835
+    ],
+    "model": "rotation",
+    "scene": "binary",
+    "description": "(a) CM C in uniform motion; (b) CM at rest, stars in a circle.",
+    "labels": []
+   }
+  ],
+  "page_no": 101
+ }
+}

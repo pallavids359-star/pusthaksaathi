@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p29-fig1",
+ "name": "Fig. 2.12 Plots of ψ(r) and ψ²(r) for 1s and 2s orbitals",
+ "fingerprint": {
+  "sha": "3d812772f07ba45057aa33f4f59ee45a24b0fa51cc5e45f761bd9bd6aa5b2a6a",
+  "dhash": "000000030000000000000000200018009c0024006200b2009a00b200aa00b200aa00b2009802d200a902d2803900382bad1339ec1c64b404b3b8b338599b499b96cc19c480306430ea816a8068006800e901e900a905a900a905a920a901a9c869246a6579487d123d31bc981b34539905880582818845c86a329212293149ad",
+  "aspect": 0.91
+ },
+ "image": "chem11-unit2-atom-p29-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.12 Plots of ψ(r) and ψ²(r) for 1s and 2s orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.1–2.6.2 · p. 57",
+  "content_type": "diagram",
+  "summary": "(a) the wave function ψ and (b) the probability density ψ² against distance r for the 1s and 2s orbitals.",
+  "key_points": [
+   "1s: Highest at the nucleus",
+   "2s: Has one node",
+   "ψ(r): Wave function",
+   "ψ²(r): Probability density"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.12 Plots of ψ(r) and ψ²(r) for 1s and 2s orbitals",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "orbitals-2s",
+    "description": "(a) the wave function ψ and (b) the probability density ψ² against distance r for the 1s and 2s orbitals.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "Highest at the nucleus"
+     },
+     {
+      "name": "2s",
+      "description": "Has one node"
+     },
+     {
+      "name": "ψ(r)",
+      "description": "Wave function"
+     },
+     {
+      "name": "ψ²(r)",
+      "description": "Probability density"
+     }
+    ]
+   }
+  ]
+ }
+}

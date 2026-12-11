@@ -1,0 +1,57 @@
+{
+ "id": "math11-ch2-relations-p19",
+ "name": "Relations and Functions p.42",
+ "fingerprint": {
+  "sha": "f0295aaabf137419f2c4e0c4cd054c86e683fc9a4c1fd52c282d0401e6ad64f4",
+  "dhash": "40000000000000000000000013000000164000001d3931251e88b2a51e510c3418ded220181cd2401818e71a18189d0e1819983c1821b8f01ad5f1c61d2dd3151e274cb31b2718951d73b1211b3391291b6f229c10b800610050000003c0e0000300e0000100000000000000000000000000a000000000000001a0004001a000",
+  "aspect": 0.57
+ },
+ "image": "math11-ch2-relations-p19.jpg",
+ "result": {
+  "title": "Summary; historical note",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Summary · Historical Note · p. 42",
+  "content_type": "text",
+  "summary": "Algebra of functions: f ± g, fg, kf, f/g (g ≠ 0). The word 'function' first appears in Leibniz's 1673 manuscript; Johann Bernoulli used it in the analytical sense in 1698.",
+  "key_points": [
+   "(f ± g)(x) = f(x) ± g(x); (fg)(x) = f(x)g(x); (kf)(x) = k f(x); (f/g)(x) = f(x)/g(x), g(x) ≠ 0.",
+   "A real function has domain and range subsets of R.",
+   "Leibniz (1673) first used the word 'function'.",
+   "Bernoulli (1698) gave it its analytical meaning; Chambers' Cyclopaedia (1779) defined it in English."
+  ],
+  "flowchart": {
+   "title": "History of 'function'",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Leibniz 1673",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Bernoulli 1698",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Chambers' Cyclopaedia 1779",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 42
+ }
+}

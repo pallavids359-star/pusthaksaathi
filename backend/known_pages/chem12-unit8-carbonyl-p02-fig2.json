@@ -1,0 +1,55 @@
+{
+ "id": "chem12-unit8-carbonyl-p02-fig2",
+ "name": "Vanillin, salicylaldehyde and cinnamaldehyde",
+ "fingerprint": {
+  "sha": "8a89d403c8377cc84295388e0a53684d294233350ca491c96f2a495b0de4d742",
+  "dhash": "9202302000000000c0020000c0000000c0040028800e4010800e416c8006016d8004816d9004006cc004c1404804c140600cc140202e2148605a42c8205a43a4685b41b4605b4190d45b41b0985a41b0989a4190862e81b4800c83a4800402c4c0000144c0040014c0000068c00000e8200881e04022066048b616f1c8b697c1",
+  "aspect": 3.074
+ },
+ "image": "chem12-unit8-carbonyl-p02-fig2.jpg",
+ "result": {
+  "title": "Vanillin, salicylaldehyde and cinnamaldehyde",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 228",
+  "content_type": "diagram",
+  "summary": "Three natural aromatic aldehydes with pleasant fragrances.",
+  "key_points": [
+   "Vanillin: From vanilla beans",
+   "Salicylaldehyde: From meadow sweet",
+   "Cinnamaldehyde: From cinnamon"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Vanillin, salicylaldehyde and cinnamaldehyde",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-natural",
+    "description": "Three natural aromatic aldehydes with pleasant fragrances.",
+    "labels": [
+     {
+      "name": "Vanillin",
+      "description": "From vanilla beans"
+     },
+     {
+      "name": "Salicylaldehyde",
+      "description": "From meadow sweet"
+     },
+     {
+      "name": "Cinnamaldehyde",
+      "description": "From cinnamon"
+     }
+    ]
+   }
+  ]
+ }
+}

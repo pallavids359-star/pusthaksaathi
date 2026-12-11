@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p09-fig2",
+ "name": "Example 5.4 Field lines, monopoles and self-forces",
+ "fingerprint": {
+  "sha": "6ac43fa16b0cd106dac070a96cdf1ec65f1c637ea3e25bc26f4b93fc7c7e90bf",
+  "dhash": "4000000560000005dc800005d2400005f26aa111f795568dd153c5a4d15257357cad764d7b4914d86b0d48597522b0c935229aac4869272579b2449130a22145c65f94b3dad64848d8e648493529a61572710a457a645509d6c938d4d2dbaad56746830d352cd68c7588e4b9732caa4531691005796900054616000550480005",
+  "aspect": 2.673
+ },
+ "image": "phy12-ch5-magnetism-p09-fig2.jpg",
+ "result": {
+  "title": "Example 5.4 Field lines, monopoles and self-forces",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.3–5.4 · p. 144",
+  "content_type": "diagram",
+  "summary": "If monopoles existed, ∮B·dS = μ0 q_m.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.4 Field lines, monopoles and self-forces",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "gauss",
+    "description": "If monopoles existed, ∮B·dS = μ0 q_m.",
+    "labels": []
+   }
+  ]
+ }
+}

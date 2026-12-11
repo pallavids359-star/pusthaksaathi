@@ -1,0 +1,129 @@
+{
+ "id": "chem12-unit8-carbonyl-p05",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.231",
+ "fingerprint": {
+  "sha": "2864c0d3643b60ceeb1468ab207cb374c1bc9f45a671222900459ab85c13db7d",
+  "dhash": "612954d6618ac54a73592ac5058d1435236002222f6b64920e4b74e91e6571691b660956009a59a40bb24b52816d2342b56cd3a692ef5d3a80ee9661004d39662978432668a896866ac636564bca766651dc32ad70f2900069c30aa6619b62e062d3134c0cd2d26d23ca7aa103d40a4600e1c4660001a2590000000000024000",
+  "aspect": 0.667
+ },
+ "image": "chem12-unit8-carbonyl-p05.jpg",
+ "result": {
+  "title": "Structure of the carbonyl group; preparation begins",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.2–8.2.1 · p. 231",
+  "content_type": "both",
+  "summary": "The carbonyl carbon is sp²-hybridised and trigonal planar, with a π bond to oxygen. C=O is polar: carbon is electrophilic, oxygen nucleophilic. Aldehydes and ketones are made by oxidising or dehydrogenating alcohols and from hydrocarbons.",
+  "key_points": [
+   "Carbonyl carbon: sp², three σ bonds in one plane at about 120°; its p orbital overlaps with oxygen's p orbital to form the π bond (Fig. 8.1).",
+   "Oxygen has two lone pairs; the π electron cloud lies above and below the plane.",
+   "C=O is polarised (O more electronegative): carbon is an electrophile (Lewis acid), oxygen a nucleophile (Lewis base).",
+   "Resonance between neutral (A) and dipolar (B, C⁺–O⁻) structures explains the high dipole moment; more polar than ethers.",
+   "Preparation 1: oxidation of primary alcohols → aldehydes, secondary alcohols → ketones.",
+   "Preparation 2: dehydrogenation — alcohol vapours over Ag or Cu (industrial, for volatile alcohols).",
+   "Preparation 3: ozonolysis of alkenes (then Zn dust and water) gives aldehydes, ketones or both."
+  ],
+  "flowchart": {
+   "title": "Forming the carbonyl group",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "C: sp² hybrid orbitals + one p",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Three σ bonds at 120°",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Side-on p–p overlap with O",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "π bond above and below the plane",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Polar C(δ+)=O(δ−)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 8.1 Orbital diagram for the formation of the carbonyl group",
+    "box_2d": [
+     220,
+     200,
+     360,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "orbital",
+    "description": "sp² carbon with p orbitals forming a π bond with oxygen; bond angles 120° in a trigonal plane.",
+    "labels": [
+     {
+      "name": "σ bond",
+      "description": "sp²–sp² overlap"
+     },
+     {
+      "name": "π bond",
+      "description": "p–p sideways overlap"
+     },
+     {
+      "name": "120°",
+      "description": "Trigonal planar angles"
+     }
+    ]
+   },
+   {
+    "caption": "Resonance structures (A) and (B)",
+    "box_2d": [
+     398,
+     92,
+     498,
+     370
+    ],
+    "model": "carbonyl",
+    "scene": "orbital",
+    "description": "Neutral >C=O (A) and dipolar >C⁺–O⁻ (B).",
+    "labels": [
+     {
+      "name": "(A)",
+      "description": "Neutral"
+     },
+     {
+      "name": "(B)",
+      "description": "Dipolar"
+     }
+    ]
+   }
+  ],
+  "page_no": 231
+ }
+}

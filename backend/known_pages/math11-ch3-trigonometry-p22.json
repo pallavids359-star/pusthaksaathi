@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p22",
+ "name": "Trigonometric Functions p.64",
+ "fingerprint": {
+  "sha": "6eb1a11faa5d0d734f5b6d8c3dceb630b8d043ad08418f3988c747fdc5bdd146",
+  "dhash": "4000000000000000000000001202200033000000049660001492a0b0336abcb01e16c269049ad26804b494b21cdda4a314b6524e04b650181da4b4f01dd0d1c0071b27801b0f1e001e6328000671c08001ab4b8000ad028015b880003dca00001dc4d8000758d00001f6400010c4c0001c8a800000002000000000000000d000",
+  "aspect": 0.569
+ },
+ "image": "math11-ch3-trigonometry-p22.jpg",
+ "result": {
+  "title": "Product formulas; Examples 10–12",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 64",
+  "content_type": "text",
+  "summary": "2cos x cos y = cos(x + y) + cos(x − y), etc. Example 10: 3 sin(π/6) sec(π/3) − 4 sin(5π/6) cot(π/4) = 1. Example 11: sin 15° = (√3 − 1)/(2√2).",
+  "key_points": [
+   "2 cos x cos y = cos(x + y) + cos(x − y).",
+   "−2 sin x sin y = cos(x + y) − cos(x − y).",
+   "2 sin x cos y = sin(x + y) + sin(x − y); 2 cos x sin y = sin(x + y) − sin(x − y).",
+   "Ex 10: 3 × ½ × 2 − 4 × ½ × 1 = 3 − 2 = 1.",
+   "Ex 11: sin 15° = sin(45° − 30°) = (√3 − 1)/(2√2)."
+  ],
+  "flowchart": {
+   "title": "Example 11",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "15° = 45° − 30°",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "sin(A − B) formula",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "(1/√2)(√3/2) − (1/√2)(1/2)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "(√3 − 1)/(2√2)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 64
+ }
+}

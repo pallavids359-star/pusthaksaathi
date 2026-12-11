@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch3-trigonometry-p23",
+ "name": "Trigonometric Functions p.65",
+ "fingerprint": {
+  "sha": "a9185d7814c64f9eaeaeccec22e146bafbb5f699651d190f34bc0e0e703d82fb",
+  "dhash": "00000005000000000000000000006048280068c0208a8000e4b68000e49a80001e9a30000f1a20005a480060de2c00e006ac0380a8030e008cce70007cdc700073a5060000c70000ca0c20002b5920005b2000001b0000001b024000184a400072324000d84c00003dca4000325800000002000000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p23.jpg",
+ "result": {
+  "title": "Examples 12–15",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 65",
+  "content_type": "text",
+  "summary": "Example 12: tan(13π/12) = 2 − √3. Example 13: sin(x + y)/sin(x − y) = (tan x + tan y)/(tan x − tan y). Example 14: tan 3x tan 2x tan x = tan 3x − tan 2x − tan x.",
+  "key_points": [
+   "Ex 12: tan(13π/12) = tan(π + π/12) = tan(π/4 − π/6) = (√3 − 1)/(√3 + 1) = 2 − √3.",
+   "Ex 13: expand sin(x ± y) and divide by cos x cos y.",
+   "Ex 14: tan 3x = tan(2x + x) ⇒ tan 3x − tan 3x tan 2x tan x = tan 2x + tan x.",
+   "Ex 15: cos(π/4 + x) + cos(π/4 − x) = √2 cos x (use sum-to-product)."
+  ],
+  "flowchart": {
+   "title": "Example 14",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "3x = 2x + x",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "tan 3x = (tan 2x + tan x)/(1 − tan 2x tan x)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Cross-multiply",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Rearrange",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 65
+ }
+}

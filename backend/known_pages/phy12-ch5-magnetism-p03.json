@@ -1,0 +1,135 @@
+{
+ "id": "phy12-ch5-magnetism-p03",
+ "name": "Magnetism and Matter p.138",
+ "fingerprint": {
+  "sha": "9d7ab259350c14b01fc98afb35804c7d88ce6c2a119aa2b53912db6efa108113",
+  "dhash": "18080000990800001ab000005d0800001d880000030180d00f8383d01f07c3c01f0781c01e0783a01f0783c01f0f83c00d8623800b0083400c418e400e6698c00087799018d07680189979301983345018d274900db4f520189134a019c370901f8162481e0165e01a946508191269b01daa6580194a648018006e8000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p03.jpg",
+ "result": {
+  "title": "Properties of field lines; Fig. 5.2 and 5.3",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "both",
+  "summary": "The tangent to a field line gives the direction of B and the density of lines its strength; field lines never intersect. Bar magnet, solenoid and electric dipole field lines look alike far away (Fig. 5.2).",
+  "key_points": [
+   "(ii) The tangent to a field line at a point gives the direction of the net field B there.",
+   "(iii) More lines per unit area → stronger B (B is larger around region ii than region i in Fig. 5.2a).",
+   "(iv) Field lines never intersect, otherwise B would have two directions at that point.",
+   "Field lines can be plotted by moving a small compass needle and noting its direction.",
+   "Fig. 5.2: (a) bar magnet, (b) solenoid, (c) electric dipole — similar at large distances; i and ii are closed Gaussian surfaces.",
+   "Ampere's hypothesis: all magnetic phenomena can be explained by circulating currents (§5.2.2)."
+  ],
+  "flowchart": {
+   "title": "Reading field lines",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Line direction = direction of B",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Line density = strength of B",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Lines never cross",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Lines form closed loops",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.2(a) Field lines of a bar magnet",
+    "box_2d": [
+     160,
+     140,
+     420,
+     370
+    ],
+    "model": "magnetism",
+    "scene": "lines-magnet",
+    "description": "Closed loops: out of N, into S outside the magnet; S to N inside.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.2(b) Field lines of a current-carrying finite solenoid",
+    "box_2d": [
+     160,
+     420,
+     420,
+     645
+    ],
+    "model": "magnetism",
+    "scene": "lines-solenoid",
+    "description": "The same pattern as a bar magnet.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.2(c) Field lines of an electric dipole",
+    "box_2d": [
+     160,
+     695,
+     420,
+     905
+    ],
+    "model": "magnetism",
+    "scene": "lines-dipole",
+    "description": "Lines start on +q and end on −q; inside, they point from + to −.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.3(a) Axial field of a finite solenoid",
+    "box_2d": [
+     485,
+     125,
+     680,
+     520
+    ],
+    "model": "magnetism",
+    "scene": "equiv",
+    "description": "Far from the solenoid its axial field equals that of a bar magnet: B = (μ0/4π)(2m/r³).",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 5.3(b) A magnetic needle in a uniform field B",
+    "box_2d": [
+     685,
+     125,
+     790,
+     530
+    ],
+    "model": "magnetism",
+    "scene": "needle",
+    "description": "The needle oscillates about B; used to find B or m.",
+    "labels": []
+   }
+  ],
+  "page_no": 138
+ }
+}

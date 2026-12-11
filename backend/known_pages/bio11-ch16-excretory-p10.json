@@ -1,0 +1,90 @@
+{
+ "id": "bio11-ch16-excretory-p10",
+ "name": "Excretory Products and their Elimination p.214",
+ "fingerprint": {
+  "sha": "618bac9bd04868eb799ca719f99814ee8408260d898113985178fc77ac41d18f",
+  "dhash": "a10246624a49a000926ea940e66248005ad328006c926000da84b0004a4e510016b578c004a921802126510052131c0031961000000a6100002c6000dbe3cd80dbc21580eb590380fd92e540f3d2a600eb84b000eb1d4080cd314940cc42a040fb20c0c0f3490940f48b2740ee729440c34a39000000000000030000001c0000",
+  "aspect": 0.743
+ },
+ "image": "bio11-ch16-excretory-p10.jpg",
+ "result": {
+  "title": "Haemodialysis, kidney transplantation and disorders; summary",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.8, Summary · p. 214",
+  "content_type": "text",
+  "summary": "An artificial kidney removes urea from the blood by diffusion through cellophane; kidney transplantation is the ultimate correction of kidney failure. The summary recaps nitrogenous wastes, excretory organs and the nephron.",
+  "key_points": [
+   "Haemodialysis: blood from an artery is mixed with an anticoagulant (heparin) and pumped into a dialysing unit (artificial kidney).",
+   "The unit has a coiled cellophane tube in dialysing fluid with the same composition as plasma, except nitrogenous wastes.",
+   "Wastes diffuse out through the porous cellophane along the concentration gradient; cleared blood gets anti-heparin and returns through a vein.",
+   "Kidney transplantation is the ultimate treatment for acute renal failure; a donor (preferably a close relative) reduces rejection by the immune system.",
+   "Renal calculi: stones of crystallised salts (oxalates etc.) in the kidney. Glomerulonephritis: inflammation of the glomeruli.",
+   "Summary: the type of nitrogenous waste depends mainly on habitat (water availability); excretory organs include protonephridia, nephridia, Malpighian tubules, green glands and kidneys.",
+   "Summary: about 1200 ml of blood is filtered per minute to form 125 ml of filtrate (non-selective filtration by glomerular blood pressure)."
+  ],
+  "flowchart": {
+   "title": "Haemodialysis (artificial kidney)",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Blood drained from an artery",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Heparin added (anticoagulant)",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Through cellophane tube in dialysing fluid",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Nitrogenous wastes diffuse out",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Anti-heparin added",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Clean blood returned through a vein",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 214
+ }
+}

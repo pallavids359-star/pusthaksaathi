@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch5-magnetism-p10",
+ "name": "Magnetism and Matter p.145",
+ "fingerprint": {
+  "sha": "63dfcbbec61bd50216b43de19b6ede9fb642d9bd4860de403a7340a664f12e32",
+  "dhash": "000060030000642200007ac00800fe1021226e306a4912406815d2406976524068c862406ad82a406cb4624068a95a606cb21a406a465a4069518a4068539a406c433a40689c60006868c0007322480071a45000722c680072b5d80068c2900018800c006b1b20007b5a880070000c00354aa0007159843034000c3000061000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p10.jpg",
+ "result": {
+  "title": "Example 5.4 answers; magnetisation",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.4 · §5.4 · p. 145",
+  "content_type": "text",
+  "summary": "B lines are not lines of force, since the force qv × B is normal to B. With monopoles ∮B·dS = μ0q_m. Magnetisation M is the net magnetic moment per unit volume; a material core adds B_m to the solenoid's field B0 = μ0nI.",
+  "key_points": [
+   "(a) No: the magnetic force is always normal to B, so field lines are not lines of force.",
+   "(b) With monopoles: ∮B·dS = μ0 q_m, where q_m is the enclosed magnetic charge.",
+   "(c) No force or torque on an element from its own field, but one element of a wire does exert a force on another (zero for a straight wire).",
+   "(d) Yes: a system with zero net charge can have a net magnetic moment (e.g. paramagnetic atoms).",
+   "Magnetisation M = m_net/V (5.7); dimensions L⁻¹A, unit A m⁻¹.",
+   "Solenoid: B0 = μ0nI (5.8); with a magnetised core B = B0 + B_m (5.9)."
+  ],
+  "flowchart": {
+   "title": "Magnetisation",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Atoms carry magnetic moments",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Add them up vectorially in the sample",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "M = m_net / V",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Core adds B_m to B0 = μ0nI",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 145
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p23-fig3",
+ "name": "Reactions with metals and alkalies",
+ "fingerprint": {
+  "sha": "6aa0b85e2b384cd50a2e685787eb49546f6e585af36b4759897265d956645327",
+  "dhash": "a885b018218328189adab89a32deb898208121190350028c0b4289000b6b8b000cab4a900c8bcb00048002000481008006800000068020000281408002822000534960c0614372c0358e2ac0658f6ac8714151c0300000403000000068000000680000006881000068002000659160c6468350c6231e32cb225e2acbb34148c7",
+  "aspect": 4.028
+ },
+ "image": "chem12-unit8-carbonyl-p23-fig3.jpg",
+ "result": {
+  "title": "Reactions with metals and alkalies",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.8–8.9.1 · p. 249",
+  "content_type": "diagram",
+  "summary": "With Na, NaOH and NaHCO₃.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Reactions with metals and alkalies",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-nahco3",
+    "description": "With Na, NaOH and NaHCO₃.",
+    "labels": []
+   }
+  ]
+ }
+}

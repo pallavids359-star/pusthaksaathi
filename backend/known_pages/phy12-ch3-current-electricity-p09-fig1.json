@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p09-fig1",
+ "name": "Fig. 3.5 Linear Ohm's law and a real conductor",
+ "fingerprint": {
+  "sha": "c8f81424310c0db48a977ab58f5b35b6f1821b5dd3d3993ead5c11c3f8904eb5",
+  "dhash": "a4000000a4006800240140002400c0002402800024050000240b000024160000242c00002458000024b000002560000024c0000025800000a3000000a6000000a4000000b0000000b060438018604880000093000000930844aa0020ca2b1354b3299b98d2c445c4f1264e6048f2b6724ed2b336d2bdbca45bbaed68007a6300",
+  "aspect": 0.808
+ },
+ "image": "phy12-ch3-current-electricity-p09-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.5 Linear Ohm's law and a real conductor",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5.1–3.7 · p. 89",
+  "content_type": "diagram",
+  "summary": "Dashed line: linear Ohm's law; solid line: V against I for a good conductor.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.5 Linear Ohm's law and a real conductor",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "ohm",
+    "description": "Dashed line: linear Ohm's law; solid line: V against I for a good conductor.",
+    "labels": []
+   }
+  ]
+ }
+}

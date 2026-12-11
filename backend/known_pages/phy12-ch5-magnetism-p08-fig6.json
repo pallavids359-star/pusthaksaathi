@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig6",
+ "name": "Fig. 5.6(d) Solenoid with straight lines",
+ "fingerprint": {
+  "sha": "a685a8555454e7fae64d6357cb53740ca37078cf63caab01f13533edc6446a74",
+  "dhash": "74b4b5b5cb4b4a594b4b4a5bbb5b4a5a1b5b4a584a5b4a59c89a545954a4a5a194a5b5a454b4b5a5cca4a5a1cca5a5a155a4a52514a4a52445a5a5a5ccb4a5a554a4b5a5b4a5a5205d5b52494a7b4a594a5a5a5b34a0a5844a424a09000000000000000000000000000000000001800000024000001640000016400000164000",
+  "aspect": 2.531
+ },
+ "image": "phy12-ch5-magnetism-p08-fig6.jpg",
+ "result": {
+  "title": "Fig. 5.6(d) Solenoid with straight lines",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Wrong: the lines must curve out at the ends and close.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(d) Solenoid with straight lines",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-d",
+    "description": "Wrong: the lines must curve out at the ends and close.",
+    "labels": []
+   }
+  ]
+ }
+}

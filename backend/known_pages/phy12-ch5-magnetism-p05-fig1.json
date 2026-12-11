@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p05-fig1",
+ "name": "Example 5.1 solution",
+ "fingerprint": {
+  "sha": "ff33d87e8227667d3bdda02cc3934eedf32bba74dab8c8a1a96e28f5e0d9b58a",
+  "dhash": "a4c94c2da58d292de4aa3255baca4a497c9319ed64d5aab574d30a1574baab01d24d4535b9528935f4c48cadab4cab2572b5933162aa28a572a6ba8d6d64d6cdab492685ab396ba579106c15ad9052d5b6294b516725a615728996c56dae89b56a2a2a9d669c464564b54d25f552ca59ecd0cac16aa6a965e72608059f010005",
+  "aspect": 0.931
+ },
+ "image": "phy12-ch5-magnetism-p05-fig1.jpg",
+ "result": {
+  "title": "Example 5.1 solution",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.1 · §5.2.4 · p. 140",
+  "content_type": "diagram",
+  "summary": "Two magnets after cutting; force vs torque; toroid; finding the magnetised bar.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.1 solution",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "cut-along",
+    "description": "Two magnets after cutting; force vs torque; toroid; finding the magnetised bar.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "chem12-unit8-carbonyl-p03-fig1",
+ "name": "Common names of ketones",
+ "fingerprint": {
+  "sha": "6010775b887efa937a88ab2b2f29b01e82e6600dbf77bf0e65f38af32ba196a1",
+  "dhash": "0040c00000c0c00000c0c05a00c0405a00c0c05a00c0c05a00c0c01000c0c41040c040104042441040c0c6924aca4e184a524c5246470ad247252ada4535b1ed45b4b16d34b4b1ad34b0b1adb48c89ad34a4a5ad952525ad052725ad170701ef0a4a43c60a4202c6000400d2014120240486c088a68652d8a6a792caa6a792e8",
+  "aspect": 4.836
+ },
+ "image": "chem12-unit8-carbonyl-p03-fig1.jpg",
+ "result": {
+  "title": "Common names of ketones",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 229",
+  "content_type": "diagram",
+  "summary": "Acetone, acetophenone, propiophenone and benzophenone.",
+  "key_points": [
+   "Acetone: CH₃COCH₃",
+   "Acetophenone: C₆H₅COCH₃",
+   "Propiophenone: C₆H₅COCH₂CH₃",
+   "Benzophenone: C₆H₅COC₆H₅"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Common names of ketones",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-common",
+    "description": "Acetone, acetophenone, propiophenone and benzophenone.",
+    "labels": [
+     {
+      "name": "Acetone",
+      "description": "CH₃COCH₃"
+     },
+     {
+      "name": "Acetophenone",
+      "description": "C₆H₅COCH₃"
+     },
+     {
+      "name": "Propiophenone",
+      "description": "C₆H₅COCH₂CH₃"
+     },
+     {
+      "name": "Benzophenone",
+      "description": "C₆H₅COC₆H₅"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "chem11-unit2-atom-p11",
+ "name": "Structure of Atom p.39",
+ "fingerprint": {
+  "sha": "76d2157f6e6da72fbbb44d3221cfd1dd58e6908bd01a3e7a7e250214d39b4515",
+  "dhash": "a900c801966cc3017134e9365298d926c284d4eca1b4e1a4a290d766a9d8c254a594d0a88b0ce4c8f198c8a1c490fa04d60cdb10d80cdc60f818f830c838f2aca7b0b0cca1849a91814caa51a928a169c5a0d9318284b999960caa58d224a49ad904b24c2154bb4c9c2980b9ae48ace900000000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p11.jpg",
+ "result": {
+  "title": "Wavenumber, Problems 2.3–2.5 and Planck's quantum theory begins",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.1–2.3.2 · p. 39",
+  "content_type": "text",
+  "summary": "Wavenumber is the number of wavelengths per unit length. Worked problems convert between frequency and wavelength. Some observations could not be explained by the wave theory of light.",
+  "key_points": [
+   "Wavenumber ν̄ = 1/λ; SI unit m⁻¹ (commonly cm⁻¹).",
+   "Problem 2.3: 1368 kHz radio → λ = c/ν = 219.3 m, a radio wave.",
+   "Problem 2.4: violet 400 nm → 7.50 × 10¹⁴ Hz; red 750 nm → 4.00 × 10¹⁴ Hz.",
+   "Problem 2.5: yellow light 5800 Å → ν̄ = 1.724 × 10⁶ m⁻¹ and ν = 5.172 × 10¹⁴ Hz.",
+   "Diffraction and interference are explained by the wave nature of light.",
+   "Not explained by classical physics: black-body radiation, the photoelectric effect, heat capacity of solids vs temperature, and line spectra of atoms."
+  ],
+  "flowchart": {
+   "title": "Wave theory: what it can and cannot explain",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Wave theory of light",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Explains diffraction and interference",
+     "kind": "end"
+    },
+    {
+     "id": "c",
+     "label": "Fails: black-body radiation",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Fails: photoelectric effect",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Fails: line spectra",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Need quantum theory",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 39
+ }
+}

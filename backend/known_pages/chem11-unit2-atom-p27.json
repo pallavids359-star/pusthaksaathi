@@ -1,0 +1,70 @@
+{
+ "id": "chem11-unit2-atom-p27",
+ "name": "Structure of Atom p.55",
+ "fingerprint": {
+  "sha": "f0b35f51e89bd920cde73d85c7f581071c27b97b71110826ef179681dcaae7e0",
+  "dhash": "69526229c55ac3292dd6daa55958b4e342ccc63496d8d4b29b30c0b6f400e2a4555ae44c2948b559db1273c09836ebc81f4eda22921a5a2262197822dc28d222c930522245ae5a2213545a22c1407a66d968e2561b90c6956664e8462c40b95cb06ee9da2e10d3469624cb35cd2889a100000000000000000006800000068000",
+  "aspect": 0.631
+ },
+ "image": "chem11-unit2-atom-p27.jpg",
+ "result": {
+  "title": "Quantum numbers n, l and mₗ",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.1 · p. 55",
+  "content_type": "text",
+  "summary": "Orbitals are distinguished by size, shape and orientation, given by the principal (n), azimuthal (l) and magnetic (mₗ) quantum numbers.",
+  "key_points": [
+   "Principal quantum number n = 1, 2, 3 …: decides size and mostly energy; identifies the shell (K, L, M, N); n² orbitals per shell.",
+   "For H and H-like species, energy and size depend only on n; size and energy increase with n.",
+   "Azimuthal quantum number l = 0 to n − 1: defines the 3-D shape; number of subshells in a shell = n.",
+   "l = 0, 1, 2, 3, 4, 5 → s, p, d, f, g, h subshells.",
+   "Magnetic quantum number mₗ = −l … 0 … +l: 2l + 1 values, giving the orbital's orientation.",
+   "l = 0 → one s orbital; l = 1 → three p orbitals; l = 2 → five d orbitals.",
+   "Table 2.4: 1s; 2s 2p; 3s 3p 3d; 4s 4p 4d 4f."
+  ],
+  "flowchart": {
+   "title": "Labelling an orbital",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Pick n (shell, size)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "l = 0 … n − 1 (shape: s p d f)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "mₗ = −l … +l (orientation)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "One orbital = one set (n, l, mₗ)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 55
+ }
+}

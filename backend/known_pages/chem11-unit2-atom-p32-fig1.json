@@ -1,0 +1,50 @@
+{
+ "id": "chem11-unit2-atom-p32-fig1",
+ "name": "Fig. 2.16 Energy level diagrams: (a) hydrogen (b) multi-electron atoms",
+ "fingerprint": {
+  "sha": "65de269f662c2138cc294bb277e916fccbb3fd498652d2e3bc94e3097c2933b9",
+  "dhash": "400168004001680040016800400168004001680040016810400168054823683134c96c3619b2720e19336a1b660d6d5848216e6c40016b3240016b294001609842016262740168a018016f281900ef234900ecc6400060854001627640016bbb400168cc40016864400169b120016e5a900031209000b9a02000e52090003240",
+  "aspect": 0.826
+ },
+ "image": "chem11-unit2-atom-p32-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.16 Energy level diagrams: (a) hydrogen (b) multi-electron atoms",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.3 · p. 60",
+  "content_type": "diagram",
+  "summary": "(a) In hydrogen, all subshells of a shell have the same energy. (b) In multi-electron atoms they split: s < p < d, and 4s lies below 3d.",
+  "key_points": [
+   "(a) Hydrogen atom: Energy depends on n only",
+   "(b) Multi-electron atom: Energy depends on n and l"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.16 Energy level diagrams: (a) hydrogen (b) multi-electron atoms",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "(a) In hydrogen, all subshells of a shell have the same energy. (b) In multi-electron atoms they split: s < p < d, and 4s lies below 3d.",
+    "labels": [
+     {
+      "name": "(a) Hydrogen atom",
+      "description": "Energy depends on n only"
+     },
+     {
+      "name": "(b) Multi-electron atom",
+      "description": "Energy depends on n and l"
+     }
+    ]
+   }
+  ]
+ }
+}

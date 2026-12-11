@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p15-fig1",
+ "name": "Fig. 3.13 Two cells in series",
+ "fingerprint": {
+  "sha": "b126e6b15a059ad80cf5c69da430e6496a05a731c5f2cb895911410f84b82437",
+  "dhash": "03140b4003148b00010801500a2910c0010c02c0194d3d4019691c8015447530194cd920596899201944db600314030009044920000000000000000000000040800000c0000802c884544084a4dd9a9cab49ba1a8949ab92000261c128821b4a985646da585b64d24c5a4f6a00000323cd0916a3dc6b262018ab2ea9992b4e9b",
+  "aspect": 4.234
+ },
+ "image": "phy12-ch3-current-electricity-p15-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.13 Two cells in series",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.10–3.11 · p. 95",
+  "content_type": "diagram",
+  "summary": "Cells ε₁ (r₁) and ε₂ (r₂) between A and C replaced by one cell ε_eq, r_eq.",
+  "key_points": [
+   "ε₁, r₁: First cell",
+   "ε₂, r₂: Second cell",
+   "ε_eq, r_eq: Equivalent cell"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.13 Two cells in series",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cells",
+    "description": "Cells ε₁ (r₁) and ε₂ (r₂) between A and C replaced by one cell ε_eq, r_eq.",
+    "labels": [
+     {
+      "name": "ε₁, r₁",
+      "description": "First cell"
+     },
+     {
+      "name": "ε₂, r₂",
+      "description": "Second cell"
+     },
+     {
+      "name": "ε_eq, r_eq",
+      "description": "Equivalent cell"
+     }
+    ]
+   }
+  ]
+ }
+}

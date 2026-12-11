@@ -1,0 +1,1444 @@
+{
+ "id": "math11-ch2-relations",
+ "name": "Mathematics XI · Chapter 2 Relations and Functions",
+ "title": "Relations and Functions",
+ "subject": "Mathematics",
+ "class": "XI",
+ "chapter_no": 2,
+ "summary": "The Cartesian product A × B is the set of ordered pairs (a, b) with n(A × B) = n(A) n(B). A relation from A to B is a subset of A × B, with a domain, range and codomain. A function is a relation in which each element of A has exactly one image. Real functions — identity, constant, polynomial, rational, modulus, signum and greatest integer — are studied through their graphs, and functions are added, subtracted, multiplied and divided pointwise.",
+ "key_points": [
+  "A × B = {(a, b): a ∈ A, b ∈ B}; n(A × B) = pq; A × B ≠ B × A in general.",
+  "Relation: subset of A × B; domain, range ⊂ codomain; 2^(pq) relations from A to B.",
+  "Function: every element of A has exactly one image (vertical line test for graphs).",
+  "Graphs: x, c, x², x³, 1/x, |x|, signum, [x], linear and piecewise functions.",
+  "Algebra: (f ± g)(x), (fg)(x), (kf)(x), (f/g)(x) with g(x) ≠ 0."
+ ],
+ "flowchart": {
+  "title": "Chapter 2 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Ordered pairs",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Cartesian product",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Relations",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Functions",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Graphs",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Algebra of functions",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Introduction; Cartesian product of sets",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.1–2.2 · p. 24",
+   "content_type": "both",
+   "summary": "A relation links pairs of objects in a certain order; functions are special relations. Pairing 2 colours with 3 objects gives 6 ordered pairs (Fig 2.1).",
+   "key_points": [
+    "Mathematics is about patterns: links between quantities that change.",
+    "A relation involves pairs of objects in a certain order (m < n, l ∥ m, A ⊂ B).",
+    "A function is a special relation: a precise correspondence between quantities.",
+    "A = {red, blue}, B = {b, c, s}: 6 distinct pairs (red, b), (red, c), (red, s), (blue, b), (blue, c), (blue, s).",
+    "An ordered pair (p, q) has p ∈ P first and q ∈ Q second."
+   ],
+   "flowchart": {
+    "title": "From pairs to functions",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Sets A and B",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Ordered pairs (a, b)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Cartesian product A × B",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Relation: a subset of A × B",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Function: special relation",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.1 Colours × objects",
+     "box_2d": [
+      735,
+      740,
+      868,
+      865
+     ],
+     "model": "maths",
+     "scene": "cart-colours",
+     "description": "2 colours × 3 objects = 6 ordered pairs.",
+     "labels": []
+    }
+   ],
+   "page_no": 24
+  },
+  {
+   "title": "Definition of A × B; licence codes",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.2 · p. 25",
+   "content_type": "both",
+   "summary": "P × Q = {(p, q) : p ∈ P, q ∈ Q}; if P or Q is empty, P × Q = φ. Three states × three codes give 9 licence codes; order matters: (DL, 01) ≠ (01, DL).",
+   "key_points": [
+    "Definition 1: P × Q = {(p, q) : p ∈ P, q ∈ Q}.",
+    "If P or Q is the null set, P × Q = φ.",
+    "A = {DL, MP, KA}, B = {01, 02, 03}: 9 pairs (Fig 2.2).",
+    "Order is crucial: (DL, 01) is not the same as (01, DL).",
+    "A = {a₁, a₂}, B = {b₁, b₂, b₃, b₄}: 8 ordered pairs; as points, (a₁, b₂) ≠ (b₂, a₁) (Fig 2.3).",
+    "Remark (i): two ordered pairs are equal iff first elements are equal and second elements are equal."
+   ],
+   "flowchart": {
+    "title": "Building A × B",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Take each a in A",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Pair it with every b in B",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "List the ordered pairs (a, b)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "n(A × B) = n(A) · n(B)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.2 Licence plate codes",
+     "box_2d": [
+      335,
+      670,
+      475,
+      870
+     ],
+     "model": "maths",
+     "scene": "cart-plates",
+     "description": "3 states × 3 codes = 9 codes.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.3 A × B as points",
+     "box_2d": [
+      650,
+      770,
+      815,
+      875
+     ],
+     "model": "maths",
+     "scene": "cart-points",
+     "description": "2 × 4 = 8 ordered pairs.",
+     "labels": []
+    }
+   ],
+   "page_no": 25
+  },
+  {
+   "title": "Remarks; Examples 1–3",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.2 · p. 26",
+   "content_type": "text",
+   "summary": "n(A × B) = pq; if A or B is infinite so is A × B; A × A × A is the set of ordered triplets. Example 1: x = 2, y = 3. Example 2: P × Q ≠ Q × P. Example 3: A × (B ∩ C) = (A × B) ∩ (A × C) and A × (B ∪ C) = (A × B) ∪ (A × C).",
+   "key_points": [
+    "(ii) n(A) = p, n(B) = q ⇒ n(A × B) = pq.",
+    "(iii) If A or B is infinite (both non-empty), A × B is infinite. (iv) A × A × A = {(a, b, c)} — ordered triplets.",
+    "Ex 1: (x + 1, y − 2) = (3, 1) ⇒ x = 2, y = 3.",
+    "Ex 2: P = {a, b, c}, Q = {r}: P × Q = {(a, r), (b, r), (c, r)} ≠ Q × P, but both have 3 elements.",
+    "Ex 3: A = {1, 2, 3}, B = {3, 4}, C = {4, 5, 6}: A × (B ∩ C) = (A × B) ∩ (A × C) = {(1, 4), (2, 4), (3, 4)}.",
+    "A × (B ∪ C) = (A × B) ∪ (A × C) = 12 pairs (1,3) … (3,6)."
+   ],
+   "flowchart": {
+    "title": "Example 3",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "B ∩ C = {4}",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "A × (B ∩ C) = {(1,4), (2,4), (3,4)}",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "(A × B) ∩ (A × C): same 3 pairs",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Distributive law holds",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 26
+  },
+  {
+   "title": "Examples 4–6; Exercise 2.1",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.2 · Exercise 2.1 · p. 27",
+   "content_type": "text",
+   "summary": "P × P × P for P = {1, 2} has 8 triplets. R × R is the plane and R × R × R is space. From A × B we can read A and B. Exercise 2.1 answers below.",
+   "key_points": [
+    "Ex 4: P × P × P = {(1,1,1), (1,1,2), (1,2,1), (1,2,2), (2,1,1), (2,1,2), (2,2,1), (2,2,2)}.",
+    "Ex 5: R × R = all points of the plane; R × R × R = all points of 3-D space.",
+    "Ex 6: A × B = {(p, q), (p, r), (m, q), (m, r)} ⇒ A = {p, m}, B = {q, r}.",
+    "2.1 Q1: x/3 + 1 = 5/3 ⇒ x = 2; y − 2/3 = 1/3 ⇒ y = 1. Q2: 3 × 3 = 9.",
+    "Q3: G × H = {(7,5), (7,4), (7,2), (8,5), (8,4), (8,2)}; H × G = {(5,7), (5,8), (4,7), (4,8), (2,7), (2,8)}.",
+    "Q4: (i) False — P × Q = {(m,m), (m,n), (n,m), (n,n)}; (ii) True; (iii) True.",
+    "Q5: A × A × A = all 8 triplets of −1 and 1. Q6: A = {a, b}, B = {x, y}.",
+    "Q7: (i) B ∩ C = φ, both sides φ ✓; (ii) A × C ⊂ B × D ✓. Q8: A × B has 4 pairs, 2⁴ = 16 subsets. Q9: A = {x, y, z}, B = {1, 2}."
+   ],
+   "flowchart": {
+    "title": "Reading A and B from A × B",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "List the first elements → A",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "List the second elements → B",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Check n(A × B) = n(A) n(B)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 27
+  },
+  {
+   "title": "Exercise 2.1 Q10; relations",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.3 · p. 28",
+   "content_type": "both",
+   "summary": "A relation from A to B is a subset of A × B described by a rule; the second element is the image of the first. Domain = first elements, range = second elements, codomain = whole of B (Fig 2.4 arrow diagram).",
+   "key_points": [
+    "Q10: A = {−1, 0, 1}; remaining pairs (−1,−1), (−1,1), (0,−1), (0,0), (1,−1), (1,0), (1,1).",
+    "P = {a, b, c}, Q = {Ali, Bhanu, Binoy, Chandra, Divya}: P × Q has 15 pairs.",
+    "R = {(x, y): x is the first letter of name y} = {(a, Ali), (b, Bhanu), (b, Binoy), (c, Chandra)}.",
+    "Definition 2: a relation R from A to B is a subset of A × B; the second element is the image.",
+    "Definitions 3, 4: domain = set of first elements; range = set of second elements; codomain = B; range ⊂ codomain.",
+    "A relation can be written in roster or set-builder form; an arrow diagram shows it visually."
+   ],
+   "flowchart": {
+    "title": "Describing a relation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Rule linking x and y",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Pick pairs of A × B obeying it",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Roster / set-builder / arrow diagram",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Domain, range, codomain",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.4 Arrow diagram: first letter of the name",
+     "box_2d": [
+      240,
+      470,
+      395,
+      870
+     ],
+     "model": "maths",
+     "scene": "arrow-names",
+     "description": "b has two images, so this relation is not a function.",
+     "labels": []
+    }
+   ],
+   "page_no": 28
+  },
+  {
+   "title": "Examples 7–9",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.3 · Exercise 2.2 · p. 29",
+   "content_type": "both",
+   "summary": "Example 7: R = {(x, x + 1)} on {1,…,6}: domain {1,…,5}, range {2,…,6}. Example 8: 'x is the square of y' (Fig 2.6). Number of relations from A to B is 2^(pq); Example 9 gives 2⁴ = 16.",
+   "key_points": [
+    "Ex 7: R = {(1,2), (2,3), (3,4), (4,5), (5,6)} (Fig 2.5); domain {1, 2, 3, 4, 5}; range {2, 3, 4, 5, 6}; codomain {1, …, 6}.",
+    "Ex 8: R = {(9, 3), (9, −3), (4, 2), (4, −2), (25, 5), (25, −5)}; domain {4, 9, 25}; range {±2, ±3, ±5}; 1 ∈ Q is unrelated.",
+    "Number of relations from A to B = number of subsets of A × B = 2^(pq).",
+    "Ex 9: A = {1, 2}, B = {3, 4}: n(A × B) = 4 ⇒ 2⁴ = 16 relations.",
+    "A relation from A to A is a relation on A.",
+    "2.2 Q1: R = {(1,3), (2,6), (3,9), (4,12)}; domain {1, 2, 3, 4}; range {3, 6, 9, 12}; codomain {1, …, 14}."
+   ],
+   "flowchart": {
+    "title": "Counting relations",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "n(A) = p, n(B) = q",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "n(A × B) = pq",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Each subset is a relation",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "2^(pq) relations",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.5 R = {(x, y): y = x + 1}",
+     "box_2d": [
+      150,
+      500,
+      295,
+      880
+     ],
+     "model": "maths",
+     "scene": "arrow-plus1",
+     "description": "6 has no image, so R is not a function on A.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.6 x is the square of y",
+     "box_2d": [
+      320,
+      500,
+      475,
+      880
+     ],
+     "model": "maths",
+     "scene": "arrow-square",
+     "description": "9, 4 and 25 each have two images.",
+     "labels": []
+    }
+   ],
+   "page_no": 29
+  },
+  {
+   "title": "Exercise 2.2; functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Exercise 2.2 · §2.4 · p. 30",
+   "content_type": "both",
+   "summary": "Exercise 2.2 answers. A function is a relation in which every element of A has one and only one image in B.",
+   "key_points": [
+    "Q2: R = {(1,6), (2,7), (3,8)}; domain {1, 2, 3}; range {6, 7, 8}.",
+    "Q3: R = {(1,4), (1,6), (2,9), (3,4), (3,6), (5,4), (5,6)}.",
+    "Q4 (Fig 2.7): R = {(x, y): y = x − 2, x ∈ P} = {(5,3), (6,4), (7,5)}; domain {5, 6, 7}; range {3, 4, 5}.",
+    "Q5: R = {(1,1),(1,2),(1,3),(1,4),(1,6),(2,2),(2,4),(2,6),(3,3),(3,6),(4,4),(6,6)}; domain = range = {1, 2, 3, 4, 6}.",
+    "Q6: domain {0, 1, 2, 3, 4, 5}, range {5, …, 10}. Q7: {(2,8), (3,27), (5,125), (7,343)}. Q8: 2⁶ = 64. Q9: domain Z, range Z.",
+    "Definition 5: f is a function if every element of A has exactly one image; then f(a) = b (image), a = preimage."
+   ],
+   "flowchart": {
+    "title": "Is the relation a function?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Relation from A to B",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Every element of A has an image?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Exactly one image each?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "Function f: A → B",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "Not a function",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": "No"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "Yes"
+     },
+     {
+      "from": "c",
+      "to": "e",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.7 Exercise 2.2 Q4",
+     "box_2d": [
+      270,
+      510,
+      415,
+      870
+     ],
+     "model": "maths",
+     "scene": "arrow-minus2",
+     "description": "y = x − 2: every element has exactly one image — a function.",
+     "labels": []
+    }
+   ],
+   "page_no": 30
+  },
+  {
+   "title": "Examples 10–12: function or not?",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4 · p. 31",
+   "content_type": "text",
+   "summary": "Relations in Examples 7, 8, 9 are not functions. y = 2x on N is a function with range the even numbers. Example 11 tests three relations. A real function has real domain and range.",
+   "key_points": [
+    "Ex 7 is not a function (6 has no image); Ex 8 is not (elements have two images).",
+    "Ex 10: R = {(x, 2x)} on N: domain N, codomain N, range = even natural numbers; a function.",
+    "Ex 11: (i) {(2,1), (3,1), (4,2)} — function; (ii) {(2,2), (2,4), (3,3), (4,4)} — not (2 has two images); (iii) {(1,2), …, (6,7)} — function.",
+    "Definition 6: real valued function — range ⊂ R; real function — domain and range ⊂ R.",
+    "Ex 12: f(x) = 2x + 1: f(1) = 3, f(2) = 5, …, f(7) = 15."
+   ],
+   "flowchart": {
+    "title": "Example 11 (ii)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "List first elements: 2, 2, 3, 4",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "2 appears twice with images 2 and 4",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Two images for one element",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Not a function",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 31
+  },
+  {
+   "title": "Identity and constant functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 32",
+   "content_type": "both",
+   "summary": "Identity function f(x) = x: domain and range R, graph a line through the origin (Fig 2.8). Constant function f(x) = c: range {c}, graph parallel to the x-axis (Fig 2.9).",
+   "key_points": [
+    "Identity function f: R → R, f(x) = x; domain = range = R.",
+    "Its graph is a straight line through the origin, at 45° to the axes.",
+    "Constant function f(x) = c; domain R, range {c}.",
+    "Graph of f(x) = 3 is the line y = 3, parallel to the x-axis."
+   ],
+   "flowchart": {
+    "title": "Graphing a function",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Table of x and f(x)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Plot the points",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Join them smoothly",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Check: vertical lines meet once",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.8 Identity function f(x) = x",
+     "box_2d": [
+      255,
+      305,
+      535,
+      690
+     ],
+     "model": "maths",
+     "scene": "fn-identity",
+     "description": "A line through the origin.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.9 Constant function f(x) = 3",
+     "box_2d": [
+      565,
+      295,
+      885,
+      705
+     ],
+     "model": "maths",
+     "scene": "fn-constant",
+     "description": "A line parallel to the x-axis.",
+     "labels": []
+    }
+   ],
+   "page_no": 32
+  },
+  {
+   "title": "Polynomial functions; Example 13",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 33",
+   "content_type": "both",
+   "summary": "A polynomial function has non-negative integer powers: x³ − x² + 2 and x⁴ + √2 x are polynomials, x^(2/3) + 2x is not. Example 13: f(x) = x² with domain R and range the non-negative reals (Fig 2.10).",
+   "key_points": [
+    "f(x) = a₀ + a₁x + … + aₙxⁿ, n a non-negative integer.",
+    "h(x) = x^(2/3) + 2x is not a polynomial (fractional power).",
+    "Ex 13 table: x = −4, −3, −2, −1, 0, 1, 2, 3, 4 → 16, 9, 4, 1, 0, 1, 4, 9, 16.",
+    "Domain of f = R; range = {x² : x ∈ R} = [0, ∞).",
+    "The graph of x² is a parabola, symmetric about the y-axis."
+   ],
+   "flowchart": {
+    "title": "Example 13",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Square each x",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Fill the table",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Plot the parabola",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Range: y ≥ 0",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Example 13 table of f(x) = x²",
+     "box_2d": [
+      405,
+      135,
+      555,
+      790
+     ],
+     "model": "maths",
+     "scene": "fn-square",
+     "description": "x and x² for x = −4 … 4.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.10 f(x) = x²",
+     "box_2d": [
+      580,
+      305,
+      875,
+      680
+     ],
+     "model": "maths",
+     "scene": "fn-square",
+     "description": "A parabola opening upwards.",
+     "labels": []
+    }
+   ],
+   "page_no": 33
+  },
+  {
+   "title": "Cube function; rational functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 34",
+   "content_type": "both",
+   "summary": "f(x) = x³: f(2) = 8, f(−2) = −8, f(3) = 27 (Fig 2.11). Rational functions are f(x)/g(x) with g(x) ≠ 0. Example 15 tabulates 1/x.",
+   "key_points": [
+    "Ex 14: f(0) = 0, f(±1) = ±1, f(±2) = ±8, f(±3) = ±27; f = {(x, x³) : x ∈ R}.",
+    "Rational function: f(x)/g(x), f and g polynomials, g(x) ≠ 0.",
+    "Ex 15: f(x) = 1/x on R − {0}.",
+    "Table: −2 → −0.5, −1.5 → −0.67, −1 → −1, −0.5 → −2, 0.25 → 4, 0.5 → 2, 1 → 1, 1.5 → 0.67, 2 → 0.5."
+   ],
+   "flowchart": {
+    "title": "Example 15",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "x ≠ 0",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "y = 1/x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Small |x| → large |y|",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Domain = range = R − {0}",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.11 f(x) = x³",
+     "box_2d": [
+      225,
+      410,
+      520,
+      795
+     ],
+     "model": "maths",
+     "scene": "fn-cube",
+     "description": "Odd function through the origin.",
+     "labels": []
+    },
+    {
+     "caption": "Example 15 table of 1/x",
+     "box_2d": [
+      680,
+      135,
+      880,
+      850
+     ],
+     "model": "maths",
+     "scene": "fn-reciprocal",
+     "description": "Values of 1/x.",
+     "labels": []
+    }
+   ],
+   "page_no": 34
+  },
+  {
+   "title": "Reciprocal, modulus and signum",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 35",
+   "content_type": "both",
+   "summary": "1/x has domain and range R − {0} (Fig 2.12). The modulus function |x| equals x for x ≥ 0 and −x for x < 0 (Fig 2.13). The signum function is defined next.",
+   "key_points": [
+    "Graph of 1/x: two branches in quadrants I and III; never meets the axes.",
+    "Modulus f(x) = |x|: x for x ≥ 0, −x for x < 0; range [0, ∞).",
+    "Graph of |x| is a V with its vertex at the origin.",
+    "Signum: f(x) = 1 if x > 0, 0 if x = 0, −1 if x < 0."
+   ],
+   "flowchart": {
+    "title": "Modulus function",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "x ≥ 0?",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Yes: f(x) = x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "No: f(x) = −x",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "V-shaped graph",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.12 f(x) = 1/x",
+     "box_2d": [
+      190,
+      295,
+      510,
+      660
+     ],
+     "model": "maths",
+     "scene": "fn-reciprocal",
+     "description": "Domain and range: all reals except 0.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.13 f(x) = |x|",
+     "box_2d": [
+      510,
+      510,
+      815,
+      870
+     ],
+     "model": "maths",
+     "scene": "fn-modulus",
+     "description": "Modulus function.",
+     "labels": []
+    }
+   ],
+   "page_no": 35
+  },
+  {
+   "title": "Signum and greatest integer functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.1–2.4.2 · p. 36",
+   "content_type": "both",
+   "summary": "Signum has range {−1, 0, 1} (Fig 2.14). The greatest integer function [x] gives the greatest integer ≤ x: a step graph (Fig 2.15). Algebra of functions: (f + g)(x) = f(x) + g(x).",
+   "key_points": [
+    "Signum: domain R, range {−1, 0, 1}; f(x) = |x|/x for x ≠ 0, 0 for x = 0.",
+    "[x] = −1 for −1 ≤ x < 0; 0 for 0 ≤ x < 1; 1 for 1 ≤ x < 2; 2 for 2 ≤ x < 3 …",
+    "Graph of [x]: steps, closed dot at the left end, open dot at the right end.",
+    "Addition: (f + g)(x) = f(x) + g(x) for x ∈ X."
+   ],
+   "flowchart": {
+    "title": "Greatest integer [x]",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Locate n ≤ x < n + 1",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "[x] = n",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Constant on each interval",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Jumps at integers",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.14 Signum function",
+     "box_2d": [
+      195,
+      340,
+      405,
+      665
+     ],
+     "model": "maths",
+     "scene": "fn-signum",
+     "description": "y = 1 for x > 0, −1 for x < 0, 0 at 0.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 2.15 Greatest integer function f(x) = [x]",
+     "box_2d": [
+      415,
+      410,
+      705,
+      875
+     ],
+     "model": "maths",
+     "scene": "fn-floor",
+     "description": "A step function.",
+     "labels": []
+    }
+   ],
+   "page_no": 36
+  },
+  {
+   "title": "Algebra of real functions; Examples 16–17",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · §2.4.2 · p. 37",
+   "content_type": "text",
+   "summary": "Subtraction, scalar multiple, product and quotient of functions are defined pointwise (quotient needs g(x) ≠ 0). Example 16: f = x², g = 2x + 1. Example 17: f = g = √x.",
+   "key_points": [
+    "(f − g)(x) = f(x) − g(x); (αf)(x) = αf(x); (fg)(x) = f(x)g(x).",
+    "(f/g)(x) = f(x)/g(x), provided g(x) ≠ 0.",
+    "Ex 16: (f + g) = x² + 2x + 1; (f − g) = x² − 2x − 1; fg = 2x³ + x²; f/g = x²/(2x + 1), x ≠ −1/2.",
+    "Ex 17 (x ≥ 0): f + g = 2√x; f − g = 0; fg = x; f/g = 1 (x ≠ 0)."
+   ],
+   "flowchart": {
+    "title": "Combining two functions",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Same domain X",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Add / subtract / multiply values at each x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Divide only where g(x) ≠ 0",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "New function on X",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 37
+  },
+  {
+   "title": "Exercise 2.3; Example 18",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Exercise 2.3 · Miscellaneous · p. 38",
+   "content_type": "both",
+   "summary": "Exercise 2.3 answers. Example 18: f(x) = x + 10 is a linear function; its graph cuts the axes at (0, 10) and (−10, 0) (Fig 2.16).",
+   "key_points": [
+    "Q1: (i) function, domain {2, 5, 8, 11, 14, 17}, range {1}; (ii) function, domain {2, 4, …, 14}, range {1, …, 7}; (iii) not a function.",
+    "Q2: (i) f(x) = −|x|: domain R, range (−∞, 0]; (ii) √(9 − x²): domain [−3, 3], range [0, 3].",
+    "Q3: f(0) = −5, f(7) = 9, f(−3) = −11.",
+    "Q4: t(0) = 32, t(28) = 82.4, t(−10) = 14; t(C) = 212 ⇒ C = 100.",
+    "Q5: (i) (−∞, 2); (ii) [2, ∞); (iii) R.",
+    "Ex 18: f(x) = x + 10: f(0) = 10, f(−10) = 0; linear function f(x) = mx + c."
+   ],
+   "flowchart": {
+    "title": "Exercise 2.3 Q4(iv)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "9C/5 + 32 = 212",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "9C/5 = 180",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "C = 100",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.16 f(x) = x + 10",
+     "box_2d": [
+      610,
+      585,
+      870,
+      870
+     ],
+     "model": "maths",
+     "scene": "fn-linear",
+     "description": "A linear function through (−10, 0) and (0, 10).",
+     "labels": []
+    }
+   ],
+   "page_no": 38
+  },
+  {
+   "title": "Examples 19–22",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Miscellaneous Examples · p. 39",
+   "content_type": "both",
+   "summary": "Example 19: a − b ∈ Z on Q is reflexive, symmetric and transitive. Example 20: f(x) = 2x − 1. Example 21: domain R − {1, 4}. Example 22: the graph of the piecewise function (Fig 2.17).",
+   "key_points": [
+    "Ex 19: a − a = 0 ∈ Z; a − b ∈ Z ⇒ b − a ∈ Z; a − c = (a − b) + (b − c) ∈ Z.",
+    "Ex 20: f(1) = m + c = 1, f(0) = c = −1 ⇒ m = 2, f(x) = 2x − 1.",
+    "Ex 21: x² − 5x + 4 = (x − 4)(x − 1) ⇒ domain R − {1, 4}.",
+    "Ex 22: f(x) = 1 − x (x < 0), 1 (x = 0), x + 1 (x > 0): f(−4) = 5, f(−1) = 2, f(1) = 2, f(4) = 5."
+   ],
+   "flowchart": {
+    "title": "Domain of a rational function",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Factor the denominator",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Find where it is zero",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Remove those x from R",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 2.17 Piecewise function (Example 22)",
+     "box_2d": [
+      575,
+      535,
+      875,
+      875
+     ],
+     "model": "maths",
+     "scene": "fn-piecewise",
+     "description": "V-shaped graph with vertex (0, 1).",
+     "labels": []
+    }
+   ],
+   "page_no": 39
+  },
+  {
+   "title": "Miscellaneous Exercise Q1–10",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Miscellaneous Exercise · p. 40",
+   "content_type": "text",
+   "summary": "Answers to the miscellaneous exercise.",
+   "key_points": [
+    "Q1: at x = 3, x² = 9 and 3x = 9 agree ⇒ f is a function; at x = 2, x² = 4 but 3x = 6 ⇒ g is not.",
+    "Q2: (1.21 − 1)/0.1 = 2.1. Q3: x² − 8x + 12 = (x − 2)(x − 6) ⇒ domain R − {2, 6}.",
+    "Q4: √(x − 1): domain [1, ∞), range [0, ∞). Q5: |x − 1|: domain R, range [0, ∞).",
+    "Q6: x²/(1 + x²): range [0, 1).",
+    "Q7: f + g = 3x − 2; f − g = −x + 4; f/g = (x + 1)/(2x − 3), x ≠ 3/2. Q8: a = 2, b = −1.",
+    "Q9: all false — (2,2) ∉ R; (4,2) ∈ R but (2,4) ∉ R; (16,4), (4,2) ∈ R but (16,2) ∉ R.",
+    "Q10: (i) true, f ⊂ A × B; (ii) false, 2 has two images (9 and 11)."
+   ],
+   "flowchart": {
+    "title": "Misc Q6 range",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "y = x²/(1 + x²)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "0 ≤ y",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "y = 1 − 1/(1 + x²) < 1",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Range [0, 1)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 40
+  },
+  {
+   "title": "Misc Q11–12; Summary",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Miscellaneous Exercise · Summary · p. 41",
+   "content_type": "text",
+   "summary": "Q11: f = {(ab, a + b)} is not a function. Q12: range {3, 5, 11, 13}. Summary of ordered pairs, Cartesian products, relations and functions.",
+   "key_points": [
+    "Q11: no — 0 = 0 × 1 = 0 × 2 gives images 1 and 2 for the same element 0.",
+    "Q12: 9 → 3, 10 → 5, 11 → 11, 12 → 3, 13 → 13 ⇒ range {3, 5, 11, 13}.",
+    "A × B = {(a, b): a ∈ A, b ∈ B}; n(A × B) = pq; A × φ = φ; generally A × B ≠ B × A.",
+    "A relation is a subset of A × B; domain = first elements, range = second elements.",
+    "A function: every x ∈ A has exactly one image y ∈ B, f: A → B."
+   ],
+   "flowchart": {
+    "title": "Chapter 2 at a glance",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Ordered pairs",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Cartesian product",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Relations",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Functions",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Graphs and algebra of functions",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 41
+  },
+  {
+   "title": "Summary; historical note",
+   "subject": "Mathematics",
+   "chapter": "Chapter 2 Relations and Functions · Summary · Historical Note · p. 42",
+   "content_type": "text",
+   "summary": "Algebra of functions: f ± g, fg, kf, f/g (g ≠ 0). The word 'function' first appears in Leibniz's 1673 manuscript; Johann Bernoulli used it in the analytical sense in 1698.",
+   "key_points": [
+    "(f ± g)(x) = f(x) ± g(x); (fg)(x) = f(x)g(x); (kf)(x) = k f(x); (f/g)(x) = f(x)/g(x), g(x) ≠ 0.",
+    "A real function has domain and range subsets of R.",
+    "Leibniz (1673) first used the word 'function'.",
+    "Bernoulli (1698) gave it its analytical meaning; Chambers' Cyclopaedia (1779) defined it in English."
+   ],
+   "flowchart": {
+    "title": "History of 'function'",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Leibniz 1673",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Bernoulli 1698",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Chambers' Cyclopaedia 1779",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 42
+  }
+ ],
+ "fingerprint": {
+  "sha": "78814c5329d1d3581440ed31ea57a00530441e00e775908ec01504b7b676829d",
+  "text": "vmathematics indispensable instrument physical research berthelot introduction much mathematics about finding pattern recognisable link between quantities that change daily life come across many patterns that characterise relations such brother sister father teacher student mathematics also come across many relations such number less than number line parallel line subset these notice that relation involves pairs objects certain order this chapter will learn link pairs objects from sets then introduce relations between objects pair finally will learn about special relations which will qualify functions concept function very important mathematics since captures idea mathematically precise correspondence between quantity with other cartesian products sets suppose colours objects blue where represent particular coat shirt respectively many pairs coloured objects made from these sets proceeding very orderly manner that there will distinct pairs given below blue blue blue thus distinct objects recall from earlier classes that ordered pair elements taken from sets pair elements written small chapter relations functions leibnitz reprint relations functions brackets grouped together particular order this leads following definition definition given empty sets cartesian product ordered pairs elements from either null then will also empty from illustration given above note that blue blue blue again consider sets where represent delhi madhya pradesh karnataka respectively representing codes licence plates vehicles issued three states delhi madhya pradesh karnataka were making codes licence plates vehicles with restriction that code begins with element from which pairs available from these sets many such pairs will there available pairs product given easily seen that there will such pairs cartesian product since there elements each sets this gives possible codes also note that order which these elements paired crucial example code will same code final illustration consider sets ordered pairs thus formed represent position points plane subsets real numbers obvious that point position will distinct from point position remarks ordered pairs equal only corresponding first elements equal second elements also equal reprint mathema tics there elements elements then there will elements then empty sets either infinite then here called ordered triplet example find values solution since ordered pairs equal corresponding elements equal therefore solving example form sets these products equal solution definition cartesian product since definition equality ordered pairs pair equal pair conclude that however number elements each will same example find solution definition intersection sets therefore therefore since have using sets from part above obtain reprint"
+ }
+}

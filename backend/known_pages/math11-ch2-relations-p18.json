@@ -1,0 +1,78 @@
+{
+ "id": "math11-ch2-relations-p18",
+ "name": "Relations and Functions p.41",
+ "fingerprint": {
+  "sha": "733284ad94a917c3d83264fcaeab4c49e07e21f1ecc510036d33d9ab791a77dc",
+  "dhash": "000000050000000000000000000080900000a490b530ca809a448aa09c8783a08490044010788a0093092ae0b3048ce0c4eb1280d8a34600da8c1c40927c70800a69a20054e38c00c4ce12c0ce1112c0ce615060e52514a0a7111580a812db40b89365a0e4d7bb80a55200405a50402085058000400000000000000000340000",
+  "aspect": 0.586
+ },
+ "image": "math11-ch2-relations-p18.jpg",
+ "result": {
+  "title": "Misc Q11–12; Summary",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Miscellaneous Exercise · Summary · p. 41",
+  "content_type": "text",
+  "summary": "Q11: f = {(ab, a + b)} is not a function. Q12: range {3, 5, 11, 13}. Summary of ordered pairs, Cartesian products, relations and functions.",
+  "key_points": [
+   "Q11: no — 0 = 0 × 1 = 0 × 2 gives images 1 and 2 for the same element 0.",
+   "Q12: 9 → 3, 10 → 5, 11 → 11, 12 → 3, 13 → 13 ⇒ range {3, 5, 11, 13}.",
+   "A × B = {(a, b): a ∈ A, b ∈ B}; n(A × B) = pq; A × φ = φ; generally A × B ≠ B × A.",
+   "A relation is a subset of A × B; domain = first elements, range = second elements.",
+   "A function: every x ∈ A has exactly one image y ∈ B, f: A → B."
+  ],
+  "flowchart": {
+   "title": "Chapter 2 at a glance",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Ordered pairs",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Cartesian product",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Relations",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Functions",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Graphs and algebra of functions",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 41
+ }
+}

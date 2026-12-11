@@ -1,0 +1,83 @@
+{
+ "id": "phy12-ch5-magnetism-p05",
+ "name": "Magnetism and Matter p.140",
+ "fingerprint": {
+  "sha": "fc3912160d0e980e7586a3fbc76532746054e127f871f43e0a8caaa2e7af78f1",
+  "dhash": "18080000990800001ab000005d0800001d48000001b3420805bd4c2805bd34e805b934a805b09b0805b85b4805ba45e805b92c8805ba130805bacca805be990805bb318805bc638805b98a4805bd8ac805b62808004ca0000075315000e5b75001db51500331400002734f10006cb11000690918186c39181828001800020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p05.jpg",
+ "result": {
+  "title": "Example 5.1; the electrostatic analog",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · Example 5.1 · §5.2.4 · p. 140",
+  "content_type": "both",
+  "summary": "Cutting a magnet always gives two magnets. A needle in a uniform field feels only a torque; an iron nail near a magnet is in a non-uniform field, so it is also attracted. Replacing E → B, p → m, 1/4πε0 → μ0/4π turns electric dipole results into magnetic ones.",
+  "key_points": [
+   "(a) Cut across or along its length: two magnets, each with a north and a south pole.",
+   "(b) Uniform field: torque but no force. The nail has an induced moment in a non-uniform field → force + torque; net attraction (induced S nearer the N pole).",
+   "(c) Not every configuration has poles: a toroid or an infinite straight wire has no net magnetic moment.",
+   "(d) Bring ends together: any repulsion → both magnetised. A magnet attracts at its ends but not at its middle — use this to find which bar is the magnet.",
+   "Analogy: E → B, p → m, 1/4πε0 → μ0/4π.",
+   "B_E = −(μ0/4π) m/r³ (equatorial, 5.4); B_A = (μ0/4π) 2m/r³ (axial, 5.5), for r ≫ l."
+  ],
+  "flowchart": {
+   "title": "Example 5.1(d): which bar is the magnet?",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Lower an end of A onto an end of B",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Then onto the middle of B",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "No force at B's middle → B is the magnet",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Same force everywhere → A is the magnet",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.1 solution",
+    "box_2d": [
+     160,
+     310,
+     625,
+     900
+    ],
+    "model": "magnetism",
+    "scene": "cut-along",
+    "description": "Two magnets after cutting; force vs torque; toroid; finding the magnetised bar.",
+    "labels": []
+   }
+  ],
+  "page_no": 140
+ }
+}

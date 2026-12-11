@@ -1,0 +1,139 @@
+{
+ "id": "bio11-ch16-excretory-p06",
+ "name": "Excretory Products and their Elimination p.210",
+ "fingerprint": {
+  "sha": "da79cfbaca2f8b590fbbd4ee42a36f4bd5eecf0213b267eaeaaccfac65d8e45c",
+  "dhash": "002084c4c4864080e646c8802d82d080334a5a0066c75a00e49134801cb9348025384d902d3a89900e3b089081a93a1001b0db1010f39090236332900f3832901628249062b9649021b1608052495900da098e20792da360e6e8cce0e2c952a0646520a0659a1d00646c9aa068c8a2c0749b892000000000081a424801a00000",
+  "aspect": 0.64
+ },
+ "image": "bio11-ch16-excretory-p06.jpg",
+ "result": {
+  "title": "Collecting duct and reabsorption/secretion along the nephron",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.3–16.4 · p. 210",
+  "content_type": "both",
+  "summary": "The collecting duct reabsorbs large amounts of water to make concentrated urine. Figure 16.5 shows which substances are reabsorbed or secreted in each part of the nephron.",
+  "key_points": [
+   "Collecting duct extends from the cortex to the inner medulla.",
+   "Large amounts of water can be reabsorbed here to produce concentrated urine.",
+   "It lets small amounts of urea into the medullary interstitium to keep up the osmolarity.",
+   "It secretes H⁺ and K⁺ to maintain pH and ionic balance of blood.",
+   "Fig. 16.5: PCT reabsorbs HCO₃⁻, NaCl, H₂O, nutrients and K⁺, and secretes H⁺ and NH₃.",
+   "Fig. 16.5: descending limb loses H₂O; ascending limb loses NaCl; urea enters the thin ascending limb.",
+   "Fig. 16.5: DCT reabsorbs NaCl, H₂O and HCO₃⁻ and secretes K⁺ and H⁺; collecting duct loses H₂O and urea.",
+   "Mammals can produce concentrated urine; Henle's loop and vasa recta play a significant role (§16.4).",
+   "Filtrate flows in opposite directions in the two limbs of Henle's loop, forming a counter current."
+  ],
+  "flowchart": {
+   "title": "What each segment does",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "PCT: nutrients, 70–80% water and salts out",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Descending limb: water out → concentrates",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Ascending limb: salts out → dilutes",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "DCT: conditional Na⁺ and water out",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Collecting duct: much water out",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Concentrated urine",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.5 Reabsorption and secretion along the nephron",
+    "box_2d": [
+     152,
+     198,
+     658,
+     856
+    ],
+    "model": "excretory",
+    "scene": "reabsorb",
+    "description": "The nephron drawn across the cortex and medulla, with arrows showing substances reabsorbed from (out of) or secreted into each segment.",
+    "labels": [
+     {
+      "name": "Proximal convoluted tubule",
+      "description": "HCO₃⁻, NaCl, H₂O, nutrients, K⁺ out; H⁺, NH₃ in"
+     },
+     {
+      "name": "Distal convoluted tubule",
+      "description": "NaCl, H₂O, HCO₃⁻ out; K⁺, H⁺ in"
+     },
+     {
+      "name": "Descending limb",
+      "description": "H₂O out"
+     },
+     {
+      "name": "Thick ascending limb",
+      "description": "NaCl out"
+     },
+     {
+      "name": "Thin ascending limb",
+      "description": "NaCl out; urea in"
+     },
+     {
+      "name": "Collecting duct",
+      "description": "H₂O and urea out"
+     },
+     {
+      "name": "Cortex",
+      "description": "Upper zone"
+     },
+     {
+      "name": "Medulla",
+      "description": "Lower zone"
+     }
+    ]
+   }
+  ],
+  "page_no": 210
+ }
+}

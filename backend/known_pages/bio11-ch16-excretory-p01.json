@@ -1,0 +1,101 @@
+{
+ "id": "bio11-ch16-excretory-p01",
+ "name": "Excretory Products and their Elimination p.205",
+ "fingerprint": {
+  "sha": "0eebc3efa272ebe02e1fa354acc6f6f3e8f7a0fd8990a58dd3331336cf8c61b2",
+  "dhash": "800005a4800000e4800005e4800401a480000058004100a00894d08a016b2060006934c0106a8a04006cca000475242820e38c9038d9132018cd93a032fc85c038d9cca038d354c03ac655603ae45d2038d1a72038e6322030e65b4018ca2ca03ac946e038cca24018d4496002d6cca000d228a0000000000000c00000060000",
+  "aspect": 0.888
+ },
+ "image": "bio11-ch16-excretory-p01.jpg",
+ "result": {
+  "title": "Nitrogenous wastes: ammonotelism, ureotelism, uricotelism",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · p. 205",
+  "content_type": "text",
+  "summary": "Animals accumulate wastes such as ammonia, urea, uric acid, CO₂, water and ions, which must be removed. The form of nitrogenous waste an animal excretes depends mainly on how much water it can afford to lose.",
+  "key_points": [
+   "Animals accumulate ammonia, urea, uric acid, CO₂, water and ions (Na⁺, K⁺, Cl⁻, phosphate, sulphate) through metabolism or excess ingestion.",
+   "Ammonia, urea and uric acid are the major nitrogenous wastes.",
+   "Ammonia is the most toxic and needs a large amount of water to remove; uric acid is the least toxic and needs the least water.",
+   "Ammonotelism (excreting ammonia): many bony fishes, aquatic amphibians and aquatic insects. Ammonia diffuses out across body surfaces or gills as ammonium ions; kidneys play no significant role.",
+   "Ureotelism (excreting urea): mammals, many terrestrial amphibians and marine fishes. Ammonia is converted to urea in the liver, released into blood and filtered out by the kidneys.",
+   "Some urea may be retained in the kidney matrix to maintain a desired osmolarity.",
+   "Uricotelism (excreting uric acid as pellet or paste): reptiles, birds, land snails and insects, with minimum loss of water.",
+   "Terrestrial adaptation required less toxic wastes (urea, uric acid) to conserve water."
+  ],
+  "flowchart": {
+   "title": "Which nitrogenous waste?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Ammonia formed by metabolism",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Plenty of water available?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Excrete ammonia (ammonotelic)",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Liver converts ammonia to urea",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Some water available?",
+     "kind": "decision"
+    },
+    {
+     "id": "f",
+     "label": "Excrete urea (ureotelic)",
+     "kind": "end"
+    },
+    {
+     "id": "g",
+     "label": "Excrete uric acid (uricotelic)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes: aquatic"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": "Yes: mammals"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "label": "Very little: birds, reptiles"
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 205
+ }
+}

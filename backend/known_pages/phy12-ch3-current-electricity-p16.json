@@ -1,0 +1,106 @@
+{
+ "id": "phy12-ch3-current-electricity-p16",
+ "name": "Current Electricity p.96",
+ "fingerprint": {
+  "sha": "9e1f246d1efc7e0bf0489ebf766ce61e94f333e4915c2c8ca1263f2133a942cc",
+  "dhash": "18080000990800001ab000005d0820881dc81d0000731918056391b00068514000f80110027d7190171c8a50340d286806193a801c9c4318194ecc301c9b14901accb1381a9dc590003c801800612000007e5810003c58180075000800b9229801f6660003314d18023849180038001800388818183998101800000000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p16.jpg",
+ "result": {
+  "title": "Opposing cells; cells in parallel",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.11 · p. 96",
+  "content_type": "both",
+  "summary": "If two negatives are joined, ε_eq = ε₁ − ε₂. For cells in parallel, ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) and r_eq = r₁r₂/(r₁ + r₂).",
+  "key_points": [
+   "Negatives joined: V_BC = −ε₂ − Ir₂, so ε_eq = ε₁ − ε₂ (ε₁ > ε₂) (Eq. 3.47).",
+   "Series rule: ε_eq = sum of emfs, r_eq = sum of internal resistances; a cell whose current leaves from its negative enters with a minus sign.",
+   "Fig. 3.14: parallel cells; at B₁, I = I₁ + I₂ (Eq. 3.48).",
+   "V = ε₁ − I₁r₁ = ε₂ − I₂r₂ (Eqs. 3.49–3.50).",
+   "V = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) − I r₁r₂/(r₁ + r₂) (Eq. 3.52).",
+   "ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) (3.54); r_eq = r₁r₂/(r₁ + r₂) (3.55)."
+  ],
+  "flowchart": {
+   "title": "Cells in parallel",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "I = I₁ + I₂",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Same V across both cells",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Eliminate I₁, I₂",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "ε_eq = (ε₁r₂+ε₂r₁)/(r₁+r₂)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "r_eq = r₁r₂/(r₁+r₂)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.14 Two cells in parallel",
+    "box_2d": [
+     290,
+     115,
+     405,
+     365
+    ],
+    "model": "physics",
+    "scene": "cells",
+    "description": "Cells between B₁ and B₂ with currents I₁ and I₂; replaced by one cell of emf ε_eq and internal resistance r_eq.",
+    "labels": [
+     {
+      "name": "B₁, B₂",
+      "description": "Junctions"
+     },
+     {
+      "name": "I₁, I₂",
+      "description": "Currents from each cell"
+     },
+     {
+      "name": "I",
+      "description": "Total current"
+     }
+    ]
+   }
+  ],
+  "page_no": 96
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "phy11-ch6-rotation-p17",
+ "name": "Systems of Particles and Rotational Motion p.108",
+ "fingerprint": {
+  "sha": "2ffd5f9e51b57417bccbb818fba9148c5f465a4af11972ee02a2c13bff165adb",
+  "dhash": "93816d19932cc519b52cd722f09ad328cad6b488a14c0402a5526a2744d4e69a9400d558bd00f647d522e5e3de80d59dca8adc45c94cf04c4d9ed147cd30e94249c0a128e0229044db1cb1a68028d2b680dcd980a6c4ad46adacc8009ca64912b0a24d12b5487d011260f546c024a4a68004e4d40000000000000000000d0000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p17.jpg",
+ "result": {
+  "title": "Torque and angular momentum of a system; conservation",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.7 · Example 6.5 · p. 108",
+  "content_type": "text",
+  "summary": "dL/dt = Στᵢ; internal forces act along the line joining particles, so internal torques cancel: dL/dt = τ_ext. If τ_ext = 0, L is conserved. Example 6.5: τ = r × F = 2î + 12ĵ + 10k̂.",
+  "key_points": [
+   "dL/dt = Σ dlᵢ/dt = Στᵢ (6.28a); τ = τ_ext + τ_int.",
+   "Assuming Newton's third law with forces along the line joining particles, τ_int = 0 → dL/dt = τ_ext (6.28b).",
+   "Rotational analogue of dP/dt = F_ext; holds for any system of particles.",
+   "If τ_ext = 0: L = constant (6.29a); Lₓ, L_y, L_z each conserved (6.29b).",
+   "Ex 6.5: r = î − ĵ + k̂, F = 7î + 3ĵ − 5k̂ → τ = 2î + 12ĵ + 10k̂.",
+   "Ex 6.6 asks to show that a particle moving with constant velocity has constant angular momentum about any point."
+  ],
+  "flowchart": {
+   "title": "Conservation of angular momentum",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "dL/dt = τ_ext",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Internal torques cancel",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "τ_ext = 0",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "L constant (all 3 components)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 108
+ }
+}

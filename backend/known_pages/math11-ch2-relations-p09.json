@@ -1,0 +1,94 @@
+{
+ "id": "math11-ch2-relations-p09",
+ "name": "Relations and Functions p.32",
+ "fingerprint": {
+  "sha": "31cede7a3e221193ff6156f1ab2ab99f65ec7bbb1cc44d102c63f770e2b95f44",
+  "dhash": "4000000000000000000000001600024032888000364492d33544ac443a6c4d981326c0000000ce100000d8060030c30e003b4a38000640e00028c3800001c700142fcc053744345407b1c3100033c000009ec1100031d18000f04a8003ca4a0003004000010040000000c0000002c0000000c000000000000001a0004001a000",
+  "aspect": 0.583
+ },
+ "image": "math11-ch2-relations-p09.jpg",
+ "result": {
+  "title": "Identity and constant functions",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 32",
+  "content_type": "both",
+  "summary": "Identity function f(x) = x: domain and range R, graph a line through the origin (Fig 2.8). Constant function f(x) = c: range {c}, graph parallel to the x-axis (Fig 2.9).",
+  "key_points": [
+   "Identity function f: R → R, f(x) = x; domain = range = R.",
+   "Its graph is a straight line through the origin, at 45° to the axes.",
+   "Constant function f(x) = c; domain R, range {c}.",
+   "Graph of f(x) = 3 is the line y = 3, parallel to the x-axis."
+  ],
+  "flowchart": {
+   "title": "Graphing a function",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Table of x and f(x)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Plot the points",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Join them smoothly",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Check: vertical lines meet once",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.8 Identity function f(x) = x",
+    "box_2d": [
+     255,
+     305,
+     535,
+     690
+    ],
+    "model": "maths",
+    "scene": "fn-identity",
+    "description": "A line through the origin.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 2.9 Constant function f(x) = 3",
+    "box_2d": [
+     565,
+     295,
+     885,
+     705
+    ],
+    "model": "maths",
+    "scene": "fn-constant",
+    "description": "A line parallel to the x-axis.",
+    "labels": []
+   }
+  ],
+  "page_no": 32
+ }
+}

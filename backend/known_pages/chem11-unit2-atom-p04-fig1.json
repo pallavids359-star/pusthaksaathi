@@ -1,0 +1,65 @@
+{
+ "id": "chem11-unit2-atom-p04-fig1",
+ "name": "Fig. 2.3 Millikan oil drop apparatus",
+ "fingerprint": {
+  "sha": "83916c989c5b6d8e0f1582197530b1ab95c7ffeba291d37d47fc3d9eaa9714a0",
+  "dhash": "5e4a7a103b1893206dc0f0806580fe40e500fe53c901fe64cd0f5e64493b865389031e409705fe7427027eb2e3077e34db3d96403302de400304ee400100f6400580f8800260e9c001ac1d1801e81b24905759652e28a61a91905113d1d45d2c2dae95a41192e5a20594b53201b5355905973919059111a5018c94b5058cd772",
+  "aspect": 0.967
+ },
+ "image": "chem11-unit2-atom-p04-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.3 Millikan oil drop apparatus",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1.4–2.2 · p. 32",
+  "content_type": "diagram",
+  "summary": "Oil droplets fall between a positive and a negative plate; X-rays charge them and a telescope watches one drop.",
+  "key_points": [
+   "Atomiser: Makes the oil mist",
+   "Charged plate (+): Upper plate with a small hole",
+   "Charged plate (−): Lower plate",
+   "X-rays: Ionise the air",
+   "Telescope: Watches a droplet"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.3 Millikan oil drop apparatus",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "millikan",
+    "description": "Oil droplets fall between a positive and a negative plate; X-rays charge them and a telescope watches one drop.",
+    "labels": [
+     {
+      "name": "Atomiser",
+      "description": "Makes the oil mist"
+     },
+     {
+      "name": "Charged plate (+)",
+      "description": "Upper plate with a small hole"
+     },
+     {
+      "name": "Charged plate (−)",
+      "description": "Lower plate"
+     },
+     {
+      "name": "X-rays",
+      "description": "Ionise the air"
+     },
+     {
+      "name": "Telescope",
+      "description": "Watches a droplet"
+     }
+    ]
+   }
+  ]
+ }
+}

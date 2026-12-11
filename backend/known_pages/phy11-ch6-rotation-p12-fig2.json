@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p12-fig2",
+ "name": "a × b determinant (Example 6.4 answer)",
+ "fingerprint": {
+  "sha": "51b25867a20b8f01ee2d1547ccd8a18b2892d37862519dc33ba888ed0c729728",
+  "dhash": "0b8d54000b8cd4000b8cc4000b8d44000a8cc4000b8dc4000b2d34000b007521130877277794d626b29ccb67b29ccb6bb294c727030830e0334c75070b0034200a4d64000acd64000b8de4000acd64000a4d64000b0034000b4434000200100000000000000000000009080040202000048b5a00607332006cb372006eb51200",
+  "aspect": 2.384
+ },
+ "image": "phy11-ch6-rotation-p12-fig2.jpg",
+ "result": {
+  "title": "a × b determinant (Example 6.4 answer)",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5–6.6 · p. 103",
+  "content_type": "diagram",
+  "summary": "a × b = 7î − ĵ − 5k̂.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "a × b determinant (Example 6.4 answer)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "cross-ex64",
+    "description": "a × b = 7î − ĵ − 5k̂.",
+    "labels": []
+   }
+  ]
+ }
+}

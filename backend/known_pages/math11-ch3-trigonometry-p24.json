@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch3-trigonometry-p24",
+ "name": "Trigonometric Functions p.66",
+ "fingerprint": {
+  "sha": "23b3eb40630d6db41badee32c3047335252fcbeb11880fbb57dff564da21fdbe",
+  "dhash": "400000000000000000000000120000003320000000cf5a0001cf5a0000012a68004f2e68000e4ec800011c2a001f54230005040e1c94c81819d6d87019b150c00187a596118f8c96000e38001cb4d2021c938200190500000658348006722d0001c99b4003181d000172000000e613000024800000002000000000000000d000",
+  "aspect": 0.566
+ },
+ "image": "math11-ch3-trigonometry-p24.jpg",
+ "result": {
+  "title": "Examples 15–17",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 66",
+  "content_type": "text",
+  "summary": "Example 15: = 2cos(π/4)cos x = √2 cos x. Example 16: (cos 7x + cos 5x)/(sin 7x − sin 5x) = cot x. Example 17: (sin 5x − 2 sin 3x + sin x)/(cos 5x − cos x) = tan x.",
+  "key_points": [
+   "Ex 15: 2 cos(π/4) cos x = 2 × (1/√2) cos x = √2 cos x.",
+   "Ex 16: (2cos 6x cos x)/(2cos 6x sin x) = cot x.",
+   "Ex 17: numerator = 2 sin 3x cos 2x − 2 sin 3x = −2 sin 3x (1 − cos 2x) = −2 sin 3x · 2sin²x.",
+   "Denominator = −2 sin 3x sin 2x ⇒ ratio = 2sin²x/(2 sin x cos x) = tan x."
+  ],
+  "flowchart": {
+   "title": "Example 16",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Sum-to-product on top",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Difference-to-product below",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Cancel 2 cos 6x",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cot x",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 66
+ }
+}

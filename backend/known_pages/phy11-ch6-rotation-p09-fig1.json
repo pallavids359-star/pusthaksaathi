@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p09-fig1",
+ "name": "Fig. 6.12 The centre of mass of the fragments of an exploding projectile",
+ "fingerprint": {
+  "sha": "8b2df8061b58a462aa9e57872a9776369f06bf98fb1348ec473b2f7a5b19b4b2",
+  "dhash": "c0000000c00000004000000040000000656420007244000069b0ea206ab0722040c760004581e0004b2390004681e0004c00e2b349006b3b5a006da4500066c460002200e8004b48c00069c8c00020816100102180a16526010000042939552989b165bb034a9c29037e996403dabb57035cf6990318963101d2336c0bd00130",
+  "aspect": 1.216
+ },
+ "image": "phy11-ch6-rotation-p09-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.12 The centre of mass of the fragments of an exploding projectile",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.3–6.4 · p. 100",
+  "content_type": "diagram",
+  "summary": "After the explosion the CM of the fragments continues along the same parabolic path.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.12 The centre of mass of the fragments of an exploding projectile",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "explosion",
+    "description": "After the explosion the CM of the fragments continues along the same parabolic path.",
+    "labels": []
+   }
+  ]
+ }
+}

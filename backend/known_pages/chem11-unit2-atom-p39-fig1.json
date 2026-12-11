@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p39-fig1",
+ "name": "Table 2.6 Electronic configurations of the elements (Cs onwards)",
+ "fingerprint": {
+  "sha": "56b4917789115372626ffe434e49500cbd9171f8338f7b0d17d639d860b1d47b",
+  "dhash": "28000000295cb3540958ab54695cd8d56958c8cc6958e8c4295cc8c42958c8c46958c8c4695cf0c42958f0c46958f25c6958f24c6958e2446958d3442958c354695c5744695db144695c71446958d3446958c35669ccd156695c71442958f144694cf14669d8f104695cf1046d5cf1146d58f1166958d1166958f116895cc508",
+  "aspect": 0.746
+ },
+ "image": "chem11-unit2-atom-p39-fig1.jpg",
+ "result": {
+  "title": "Table 2.6 Electronic configurations of the elements (Cs onwards)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 67",
+  "content_type": "diagram",
+  "summary": "Electrons in each subshell for Z = 55 to 111; starred elements are exceptions.",
+  "key_points": [
+   "La*: 5d¹ 6s²",
+   "Gd*: 4f⁷ 5d¹ 6s²",
+   "Pt*: 5d⁹ 6s¹",
+   "Au*: 5d¹⁰ 6s¹"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.6 Electronic configurations of the elements (Cs onwards)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-79",
+    "description": "Electrons in each subshell for Z = 55 to 111; starred elements are exceptions.",
+    "labels": [
+     {
+      "name": "La*",
+      "description": "5d¹ 6s²"
+     },
+     {
+      "name": "Gd*",
+      "description": "4f⁷ 5d¹ 6s²"
+     },
+     {
+      "name": "Pt*",
+      "description": "5d⁹ 6s¹"
+     },
+     {
+      "name": "Au*",
+      "description": "5d¹⁰ 6s¹"
+     }
+    ]
+   }
+  ]
+ }
+}

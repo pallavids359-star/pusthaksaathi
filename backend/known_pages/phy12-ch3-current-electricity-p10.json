@@ -1,0 +1,129 @@
+{
+ "id": "phy12-ch3-current-electricity-p10",
+ "name": "Current Electricity p.90",
+ "fingerprint": {
+  "sha": "4249ae53ad0c296bd8fca5b3a65b951f77c26d4eade2de35e2fe98887db5a422",
+  "dhash": "18080000990800001ab000005d0854a01d892a480063155005622cd00069ad7000653190006000000049410000694ce00074888000724a18006d3220007618c0006e2090006ccd1000798240106302c031aa06003118c60032780300349842801d8642700c0c07801a0c87801c0601800074d2501965625018626d0000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p10.jpg",
+ "result": {
+  "title": "Resistivity and its temperature dependence",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.7–3.8 · p. 90",
+  "content_type": "both",
+  "summary": "Metals have ρ ~10⁻⁸–10⁻⁶ Ω m; insulators 10¹⁸ times more; semiconductors in between, falling with temperature. For metals ρ_T = ρ₀[1 + α(T − T₀)] over a limited range.",
+  "key_points": [
+   "Metals: 10⁻⁸ to 10⁻⁶ Ω m; ceramic, rubber, plastics: 10¹⁸ times greater or more.",
+   "Semiconductor resistivity decreases with temperature and drops when small impurities are added (used in devices).",
+   "ρ_T = ρ₀[1 + α(T − T₀)] (Eq. 3.26); α = temperature coefficient of resistivity, unit (temperature)⁻¹, positive for metals.",
+   "Fig. 3.8: copper — straight-line only over a limited range; deviates strongly well below 0 °C.",
+   "Fig. 3.9: nichrome (Ni, Fe, Cr alloy) — very weak dependence; manganin and constantan too → standard resistors.",
+   "Fig. 3.10: semiconductor — resistivity falls as temperature rises."
+  ],
+  "flowchart": {
+   "title": "How does ρ change on heating?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Material heated",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Metal?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "ρ rises (α > 0)",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Alloy like nichrome?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Almost constant",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Semiconductor: ρ falls",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.8 Resistivity of copper against temperature",
+    "box_2d": [
+     590,
+     125,
+     815,
+     320
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Rises with T; curved at low temperatures.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 3.9 Resistivity of nichrome against temperature",
+    "box_2d": [
+     590,
+     390,
+     815,
+     595
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Nearly flat straight line: weak temperature dependence.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 3.10 Temperature dependence for a semiconductor",
+    "box_2d": [
+     590,
+     680,
+     815,
+     910
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Resistivity falls steeply as temperature rises.",
+    "labels": []
+   }
+  ],
+  "page_no": 90
+ }
+}

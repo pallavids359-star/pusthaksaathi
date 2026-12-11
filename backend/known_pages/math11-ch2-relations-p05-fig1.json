@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p05-fig1",
+ "name": "Fig 2.4 Arrow diagram: first letter of the name",
+ "fingerprint": {
+  "sha": "50a5316b47ed1fe10186eca2534d296f8416a7908865b512586de330b3130ddb",
+  "dhash": "a4110134000000005a0001485a000148590002c4b48005b266000b18da4036add51204d49500fd96adbe8992b3a4086a32807b932c9219935285f1f3569e121d49d413855382d185569e50f14e86129b5080d35952921b750e84f8b5309e8bb633a40b96ae00e9d2a1222dcc952d1da4d34c96cc4e0e921964820fb2b90496c4",
+  "aspect": 1.805
+ },
+ "image": "math11-ch2-relations-p05-fig1.jpg",
+ "result": {
+  "title": "Fig 2.4 Arrow diagram: first letter of the name",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.3 · p. 28",
+  "content_type": "diagram",
+  "summary": "b has two images, so this relation is not a function.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.4 Arrow diagram: first letter of the name",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "arrow-names",
+    "description": "b has two images, so this relation is not a function.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig2",
+ "name": "Fig. 5.6(e) Bar magnet",
+ "fingerprint": {
+  "sha": "2cdb7afa4fcca143762c5202f8984b6039caed22426b13650c89a081f899542a",
+  "dhash": "01bacb54018a5a2400c95a48014d56ca04a554947d1555bcc1db55490c7a57363dda1366c37a2b539698ab1c2cf8af0c5b58af637458af0b545a3f15585a351bad3867149798337060793b1cb11b1e762d3a573080d8574de11955133935559002ad569405ce5ad003ca5a48069ada2406a1d3340cc064880c82e0000c83c003",
+  "aspect": 1.006
+ },
+ "image": "phy12-ch5-magnetism-p08-fig2.jpg",
+ "result": {
+  "title": "Fig. 5.6(e) Bar magnet",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Right: closed loops outside and inside the magnet.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(e) Bar magnet",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-e",
+    "description": "Right: closed loops outside and inside the magnet.",
+    "labels": []
+   }
+  ]
+ }
+}

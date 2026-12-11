@@ -1,0 +1,69 @@
+{
+ "id": "math11-ch3-trigonometry-p25",
+ "name": "Trigonometric Functions p.67",
+ "fingerprint": {
+  "sha": "916bc916c3753b459f7023163416022804114a4ecad17a20081941d7960131df",
+  "dhash": "0000000500000000000000000000604800306940403a000046d2ca40eb52ca406e83a8d06882aa80c0300060500000e06c3557806e371600e18e3820638ce02060e5868075650800462d28004eb0280075a40000498399604d36050078c992006cc2da005b8292004882d2004982db60d80ada0000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p25.jpg",
+ "result": {
+  "title": "Exercise 3.3",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.3 · p. 67",
+  "content_type": "text",
+  "summary": "Exercise 3.3: prove the identities. Q1–4 are numerical checks, Q5 gives sin 75° and tan 15°, Q6–21 use the sum/difference and sum-to-product formulas.",
+  "key_points": [
+   "Q1: ¼ + ¼ − 1 = −½. Q2: 2(¼) + 4(¼) = 3/2. Q3: 3 + 2 + 1 = 6. Q4: 1 + 1 + 8 = 10.",
+   "Q5: sin 75° = (√6 + √2)/4 = (√3 + 1)/(2√2); tan 15° = 2 − √3.",
+   "Q6: cos(A)cos(B) − sin(A)sin(B) = cos(A + B) with A = π/4 − x, B = π/4 − y ⇒ cos(π/2 − (x + y)) = sin(x + y).",
+   "Q7: tan(π/4 ± x) = (1 ± tan x)/(1 ∓ tan x). Q10: cos((n + 2)x − (n + 1)x) = cos x.",
+   "Q12, 13: use a² − b² = (a + b)(a − b) with sum-to-product.",
+   "Q14–21: sum-to-product, e.g. Q17 (sin 5x + sin 3x)/(cos 5x + cos 3x) = tan 4x."
+  ],
+  "flowchart": {
+   "title": "Proving an identity",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Start from the harder side",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Apply sum/difference or sum-to-product",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Simplify",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Reach the other side",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 67
+ }
+}

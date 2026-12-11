@@ -1,0 +1,55 @@
+{
+ "id": "phy12-ch3-current-electricity-p16-fig1",
+ "name": "Fig. 3.14 Two cells in parallel",
+ "fingerprint": {
+  "sha": "70dc62d48fc36467a3233ab8377de190155a5fcb1cdadf00b96d598f0bc61626",
+  "dhash": "00230000000b08000023000000a3280000a71800002449002091240a0073180020c5ac8ba190962b21082d0925a7190b2993339b2059289901344a0020b319090073280000130000000528000001800000018000000000000005000004030000005590000c0100002cd312402cd11a4000cd090004cd2b0002c90a0000038300",
+  "aspect": 1.664
+ },
+ "image": "phy12-ch3-current-electricity-p16-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.14 Two cells in parallel",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.11 · p. 96",
+  "content_type": "diagram",
+  "summary": "Cells between B₁ and B₂ with currents I₁ and I₂; replaced by one cell of emf ε_eq and internal resistance r_eq.",
+  "key_points": [
+   "B₁, B₂: Junctions",
+   "I₁, I₂: Currents from each cell",
+   "I: Total current"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.14 Two cells in parallel",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cells",
+    "description": "Cells between B₁ and B₂ with currents I₁ and I₂; replaced by one cell of emf ε_eq and internal resistance r_eq.",
+    "labels": [
+     {
+      "name": "B₁, B₂",
+      "description": "Junctions"
+     },
+     {
+      "name": "I₁, I₂",
+      "description": "Currents from each cell"
+     },
+     {
+      "name": "I",
+      "description": "Total current"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "bio11-ch16-excretory-p07",
+ "name": "Excretory Products and their Elimination p.211",
+ "fingerprint": {
+  "sha": "4f36f14092380cd2e3f48791120d345492722b86e929f4148395b2a8c16171ad",
+  "dhash": "2140082c9933251099566992b4cca590a1ec49426d9470b2b1af3242a55894a2a5259552a3523c0258b26c0418e618375a270c9618bfa386004e733cb095e30cb9e5c62cdc64670e1ce6671ecc67671e0c66669efce0669ccc6367248c23632c2ce5632c4f80bc4c47000c1816491609966d864a0241000000885c000001a200",
+  "aspect": 0.493
+ },
+ "image": "bio11-ch16-excretory-p07.jpg",
+ "result": {
+  "title": "Counter-current mechanism",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.4 · p. 211",
+  "content_type": "both",
+  "summary": "Counter-current flow in Henle's loop and the vasa recta keeps the medullary interstitium increasingly concentrated, from 300 mOsmol L⁻¹ in the cortex to about 1200 mOsmol L⁻¹ in the inner medulla.",
+  "key_points": [
+   "Blood also flows in a counter-current pattern in the two limbs of the vasa recta.",
+   "The closeness of Henle's loop and vasa recta and the counter currents keep an increasing osmolarity towards the inner medulla: 300 → about 1200 mOsmol L⁻¹.",
+   "This gradient is mainly caused by NaCl and urea.",
+   "NaCl transported out of the ascending limb is exchanged with the descending limb of the vasa recta, and returned to the interstitium by the ascending vasa recta.",
+   "Small amounts of urea enter the thin ascending limb and are transported back to the interstitium by the collecting tubule.",
+   "This special arrangement and transport is called the counter-current mechanism (Fig. 16.6); it maintains the concentration gradient in the medullary interstitium."
+  ],
+  "flowchart": {
+   "title": "Counter-current mechanism",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Filtrate flows opposite ways in loop limbs",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Ascending limb pumps NaCl out",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Descending vasa recta picks up NaCl",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Ascending vasa recta returns NaCl",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Urea cycles: thin limb ↔ collecting tubule",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Gradient 300 → 1200 mOsmol/L kept",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Water leaves collecting duct",
+     "kind": "step"
+    },
+    {
+     "id": "h",
+     "label": "Concentrated urine",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.6 Nephron and vasa recta: counter-current mechanism",
+    "box_2d": [
+     363,
+     112,
+     893,
+     818
+    ],
+    "model": "excretory",
+    "scene": "counter",
+    "description": "The vasa recta and a nephron side by side across the cortex, outer and inner medulla, with osmolarity values (300 → 1200 mOsmol L⁻¹) and movements of NaCl, water and urea.",
+    "labels": [
+     {
+      "name": "Afferent arteriole",
+      "description": "Brings blood in"
+     },
+     {
+      "name": "Efferent arteriole",
+      "description": "Leads to the vasa recta"
+     },
+     {
+      "name": "Bowman's capsule",
+      "description": "Starts the tubule"
+     },
+     {
+      "name": "Glomerulus",
+      "description": "Filters blood"
+     },
+     {
+      "name": "Vasa recta",
+      "description": "Counter-current blood flow"
+     },
+     {
+      "name": "Nephron",
+      "description": "Counter-current filtrate flow"
+     },
+     {
+      "name": "300 → 1200 mOsmol L⁻¹",
+      "description": "Medullary gradient"
+     },
+     {
+      "name": "NaCl",
+      "description": "Leaves ascending limb"
+     },
+     {
+      "name": "H₂O",
+      "description": "Leaves descending limb and collecting duct"
+     },
+     {
+      "name": "Urea",
+      "description": "Leaves collecting duct"
+     }
+    ]
+   }
+  ],
+  "page_no": 211
+ }
+}

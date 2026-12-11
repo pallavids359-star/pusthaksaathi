@@ -1,0 +1,91 @@
+{
+ "id": "math11-ch3-trigonometry-p16",
+ "name": "Trigonometric Functions p.58",
+ "fingerprint": {
+  "sha": "b719b613650edbd511722e94fa7d32e99fe3032d957b9bffbc6956537c9b6069",
+  "dhash": "400000000000000000000000360900003740004024a940003caaa548356f946d30d84ea239d2e46800192002001ba4460046873c000ca1b000e9e090004de398021487000736b640006660000431a124001720001e3d712536711b2406cd480013ccb0b40348a5943252b3001252949400d2148000580000000000000001a000",
+  "aspect": 0.597
+ },
+ "image": "math11-ch3-trigonometry-p16.jpg",
+ "result": {
+  "title": "cos(x + y) proof",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 58",
+  "content_type": "both",
+  "summary": "On the unit circle take P₁(cos x, sin x), P₂(cos(x + y), sin(x + y)), P₃(cos(−y), sin(−y)), P₄(1, 0). Triangles P₁OP₃ and P₂OP₄ are congruent, so P₁P₃ = P₂P₄ (Fig 3.14).",
+  "key_points": [
+   "Identity 3: cos(x + y) = cos x cos y − sin x sin y.",
+   "P₁P₃² = (cos x − cos y)² + (sin x + sin y)² = 2 − 2(cos x cos y − sin x sin y).",
+   "P₂P₄² = [1 − cos(x + y)]² + sin²(x + y) = 2 − 2cos(x + y).",
+   "∠P₁OP₃ = ∠P₂OP₄ = x + y, both triangles have two sides of length 1 ⇒ congruent."
+  ],
+  "flowchart": {
+   "title": "Proof of cos(x + y)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Four points on the unit circle",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Congruent triangles",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "P₁P₃ = P₂P₄",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Distance formula on both",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "cos(x + y) = cos x cos y − sin x sin y",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.14 Points P₁–P₄ for the cos(x + y) proof",
+    "box_2d": [
+     278,
+     200,
+     645,
+     785
+    ],
+    "model": "maths",
+    "scene": "sum",
+    "description": "Move x and y: the two chords stay equal.",
+    "labels": []
+   }
+  ],
+  "page_no": 58
+ }
+}

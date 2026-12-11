@@ -1,0 +1,85 @@
+{
+ "id": "phy11-ch6-rotation-p34",
+ "name": "Systems of Particles and Rotational Motion p.125",
+ "fingerprint": {
+  "sha": "00cf65f087a26722764360926c087fec6ca5f4858f61616b910e08853eae9ee8",
+  "dhash": "d049209096c84b622ca6ab4200190040001900002948a52aa8a24a562cd532a4acb59c54445b1b16251713732a9872f81a82d3a3b3664745152c0b1d45b8346590e2d94eb314aa662e0c24900c340320ac581f200c0071a00deb01a03c7205a0ed2005a0cd0d0180020d0220b533554552a55150000000000020100000068000",
+  "aspect": 0.517
+ },
+ "image": "phy11-ch6-rotation-p34.jpg",
+ "result": {
+  "title": "Exercises 6.1–6.9",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Exercises · p. 125",
+  "content_type": "both",
+  "summary": "Exercises on centres of mass, vector products, angular momentum and equilibrium. Short answers are below.",
+  "key_points": [
+   "6.1 Sphere, cylinder, ring, cube: at the geometric centre. The CM need not lie inside the body (e.g. a ring, a hollow sphere).",
+   "6.2 CM of HCl: 35.5 × 1.27/36.5 ≈ 1.24 Å from the H nucleus (≈ 0.035 Å from Cl), on the line joining them.",
+   "6.3 Still V: only internal forces act, so the CM velocity does not change.",
+   "6.4 Area = ½ab sin θ = ½|a × b|. 6.5 |a · (b × c)| = base area |b × c| × height = volume.",
+   "6.6 lₓ = yp_z − zp_y, l_y = zpₓ − xp_z, l_z = xp_y − ypₓ; in the x–y plane z = p_z = 0, so only l_z remains.",
+   "6.7 L = mvd, the same about every point (the two contributions combine to mv × separation).",
+   "6.8 (Fig. 6.33) T₁ = 0.8W, T₂ = 0.6W; moments about the left end: 0.36W × 2 = Wd → d = 0.72 m.",
+   "6.9 Front: 7350 N (3675 N per wheel); back: 10290 N (5145 N per wheel)."
+  ],
+  "flowchart": {
+   "title": "Exercise 6.8",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Horizontal: T₁ sin 36.9° = T₂ sin 53.1°",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Vertical: T₁ cos 36.9° + T₂ cos 53.1° = W",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "T₁ = 0.8W, T₂ = 0.6W",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Moments: d = 0.72 m",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.33 Non-uniform bar hung by two strings (Exercise 6.8)",
+    "box_2d": [
+     605,
+     305,
+     815,
+     650
+    ],
+    "model": "rotation",
+    "scene": "lever-strings",
+    "description": "Strings at 36.9° and 53.1° to the vertical; find the CG distance d.",
+    "labels": []
+   }
+  ],
+  "page_no": 125
+ }
+}

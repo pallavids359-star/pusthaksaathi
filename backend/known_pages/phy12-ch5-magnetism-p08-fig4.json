@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig4",
+ "name": "Fig. 5.6(f) Lines from charged plates",
+ "fingerprint": {
+  "sha": "55561d349d64d210a6afec9c635b4c8ab05ffa24ed6096864c133092b872fe29",
+  "dhash": "0035861001b1acc4149bb9900e69907171d5a98e75a1a6760b70a9011664da7226c6920c9e8ea9e2631cd418d981a846bccbb71b2c19b1cd6c51b24d2611b3d99edbb632e0a9a98c30d9a6391f2cc9c201649618046db6c0039c8b2a3e25d5a031f5b21c0e4da9c50d99b6300353938800959a80000864000001900000059000",
+  "aspect": 0.858
+ },
+ "image": "phy12-ch5-magnetism-p08-fig4.jpg",
+ "result": {
+  "title": "Fig. 5.6(f) Lines from charged plates",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Wrong for B: these are E lines of a charged capacitor.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(f) Lines from charged plates",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-f",
+    "description": "Wrong for B: these are E lines of a charged capacitor.",
+    "labels": []
+   }
+  ]
+ }
+}

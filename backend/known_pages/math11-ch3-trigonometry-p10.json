@@ -1,0 +1,102 @@
+{
+ "id": "math11-ch3-trigonometry-p10",
+ "name": "Trigonometric Functions p.52",
+ "fingerprint": {
+  "sha": "b1df3462ae856435bbae5692fbb044300810b812caf6dea93c4c51c3e59400c1",
+  "dhash": "40000000000000000000000036000000360000001ddd930e33531a6b33520a613b49b65236da55a632ca5426324cb25e3788949833347360311461c231dbe30930524b29364e1824365669213652292436560924365a4925365a492036d249203786d551371b19b2392e0c00048e5935364651a530250000000000000001a000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch3-trigonometry-p10.jpg",
+ "result": {
+  "title": "Signs in quadrants; domain and range",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.1–3.3.2 · p. 52",
+  "content_type": "both",
+  "summary": "−1 ≤ cos x ≤ 1 and −1 ≤ sin x ≤ 1. Signs: I all +; II sin, cosec +; III tan, cot +; IV cos, sec +. Domain of sin and cos is R, range [−1, 1].",
+  "key_points": [
+   "In quadrant I a, b > 0; II a < 0, b > 0; III a, b < 0; IV a > 0, b < 0.",
+   "sin x > 0 for 0 < x < π, < 0 for π < x < 2π.",
+   "cos x > 0 in I and IV, < 0 in II and III.",
+   "Sign table: I all +; II sin, cosec +; III tan, cot +; IV cos, sec +.",
+   "Domain of sin and cos = R; range = [−1, 1]."
+  ],
+  "flowchart": {
+   "title": "Sign of a trig function",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Angle x",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Which quadrant?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "I: all positive",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "II: sin, cosec +",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "III: tan, cot +",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "IV: cos, sec +",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "I"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "II"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "III"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "label": "IV"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table: signs of the trigonometric functions",
+    "box_2d": [
+     470,
+     125,
+     730,
+     870
+    ],
+    "model": "maths",
+    "scene": "unit-signs",
+    "description": "Move P around the circle to see the signs change.",
+    "labels": []
+   }
+  ],
+  "page_no": 52
+ }
+}

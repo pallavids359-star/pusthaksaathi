@@ -1,0 +1,133 @@
+{
+ "id": "chem11-unit2-atom-p06",
+ "name": "Structure of Atom p.34",
+ "fingerprint": {
+  "sha": "a01c80d9e159f4cce5d00a9e883b1123fe8fcc98bb925d4493d7ec511aea0831",
+  "dhash": "0000b29ecb14ca33cb50cbe3cca0c516a984ed468548f8e52924daa549a6e9592cc8cadca968d89484d8c4500ca6a5838daeb349c9f0b547c12934a93238f4d68121c564c7c6a1563644b6198764b289b6cc6bc78740a64a371c314bb42cb5d490e8b98919363d1a3296334a3aac38dc00008480008000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p06.jpg",
+ "result": {
+  "title": "Rutherford's α-particle scattering experiment",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.2 · p. 34",
+  "content_type": "both",
+  "summary": "Rutherford, Geiger and Marsden fired α-particles at a thin gold foil. Most went straight through, some were deflected and very few bounced back — contradicting Thomson's model.",
+  "key_points": [
+   "γ-rays are neutral high-energy radiation like X-rays. Penetrating power: α < β (100×) < γ (1000×).",
+   "A beam of high-energy α-particles was aimed at a gold foil about 100 nm thick, surrounded by a circular ZnS screen that flashes when hit.",
+   "Thomson's model predicted the particles would pass through with only small deflections.",
+   "Observed: (i) most α-particles passed through undeflected.",
+   "(ii) a small fraction were deflected by small angles.",
+   "(iii) very few (about 1 in 20,000) bounced back, i.e. were deflected by nearly 180°.",
+   "Conclusions: most of the atom is empty space; the positive charge is concentrated in a very small volume that repels α-particles."
+  ],
+  "flowchart": {
+   "title": "Rutherford's observations",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "α-particles hit thin gold foil",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "What happens?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Most pass straight: atom mostly empty",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Some deflected: positive charge concentrated",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "~1 in 20,000 bounce back: tiny dense nucleus",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "most"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "few"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "very few"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.5 A. Rutherford's scattering experiment",
+    "box_2d": [
+     370,
+     115,
+     525,
+     505
+    ],
+    "model": "atom",
+    "scene": "rutherford",
+    "description": "α-particles from a source pass a lead plate and hit a gold foil inside a circular photographic/ZnS screen.",
+    "labels": [
+     {
+      "name": "Source of α-particles",
+      "description": "Radioactive source"
+     },
+     {
+      "name": "Lead plate",
+      "description": "Narrows the beam"
+     },
+     {
+      "name": "Gold foil",
+      "description": "Very thin target"
+     },
+     {
+      "name": "Photographic plate",
+      "description": "Records where particles land"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 2.5 B. Schematic molecular view of the gold foil",
+    "box_2d": [
+     555,
+     115,
+     785,
+     510
+    ],
+    "model": "atom",
+    "scene": "rutherford",
+    "description": "A beam of α-particles passing gold atoms: most go straight, a few are deflected by the tiny nuclei.",
+    "labels": [
+     {
+      "name": "Thin gold foil",
+      "description": "Rows of gold atoms"
+     },
+     {
+      "name": "Deflected α-particle",
+      "description": "Repelled by a nucleus"
+     }
+    ]
+   }
+  ],
+  "page_no": 34
+ }
+}

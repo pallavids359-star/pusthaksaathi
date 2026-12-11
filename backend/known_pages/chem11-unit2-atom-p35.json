@@ -1,0 +1,107 @@
+{
+ "id": "chem11-unit2-atom-p35",
+ "name": "Structure of Atom p.63",
+ "fingerprint": {
+  "sha": "59dfcf32dc06740ccd3f6cae2275113a8c98b24e868185b8579fd2e9fe300a23",
+  "dhash": "485062092362e29d2af2cac3d8d0dee092167ee12da0c8b551a2da478594db552b0cca9466b0c5102634f663564caabba948d60b8b2acc254e09e04478f8f65438d0f674c314b66491b6f66aba48f64a49c2f64a2994f66a46286acb98aaca53b310da53d244e55a51d6e3895adac8d40a082000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p35.jpg",
+ "result": {
+  "title": "Hund's rule and writing electronic configurations",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.4–2.6.5 · p. 63",
+  "content_type": "both",
+  "summary": "Electrons enter degenerate orbitals singly before pairing (Hund's rule). Configurations are written as sᵃpᵇdᶜ or as orbital box diagrams; H to Ne fill 1s, 2s and 2p.",
+  "key_points": [
+   "Hund's rule of maximum multiplicity: pairing in p, d or f orbitals does not start until each orbital of the subshell has one electron.",
+   "Pairing starts with the 4th electron in p, 6th in d and 8th in f orbitals.",
+   "Half-filled and fully filled degenerate orbitals are extra stable.",
+   "Electronic configuration: distribution of electrons into orbitals, written as sᵃpᵇdᶜ … or as an orbital diagram with ↑/↓ arrows in boxes.",
+   "H: 1s¹; He: 1s²; Li: 1s²2s¹; Be: 1s²2s².",
+   "B 1s²2s²2p¹, C 2p², N 2p³, O 2p⁴, F 2p⁵, Ne 2p⁶ — 2p fills progressively.",
+   "Orbital diagrams show all four quantum numbers, an advantage over the sᵃpᵇ notation."
+  ],
+  "flowchart": {
+   "title": "Filling 2p (Hund's rule)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "B: one electron in 2p",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "C: two unpaired in 2p",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "N: three unpaired (half-filled)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "O: first pairing",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Ne: 2p⁶ full",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Orbital diagrams of Li to Ne",
+    "box_2d": [
+     512,
+     505,
+     725,
+     882
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "Boxes for 1s, 2s and the three 2p orbitals with arrows showing electrons for Li, Be, B, C, N, O, F and Ne.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "Always full from He on"
+     },
+     {
+      "name": "2s",
+      "description": "Fills at Li and Be"
+     },
+     {
+      "name": "2p",
+      "description": "Fills B to Ne, singly first"
+     }
+    ]
+   }
+  ],
+  "page_no": 63
+ }
+}

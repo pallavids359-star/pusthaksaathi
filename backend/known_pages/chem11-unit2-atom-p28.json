@@ -1,0 +1,69 @@
+{
+ "id": "chem11-unit2-atom-p28",
+ "name": "Structure of Atom p.56",
+ "fingerprint": {
+  "sha": "ae326885b0f3bfd149d86c3c90c39dd0d3e3317355d57ad90da6054a19e540f6",
+  "dhash": "50a8c0a6db9accf6abc4e5541a52eaab4e08c4c98b88e51419c8db5691a2c86ca336e8a68a6ab530a53025494db4a3c68d48a91bed96344b9b183887225c719689b4a4abcac635cbad963acda26d2131c9e4e9caeacc8d2af6596d2adc912a52d50d9b12c88a64a4c8cd30a6c866510100000000400000000006800000068000",
+  "aspect": 0.631
+ },
+ "image": "chem11-unit2-atom-p28.jpg",
+ "result": {
+  "title": "Electron spin and the four quantum numbers",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.1 · p. 56",
+  "content_type": "text",
+  "summary": "A fourth quantum number, spin mₛ = ±½, was needed to explain doublets in spectra. Together the four quantum numbers describe every electron. An orbit (Bohr) is not the same as an orbital.",
+  "key_points": [
+   "Orbitals per subshell: s 1, p 3, d 5, f 7, g 9, h 11.",
+   "Uhlenbeck and Goudsmit (1925): electron spin quantum number mₛ = +½ (↑) or −½ (↓).",
+   "An orbital holds at most two electrons, and they must have opposite spins.",
+   "n: shell, size and energy. l: subshell and shape (n subshells in the nth shell). mₗ: orientation (2l + 1 values). mₛ: spin orientation.",
+   "An orbit (Bohr) is a definite circular path, which cannot exist by the uncertainty principle.",
+   "An orbital is the one-electron wave function ψ; |ψ|² × volume element gives the probability of finding the electron there."
+  ],
+  "flowchart": {
+   "title": "Four quantum numbers",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "n: which shell",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "l: which subshell (shape)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "mₗ: which orbital (orientation)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "mₛ: which spin (+½ or −½)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 56
+ }
+}

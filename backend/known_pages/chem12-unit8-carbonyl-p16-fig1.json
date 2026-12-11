@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p16-fig1",
+ "name": "Cross aldol condensation of ethanal and propanal",
+ "fingerprint": {
+  "sha": "f0dec5c005836dfa30e57f1f8f3a9bbc8a3055c9f6fdadeb308772af567182f3",
+  "dhash": "6266a956a3c6895b8786c98b868110040285a00c5081b10ca200000220d6270a12d4b96601ad1ac40280035400d00326014003c400e3130d00b04a1000033480002b35080000000000205900000000000025976c0074962c001202840002000a000b000a000b029c0000043400b0c6c8013c46c400000010032a88c901aacaae",
+  "aspect": 2.036
+ },
+ "image": "chem12-unit8-carbonyl-p16-fig1.jpg",
+ "result": {
+  "title": "Cross aldol condensation of ethanal and propanal",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+  "content_type": "diagram",
+  "summary": "Four products: two self and two cross aldol products.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Cross aldol condensation of ethanal and propanal",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-cross-aldol",
+    "description": "Four products: two self and two cross aldol products.",
+    "labels": []
+   }
+  ]
+ }
+}

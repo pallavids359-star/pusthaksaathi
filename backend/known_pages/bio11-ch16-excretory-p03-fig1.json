@@ -1,0 +1,82 @@
+{
+ "id": "bio11-ch16-excretory-p03-fig1",
+ "name": "Figure 16.2 Longitudinal section of kidney",
+ "fingerprint": {
+  "sha": "a5fb4c9230075974d3624a54b37fa13b648cee67ad2e12a576725dc3d1669cd4",
+  "dhash": "00086c000020f600001c364032332000b4e6c800349e24003eb79000036322802a63600016f2c1e016ce60e415e56808158d920015c8d485441a64e5058ac214e588ca44d5a06000a6c45494a6e4ace996e2a4708bd384e80b73c46c033344b0058f035002cdcb2001770d8080bc3210020019000c756a128ce6529012a0a800",
+  "aspect": 1.022
+ },
+ "image": "bio11-ch16-excretory-p03-fig1.jpg",
+ "result": {
+  "title": "Figure 16.2 Longitudinal section of kidney",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 207",
+  "content_type": "diagram",
+  "summary": "Cut kidney showing the renal capsule, cortex, medullary pyramids, renal columns, calyces and renal pelvis, with the renal artery, renal vein and ureter at the hilum.",
+  "key_points": [
+   "Medullary pyramid: Conical mass of the medulla",
+   "Renal column: Cortex between pyramids (Bertini)",
+   "Calyx: Receives urine from a pyramid",
+   "Renal artery: Brings blood in",
+   "Renal vein: Takes blood out",
+   "Renal pelvis: Funnel-shaped space"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.2 Longitudinal section of kidney",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "excretory",
+    "scene": "kidney-ls",
+    "description": "Cut kidney showing the renal capsule, cortex, medullary pyramids, renal columns, calyces and renal pelvis, with the renal artery, renal vein and ureter at the hilum.",
+    "labels": [
+     {
+      "name": "Medullary pyramid",
+      "description": "Conical mass of the medulla"
+     },
+     {
+      "name": "Renal column",
+      "description": "Cortex between pyramids (Bertini)"
+     },
+     {
+      "name": "Calyx",
+      "description": "Receives urine from a pyramid"
+     },
+     {
+      "name": "Renal artery",
+      "description": "Brings blood in"
+     },
+     {
+      "name": "Renal vein",
+      "description": "Takes blood out"
+     },
+     {
+      "name": "Renal pelvis",
+      "description": "Funnel-shaped space"
+     },
+     {
+      "name": "Ureter",
+      "description": "Carries urine away"
+     },
+     {
+      "name": "Cortex",
+      "description": "Outer zone"
+     },
+     {
+      "name": "Renal capsule",
+      "description": "Tough outer layer"
+     }
+    ]
+   }
+  ]
+ }
+}

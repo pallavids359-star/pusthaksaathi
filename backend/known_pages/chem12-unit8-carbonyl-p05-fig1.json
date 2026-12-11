@@ -1,0 +1,55 @@
+{
+ "id": "chem12-unit8-carbonyl-p05-fig1",
+ "name": "Fig. 8.1 Orbital diagram for the formation of the carbonyl group",
+ "fingerprint": {
+  "sha": "5d0a4aca0c01736469955323bd8ade6b1b14454098bae2f22aa4c69bd7fa9101",
+  "dhash": "b2000000b6400000b6400000b648010036000000f61a93a2f6185345b6539a55b6539b29b6591b65f65592d5c69dd293ac975293b897d29bf8a798db6aef90b2c6a556dad6ad56d226299692262295a6362d25aa6628b4523628a6a4b630468836400008b660060cb640000ca220000c0000000c2aa60e9a0c93464a0cd1e76a",
+  "aspect": 3.806
+ },
+ "image": "chem12-unit8-carbonyl-p05-fig1.jpg",
+ "result": {
+  "title": "Fig. 8.1 Orbital diagram for the formation of the carbonyl group",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.2–8.2.1 · p. 231",
+  "content_type": "diagram",
+  "summary": "sp² carbon with p orbitals forming a π bond with oxygen; bond angles 120° in a trigonal plane.",
+  "key_points": [
+   "σ bond: sp²–sp² overlap",
+   "π bond: p–p sideways overlap",
+   "120°: Trigonal planar angles"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 8.1 Orbital diagram for the formation of the carbonyl group",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "orbital",
+    "description": "sp² carbon with p orbitals forming a π bond with oxygen; bond angles 120° in a trigonal plane.",
+    "labels": [
+     {
+      "name": "σ bond",
+      "description": "sp²–sp² overlap"
+     },
+     {
+      "name": "π bond",
+      "description": "p–p sideways overlap"
+     },
+     {
+      "name": "120°",
+      "description": "Trigonal planar angles"
+     }
+    ]
+   }
+  ]
+ }
+}

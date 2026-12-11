@@ -1,0 +1,110 @@
+{
+ "title": "Human digestive system",
+ "chapter": "Life Processes: Nutrition",
+ "intro": "Food travels from the oesophagus to the stomach, small intestine and large intestine. The liver, gallbladder and pancreas add digestive juices.",
+ "tour": [
+  "esophagus",
+  "stomach",
+  "liver",
+  "gallbladder",
+  "pancreas",
+  "duodenum",
+  "small_int",
+  "colon",
+  "rectum"
+ ],
+ "id": "digestive",
+ "parts": [
+  {
+   "id": "esophagus",
+   "name": "Oesophagus (food pipe)",
+   "info": "A muscular tube that pushes food from the mouth to the stomach by waves of contraction called peristalsis.",
+   "color": "#d68076",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 578
+  },
+  {
+   "id": "stomach",
+   "name": "Stomach",
+   "info": "Churns food and mixes it with gastric juice: hydrochloric acid, the enzyme pepsin (digests protein) and mucus that protects the stomach lining.",
+   "color": "#d67064",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 1810
+  },
+  {
+   "id": "duodenum",
+   "name": "Duodenum",
+   "info": "First part of the small intestine. It receives bile from the liver and pancreatic juice from the pancreas.",
+   "color": "#e2a078",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 1860
+  },
+  {
+   "id": "small_int",
+   "name": "Small intestine",
+   "info": "The longest part of the digestive tract (about 6 m). Digestion is completed here and nutrients are absorbed through finger-like villi into the blood.",
+   "color": "#e8a88c",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 14198
+  },
+  {
+   "id": "appendix",
+   "name": "Appendix",
+   "info": "A small finger-like pouch attached to the caecum, at the start of the large intestine.",
+   "color": "#c89678",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 442
+  },
+  {
+   "id": "colon",
+   "name": "Large intestine (colon)",
+   "info": "Absorbs water and salts from undigested food, forming faeces.",
+   "color": "#c89670",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 12370
+  },
+  {
+   "id": "rectum",
+   "name": "Rectum",
+   "info": "Stores faeces until they leave the body through the anus (egestion).",
+   "color": "#be7864",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 2118
+  },
+  {
+   "id": "liver",
+   "name": "Liver",
+   "info": "The largest gland in the body. It makes bile, which breaks fats into small droplets (emulsification) so enzymes can digest them.",
+   "color": "#8c382c",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 30000
+  },
+  {
+   "id": "gallbladder",
+   "name": "Gallbladder",
+   "info": "Stores bile made by the liver and releases it into the duodenum.",
+   "color": "#609646",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 2674
+  },
+  {
+   "id": "pancreas",
+   "name": "Pancreas",
+   "info": "Makes pancreatic juice with enzymes (trypsin for proteins, lipase for fats) and also the hormone insulin.",
+   "color": "#e8c478",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 16962
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

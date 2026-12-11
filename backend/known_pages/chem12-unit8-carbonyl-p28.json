@@ -1,0 +1,93 @@
+{
+ "id": "chem12-unit8-carbonyl-p28",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.254",
+ "fingerprint": {
+  "sha": "495cbe01fc80bc1dba4284cb17df6a269be088b5e55d21cce18520ee632ac060",
+  "dhash": "03cca36200d62d95018a6d970ce6365e3c040804194e19cc09a518ed923086e1ac064019ad30a6b18d21a3c18ad344819ad9440921068e32695a129661ba6135632984da8d930240219c590e22782ea224695d7222cbd4d2330126c22264b642228e6ec236924c7229489732232569322b3969129000000021000800000d0000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p28.jpg",
+ "result": {
+  "title": "Ring substitution; uses of carboxylic acids; summary",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.4–8.10 · p. 254",
+  "content_type": "both",
+  "summary": "Aromatic acids undergo electrophilic substitution; –COOH is deactivating and meta-directing, and they do not undergo Friedel–Crafts reactions. Carboxylic acids have many industrial uses.",
+  "key_points": [
+   "Benzoic acid + conc. HNO₃/H₂SO₄ → m-nitrobenzoic acid; + Br₂/FeBr₃ → m-bromobenzoic acid.",
+   "No Friedel–Crafts reaction: –COOH deactivates the ring and AlCl₃ bonds to the carboxyl group.",
+   "Intext 8.8 (answers): (i) CH₂FCO₂H (ii) CH₂FCO₂H (iii) CH₃CHFCH₂CO₂H (iv) F₃C–C₆H₄–COOH (CF₃ is electron-withdrawing).",
+   "Methanoic acid: rubber, textile, dyeing, leather, electroplating. Ethanoic acid: solvent, vinegar.",
+   "Hexanedioic acid → nylon-6,6. Esters of benzoic acid: perfumery. Sodium benzoate: food preservative.",
+   "Higher fatty acids → soaps and detergents."
+  ],
+  "flowchart": {
+   "title": "Uses of carboxylic acids",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "HCOOH: rubber, textiles, leather",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "CH₃COOH: vinegar, solvent",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Adipic acid: nylon-6,6",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Sodium benzoate: preservative",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Fatty acids: soaps",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Ring substitution in benzoic acid",
+    "box_2d": [
+     202,
+     230,
+     304,
+     900
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ring-nitration",
+    "description": "Nitration and bromination at the meta position.",
+    "labels": []
+   }
+  ],
+  "page_no": 254
+ }
+}

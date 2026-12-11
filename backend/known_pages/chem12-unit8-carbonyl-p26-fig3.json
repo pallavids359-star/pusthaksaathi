@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p26-fig3",
+ "name": "Reaction with ammonia",
+ "fingerprint": {
+  "sha": "f8c3befdb104e024697ea79060ac7bb4e1088952756ee4426a4d0ca9b1765a6e",
+  "dhash": "1611168036cb32c8a6cb3ac896189620000030000291324002cb16c802c916800000000000800400000000000000000008003804000018005881692e1c80790edc81602dc0034469a00b91f0a03686d4a18a82d0a7ba8750a3b28750abc682d4c80b8664c0832668000102604000010000108060004101100074a5b20072c5d2",
+  "aspect": 3.177
+ },
+ "image": "chem12-unit8-carbonyl-p26-fig3.jpg",
+ "result": {
+  "title": "Reaction with ammonia",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2 · p. 252",
+  "content_type": "diagram",
+  "summary": "Ammonium salt, then amide on heating.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Reaction with ammonia",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-ammonia",
+    "description": "Ammonium salt, then amide on heating.",
+    "labels": []
+   }
+  ]
+ }
+}

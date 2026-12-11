@@ -1,0 +1,109 @@
+{
+ "id": "chem11-unit2-atom-p39",
+ "name": "Structure of Atom p.67",
+ "fingerprint": {
+  "sha": "3a2b0da1c43d66db8e3b7671d8a26cd02339bfae3bddc78470451faeaa42ca1e",
+  "dhash": "288410850958b3146958d9d46958d8dd6958c8d42958c8dd2958c8d56958f0d46958f0d46958d25c6958f2546958f2c42958d34c69595745695df045695873446958c34469ccd354695c71442958d3446948f1046958d1046d58f1046d58f1146958d1140958d11892668c890000000080020000000000000006800000068000",
+  "aspect": 0.612
+ },
+ "image": "chem11-unit2-atom-p39.jpg",
+ "result": {
+  "title": "Table 2.6 Electronic configurations (Z = 55–111)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 67",
+  "content_type": "both",
+  "summary": "Electronic configurations from caesium onwards, where 6s, 4f, 5d, 6p, 7s, 5f and 6d are filled. Starred elements are exceptions.",
+  "key_points": [
+   "Cs and Ba fill 6s; La to Lu fill 4f (with 5d¹ in some).",
+   "Exceptions marked *: La (5d¹), Ce, Gd (4f⁷5d¹6s²), Pt (5d⁹6s¹), Au (5d¹⁰6s¹).",
+   "Hf to Hg fill 5d; Tl to Rn fill 6p.",
+   "Fr and Ra fill 7s; Ac onwards fill 5f and 6d.",
+   "Elements with atomic number 112 and above were reported but not fully authenticated and named (at the time of the table)."
+  ],
+  "flowchart": {
+   "title": "Heavier elements",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "6s (Cs, Ba)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "4f (lanthanoids)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "5d (Hf–Hg)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "6p (Tl–Rn)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "7s, 5f, 6d",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.6 Electronic configurations of the elements (Cs onwards)",
+    "box_2d": [
+     70,
+     75,
+     930,
+     925
+    ],
+    "model": "atom",
+    "scene": "aufbau-79",
+    "description": "Electrons in each subshell for Z = 55 to 111; starred elements are exceptions.",
+    "labels": [
+     {
+      "name": "La*",
+      "description": "5d¹ 6s²"
+     },
+     {
+      "name": "Gd*",
+      "description": "4f⁷ 5d¹ 6s²"
+     },
+     {
+      "name": "Pt*",
+      "description": "5d⁹ 6s¹"
+     },
+     {
+      "name": "Au*",
+      "description": "5d¹⁰ 6s¹"
+     }
+    ]
+   }
+  ],
+  "page_no": 67
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "chem12-unit8-carbonyl-p29",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.255",
+ "fingerprint": {
+  "sha": "b6bea1cfbc135d15e33e74f62c4dac2d1fa74664440439f17fcd87753c56963d",
+  "dhash": "c9d31cf1cb0235b9d6652ac9f4ce2b29ccb24d21d19a5659e955d129ce2c5b99cd4a2aabc962143e000001d04da2cde24868e326d06a6906525b2c964e4f64c6d233540656198416550d4106d94740164cd34d3664c96b26d6017c46fe0360167827211674a10016da416016cd300016dd0c2456000366510400000200068000",
+  "aspect": 0.642
+ },
+ "image": "chem12-unit8-carbonyl-p29.jpg",
+ "result": {
+  "title": "Summary and Exercises 8.1–8.5",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · Summary · Exercises · p. 255",
+  "content_type": "text",
+  "summary": "Summary of the unit, and the first exercises on terms, IUPAC names and structures. Short answers are below.",
+  "key_points": [
+   "Summary: aldehydes/ketones add HCN, NaHSO₃, alcohols, ammonia derivatives and Grignard reagents; α-H compounds give aldol; no α-H gives Cannizzaro; Tollens'/Fehling's distinguish aldehydes; acids are much more acidic than alcohols and phenols.",
+   "8.1 Cyanohydrin CH₃CH(OH)CN; acetal CH₃CH(OCH₃)₂; semicarbazone >C=NNHCONH₂; aldol CH₃CH(OH)CH₂CHO; hemiacetal CH₃CH(OH)OCH₃; oxime >C=NOH; ketal (cyclic, from ethylene glycol); imine >C=NH; 2,4-DNP derivative >C=NNHC₆H₃(NO₂)₂; Schiff's base >C=NR.",
+   "8.2 (i) 4-methylpentanal (ii) 6-chloro-4-ethylhexan-3-one (iii) but-2-enal (iv) pentane-2,4-dione (v) 3,3,5-trimethylhexan-2-one (vi) 3,3-dimethylbutanoic acid (vii) benzene-1,4-dicarbaldehyde.",
+   "8.3 (i) (CH₃)₂CHCH₂CHO (ii) p-O₂NC₆H₄COCH₂CH₃ (iii) p-CH₃C₆H₄CHO (iv) (CH₃)₂C=CHCOCH₃ (v) CH₃COCH₂CH(Cl)CH₃ (vi) CH₃CH(C₆H₅)CH(Br)CH₂COOH (vii) (p-HOC₆H₄)₂CO (viii) CH₃C≡C–CH=CH–COOH.",
+   "8.4 (i) heptan-2-one (methyl n-pentyl ketone) (ii) 4-bromo-2-methylhexanal (iii) heptanal (iv) 3-phenylprop-2-enal (cinnamaldehyde) (v) cyclopentanecarbaldehyde (vi) diphenylmethanone (benzophenone).",
+   "8.5 (i) C₆H₅CH=NNHC₆H₃(NO₂)₂ (ii) cyclopropylidene–NOH (iii) CH₃CH(OCH₃)₂ (iv) cyclobutylidene=NNHCONH₂ (v) 2-ethyl-2-propyl-1,3-dioxolane (vi) HOCH₂OCH₃."
+  ],
+  "flowchart": {
+   "title": "IUPAC naming check",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Longest chain containing C=O/COOH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Lowest number to the main group",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Prefix substituents alphabetically",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Add suffix: –al, –one, –oic acid",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 255
+ }
+}

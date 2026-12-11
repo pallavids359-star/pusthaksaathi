@@ -1,0 +1,60 @@
+{
+ "id": "chem12-unit8-carbonyl-p26-fig1",
+ "name": "Mechanism of esterification of carboxylic acids",
+ "fingerprint": {
+  "sha": "26192a9da819d33a72438b8b73f25af61636eec968244d0a79caf5808bdfdb25",
+  "dhash": "d3c6b58d5322956b56378d3164d493914d975b1145b4525758b493194d564b2446974a6c0002000054db09684c8320402b2a6199294ad1b14c0304604409004050402d195a910e485a800040400005724000017842000140402100444a5599ce462119875ce1359858dc3198460182c0430192c84c2949400c0e40e0430293a0",
+  "aspect": 1.641
+ },
+ "image": "chem12-unit8-carbonyl-p26-fig1.jpg",
+ "result": {
+  "title": "Mechanism of esterification of carboxylic acids",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2 · p. 252",
+  "content_type": "diagram",
+  "summary": "Six steps from carboxylic acid to ester (nucleophilic acyl substitution).",
+  "key_points": [
+   "Carboxylic acid: Protonated by H⁺",
+   "Tetrahedral intermediate: After R′OH attack",
+   "Protonated ester: After water leaves",
+   "Ester: After losing H⁺"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Mechanism of esterification of carboxylic acids",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-esterification",
+    "description": "Six steps from carboxylic acid to ester (nucleophilic acyl substitution).",
+    "labels": [
+     {
+      "name": "Carboxylic acid",
+      "description": "Protonated by H⁺"
+     },
+     {
+      "name": "Tetrahedral intermediate",
+      "description": "After R′OH attack"
+     },
+     {
+      "name": "Protonated ester",
+      "description": "After water leaves"
+     },
+     {
+      "name": "Ester",
+      "description": "After losing H⁺"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "phy11-ch6-rotation-p27",
+ "name": "Systems of Particles and Rotational Motion p.118",
+ "fingerprint": {
+  "sha": "dc8360e952fa50ead6c172e8a8528107821f72e507ba0cf5c3a2fd19ddd5094b",
+  "dhash": "6925d1ca3d10d16b7f90cc9d0f40f4793e009095cd24e2a91e40e62b3a01a2960d00d551e501c371ae58c9457a50c7a1e996c6618b4879455c16688a7830e24dd941e548ca03658ae390ea0518a2e300648821206e8825cc2b9c20609c64276050d47c329b26e0f69ab29aa54c941a4658a0995a0001000000000102000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p27.jpg",
+ "result": {
+  "title": "Example 6.11 answer; dynamics; work by a torque",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.11 · §6.11 · p. 118",
+  "content_type": "both",
+  "summary": "ω₀ = 40π rad/s, ω = 104π rad/s → α = 4π rad/s², θ = 1152π rad = 576 revolutions. For a fixed axis only torque components along the axis matter. A force on a particle of the rotating body does work τ dθ.",
+  "key_points": [
+   "ω₀ = 2π × 1200/60 = 40π rad/s; ω = 2π × 3120/60 = 104π rad/s.",
+   "α = (ω − ω₀)/t = 64π/16 = 4π rad/s².",
+   "θ = ω₀t + ½αt² = 640π + 512π = 1152π rad → 576 revolutions.",
+   "Table 6.2 lists linear quantities and their rotational analogues.",
+   "Fixed axis: only forces in planes ⊥ axis and position components ⊥ axis contribute to the torque along the axis.",
+   "Fig. 6.30: force F₁ on particle at P₁ moving along arc ds₁ = r₁ dθ."
+  ],
+  "flowchart": {
+   "title": "Example 6.11",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "ω₀ = 40π, ω = 104π rad/s",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "α = (ω − ω₀)/t = 4π rad/s²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "θ = ω₀t + ½αt² = 1152π rad",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "576 revolutions",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.11 solution",
+    "box_2d": [
+     125,
+     160,
+     615,
+     520
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "α = 4π rad/s² and 576 revolutions.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.30 Work done by a force on a rotating body",
+    "box_2d": [
+     622,
+     535,
+     800,
+     875
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "Force F₁ at P₁; the particle moves through ds₁ = r₁ dθ about C.",
+    "labels": []
+   }
+  ],
+  "page_no": 118
+ }
+}

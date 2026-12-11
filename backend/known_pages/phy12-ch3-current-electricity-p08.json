@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch3-current-electricity-p08",
+ "name": "Current Electricity p.88",
+ "fingerprint": {
+  "sha": "ac59be5ce3c50b4791626617882624c5382fdc74370310bb53fc90ed239565d7",
+  "dhash": "18080000990800001a3000005d4800041d88000801a1822805b9136805bb1a4805b512d805b1942805b0a8a805b519e805bc95c805b1950805b1862805b6986805bb3a4805bc656805b1486805b18a6805b6c51805b8934801f0000000e52aa001e745a003735660027020600030001800665290187a48801838000000060080",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p08.jpg",
+ "result": {
+  "title": "Example 3.2; mobility",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.5.1 · Example 3.2 · p. 88",
+  "content_type": "text",
+  "summary": "Current is set up almost instantly because the field spreads at the speed of light. Electrons gain a steady drift because collisions keep resetting them. Mobility is drift speed per unit field.",
+  "key_points": [
+   "(a) The field is established throughout the circuit almost at the speed of light, causing local drift everywhere.",
+   "(b) Each electron accelerates until it collides and loses its drift; on average only a steady drift speed results.",
+   "(c) Large currents are possible because n is enormous (~10²⁹ m⁻³).",
+   "(d) Free electrons do not all move the same way: drift is superposed on large random velocities.",
+   "(e) Paths are straight between collisions without a field, curved with a field.",
+   "Mobility μ = |v_d|/E (Eq. 3.24); SI unit m²/(V s) = 10⁴ cm²/(V s); always positive."
+  ],
+  "flowchart": {
+   "title": "Why the current starts instantly",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Switch closed",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Field spreads at ~3×10⁸ m/s",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Every electron drifts locally",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Current everywhere at once",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 88
+ }
+}

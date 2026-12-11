@@ -1,0 +1,61 @@
+{
+ "id": "math11-ch2-relations-p04",
+ "name": "Relations and Functions p.27",
+ "fingerprint": {
+  "sha": "29539efe5982ee3b12c2b0d4376612906a98473d58574689fe620fb19bab8d78",
+  "dhash": "0000000500000000000000000000c4900000d49052830000222a1340d2f9a910aa05a9002ca83430359d503020cd2560d554d98007d9060005769c0022ba3880e6b4e000c5f28a40c6471240da380560e5322a10d5a6d460f3190560d52940005c452540f0d79900c35b2940d025ad40ced264000002000000000000001a0000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch2-relations-p04.jpg",
+ "result": {
+  "title": "Examples 4–6; Exercise 2.1",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.2 · Exercise 2.1 · p. 27",
+  "content_type": "text",
+  "summary": "P × P × P for P = {1, 2} has 8 triplets. R × R is the plane and R × R × R is space. From A × B we can read A and B. Exercise 2.1 answers below.",
+  "key_points": [
+   "Ex 4: P × P × P = {(1,1,1), (1,1,2), (1,2,1), (1,2,2), (2,1,1), (2,1,2), (2,2,1), (2,2,2)}.",
+   "Ex 5: R × R = all points of the plane; R × R × R = all points of 3-D space.",
+   "Ex 6: A × B = {(p, q), (p, r), (m, q), (m, r)} ⇒ A = {p, m}, B = {q, r}.",
+   "2.1 Q1: x/3 + 1 = 5/3 ⇒ x = 2; y − 2/3 = 1/3 ⇒ y = 1. Q2: 3 × 3 = 9.",
+   "Q3: G × H = {(7,5), (7,4), (7,2), (8,5), (8,4), (8,2)}; H × G = {(5,7), (5,8), (4,7), (4,8), (2,7), (2,8)}.",
+   "Q4: (i) False — P × Q = {(m,m), (m,n), (n,m), (n,n)}; (ii) True; (iii) True.",
+   "Q5: A × A × A = all 8 triplets of −1 and 1. Q6: A = {a, b}, B = {x, y}.",
+   "Q7: (i) B ∩ C = φ, both sides φ ✓; (ii) A × C ⊂ B × D ✓. Q8: A × B has 4 pairs, 2⁴ = 16 subsets. Q9: A = {x, y, z}, B = {1, 2}."
+  ],
+  "flowchart": {
+   "title": "Reading A and B from A × B",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "List the first elements → A",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "List the second elements → B",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Check n(A × B) = n(A) n(B)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 27
+ }
+}

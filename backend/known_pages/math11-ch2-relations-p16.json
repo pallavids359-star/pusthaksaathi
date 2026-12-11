@@ -1,0 +1,71 @@
+{
+ "id": "math11-ch2-relations-p16",
+ "name": "Relations and Functions p.39",
+ "fingerprint": {
+  "sha": "916ecf16371ea90156d83d29385e8ab408c363edfdaa1329db0b6ca0483ae882",
+  "dhash": "0000000500000000000000000000c4900000d490d89a86a0fc08040035c9100034d6980014e9814035193340351522604be5aec0026b4710f3461950d90e3800993c6000b0e7912089e410004b30040006b164c056b0e48072141c00a435a4d09c01d630b210060095801400590a1400dd480c0060240c0000000000001a0000",
+  "aspect": 0.604
+ },
+ "image": "math11-ch2-relations-p16.jpg",
+ "result": {
+  "title": "Examples 19–22",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Miscellaneous Examples · p. 39",
+  "content_type": "both",
+  "summary": "Example 19: a − b ∈ Z on Q is reflexive, symmetric and transitive. Example 20: f(x) = 2x − 1. Example 21: domain R − {1, 4}. Example 22: the graph of the piecewise function (Fig 2.17).",
+  "key_points": [
+   "Ex 19: a − a = 0 ∈ Z; a − b ∈ Z ⇒ b − a ∈ Z; a − c = (a − b) + (b − c) ∈ Z.",
+   "Ex 20: f(1) = m + c = 1, f(0) = c = −1 ⇒ m = 2, f(x) = 2x − 1.",
+   "Ex 21: x² − 5x + 4 = (x − 4)(x − 1) ⇒ domain R − {1, 4}.",
+   "Ex 22: f(x) = 1 − x (x < 0), 1 (x = 0), x + 1 (x > 0): f(−4) = 5, f(−1) = 2, f(1) = 2, f(4) = 5."
+  ],
+  "flowchart": {
+   "title": "Domain of a rational function",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Factor the denominator",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Find where it is zero",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Remove those x from R",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.17 Piecewise function (Example 22)",
+    "box_2d": [
+     575,
+     535,
+     875,
+     875
+    ],
+    "model": "maths",
+    "scene": "fn-piecewise",
+    "description": "V-shaped graph with vertex (0, 1).",
+    "labels": []
+   }
+  ],
+  "page_no": 39
+ }
+}

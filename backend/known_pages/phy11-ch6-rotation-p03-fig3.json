@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p03-fig3",
+ "name": "Fig. 6.5(b) An oscillating table fan",
+ "fingerprint": {
+  "sha": "9233cd29bb813cb4e842a77a667e10a584e6f836526093443937fb164a3bb484",
+  "dhash": "0355a880000031510100b95900000380000016c800000ac00000433000000da00000e6800003b3800005992040cbe920011ae9a0c4c2c9c06597ad80d8cf2d80f46f690012337b1048593b10206d1b1013b4b3008dd86608066816080b2076020d804e2026803c203301ec325a02cc31cc02c6013402c0039001701e9000be20",
+  "aspect": 1.049
+ },
+ "image": "phy11-ch6-rotation-p03-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.5(b) An oscillating table fan",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 94",
+  "content_type": "diagram",
+  "summary": "Blades rotate; the axis of rotation oscillates about the pivot O.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.5(b) An oscillating table fan",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "top-fan",
+    "description": "Blades rotate; the axis of rotation oscillates about the pivot O.",
+    "labels": []
+   }
+  ]
+ }
+}

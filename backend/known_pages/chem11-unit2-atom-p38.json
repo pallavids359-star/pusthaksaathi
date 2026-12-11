@@ -1,0 +1,100 @@
+{
+ "id": "chem11-unit2-atom-p38",
+ "name": "Structure of Atom p.66",
+ "fingerprint": {
+  "sha": "030626145fb7544f9c9d72d4fd88ec02bd59c7d84477213402928adea95e2e5c",
+  "dhash": "04430d030c6b250829acd6a82084db6a2484926e29a49a6b6584936d25a4936a29249b6e6d349b6c6d267a6869357367693553ee69245e6e693538ee253453ee6935936d6d049a6d69b4196b693c2d6b2d24296f2584296c2c34696b6825286a6125286925b42869949000000000200000048000000000000006800000068000",
+  "aspect": 0.585
+ },
+ "image": "chem11-unit2-atom-p38.jpg",
+ "result": {
+  "title": "Table 2.6 Electronic configurations (Z = 1–54)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Table 2.6 · p. 66",
+  "content_type": "both",
+  "summary": "The number of electrons in each subshell for hydrogen to xenon. Elements marked * have exceptional configurations.",
+  "key_points": [
+   "H 1s¹ and He 1s² fill the first shell; Li to Ne fill 2s and 2p.",
+   "Na to Ar fill 3s and 3p; K and Ca fill 4s before 3d.",
+   "Exceptions marked *: Cr (3d⁵4s¹) and Cu (3d¹⁰4s¹).",
+   "Ga to Kr fill 4p; Rb and Sr fill 5s; Y to Cd fill 4d.",
+   "More exceptions in period 5: Nb, Mo, Ru, Rh, Pd (4d¹⁰5s⁰) and Ag (4d¹⁰5s¹).",
+   "In to Xe fill 5p; Xe ends with 5s²5p⁶."
+  ],
+  "flowchart": {
+   "title": "Using Table 2.6",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find the element and Z",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Read electrons in each subshell",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Check for * (exception)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Write the configuration",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.6 Electronic configurations of the elements (H to Xe)",
+    "box_2d": [
+     70,
+     75,
+     930,
+     925
+    ],
+    "model": "atom",
+    "scene": "aufbau-24",
+    "description": "Electrons in each subshell (1s to 7s) for Z = 1 to 54; starred elements are exceptions.",
+    "labels": [
+     {
+      "name": "Cr*",
+      "description": "3d⁵ 4s¹"
+     },
+     {
+      "name": "Cu*",
+      "description": "3d¹⁰ 4s¹"
+     },
+     {
+      "name": "Pd*",
+      "description": "4d¹⁰ 5s⁰"
+     },
+     {
+      "name": "Ag*",
+      "description": "4d¹⁰ 5s¹"
+     }
+    ]
+   }
+  ],
+  "page_no": 66
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "id": "bio11-ch16-excretory-p05",
+ "name": "Excretory Products and their Elimination p.209",
+ "fingerprint": {
+  "sha": "4a0c5c7c4751d4c14af3004146aad9991fce512a2d998df2c0a9bb296a54e5be",
+  "dhash": "511aa9a2d4a65450568b35cdd1416284496e6cd5149a399119a51ba8d49c262bda5a98cb4dd4a355a6d4a68772d576a68c99d1d2d5a5ca63528aea1d22b2f2351154c0c8455d1711969d3e6c42e2e4b749a558ade14d2c9ecb662a5517e14b25bac5d1232b3664dad5b585acc9162aab3952699c004144004904027100000c88",
+  "aspect": 0.458
+ },
+ "image": "bio11-ch16-excretory-p05.jpg",
+ "result": {
+  "title": "GFR, JGA, reabsorption, secretion and functions of PCT, loop and DCT",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.2–16.3 · p. 209",
+  "content_type": "text",
+  "summary": "The kidneys form about 180 L of filtrate a day but only about 1.5 L of urine, so nearly 99% is reabsorbed. Each segment of the tubule has a specific job in reabsorption and secretion.",
+  "key_points": [
+   "Glomerular filtration rate (GFR): filtrate formed per minute ≈ 125 ml/min, i.e. 180 litres per day.",
+   "Juxtaglomerular apparatus (JGA): special region where the DCT and the afferent arteriole touch. A fall in GFR makes JG cells release renin, which brings GFR back to normal.",
+   "180 L/day filtrate vs 1.5 L/day urine → nearly 99% of the filtrate is reabsorbed by the tubules.",
+   "Glucose, amino acids and Na⁺ are reabsorbed actively; nitrogenous wastes passively; water passively in the initial segments.",
+   "Tubular secretion of H⁺, K⁺ and ammonia keeps ionic and acid–base balance.",
+   "PCT: simple cuboidal brush-border epithelium; reabsorbs nearly all essential nutrients and 70–80% of electrolytes and water; secretes H⁺ and ammonia, absorbs HCO₃⁻.",
+   "Henle's loop: minimum reabsorption in the ascending limb, but keeps the medullary interstitial fluid highly osmolar.",
+   "Descending limb: permeable to water, almost impermeable to electrolytes → filtrate concentrates. Ascending limb: impermeable to water, electrolytes leave → filtrate dilutes.",
+   "DCT: conditional reabsorption of Na⁺ and water; reabsorbs HCO₃⁻; secretes H⁺, K⁺ and NH₃."
+  ],
+  "flowchart": {
+   "title": "Urine formation and GFR control",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Blood reaches glomerulus",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Glomerular filtration: 125 ml/min",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Is GFR falling?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "JG cells release renin",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "GFR back to normal",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Filtrate: 180 L per day",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Reabsorption of ~99%",
+     "kind": "step"
+    },
+    {
+     "id": "h",
+     "label": "Secretion of H⁺, K⁺, NH₃",
+     "kind": "step"
+    },
+    {
+     "id": "i",
+     "label": "Urine: ~1.5 L per day",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "label": "No"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "label": ""
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 209
+ }
+}

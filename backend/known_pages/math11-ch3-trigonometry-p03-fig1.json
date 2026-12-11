@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p03-fig1",
+ "name": "Fig 3.4 Angles of 1, −1, 1½ and −1½ radian",
+ "fingerprint": {
+  "sha": "5cd7a193e5e04b5312fa9f3b9d1278cfaaea19daebb26cd83dbe707d09b37dd0",
+  "dhash": "90030072749692d0ce28699c9e5a2334291032365b3412b67b335ab33517b26a4535b28a1310927a2b5ad2668628e72ccc9c4999700323e21209932430178b20002ccd00001a65200053360000311400003378000035b00000b1a20000b1d200001382000199a000010cc200010680000184900000bc80000036900000525200",
+  "aspect": 1.422
+ },
+ "image": "math11-ch3-trigonometry-p03-fig1.jpg",
+ "result": {
+  "title": "Fig 3.4 Angles of 1, −1, 1½ and −1½ radian",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.2 · p. 45",
+  "content_type": "diagram",
+  "summary": "Arc length equal to the radius gives 1 radian.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.4 Angles of 1, −1, 1½ and −1½ radian",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "radian-arc",
+    "description": "Arc length equal to the radius gives 1 radian.",
+    "labels": []
+   }
+  ]
+ }
+}

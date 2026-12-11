@@ -1,0 +1,111 @@
+{
+ "id": "chem12-unit8-carbonyl-p27",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.253",
+ "fingerprint": {
+  "sha": "4917ed434f7365a24a8221c8e9c8b4faa0eca8f7a89314a193519f6d893879ef",
+  "dhash": "070aec99070a6d9900c73869000a20bc0000001000000070000000e4000000f00004447029d0003869d4465270d4e4a370d5d78a00634d0000630c4003dc30b500d0d22500e3c91200e38b00006a94ca00e8b94d02d02ad149c0886129e558b11ecb452508ed3040006510d0000000c50001a2e50005a2590000000000034000",
+  "aspect": 0.674
+ },
+ "image": "chem12-unit8-carbonyl-p27.jpg",
+ "result": {
+  "title": "Phthalimide; reduction, decarboxylation and HVZ reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.2–8.9.4 · p. 253",
+  "content_type": "both",
+  "summary": "Phthalic acid with ammonia gives phthalamide and then phthalimide. Acids are reduced to primary alcohols by LiAlH₄ or diborane, lose CO₂ when their sodium salts are heated with soda lime, and are α-halogenated by the Hell–Volhard–Zelinsky reaction.",
+  "key_points": [
+   "Phthalic acid + NH₃ ⇌ ammonium phthalate → Δ, −2H₂O → phthalamide → strong heating, −NH₃ → phthalimide.",
+   "Reduction: RCOOH → (i) LiAlH₄/ether or B₂H₆ (ii) H₃O⁺ → RCH₂OH. Diborane does not easily reduce ester, nitro or halo groups; NaBH₄ does not reduce –COOH.",
+   "Decarboxylation: RCOONa + NaOH/CaO (soda lime, 3 : 1), heat → R–H + Na₂CO₃.",
+   "Kolbe electrolysis of alkali-metal carboxylates gives hydrocarbons with twice the alkyl carbons.",
+   "HVZ reaction: acids with an α-H + Cl₂ or Br₂ and a little red phosphorus → α-halocarboxylic acids."
+  ],
+  "flowchart": {
+   "title": "Reactions of the –COOH group",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Reduction: LiAlH₄/B₂H₆ → RCH₂OH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Decarboxylation: soda lime → R–H",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "HVZ: X₂/red P → α-halo acid",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Phthalic acid → phthalimide",
+    "box_2d": [
+     102,
+     275,
+     361,
+     835
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-phthalimide",
+    "description": "Via ammonium phthalate and phthalamide.",
+    "labels": []
+   },
+   {
+    "caption": "Reduction of carboxylic acids",
+    "box_2d": [
+     470,
+     340,
+     505,
+     855
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-acid-reduction",
+    "description": "R–COOH → R–CH₂OH.",
+    "labels": []
+   },
+   {
+    "caption": "Decarboxylation",
+    "box_2d": [
+     585,
+     340,
+     625,
+     780
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-decarboxylation",
+    "description": "R–COONa + NaOH/CaO → R–H + Na₂CO₃.",
+    "labels": []
+   },
+   {
+    "caption": "Hell–Volhard–Zelinsky reaction",
+    "box_2d": [
+     785,
+     340,
+     875,
+     865
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-hvz",
+    "description": "α-Halogenation with X₂ and red phosphorus.",
+    "labels": []
+   }
+  ],
+  "page_no": 253
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "phy12-ch5-magnetism-p04",
+ "name": "Magnetism and Matter p.139",
+ "fingerprint": {
+  "sha": "3988fea344cdcd7be36f95812c10dcd6ddfbd0e1cea4af56a81c13e5ac3f385d",
+  "dhash": "0000600300006422000078c020047e101491e6307094d80072c6980076c5300072b0400079a230007b018840745180601c142dc0762889007193880070279c006626180079dd50007958840079268c0076a66000775848007c7000000c600c003c856c007a3850007648980072ac8a406a33ba406e92d27068b6527000020200",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p04.jpg",
+ "result": {
+  "title": "Equivalent solenoid; dipole in a uniform field",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.2–5.2.3 · p. 139",
+  "content_type": "both",
+  "summary": "A bar magnet behaves like a solenoid of circulating currents: its far axial field is B = (μ0/4π)(2m/r³). In a uniform field a dipole feels torque τ = m × B and has potential energy U = −m·B.",
+  "key_points": [
+   "Cutting a bar magnet is like cutting a solenoid: two smaller, weaker solenoids; the field lines stay continuous.",
+   "Far axial field of a finite solenoid: B = (μ0/4π)(2m/r³) (Eq. 5.1) — same as a bar magnet.",
+   "Magnetic moment of a bar magnet = magnetic moment of the equivalent solenoid.",
+   "Torque on a needle: τ = m × B (5.2); τ = mB sin θ, a restoring torque.",
+   "U_m = −mB cos θ = −m·B (5.3), with U = 0 at θ = 90°.",
+   "U is minimum (−mB) at θ = 0° (most stable) and maximum (+mB) at θ = 180° (most unstable)."
+  ],
+  "flowchart": {
+   "title": "Dipole in a uniform field",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Needle at angle θ to B",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Torque τ = mB sin θ",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Net force?",
+     "kind": "decision"
+    },
+    {
+     "id": "d",
+     "label": "Zero (uniform field)",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "U = −mB cos θ",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Stable at 0°, unstable at 180°",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": "uniform B"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.1 Cutting a bar magnet; needle vs iron nail",
+    "box_2d": [
+     825,
+     100,
+     925,
+     690
+    ],
+    "model": "magnetism",
+    "scene": "cut-across",
+    "description": "Cutting across or along the length gives two magnets, each with N and S.",
+    "labels": []
+   }
+  ],
+  "page_no": 139
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "math11-ch3-trigonometry-p32",
+ "name": "Trigonometric Functions p.74",
+ "fingerprint": {
+  "sha": "e1b04f1d08299dff9fd11461d6b6e912be5f8612a859535419b9d9cbe515d7e4",
+  "dhash": "400000000000000000000000168000003300000038d100003cf02800392d24003d253000352592003d4e24033d6e20073d6b241c3d6969303dac61e33d4cd3843dad4b1030171c60307770923eb1ab6e389749c539af34573938ae563fd924653d4994143e2c46143abed09c394e95a93821c20010c40404000000000001a000",
+  "aspect": 0.587
+ },
+ "image": "math11-ch3-trigonometry-p32.jpg",
+ "result": {
+  "title": "Summary; historical note",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Summary · Historical Note · p. 74",
+  "content_type": "text",
+  "summary": "tan 3x and the sum-to-product and product-to-sum formulas. Trigonometry began in India: Aryabhata (476), Brahmagupta (598), Bhaskara I (600), Bhaskara II (1114). The sine function was the main contribution of the Siddhantas.",
+  "key_points": [
+   "tan 3x = (3tan x − tan³x)/(1 − 3tan²x).",
+   "cos x ± cos y, sin x ± sin y as products; 2cos x cos y, −2sin x sin y, 2sin x cos y, 2cos x sin y as sums.",
+   "Indian mathematicians first developed trigonometry; it travelled to the Middle East and Europe.",
+   "Bhaskara I (about 600) gave sine values for angles above 90°; Yuktibhasa (16th century) proves sin(A + B).",
+   "Bhaskara II gave exact sines and cosines of 18°, 36°, 54°, 72°."
+  ],
+  "flowchart": {
+   "title": "History",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Aryabhata 476",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Brahmagupta 598",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Bhaskara I 600",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Bhaskara II 1114",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "To the Middle East and Europe",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 74
+ }
+}

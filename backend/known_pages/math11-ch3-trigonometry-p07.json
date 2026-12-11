@@ -1,0 +1,93 @@
+{
+ "id": "math11-ch3-trigonometry-p07",
+ "name": "Trigonometric Functions p.49",
+ "fingerprint": {
+  "sha": "a261d7f3bcb989efc9580026a70abdcf85f9d4bd75ae9fe8ef1ad839579d1efd",
+  "dhash": "0000000500000000000000000000648845126140499a5160c80000005091428072c34280e92556c04d351460d8f231e0d514cb80d5139630c9521820d9d9619052d1c00016c794a0361a0920d75098404dd03a206990fa0065879c80582499a0b150cb00c65038805a90180024d030001012000000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p07.jpg",
+ "result": {
+  "title": "Exercise 3.1; trigonometric functions",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.1 · §3.3 · p. 49",
+  "content_type": "both",
+  "summary": "Exercise 3.1 answers. On the unit circle with arc AP = x, define cos x = a and sin x = b for P(a, b); then cos²x + sin²x = 1 (Fig 3.6).",
+  "key_points": [
+   "Q2 (π = 22/7): (i) 11/16 rad = 39°22′30″; (ii) −4 rad = −229°5′27″; (iii) 5π/3 = 300°; (iv) 7π/6 = 210°.",
+   "Q3: 360 rev/min = 6 rev/s = 12π rad/s.",
+   "Q4: θ = 22/100 rad = 12°36′.",
+   "Q5: r = 20, chord 20 ⇒ angle π/3, minor arc = 20π/3 cm.",
+   "Q6: r₁ : r₂ = 75 : 60 = 5 : 4. Q7: (i) 2/15, (ii) 1/5, (iii) 7/25 radian.",
+   "Unit circle: P(a, b) with ∠AOP = x ⇒ cos x = a, sin x = b, and a² + b² = 1 ⇒ cos²x + sin²x = 1."
+  ],
+  "flowchart": {
+   "title": "Defining sin and cos",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Unit circle centre O",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Arc AP = x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "P = (a, b)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cos x = a, sin x = b",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "cos²x + sin²x = 1",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.6 P(cos x, sin x) on the unit circle",
+    "box_2d": [
+     595,
+     495,
+     870,
+     870
+    ],
+    "model": "maths",
+    "scene": "unit-circle",
+    "description": "OM = cos x, MP = sin x.",
+    "labels": []
+   }
+  ],
+  "page_no": 49
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p13-fig2",
+ "name": "Wolff–Kishner reduction",
+ "fingerprint": {
+  "sha": "3267217597fa1f2f9c7f6429d804f0aa44821639a721fef4f938a1064243ebf0",
+  "dhash": "010000805d1654805d16148059a6d88059b6e89018b6d8801886c8d0a8b250c98ab0d249ca5296c93a3644e9c34002d1c8d2866d2cb2c8cc0d88ca8439a8ca842da2ca804d22ca804d0002804d0040800100008000000000000000000000008000000000000003a900000a890000020e000003720000034500000b6d00000765",
+  "aspect": 10.07
+ },
+ "image": "chem12-unit8-carbonyl-p13-fig2.jpg",
+ "result": {
+  "title": "Wolff–Kishner reduction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+  "content_type": "diagram",
+  "summary": ">C=O → hydrazone → >CH₂ + N₂.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Wolff–Kishner reduction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-wolff-kishner",
+    "description": ">C=O → hydrazone → >CH₂ + N₂.",
+    "labels": []
+   }
+  ]
+ }
+}

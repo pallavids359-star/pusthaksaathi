@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p09-fig2",
+ "name": "Fig 2.9 Constant function f(x) = 3",
+ "fingerprint": {
+  "sha": "9966eed0eab3d0667ace225e3bd466c98b4665995962dd3429603707bd4291fb",
+  "dhash": "685799abe4014000cc2d200ae15d0000703f2000036900000397000022d30004046700006c0f20046b410014e907000564070000a9692da4ab49ada51a492da08529408c000540000005480000054000000500000005480000050000000548000005400000070000000700000001000000166800001628000006c00000164800",
+  "aspect": 0.887
+ },
+ "image": "math11-ch2-relations-p09-fig2.jpg",
+ "result": {
+  "title": "Fig 2.9 Constant function f(x) = 3",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 32",
+  "content_type": "diagram",
+  "summary": "A line parallel to the x-axis.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.9 Constant function f(x) = 3",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-constant",
+    "description": "A line parallel to the x-axis.",
+    "labels": []
+   }
+  ]
+ }
+}

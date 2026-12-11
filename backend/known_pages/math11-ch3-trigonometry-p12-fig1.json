@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p12-fig1",
+ "name": "Fig 3.8 y = sin x",
+ "fingerprint": {
+  "sha": "bd01a937d97e9a78f0b17aa233d528e9012b51e4ae23193d0ab35f6a70cb6d57",
+  "dhash": "00030016000100060001000e00010004000300050003003a000100b8204500b400013014216514b061e5058852972148d89363648ab37665a26d519a189153439993536491cb1364862d8c9902855558800b4680000b468800070a8000032600004f5520000d170001710a0001512a0000492d40002b55480039318800352880",
+  "aspect": 2.893
+ },
+ "image": "math11-ch3-trigonometry-p12-fig1.jpg",
+ "result": {
+  "title": "Fig 3.8 y = sin x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+  "content_type": "diagram",
+  "summary": "Period 2π, range [−1, 1].",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.8 y = sin x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-sin",
+    "description": "Period 2π, range [−1, 1].",
+    "labels": []
+   }
+  ]
+ }
+}

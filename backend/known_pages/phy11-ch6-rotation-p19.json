@@ -1,0 +1,109 @@
+{
+ "id": "phy11-ch6-rotation-p19",
+ "name": "Systems of Particles and Rotational Motion p.110",
+ "fingerprint": {
+  "sha": "308e44d9f3811587899f3ac441c667dd2d6982202c7569597d644b15458f75e6",
+  "dhash": "851840029488000232286d3691546db42548c0006e88c2c08754f56eb318a5a26364cb59cd1ca665c734cd4546acc6840c58c904d148e843d99cd9b388b0e533c9e0935c2716c956ce088956d160e908d248c54a81c4c9c28d049d180c001d34bc485b9268b83988b59860909818ce5918008c490110000008000400000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p19.jpg",
+ "result": {
+  "title": "Partial equilibrium and couples",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8 · p. 110",
+  "content_type": "both",
+  "summary": "Coplanar forces need only three conditions. A body may be in partial equilibrium. Two equal parallel forces in the same direction at the ends of a rod give translation without rotation; equal and opposite forces form a couple: rotation without translation.",
+  "key_points": [
+   "Coplanar forces: two force components and one torque component must vanish.",
+   "A particle needs only ΣF = 0 (forces concurrent).",
+   "Fig. 6.20(a): equal forces, same direction, at A and B: moments ±aF cancel → rotational but not translational equilibrium.",
+   "Fig. 6.20(b): force at B reversed: ΣF = 0 but moments add (anticlockwise) → pure rotation.",
+   "Couple: equal and opposite forces with different lines of action — rotation without translation.",
+   "Turning a bottle lid: fingers apply a couple (Fig. 6.21a)."
+  ],
+  "flowchart": {
+   "title": "What does the rod do?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Two equal forces on a rod",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Same direction?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Translation only (Στ = 0)",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Couple: rotation only (ΣF = 0)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.20(b) A couple on a rod",
+    "box_2d": [
+     135,
+     545,
+     258,
+     880
+    ],
+    "model": "rotation",
+    "scene": "couple-b",
+    "description": "Equal and opposite forces at A and B: rotation without translation.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.20(a) Equal parallel forces on a rod",
+    "box_2d": [
+     622,
+     175,
+     710,
+     505
+    ],
+    "model": "rotation",
+    "scene": "couple-a",
+    "description": "Moments cancel; the net force makes the rod translate.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.21(a) Fingers apply a couple to turn the lid",
+    "box_2d": [
+     695,
+     565,
+     840,
+     860
+    ],
+    "model": "rotation",
+    "scene": "couple-lid",
+    "description": "Two opposite tangential forces turn the lid.",
+    "labels": []
+   }
+  ],
+  "page_no": 110
+ }
+}

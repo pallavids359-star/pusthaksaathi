@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p11-fig1",
+ "name": "Fig. 6.15 Right-handed screw and right-hand rules",
+ "fingerprint": {
+  "sha": "c28e2497b4bcfe26d9d76edf801563f98a706454957c6d5ee8fb7b48910dcd44",
+  "dhash": "624801807248004060006020620191096801480068038d0d6803d92d60016984d400a395d4006316e4000d2bc4000d8dc4001a94c4000b98c4001bb8c4000d30c4001d00d0001120d0015130d0019920d0018d0090806990b00430d869c413c6dac80168681c80b0ece60052665b00201b08005000c8000032600160b1b00164",
+  "aspect": 1.011
+ },
+ "image": "phy11-ch6-rotation-p11-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.15 Right-handed screw and right-hand rules",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5 · p. 102",
+  "content_type": "diagram",
+  "summary": "(a) screw advancing along c = a × b; (b) right hand with fingers curled from a to b.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.15 Right-handed screw and right-hand rules",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "cross",
+    "description": "(a) screw advancing along c = a × b; (b) right hand with fingers curled from a to b.",
+    "labels": []
+   }
+  ]
+ }
+}

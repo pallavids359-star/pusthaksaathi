@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p13-fig2",
+ "name": "Power transmission (Eqs. 3.34, 3.35)",
+ "fingerprint": {
+  "sha": "0f8577130c09f4b7776b1a4b0fbd6e6e98ac03c98fb5457b551d0c040777217c",
+  "dhash": "c41a0207c41a0207b41a1017091ab048802c32b4d69db296da9532d2da183216010c3400dab5634c22da696c82d8496deb3dc9a40905a080f243a0404400a0000400a000a20080000800c00034004000b2004000d2004000b2004000d80200004806000010070000b2050000b2050004ba050000681d001770180017701a0017",
+  "aspect": 4.248
+ },
+ "image": "phy12-ch3-current-electricity-p13-fig2.jpg",
+ "result": {
+  "title": "Power transmission (Eqs. 3.34, 3.35)",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.9–3.10 · p. 93",
+  "content_type": "diagram",
+  "summary": "P = VI and P_c = P²R_c/V²: higher voltage, smaller cable loss.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Power transmission (Eqs. 3.34, 3.35)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "transmission",
+    "description": "P = VI and P_c = P²R_c/V²: higher voltage, smaller cable loss.",
+    "labels": []
+   }
+  ]
+ }
+}

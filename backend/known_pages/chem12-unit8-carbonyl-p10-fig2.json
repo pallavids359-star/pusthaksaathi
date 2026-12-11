@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p10-fig2",
+ "name": "Example 8.3 resonance in benzaldehyde",
+ "fingerprint": {
+  "sha": "f0dafaf2ca25be0a8f64ea4d1092253bd2d2a4d4ac6120d8f105997ee12a422b",
+  "dhash": "000000038f0000019420000bcc20000a8b00000b0b4000032b0000052d0000051c000005030000052d00004553200095aa000169620002e3d30003968aa0055ecd640b8c95640b2dad600a4d4d64124d0d6d5a4d4d0d5a4e4d4c1a2c4c02020c1c840acc6c000ba9640016b9b4000730910005b2d20002b4d00001c064000168",
+  "aspect": 2.649
+ },
+ "image": "chem12-unit8-carbonyl-p10-fig2.jpg",
+ "result": {
+  "title": "Example 8.3 resonance in benzaldehyde",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 236",
+  "content_type": "diagram",
+  "summary": "The ring pushes electron density into C=O, reducing its electrophilicity.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 8.3 resonance in benzaldehyde",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-benzaldehyde",
+    "description": "The ring pushes electron density into C=O, reducing its electrophilicity.",
+    "labels": []
+   }
+  ]
+ }
+}

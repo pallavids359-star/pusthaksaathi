@@ -1,0 +1,147 @@
+{
+ "id": "bio11-ch16-excretory-p02",
+ "name": "Excretory Products and their Elimination p.206",
+ "fingerprint": {
+  "sha": "3f129d2e21e491398b60844e6e994e4c1201f8538fa167fecd0324c754be80a0",
+  "dhash": "000810c419b26aa07de54da06329a520654aa1c072ea89a068f31a606329556071484b8075cd4b00654fa220699838006cf4412000d746608b478b60660c8ca0e74cb720a4ad55a0210c94a0a10e64a0634cd4a0610e9aa0d00e9ae0732d4960732d4c204d0ee920690e5aa0000d8920000db310000000000008000001a00000",
+  "aspect": 0.64
+ },
+ "image": "bio11-ch16-excretory-p02.jpg",
+ "result": {
+  "title": "Excretory structures and the human excretory system",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 206",
+  "content_type": "both",
+  "summary": "Invertebrates have simple tubular excretory structures while vertebrates have kidneys. In humans the excretory system consists of a pair of kidneys, a pair of ureters, a urinary bladder and a urethra.",
+  "key_points": [
+   "Protonephridia (flame cells): Platyhelminthes (e.g. Planaria), rotifers, some annelids and Amphioxus; mainly for osmoregulation.",
+   "Nephridia: earthworms and other annelids; remove nitrogenous wastes and keep fluid and ionic balance.",
+   "Malpighian tubules: most insects including cockroaches; remove nitrogenous wastes and osmoregulate.",
+   "Antennal glands (green glands): crustaceans such as prawns.",
+   "Human excretory system: a pair of kidneys, one pair of ureters, a urinary bladder and a urethra (Fig. 16.1).",
+   "Kidneys are reddish-brown and bean-shaped, between the last thoracic and third lumbar vertebrae, close to the dorsal inner wall of the abdominal cavity.",
+   "Each adult kidney: 10–12 cm long, 5–7 cm wide, 2–3 cm thick, 120–170 g.",
+   "Hilum: notch on the inner concave surface where ureter, blood vessels and nerves enter; inside it is the renal pelvis with projections called calyces.",
+   "Kidney has a tough outer capsule, an outer cortex and an inner medulla divided into medullary pyramids."
+  ],
+  "flowchart": {
+   "title": "Path of urine in the human excretory system",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Renal artery brings blood to kidney",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Kidney filters blood, forms urine",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Renal pelvis collects urine",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Ureter carries urine down",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Urinary bladder stores urine",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Urethra releases urine",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.1 Human urinary system",
+    "box_2d": [
+     506,
+     134,
+     818,
+     524
+    ],
+    "model": "kidneys",
+    "scene": null,
+    "description": "The pair of kidneys with adrenal glands on top, connected to the dorsal aorta (renal artery) and inferior vena cava (renal vein); ureters lead to the urinary bladder and urethra.",
+    "labels": [
+     {
+      "name": "Kidney",
+      "description": "Bean-shaped organ that filters blood"
+     },
+     {
+      "name": "Adrenal gland",
+      "description": "Sits on top of each kidney"
+     },
+     {
+      "name": "Renal artery",
+      "description": "Brings blood from the dorsal aorta"
+     },
+     {
+      "name": "Renal vein",
+      "description": "Returns blood to the inferior vena cava"
+     },
+     {
+      "name": "Ureter",
+      "description": "Carries urine to the bladder"
+     },
+     {
+      "name": "Urinary bladder",
+      "description": "Stores urine"
+     },
+     {
+      "name": "Urethra",
+      "description": "Releases urine"
+     },
+     {
+      "name": "Dorsal aorta",
+      "description": "Main artery"
+     },
+     {
+      "name": "Inferior vena cava",
+      "description": "Main vein"
+     },
+     {
+      "name": "Cortex / Medulla / Pelvis",
+      "description": "Zones seen in the cut kidney"
+     }
+    ]
+   }
+  ],
+  "page_no": 206
+ }
+}

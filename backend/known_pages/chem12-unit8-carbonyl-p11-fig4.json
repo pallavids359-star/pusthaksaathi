@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p11-fig4",
+ "name": "Ethylene glycol ketal",
+ "fingerprint": {
+  "sha": "50ff08de8a43b3f5c89355b036d6c97e20cc864fd3d2f66d1bc662c492caac4b",
+  "dhash": "010000000214116007913364279c1364278c1384a30d1364852d3b60960f2a50d6034a60e61ccc66e41a846fe41a8d6a96528c6ba2500c6f260d0a6a220d3a6a268d3260070d1364079d136407901384030513640500056402401010010001200000204000000020000023500000a3500000bd200000b9600000b57000003b50",
+  "aspect": 6.338
+ },
+ "image": "chem12-unit8-carbonyl-p11-fig4.jpg",
+ "result": {
+  "title": "Ethylene glycol ketal",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 237",
+  "content_type": "diagram",
+  "summary": "Ketone + ethylene glycol → cyclic ketal + H₂O.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Ethylene glycol ketal",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ketal",
+    "description": "Ketone + ethylene glycol → cyclic ketal + H₂O.",
+    "labels": []
+   }
+  ]
+ }
+}

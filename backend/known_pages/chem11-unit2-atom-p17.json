@@ -1,0 +1,108 @@
+{
+ "id": "chem11-unit2-atom-p17",
+ "name": "Structure of Atom p.45",
+ "fingerprint": {
+  "sha": "055392f8fabb0008feceb367a0e6841909321087d9dc36bfbf4e722b7250af05",
+  "dhash": "4900820574106c187428c2246cc78fe072de2f707908c3847147cc7072d60c706cd8f38c6b386c303b346dd19299ae895589a62551bc9c24505d380064a0c24d46b8d4a785848a9a6584d25d3178d521cc8ce7555494a5555654cd23566ccc644a98ca60ca86c6613209c6521001ca5200020004000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p17.jpg",
+ "result": {
+  "title": "Line spectrum of hydrogen",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.3 · p. 45",
+  "content_type": "both",
+  "summary": "Hydrogen's visible lines follow Balmer's formula; Rydberg generalised it to all series. The series with n₁ = 1 to 5 are Lyman, Balmer, Paschen, Brackett and Pfund.",
+  "key_points": [
+   "Balmer (1885): ν̄ = 109,677 (1/2² − 1/n²) cm⁻¹ with n = 3, 4, 5 … (Eq. 2.8); these are the only lines in the visible region.",
+   "Rydberg: ν̄ = 109,677 (1/n₁² − 1/n₂²) cm⁻¹, n₂ = n₁ + 1, n₁ + 2 … (Eq. 2.9).",
+   "109,677 cm⁻¹ is the Rydberg constant for hydrogen.",
+   "Lyman (n₁ = 1): ultraviolet. Balmer (n₁ = 2): visible. Paschen (3), Brackett (4), Pfund (5): infrared (Table 2.3).",
+   "Fig. 2.10(a): light from excited hydrogen passed through a prism gives a line emission spectrum.",
+   "Fig. 2.10(b): white light through unexcited hydrogen gives dark lines at the same wavelengths (absorption)."
+  ],
+  "flowchart": {
+   "title": "Naming a hydrogen line",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Electron falls to level n₁",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "n₁ = 1: Lyman (UV)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "n₁ = 2: Balmer (visible)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "n₁ = 3, 4, 5: Paschen, Brackett, Pfund (IR)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.10 (a) Atomic emission (b) Atomic absorption",
+    "box_2d": [
+     96,
+     107,
+     367,
+     940
+    ],
+    "model": "atom",
+    "scene": "spectrum",
+    "description": "(a) Light from an excited sample through a slit and prism gives bright lines on film. (b) White light through an absorbing sample gives dark lines in a continuous spectrum.",
+    "labels": [
+     {
+      "name": "Excited sample",
+      "description": "Emits light"
+     },
+     {
+      "name": "Prism",
+      "description": "Separates wavelengths"
+     },
+     {
+      "name": "Film or detector",
+      "description": "Records the spectrum"
+     },
+     {
+      "name": "Absorbing sample",
+      "description": "Takes out certain wavelengths"
+     },
+     {
+      "name": "Emission spectrum",
+      "description": "Bright lines"
+     },
+     {
+      "name": "Absorption spectrum",
+      "description": "Dark lines"
+     }
+    ]
+   }
+  ],
+  "page_no": 45
+ }
+}

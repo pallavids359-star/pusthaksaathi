@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p07-fig3",
+ "name": "Side chain chlorination followed by hydrolysis",
+ "fingerprint": {
+  "sha": "631dcf27c89fba5c235f742ae15685e4ae5c7043fb0d67fef5a7d44a26e14868",
+  "dhash": "d2158a1612158a069a1d8c37901d8c37902d44b6c83c54b16b3e78684b3aec6a2b9a6c682b1a6c682b1a6c68215aba68231af868235aa268205aa8684a52b86a4876dc6ac06c58bad0ac58b290ad52b090ad603401a8600081b0601001b0a0000130a0000112a0904110a040011690b409161090c91982d8893d02e0c93d00e0",
+  "aspect": 6.723
+ },
+ "image": "chem12-unit8-carbonyl-p07-fig3.jpg",
+ "result": {
+  "title": "Side chain chlorination followed by hydrolysis",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.2–8.2.3 · p. 233",
+  "content_type": "diagram",
+  "summary": "Toluene → benzal chloride → benzaldehyde.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Side chain chlorination followed by hydrolysis",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-side-chain",
+    "description": "Toluene → benzal chloride → benzaldehyde.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "chem11-unit2-atom-p05-fig1",
+ "name": "Fig. 2.4 Thomson model of atom",
+ "fingerprint": {
+  "sha": "1c560801f400190000c6a6c44bbbf1b5951ec910788adecc55aa4a47fe5bead2",
+  "dhash": "20c40820908b243000172210634c5908d6085c8066985e000b7252400732660001b2672002c067210160570300605b8200e26d8200c03d9300c03f8300c03f9900c19f9400e91d9601691b230160bb2501605f330070df0a00b42e4c00b13e4c00595c00002d3800000e3080180784c0000084c05b255d5059b562c01c322300",
+  "aspect": 1.695
+ },
+ "image": "chem11-unit2-atom-p05-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.4 Thomson model of atom",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.1 · p. 33",
+  "content_type": "diagram",
+  "summary": "A positively charged sphere with electrons embedded in it like plums in a pudding.",
+  "key_points": [
+   "Positive sphere: Uniform positive charge",
+   "Electron: Embedded negative particle"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.4 Thomson model of atom",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "thomson",
+    "description": "A positively charged sphere with electrons embedded in it like plums in a pudding.",
+    "labels": [
+     {
+      "name": "Positive sphere",
+      "description": "Uniform positive charge"
+     },
+     {
+      "name": "Electron",
+      "description": "Embedded negative particle"
+     }
+    ]
+   }
+  ]
+ }
+}

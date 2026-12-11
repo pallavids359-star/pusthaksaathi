@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p16-fig1",
+ "name": "An experiment with the bicycle rim",
+ "fingerprint": {
+  "sha": "f05ba8387f1a4fcea2035fce8c94f2e6e23539e1c4be6fd02a9fe5e43150f891",
+  "dhash": "5b6b2da05b6b2c215498534e521a0314281883366d19631c6d1b831c449acb4456994b74b25b633c569f691e648649086d06995c70532bb24d9b6b8045cb39905cb6a41c56ca6cc8d20e09b0725317887379694c53288b245e41525470c912b07b2d4ab4d24b14c4496a391058b28948672b8a6a62c752b454d28498451a0006",
+  "aspect": 0.485
+ },
+ "image": "phy11-ch6-rotation-p16-fig1.jpg",
+ "result": {
+  "title": "An experiment with the bicycle rim",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.7.2 · p. 107",
+  "content_type": "diagram",
+  "summary": "A spinning rim held by one string precesses about the string instead of tilting.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "An experiment with the bicycle rim",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "top-rim",
+    "description": "A spinning rim held by one string precesses about the string instead of tilting.",
+    "labels": []
+   }
+  ]
+ }
+}

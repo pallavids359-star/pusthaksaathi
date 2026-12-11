@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p06-fig2",
+ "name": "Fig. 6.9 Example 6.1: three masses on an equilateral triangle",
+ "fingerprint": {
+  "sha": "0bff54b132446c91c853d09d17de21099f0ee6e903e3824f1292776130bb55f4",
+  "dhash": "800000000c0000002c8000001c80000014800000148100001484000014a38e0014b3aa4014b6a2001486000014ad000014aba000149a80001492900014b6c00014a64800146668001447240014d6b4001482520015a66a001507290086465c1032020500b48656ca8c8a9e620c0a8360968e8642148000000419c800005cc800",
+  "aspect": 1.233
+ },
+ "image": "phy11-ch6-rotation-p06-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.9 Example 6.1: three masses on an equilateral triangle",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.2 · p. 97",
+  "content_type": "diagram",
+  "summary": "100 g at O, 150 g at A, 200 g at B; C at (5/18, 1/(3√3)) m.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.9 Example 6.1: three masses on an equilateral triangle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-triangle",
+    "description": "100 g at O, 150 g at A, 200 g at B; C at (5/18, 1/(3√3)) m.",
+    "labels": []
+   }
+  ]
+ }
+}

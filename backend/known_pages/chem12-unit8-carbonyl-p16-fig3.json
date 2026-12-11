@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p16-fig3",
+ "name": "Cannizzaro reaction of formaldehyde",
+ "fingerprint": {
+  "sha": "43d17e2b21d728aeccfb33caaa381062a67075d353129ed67e212087c63daf6c",
+  "dhash": "080014840c001480048014841600148c1680040c1680042d3600042da2014429a2524c28a2084408a3564928e392392aebaa6d70c39a3922b35a192892000408aa100c284a00042c6680040c648004046680041456801484d0001480d0001480d0001480c0000400e0000840a000022220001984a0001854a9000e73c0001e62",
+  "aspect": 6.121
+ },
+ "image": "chem12-unit8-carbonyl-p16-fig3.jpg",
+ "result": {
+  "title": "Cannizzaro reaction of formaldehyde",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 242",
+  "content_type": "diagram",
+  "summary": "2 HCHO + conc. KOH → methanol + potassium formate.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Cannizzaro reaction of formaldehyde",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "mechanism-cannizzaro",
+    "description": "2 HCHO + conc. KOH → methanol + potassium formate.",
+    "labels": []
+   }
+  ]
+ }
+}

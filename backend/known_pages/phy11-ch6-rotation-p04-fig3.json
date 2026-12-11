@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p04-fig3",
+ "name": "Fig. 6.7 Two particles on the x-axis",
+ "fingerprint": {
+  "sha": "26fb0d2d60b75886bc8c78bb692602edccf9e7fdcdda5739d72b2c4b92fc02a2",
+  "dhash": "70000000700000001000000030000000102800001000000052aa80005aaa9000106050001008c0001020c0001000d0001020d2001024cb015030c3021000400130a4cb5420a043042000c0015962d2045120000010084000100000005205aa401001a2001000000010008200100000003004000010000000000ce000102ca800",
+  "aspect": 1.491
+ },
+ "image": "phy11-ch6-rotation-p04-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.7 Two particles on the x-axis",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1–6.2 · p. 95",
+  "content_type": "diagram",
+  "summary": "Masses m₁, m₂ at x₁, x₂; the centre of mass C is at X.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.7 Two particles on the x-axis",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-two",
+    "description": "Masses m₁, m₂ at x₁, x₂; the centre of mass C is at X.",
+    "labels": []
+   }
+  ]
+ }
+}

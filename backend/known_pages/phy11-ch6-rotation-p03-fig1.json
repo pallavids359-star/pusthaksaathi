@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p03-fig1",
+ "name": "Fig. 6.4 A rigid body rotating about the z-axis",
+ "fingerprint": {
+  "sha": "ec107339571d3d247ecd3e7cbcd8ecf5ee6a68314222e3b09b330ed34e4366f9",
+  "dhash": "000f4000000d00000006500010030020400f70083ffb438064034070d013400ca00b4214bf935402b00d4ce9300f46f95d1b648540fb412947057e0d4c0512d947db5823015b40ca00034112a0050644a0071d09a0013232a00364a4da05554a6ab71542384d02864f19609621e1072004ed2840098320802e21020006852000",
+  "aspect": 0.703
+ },
+ "image": "phy11-ch6-rotation-p03-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.4 A rigid body rotating about the z-axis",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 94",
+  "content_type": "diagram",
+  "summary": "Each point (P₁, P₂) moves in a circle centred on the axis (C₁, C₂); P₃ on the axis is stationary.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.4 A rigid body rotating about the z-axis",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-body",
+    "description": "Each point (P₁, P₂) moves in a circle centred on the axis (C₁, C₂); P₃ on the axis is stationary.",
+    "labels": []
+   }
+  ]
+ }
+}

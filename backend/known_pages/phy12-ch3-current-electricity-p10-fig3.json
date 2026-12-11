@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p10-fig3",
+ "name": "Fig. 3.10 Temperature dependence for a semiconductor",
+ "fingerprint": {
+  "sha": "646843967fae61035c950192cd03fb4480457ec8ba9476f04d78ee3374365f03",
+  "dhash": "2000000062000000aa0000002800000029000000ad00000024000000268000002a400000272000002190000022c800002162000020b08000200c1000200700802008e00020001e00200083fc3000080f000000102080121000000000058a932025aa922580158020922664e9b42968ade964d593cb1644a200224ca04b634292",
+  "aspect": 0.789
+ },
+ "image": "phy12-ch3-current-electricity-p10-fig3.jpg",
+ "result": {
+  "title": "Fig. 3.10 Temperature dependence for a semiconductor",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.7–3.8 · p. 90",
+  "content_type": "diagram",
+  "summary": "Resistivity falls steeply as temperature rises.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.10 Temperature dependence for a semiconductor",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Resistivity falls steeply as temperature rises.",
+    "labels": []
+   }
+  ]
+ }
+}

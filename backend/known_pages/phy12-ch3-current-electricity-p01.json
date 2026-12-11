@@ -1,0 +1,68 @@
+{
+ "id": "phy12-ch3-current-electricity-p01",
+ "name": "Current Electricity p.81",
+ "fingerprint": {
+  "sha": "bea04df17f4324a34d7cfa33114c8c62ad286697727603b7faf5409f1a64c9a6",
+  "dhash": "0000000000000088000001100000022c051102cc00c602ccb76905a42d3900c832c90050ae8900003cc9c000354a0000a4e2a0403968a06006954080200003900000c60800018c24000398b000073008001c60100008400000b2000800e6118000ec254000d8466000d0968002e2594000cb7660038398200291829002cb5ac0",
+  "aspect": 0.918
+ },
+ "image": "phy12-ch3-current-electricity-p01.jpg",
+ "result": {
+  "title": "Current electricity: introduction",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.1–3.2 · p. 81",
+  "content_type": "text",
+  "summary": "Charges in motion make an electric current. Lightning is an unsteady current; torches and cell-driven clocks carry steady currents. The chapter studies the basic laws of steady currents.",
+  "key_points": [
+   "Chapter 1 treated charges at rest; moving charges constitute an electric current.",
+   "Lightning: charges flow from clouds to earth — not steady, sometimes disastrous.",
+   "Torches and cell-driven clocks carry steady currents, like water flowing smoothly in a river.",
+   "Across an area normal to the flow, both positive and negative charges may cross forward and backward.",
+   "Net forward charge in time t: q = q₊ − q₋, proportional to t for a steady current."
+  ],
+  "flowchart": {
+   "title": "From charges to current",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Charges at rest (electrostatics)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Charges start moving",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Net charge crosses an area",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Electric current",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 81
+ }
+}

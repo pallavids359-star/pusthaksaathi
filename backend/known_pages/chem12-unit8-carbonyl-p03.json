@@ -1,0 +1,130 @@
+{
+ "id": "chem12-unit8-carbonyl-p03",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.229",
+ "fingerprint": {
+  "sha": "384efbf6f507853cb7087f872857fcdee6854977b8a3a493d2aee22eccaaa500",
+  "dhash": "1d3b2854185648681a1aa9361572b9343954b0420010220838e5ca6d36adc8e514d1a16a69000018764da3d11a23654818b61531195ab6b51a39b4ae1ea59a9a1d82ccd91a9ee8ad18f6a8ac19a0958a16c060204b1a12e046aa5098a6a749ec880043dc2369432a2379278a581a0d0800008040401948ab0000000000340000",
+  "aspect": 0.552
+ },
+ "image": "chem12-unit8-carbonyl-p03.jpg",
+ "result": {
+  "title": "Common names of ketones and IUPAC names",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 229",
+  "content_type": "both",
+  "summary": "Common names of ketones name the two groups on the carbonyl. IUPAC names replace the –e of the alkane with –al (aldehydes) or –one (ketones).",
+  "key_points": [
+   "Common names of ketones: name the two alkyl/aryl groups + ketone; positions α, α′, β, β′ start next to C=O.",
+   "Dimethyl ketone is called acetone. Alkyl phenyl ketones: acyl group + phenone (acetophenone, propiophenone); benzophenone has two phenyls.",
+   "IUPAC: alkane name with –e replaced by –al (aldehyde) or –one (ketone).",
+   "Aldehydes: number the longest chain from the CHO carbon. Ketones: number from the end nearer the C=O.",
+   "Substituents are prefixed in alphabetical order with position numbers; in cyclic ketones the carbonyl carbon is C1.",
+   "A CHO on a ring: suffix carbaldehyde (cyclohexanecarbaldehyde). Benzenecarbaldehyde = benzaldehyde (accepted by IUPAC)."
+  ],
+  "flowchart": {
+   "title": "IUPAC name of an aldehyde/ketone",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Pick the longest chain with C=O",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Number: CHO = C1; ketone C=O as low as possible",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Alkane –e → –al or –one",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Prefix substituents alphabetically with numbers",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Common names of ketones",
+    "box_2d": [
+     235,
+     285,
+     335,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-common",
+    "description": "Acetone, acetophenone, propiophenone and benzophenone.",
+    "labels": [
+     {
+      "name": "Acetone",
+      "description": "CH₃COCH₃"
+     },
+     {
+      "name": "Acetophenone",
+      "description": "C₆H₅COCH₃"
+     },
+     {
+      "name": "Propiophenone",
+      "description": "C₆H₅COCH₂CH₃"
+     },
+     {
+      "name": "Benzophenone",
+      "description": "C₆H₅COC₆H₅"
+     }
+    ]
+   },
+   {
+    "caption": "IUPAC names of aldehydes and ketones",
+    "box_2d": [
+     655,
+     220,
+     860,
+     875
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "Ethanal, 4-bromo-3-methylheptanal, 3-methylcyclopentanone, cyclohexanecarbaldehyde, pent-2-enal and 1-phenylpropan-1-one.",
+    "labels": [
+     {
+      "name": "Ethanal",
+      "description": "CH₃CHO"
+     },
+     {
+      "name": "4-Bromo-3-methylheptanal",
+      "description": "Numbered from CHO"
+     },
+     {
+      "name": "3-Methylcyclopentanone",
+      "description": "C=O carbon is C1"
+     },
+     {
+      "name": "Cyclohexanecarbaldehyde",
+      "description": "CHO on a ring"
+     }
+    ]
+   }
+  ],
+  "page_no": 229
+ }
+}

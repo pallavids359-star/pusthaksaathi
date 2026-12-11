@@ -1,0 +1,2274 @@
+{
+ "id": "math11-ch3-trigonometry",
+ "name": "Mathematics XI · Chapter 3 Trigonometric Functions",
+ "title": "Trigonometric Functions",
+ "subject": "Mathematics",
+ "class": "XI",
+ "chapter_no": 3,
+ "summary": "Angles measure rotation and are measured in degrees or radians (π rad = 180°, l = rθ). On the unit circle cos x and sin x are the coordinates of the point at arc length x, which defines all six trigonometric functions for every real x, their signs, domains, ranges, periods and graphs. Sum and difference formulas, proved from congruent chords, lead to double-angle, triple-angle, and sum-to-product identities.",
+ "key_points": [
+  "π radian = 180°; 1 radian ≈ 57°16′; l = rθ.",
+  "cos x = a, sin x = b for P(a, b) on the unit circle; cos²x + sin²x = 1.",
+  "Signs: I all, II sin, III tan, IV cos positive.",
+  "sin, cos, sec, cosec have period 2π; tan, cot period π.",
+  "cos(x ± y), sin(x ± y), tan(x ± y); double and triple angles; sum-to-product."
+ ],
+ "flowchart": {
+  "title": "Chapter 3 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Angles: degrees and radians",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Unit circle definitions",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Signs, domains, ranges",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Graphs",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Sum and difference identities",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Multiple angles and products",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Introduction; angles",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.1–3.2 · p. 43",
+   "content_type": "both",
+   "summary": "Trigonometry ('measuring the sides of a triangle') is used in navigation, surveying, seismology, circuits and tides. An angle measures the rotation of a ray from its initial side to its terminal side about the vertex (Fig 3.1).",
+   "key_points": [
+    "'Trigonometry' comes from Greek trigon and metron.",
+    "Uses: navigation, surveying, seismology, electric circuits, atoms, tides, music.",
+    "This chapter generalises trigonometric ratios of acute angles to trigonometric functions.",
+    "An angle is a measure of rotation of a ray about its initial point (vertex).",
+    "Fig 3.1: (i) anticlockwise rotation — positive angle; (ii) clockwise — negative angle."
+   ],
+   "flowchart": {
+    "title": "Angle as rotation",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Initial side OA",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Rotate about vertex O",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Terminal side OB",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Anticlockwise +, clockwise −",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.1(i) Positive angle",
+     "box_2d": [
+      725,
+      150,
+      880,
+      465
+     ],
+     "model": "maths",
+     "scene": "angle-positive",
+     "description": "Anticlockwise rotation from the initial side.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.1(ii) Negative angle",
+     "box_2d": [
+      725,
+      500,
+      880,
+      815
+     ],
+     "model": "maths",
+     "scene": "angle-negative",
+     "description": "Clockwise rotation.",
+     "labels": []
+    }
+   ],
+   "page_no": 43
+  },
+  {
+   "title": "Degree measure",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.2–3.2.1 · p. 44",
+   "content_type": "both",
+   "summary": "One complete revolution is a natural unit (Fig 3.2). 1° is 1/360 of a revolution; 1° = 60′ and 1′ = 60″. Fig 3.3 shows 360°, 180°, 270°, 420°, −30° and −420°.",
+   "key_points": [
+    "The measure of an angle is the amount of rotation from the initial side.",
+    "One complete revolution (Fig 3.2), useful for large angles (e.g. 15 revolutions per second).",
+    "1° = 1/360 of a revolution; 1° = 60′ (minutes), 1′ = 60″ (seconds).",
+    "Fig 3.3: 360°, 180°, 270°, 420° (one revolution + 60°), −30°, −420°."
+   ],
+   "flowchart": {
+    "title": "Units of angle",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Revolution",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Degree = 1/360 revolution",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Minute = 1/60 degree",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Second = 1/60 minute",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.2 One complete revolution",
+     "box_2d": [
+      215,
+      540,
+      305,
+      875
+     ],
+     "model": "maths",
+     "scene": "angle-units",
+     "description": "Terminal side returns to the initial side.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.3 Angles of 360°, 180°, 270°, 420°, −30°, −420°",
+     "box_2d": [
+      575,
+      125,
+      880,
+      870
+     ],
+     "model": "maths",
+     "scene": "angle-units",
+     "description": "Positive and negative angles, more than one turn.",
+     "labels": []
+    }
+   ],
+   "page_no": 44
+  },
+  {
+   "title": "Radian measure",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.2.2 · p. 45",
+   "content_type": "both",
+   "summary": "An arc of length 1 in a unit circle subtends 1 radian. A full turn is 2π radians. In a circle of radius r, an arc of length l subtends θ = l/r radians, i.e. l = rθ.",
+   "key_points": [
+    "1 radian: angle subtended at the centre by an arc of length 1 in a unit circle (Fig 3.4).",
+    "Fig 3.4 shows 1, −1, 1½ and −1½ radian.",
+    "Circumference of the unit circle = 2π ⇒ one revolution = 2π radian.",
+    "In a circle of radius r an arc of length r subtends 1 radian.",
+    "θ = l/r, or l = rθ."
+   ],
+   "flowchart": {
+    "title": "Radian measure",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Arc length l",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Radius r",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "θ = l / r",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "l = r θ",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.4 Angles of 1, −1, 1½ and −1½ radian",
+     "box_2d": [
+      280,
+      125,
+      645,
+      870
+     ],
+     "model": "maths",
+     "scene": "radian-arc",
+     "description": "Arc length equal to the radius gives 1 radian.",
+     "labels": []
+    }
+   ],
+   "page_no": 45
+  },
+  {
+   "title": "Radians and real numbers; degree ↔ radian",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.2.3–3.2.4 · p. 46",
+   "content_type": "both",
+   "summary": "Wrapping the real number line onto the unit circle matches every real number with a radian measure (Fig 3.5). 2π radian = 360°, so π radian = 180°; 1 radian ≈ 57°16′ and 1° ≈ 0.01746 radian.",
+   "key_points": [
+    "Tangent line PAQ at A; A = 0, AP positive, AQ negative (Fig 3.5).",
+    "Roping AP anticlockwise and AQ clockwise onto the circle: radian measures ↔ real numbers.",
+    "2π radian = 360° ⇒ π radian = 180°.",
+    "1 radian = 180°/π ≈ 57°16′; 1° = π/180 ≈ 0.01746 radian.",
+    "30°, 45°, 60°, 90°, 180°, 270°, 360° = π/6, π/4, π/3, π/2, π, 3π/2, 2π."
+   ],
+   "flowchart": {
+    "title": "Converting",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "π rad = 180°",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Degrees → radians: × π/180",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Radians → degrees: × 180/π",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.5 The real line wrapped on the unit circle",
+     "box_2d": [
+      150,
+      625,
+      440,
+      875
+     ],
+     "model": "maths",
+     "scene": "radian-wrap",
+     "description": "Each real number lands at the point with that arc length.",
+     "labels": []
+    },
+    {
+     "caption": "Table: degree and radian measures",
+     "box_2d": [
+      785,
+      130,
+      878,
+      870
+     ],
+     "model": "maths",
+     "scene": "radian-table",
+     "description": "Common angles in both units.",
+     "labels": []
+    }
+   ],
+   "page_no": 46
+  },
+  {
+   "title": "Notation; Examples 1–3",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.2.4 · p. 47",
+   "content_type": "text",
+   "summary": "θ° means degree measure; a bare β means radians. Radian = π/180 × degree; degree = 180/π × radian. Example 1: 40°20′ = 121π/540 rad. Example 2: 6 rad ≈ 343°38′11″.",
+   "key_points": [
+    "Convention: θ° is in degrees; β without a symbol is in radians; π = 180°, π/4 = 45°.",
+    "Radian measure = (π/180) × degree measure; degree measure = (180/π) × radian measure.",
+    "Ex 1: 40°20′ = 40⅓° = (π/180)(121/3) = 121π/540 rad.",
+    "Ex 2: 6 rad = (180/π) × 6 = 1080 × 7/22 = 343 7/11° = 343°38′11″ approximately.",
+    "Ex 3 asks the radius when 60° intercepts an arc of 37.4 cm."
+   ],
+   "flowchart": {
+    "title": "Example 2",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "6 × 180/π",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "= 343 7/11°",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "7/11° = 38 2/11′",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "2/11′ ≈ 10.9″ → 343°38′11″",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 47
+  },
+  {
+   "title": "Examples 3–5; Exercise 3.1 Q1",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.2 · Exercise 3.1 · p. 48",
+   "content_type": "text",
+   "summary": "Example 3: r = 35.7 cm. Example 4: a 1.5 cm minute hand moves 6.28 cm in 40 minutes. Example 5: equal arcs subtending 65° and 110° give r₁ : r₂ = 22 : 13.",
+   "key_points": [
+    "Ex 3: θ = π/3, r = l/θ = 37.4 × 3 × 7/22 = 35.7 cm.",
+    "Ex 4: 40 min = 2/3 revolution = 4π/3 rad; l = 1.5 × 4π/3 = 2π = 6.28 cm.",
+    "Ex 5: r₁(13π/36) = r₂(22π/36) ⇒ r₁ : r₂ = 22 : 13.",
+    "3.1 Q1: (i) 25° = 5π/36; (ii) −47°30′ = −19π/72; (iii) 240° = 4π/3; (iv) 520° = 26π/9."
+   ],
+   "flowchart": {
+    "title": "Using l = rθ",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Convert θ to radians",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Substitute in l = rθ",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Solve for the unknown",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 48
+  },
+  {
+   "title": "Exercise 3.1; trigonometric functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.1 · §3.3 · p. 49",
+   "content_type": "both",
+   "summary": "Exercise 3.1 answers. On the unit circle with arc AP = x, define cos x = a and sin x = b for P(a, b); then cos²x + sin²x = 1 (Fig 3.6).",
+   "key_points": [
+    "Q2 (π = 22/7): (i) 11/16 rad = 39°22′30″; (ii) −4 rad = −229°5′27″; (iii) 5π/3 = 300°; (iv) 7π/6 = 210°.",
+    "Q3: 360 rev/min = 6 rev/s = 12π rad/s.",
+    "Q4: θ = 22/100 rad = 12°36′.",
+    "Q5: r = 20, chord 20 ⇒ angle π/3, minor arc = 20π/3 cm.",
+    "Q6: r₁ : r₂ = 75 : 60 = 5 : 4. Q7: (i) 2/15, (ii) 1/5, (iii) 7/25 radian.",
+    "Unit circle: P(a, b) with ∠AOP = x ⇒ cos x = a, sin x = b, and a² + b² = 1 ⇒ cos²x + sin²x = 1."
+   ],
+   "flowchart": {
+    "title": "Defining sin and cos",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Unit circle centre O",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Arc AP = x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "P = (a, b)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cos x = a, sin x = b",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "cos²x + sin²x = 1",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.6 P(cos x, sin x) on the unit circle",
+     "box_2d": [
+      595,
+      495,
+      870,
+      870
+     ],
+     "model": "maths",
+     "scene": "unit-circle",
+     "description": "OM = cos x, MP = sin x.",
+     "labels": []
+    }
+   ],
+   "page_no": 49
+  },
+  {
+   "title": "Quadrantal angles; zeros; other functions",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3 · p. 50",
+   "content_type": "text",
+   "summary": "At A, B, C, D the coordinates give cos and sin of 0, π/2, π, 3π/2. sin and cos repeat after 2π. sin x = 0 ⇔ x = nπ; cos x = 0 ⇔ x = (2n + 1)π/2. cosec, sec, tan, cot are defined from sin and cos.",
+   "key_points": [
+    "A(1, 0), B(0, 1), C(−1, 0), D(0, −1): cos 0 = 1, sin π/2 = 1, cos π = −1, sin 3π/2 = −1, cos 2π = 1.",
+    "sin(2nπ + x) = sin x, cos(2nπ + x) = cos x, n ∈ Z.",
+    "sin x = 0 ⇔ x = nπ; cos x = 0 ⇔ x = (2n + 1)π/2.",
+    "cosec x = 1/sin x (x ≠ nπ); sec x = 1/cos x (x ≠ (2n + 1)π/2).",
+    "tan x = sin x/cos x (x ≠ (2n + 1)π/2); cot x = cos x/sin x (x ≠ nπ)."
+   ],
+   "flowchart": {
+    "title": "Zeros of sin and cos",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "sin x = 0",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "P on the x-axis",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "x = nπ",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cos x = 0 ⇒ P on y-axis ⇒ x = (2n + 1)π/2",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 50
+  },
+  {
+   "title": "Identities; values table; cos(−x)",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3–3.3.1 · p. 51",
+   "content_type": "both",
+   "summary": "1 + tan²x = sec²x and 1 + cot²x = cosec²x. Table of sin, cos, tan at 0, π/6, π/4, π/3, π/2, π, 3π/2, 2π. Q(a, −b) at −x gives cos(−x) = cos x, sin(−x) = −sin x (Fig 3.7).",
+   "key_points": [
+    "Divide cos²x + sin²x = 1 by cos²x: 1 + tan²x = sec²x; by sin²x: 1 + cot²x = cosec²x.",
+    "sin: 0, 1/2, 1/√2, √3/2, 1, 0, −1, 0.",
+    "cos: 1, √3/2, 1/√2, 1/2, 0, −1, 0, 1.",
+    "tan: 0, 1/√3, 1, √3, not defined, 0, not defined, 0.",
+    "cos(−x) = cos x; sin(−x) = −sin x."
+   ],
+   "flowchart": {
+    "title": "cos(−x) and sin(−x)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "P(a, b) at angle x",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Reflect in the x-axis",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Q(a, −b) at angle −x",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cos(−x) = cos x, sin(−x) = −sin x",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table: sin, cos, tan of standard angles",
+     "box_2d": [
+      365,
+      140,
+      575,
+      860
+     ],
+     "model": "maths",
+     "scene": "unit-circle",
+     "description": "Read the values from the point on the unit circle.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.7 Angle −x: Q(a, −b)",
+     "box_2d": [
+      590,
+      465,
+      875,
+      875
+     ],
+     "model": "maths",
+     "scene": "unit-negative",
+     "description": "Reflection of P in the x-axis.",
+     "labels": []
+    }
+   ],
+   "page_no": 51
+  },
+  {
+   "title": "Signs in quadrants; domain and range",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3.1–3.3.2 · p. 52",
+   "content_type": "both",
+   "summary": "−1 ≤ cos x ≤ 1 and −1 ≤ sin x ≤ 1. Signs: I all +; II sin, cosec +; III tan, cot +; IV cos, sec +. Domain of sin and cos is R, range [−1, 1].",
+   "key_points": [
+    "In quadrant I a, b > 0; II a < 0, b > 0; III a, b < 0; IV a > 0, b < 0.",
+    "sin x > 0 for 0 < x < π, < 0 for π < x < 2π.",
+    "cos x > 0 in I and IV, < 0 in II and III.",
+    "Sign table: I all +; II sin, cosec +; III tan, cot +; IV cos, sec +.",
+    "Domain of sin and cos = R; range = [−1, 1]."
+   ],
+   "flowchart": {
+    "title": "Sign of a trig function",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Angle x",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Which quadrant?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "I: all positive",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "II: sin, cosec +",
+      "kind": "end"
+     },
+     {
+      "id": "e",
+      "label": "III: tan, cot +",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "IV: cos, sec +",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "I"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "II"
+     },
+     {
+      "from": "b",
+      "to": "e",
+      "label": "III"
+     },
+     {
+      "from": "b",
+      "to": "f",
+      "label": "IV"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table: signs of the trigonometric functions",
+     "box_2d": [
+      470,
+      125,
+      730,
+      870
+     ],
+     "model": "maths",
+     "scene": "unit-signs",
+     "description": "Move P around the circle to see the signs change.",
+     "labels": []
+    }
+   ],
+   "page_no": 52
+  },
+  {
+   "title": "Domains, ranges and behaviour",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 53",
+   "content_type": "both",
+   "summary": "cosec: x ≠ nπ, range |y| ≥ 1; sec: x ≠ (2n + 1)π/2, range |y| ≥ 1; tan: x ≠ (2n + 1)π/2, range R; cot: x ≠ nπ, range R. Table of how each function increases or decreases in each quadrant.",
+   "key_points": [
+    "cosec x: domain {x ≠ nπ}, range y ≤ −1 or y ≥ 1.",
+    "sec x: domain {x ≠ (2n + 1)π/2}, range y ≤ −1 or y ≥ 1.",
+    "tan x: domain {x ≠ (2n + 1)π/2}, range R; cot x: domain {x ≠ nπ}, range R.",
+    "sin: increases 0 → 1 (I), decreases 1 → 0 (II), 0 → −1 (III), increases −1 → 0 (IV).",
+    "cos: decreases 1 → 0 → −1 (I, II), increases −1 → 0 → 1 (III, IV).",
+    "tan increases in every quadrant: 0 → ∞, −∞ → 0, 0 → ∞, −∞ → 0."
+   ],
+   "flowchart": {
+    "title": "Behaviour of sin x",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "I: 0 → 1",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "II: 1 → 0",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "III: 0 → −1",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "IV: −1 → 0",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Table: behaviour of the six functions in each quadrant",
+     "box_2d": [
+      560,
+      125,
+      782,
+      870
+     ],
+     "model": "maths",
+     "scene": "trig-sin",
+     "description": "Trace each graph from the unit circle.",
+     "labels": []
+    }
+   ],
+   "page_no": 53
+  },
+  {
+   "title": "Graphs of sin, cos, tan, cot",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+   "content_type": "both",
+   "summary": "∞ and −∞ describe behaviour, not numbers. sin and cos repeat after 2π (Fig 3.8, 3.9); tan and cot repeat after π (Fig 3.10, 3.11).",
+   "key_points": [
+    "'tan x increases from 0 to ∞ in (0, π/2)' means it grows without bound as x → π/2.",
+    "Values of sin x, cos x, cosec x, sec x repeat after 2π.",
+    "Graph of sin x: wave between −1 and 1, zeros at nπ (Fig 3.8).",
+    "Graph of cos x: the sine wave shifted by π/2, zeros at (2n + 1)π/2 (Fig 3.9).",
+    "tan x (Fig 3.10) and cot x (Fig 3.11): period π, vertical asymptotes."
+   ],
+   "flowchart": {
+    "title": "Sketching a trig graph",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Use the unit circle",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Values in each quadrant",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Mark zeros and asymptotes",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Repeat with the period",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.8 y = sin x",
+     "box_2d": [
+      360,
+      150,
+      525,
+      825
+     ],
+     "model": "maths",
+     "scene": "trig-sin",
+     "description": "Period 2π, range [−1, 1].",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.9 y = cos x",
+     "box_2d": [
+      505,
+      175,
+      660,
+      830
+     ],
+     "model": "maths",
+     "scene": "trig-cos",
+     "description": "Period 2π, range [−1, 1].",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.10 y = tan x",
+     "box_2d": [
+      645,
+      120,
+      880,
+      495
+     ],
+     "model": "maths",
+     "scene": "trig-tan",
+     "description": "Period π; asymptotes at odd multiples of π/2.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.11 y = cot x",
+     "box_2d": [
+      645,
+      505,
+      880,
+      870
+     ],
+     "model": "maths",
+     "scene": "trig-cot",
+     "description": "Period π; asymptotes at multiples of π.",
+     "labels": []
+    }
+   ],
+   "page_no": 54
+  },
+  {
+   "title": "Graphs of sec, cosec; Example 6",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 55",
+   "content_type": "both",
+   "summary": "tan(π + x) = tan x, so tan and cot repeat after π. Graphs of sec x and cosec x (Fig 3.12, 3.13). Example 6: cos x = −3/5 in quadrant III gives sec x = −5/3, sin x = −4/5, cosec x = −5/4.",
+   "key_points": [
+    "Values of tan and cot repeat after π.",
+    "sec x (Fig 3.12): branches |y| ≥ 1, asymptotes at (2n + 1)π/2.",
+    "cosec x (Fig 3.13): branches |y| ≥ 1, asymptotes at nπ.",
+    "Ex 6: cos x = −3/5 ⇒ sec x = −5/3; sin²x = 16/25; in III sin x = −4/5, cosec x = −5/4."
+   ],
+   "flowchart": {
+    "title": "Example 6",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "cos x = −3/5",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "sin²x = 1 − 9/25 = 16/25",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Quadrant III ⇒ sin x < 0",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "sin x = −4/5, tan x = 4/3",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.12 y = sec x",
+     "box_2d": [
+      155,
+      125,
+      415,
+      495
+     ],
+     "model": "maths",
+     "scene": "trig-sec",
+     "description": "sec x = 1/cos x.",
+     "labels": []
+    },
+    {
+     "caption": "Fig 3.13 y = cosec x",
+     "box_2d": [
+      155,
+      500,
+      415,
+      875
+     ],
+     "model": "maths",
+     "scene": "trig-cosec",
+     "description": "cosec x = 1/sin x.",
+     "labels": []
+    }
+   ],
+   "page_no": 55
+  },
+  {
+   "title": "Examples 6–8",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.3 · p. 56",
+   "content_type": "text",
+   "summary": "Example 6 ends with tan x = 4/3, cot x = 3/4. Example 7: cot x = −5/12 in quadrant II gives tan x = −12/5, sec x = −13/5, cos x = −5/13, sin x = 12/13, cosec x = 13/12. Example 8: sin(31π/3) = √3/2.",
+   "key_points": [
+    "Ex 6: tan x = sin x/cos x = 4/3, cot x = 3/4.",
+    "Ex 7: tan x = −12/5; sec²x = 1 + 144/25 = 169/25; in II sec x = −13/5, cos x = −5/13.",
+    "sin x = tan x cos x = 12/13; cosec x = 13/12.",
+    "Ex 8: sin(31π/3) = sin(10π + π/3) = sin(π/3) = √3/2."
+   ],
+   "flowchart": {
+    "title": "Finding the other five",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Use the given ratio",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Pythagorean identity",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Choose the sign by quadrant",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Take reciprocals",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 56
+  },
+  {
+   "title": "Example 9; Exercise 3.2",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.2 · §3.4 · p. 57",
+   "content_type": "text",
+   "summary": "Example 9: cos(−1710°) = cos 90° = 0. Exercise 3.2 answers. Sum and difference identities begin.",
+   "key_points": [
+    "Ex 9: cos(−1710°) = cos(−1710° + 1800°) = cos 90° = 0.",
+    "Q1: sin = −√3/2, cosec = −2/√3, sec = −2, tan = √3, cot = 1/√3.",
+    "Q2: cos = −4/5, cosec = 5/3, sec = −5/4, tan = −3/4, cot = −4/3.",
+    "Q3: tan = 3/4, sin = −3/5, cos = −4/5, cosec = −5/3, sec = −5/4.",
+    "Q4: cos = 5/13, sin = −12/13, cosec = −13/12, tan = −12/5, cot = −5/12.",
+    "Q5: cot = −12/5, sec = −13/12, cos = −12/13, sin = 5/13, cosec = 13/5.",
+    "Q6: 1/√2. Q7: 2. Q8: √3. Q9: √3/2. Q10: 1."
+   ],
+   "flowchart": {
+    "title": "Large angles",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Add or subtract multiples of 360° (2π)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Reduce to a standard angle",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Read the value",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 57
+  },
+  {
+   "title": "cos(x + y) proof",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 58",
+   "content_type": "both",
+   "summary": "On the unit circle take P₁(cos x, sin x), P₂(cos(x + y), sin(x + y)), P₃(cos(−y), sin(−y)), P₄(1, 0). Triangles P₁OP₃ and P₂OP₄ are congruent, so P₁P₃ = P₂P₄ (Fig 3.14).",
+   "key_points": [
+    "Identity 3: cos(x + y) = cos x cos y − sin x sin y.",
+    "P₁P₃² = (cos x − cos y)² + (sin x + sin y)² = 2 − 2(cos x cos y − sin x sin y).",
+    "P₂P₄² = [1 − cos(x + y)]² + sin²(x + y) = 2 − 2cos(x + y).",
+    "∠P₁OP₃ = ∠P₂OP₄ = x + y, both triangles have two sides of length 1 ⇒ congruent."
+   ],
+   "flowchart": {
+    "title": "Proof of cos(x + y)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Four points on the unit circle",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Congruent triangles",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "P₁P₃ = P₂P₄",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Distance formula on both",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "cos(x + y) = cos x cos y − sin x sin y",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig 3.14 Points P₁–P₄ for the cos(x + y) proof",
+     "box_2d": [
+      278,
+      200,
+      645,
+      785
+     ],
+     "model": "maths",
+     "scene": "sum",
+     "description": "Move x and y: the two chords stay equal.",
+     "labels": []
+    }
+   ],
+   "page_no": 58
+  },
+  {
+   "title": "Identities 4–9",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 59",
+   "content_type": "text",
+   "summary": "Since P₁P₃ = P₂P₄, cos(x + y) follows. Replacing y by −y gives cos(x − y). Then cos(π/2 − x) = sin x, sin(π/2 − x) = cos x, and sin(x ± y).",
+   "key_points": [
+    "cos(x − y) = cos x cos y + sin x sin y (Identity 4).",
+    "cos(π/2 − x) = sin x; sin(π/2 − x) = cos x (5, 6).",
+    "sin(x + y) = sin x cos y + cos x sin y (7).",
+    "sin(x − y) = sin x cos y − cos x sin y (8).",
+    "cos(π/2 + x) = −sin x, sin(π/2 + x) = cos x; cos(π − x) = −cos x, sin(π − x) = sin x."
+   ],
+   "flowchart": {
+    "title": "Deriving sin(x + y)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "sin(x + y) = cos(π/2 − (x + y))",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "= cos((π/2 − x) − y)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Use Identity 4",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "= sin x cos y + cos x sin y",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 59
+  },
+  {
+   "title": "Allied angles; tan(x ± y)",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 60",
+   "content_type": "text",
+   "summary": "cos(π + x) = −cos x, sin(π + x) = −sin x, cos(2π − x) = cos x, sin(2π − x) = −sin x. tan(x + y) = (tan x + tan y)/(1 − tan x tan y); tan(x − y) = (tan x − tan y)/(1 + tan x tan y).",
+   "key_points": [
+    "cos(π + x) = −cos x; sin(π + x) = −sin x.",
+    "cos(2π − x) = cos x; sin(2π − x) = −sin x.",
+    "tan(x + y) = (tan x + tan y)/(1 − tan x tan y), divide sin(x + y)/cos(x + y) by cos x cos y.",
+    "tan(x − y) = (tan x − tan y)/(1 + tan x tan y).",
+    "cot(x + y) = (cot x cot y − 1)/(cot y + cot x) if x, y, x + y are not multiples of π."
+   ],
+   "flowchart": {
+    "title": "tan(x + y)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "sin(x + y)/cos(x + y)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Expand both",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Divide by cos x cos y",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "(tan x + tan y)/(1 − tan x tan y)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 60
+  },
+  {
+   "title": "cot(x ± y); double angles",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 61",
+   "content_type": "text",
+   "summary": "cot(x − y) = (cot x cot y + 1)/(cot y − cot x). cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x = (1 − tan²x)/(1 + tan²x). sin 2x = 2 sin x cos x = 2tan x/(1 + tan²x).",
+   "key_points": [
+    "cot(x + y) = (cot x cot y − 1)/(cot y + cot x).",
+    "cot(x − y) = (cot x cot y + 1)/(cot y − cot x).",
+    "cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x.",
+    "cos 2x = (1 − tan²x)/(1 + tan²x).",
+    "sin 2x = 2 sin x cos x = 2 tan x/(1 + tan²x)."
+   ],
+   "flowchart": {
+    "title": "Double angle",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Put y = x in cos(x + y)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "cos 2x = cos²x − sin²x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Use sin² + cos² = 1",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "2cos²x − 1 or 1 − 2sin²x",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 61
+  },
+  {
+   "title": "tan 2x; triple angles",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 62",
+   "content_type": "text",
+   "summary": "tan 2x = 2tan x/(1 − tan²x). sin 3x = 3 sin x − 4 sin³x, cos 3x = 4 cos³x − 3 cos x, derived from 3x = 2x + x.",
+   "key_points": [
+    "tan 2x = 2 tan x/(1 − tan²x).",
+    "sin 3x = sin(2x + x) = 3 sin x − 4 sin³x (Identity 17).",
+    "cos 3x = cos(2x + x) = 4 cos³x − 3 cos x (Identity 18).",
+    "tan 3x = (3 tan x − tan³x)/(1 − 3 tan²x) (Identity 19)."
+   ],
+   "flowchart": {
+    "title": "sin 3x",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "sin(2x + x)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "sin 2x cos x + cos 2x sin x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "2 sin x cos²x + (1 − 2sin²x) sin x",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "3 sin x − 4 sin³x",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 62
+  },
+  {
+   "title": "Sum-to-product formulas",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 63",
+   "content_type": "text",
+   "summary": "tan 3x completed. Adding and subtracting the expansions of cos(x ± y) and sin(x ± y) gives cos x + cos y = 2cos((x + y)/2)cos((x − y)/2) and three similar formulas.",
+   "key_points": [
+    "cos x + cos y = 2 cos((x + y)/2) cos((x − y)/2).",
+    "cos x − cos y = −2 sin((x + y)/2) sin((x − y)/2).",
+    "sin x + sin y = 2 sin((x + y)/2) cos((x − y)/2).",
+    "sin x − sin y = 2 cos((x + y)/2) sin((x − y)/2).",
+    "Derived by putting x + y = θ, x − y = φ in the sums and differences."
+   ],
+   "flowchart": {
+    "title": "Sum to product",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "cos(x + y) + cos(x − y) = 2cos x cos y",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Put x + y = θ, x − y = φ",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "x = (θ + φ)/2, y = (θ − φ)/2",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cos θ + cos φ = 2cos((θ+φ)/2)cos((θ−φ)/2)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 63
+  },
+  {
+   "title": "Product formulas; Examples 10–12",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 64",
+   "content_type": "text",
+   "summary": "2cos x cos y = cos(x + y) + cos(x − y), etc. Example 10: 3 sin(π/6) sec(π/3) − 4 sin(5π/6) cot(π/4) = 1. Example 11: sin 15° = (√3 − 1)/(2√2).",
+   "key_points": [
+    "2 cos x cos y = cos(x + y) + cos(x − y).",
+    "−2 sin x sin y = cos(x + y) − cos(x − y).",
+    "2 sin x cos y = sin(x + y) + sin(x − y); 2 cos x sin y = sin(x + y) − sin(x − y).",
+    "Ex 10: 3 × ½ × 2 − 4 × ½ × 1 = 3 − 2 = 1.",
+    "Ex 11: sin 15° = sin(45° − 30°) = (√3 − 1)/(2√2)."
+   ],
+   "flowchart": {
+    "title": "Example 11",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "15° = 45° − 30°",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "sin(A − B) formula",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "(1/√2)(√3/2) − (1/√2)(1/2)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "(√3 − 1)/(2√2)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 64
+  },
+  {
+   "title": "Examples 12–15",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 65",
+   "content_type": "text",
+   "summary": "Example 12: tan(13π/12) = 2 − √3. Example 13: sin(x + y)/sin(x − y) = (tan x + tan y)/(tan x − tan y). Example 14: tan 3x tan 2x tan x = tan 3x − tan 2x − tan x.",
+   "key_points": [
+    "Ex 12: tan(13π/12) = tan(π + π/12) = tan(π/4 − π/6) = (√3 − 1)/(√3 + 1) = 2 − √3.",
+    "Ex 13: expand sin(x ± y) and divide by cos x cos y.",
+    "Ex 14: tan 3x = tan(2x + x) ⇒ tan 3x − tan 3x tan 2x tan x = tan 2x + tan x.",
+    "Ex 15: cos(π/4 + x) + cos(π/4 − x) = √2 cos x (use sum-to-product)."
+   ],
+   "flowchart": {
+    "title": "Example 14",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "3x = 2x + x",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "tan 3x = (tan 2x + tan x)/(1 − tan 2x tan x)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Cross-multiply",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Rearrange",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 65
+  },
+  {
+   "title": "Examples 15–17",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 66",
+   "content_type": "text",
+   "summary": "Example 15: = 2cos(π/4)cos x = √2 cos x. Example 16: (cos 7x + cos 5x)/(sin 7x − sin 5x) = cot x. Example 17: (sin 5x − 2 sin 3x + sin x)/(cos 5x − cos x) = tan x.",
+   "key_points": [
+    "Ex 15: 2 cos(π/4) cos x = 2 × (1/√2) cos x = √2 cos x.",
+    "Ex 16: (2cos 6x cos x)/(2cos 6x sin x) = cot x.",
+    "Ex 17: numerator = 2 sin 3x cos 2x − 2 sin 3x = −2 sin 3x (1 − cos 2x) = −2 sin 3x · 2sin²x.",
+    "Denominator = −2 sin 3x sin 2x ⇒ ratio = 2sin²x/(2 sin x cos x) = tan x."
+   ],
+   "flowchart": {
+    "title": "Example 16",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Sum-to-product on top",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Difference-to-product below",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Cancel 2 cos 6x",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cot x",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 66
+  },
+  {
+   "title": "Exercise 3.3",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.3 · p. 67",
+   "content_type": "text",
+   "summary": "Exercise 3.3: prove the identities. Q1–4 are numerical checks, Q5 gives sin 75° and tan 15°, Q6–21 use the sum/difference and sum-to-product formulas.",
+   "key_points": [
+    "Q1: ¼ + ¼ − 1 = −½. Q2: 2(¼) + 4(¼) = 3/2. Q3: 3 + 2 + 1 = 6. Q4: 1 + 1 + 8 = 10.",
+    "Q5: sin 75° = (√6 + √2)/4 = (√3 + 1)/(2√2); tan 15° = 2 − √3.",
+    "Q6: cos(A)cos(B) − sin(A)sin(B) = cos(A + B) with A = π/4 − x, B = π/4 − y ⇒ cos(π/2 − (x + y)) = sin(x + y).",
+    "Q7: tan(π/4 ± x) = (1 ± tan x)/(1 ∓ tan x). Q10: cos((n + 2)x − (n + 1)x) = cos x.",
+    "Q12, 13: use a² − b² = (a + b)(a − b) with sum-to-product.",
+    "Q14–21: sum-to-product, e.g. Q17 (sin 5x + sin 3x)/(cos 5x + cos 3x) = tan 4x."
+   ],
+   "flowchart": {
+    "title": "Proving an identity",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Start from the harder side",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Apply sum/difference or sum-to-product",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Simplify",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Reach the other side",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 67
+  },
+  {
+   "title": "Exercise 3.3 Q22–25; Example 18",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Exercise 3.3 · Miscellaneous · p. 68",
+   "content_type": "text",
+   "summary": "Q22–25 use cot 3x = cot(2x + x) and double angles. Example 18: sin x = 3/5, cos y = −12/13, both in quadrant II ⇒ sin(x + y) = −56/65.",
+   "key_points": [
+    "Q22: cot 3x = cot(2x + x) ⇒ cot x cot 2x − cot 2x cot 3x − cot 3x cot x = 1.",
+    "Q23: tan 4x = 2tan 2x/(1 − tan²2x) with tan 2x = 2tan x/(1 − tan²x).",
+    "Q24: cos 4x = 1 − 2sin²2x = 1 − 8 sin²x cos²x. Q25: cos 6x = 2cos²3x − 1 with cos 3x = 4cos³x − 3cos x.",
+    "Ex 18: cos x = −4/5 (II), sin y = 5/13 (II).",
+    "sin(x + y) = (3/5)(−12/13) + (−4/5)(5/13) = −36/65 − 20/65 = −56/65."
+   ],
+   "flowchart": {
+    "title": "Example 18",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "cos x = −4/5",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "sin y = 5/13",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "sin(x + y) = sin x cos y + cos x sin y",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "= −56/65",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 68
+  },
+  {
+   "title": "Examples 19–20",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous Examples · p. 69",
+   "content_type": "text",
+   "summary": "Example 19 proves cos 2x cos(x/2) − cos 3x cos(9x/2) = sin 5x sin(5x/2) using product-to-sum. Example 20 finds tan(π/8) from tan 2x.",
+   "key_points": [
+    "Ex 19: ½[2cos 2x cos(x/2) − 2cos(9x/2)cos 3x] = ½[cos(5x/2) + cos(3x/2) − cos(15x/2) − cos(3x/2)].",
+    "= ½[cos(5x/2) − cos(15x/2)] = sin 5x sin(5x/2).",
+    "Ex 20: put x = π/8, 2x = π/4; tan(π/4) = 2y/(1 − y²) with y = tan(π/8).",
+    "y² + 2y − 1 = 0 ⇒ y = −1 ± √2."
+   ],
+   "flowchart": {
+    "title": "Example 20",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "tan 2x = 2tan x/(1 − tan²x)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "x = π/8: 1 = 2y/(1 − y²)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "y² + 2y − 1 = 0",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "y = √2 − 1 (positive)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 69
+  },
+  {
+   "title": "Examples 20–21",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous Examples · p. 70",
+   "content_type": "text",
+   "summary": "tan(π/8) = √2 − 1 since π/8 is in quadrant I. Example 21: tan x = 3/4 with π < x < 3π/2: find sin, cos, tan of x/2.",
+   "key_points": [
+    "Ex 20: tan(π/8) = √2 − 1.",
+    "Ex 21: π < x < 3π/2 ⇒ cos x < 0, and π/2 < x/2 < 3π/4 ⇒ sin(x/2) > 0, cos(x/2) < 0.",
+    "sec²x = 1 + 9/16 = 25/16 ⇒ cos x = −4/5.",
+    "2sin²(x/2) = 1 − cos x = 9/5 ⇒ sin(x/2) = 3/√10.",
+    "2cos²(x/2) = 1 + cos x = 1/5 ⇒ cos(x/2) = −1/√10."
+   ],
+   "flowchart": {
+    "title": "Half angles",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Find cos x with its sign",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "2sin²(x/2) = 1 − cos x",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "2cos²(x/2) = 1 + cos x",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Choose signs from the quadrant of x/2",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 70
+  },
+  {
+   "title": "Examples 21–22; Miscellaneous Exercise",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous · p. 71",
+   "content_type": "text",
+   "summary": "Example 21: tan(x/2) = −3. Example 22: cos²x + cos²(x + π/3) + cos²(x − π/3) = 3/2. Miscellaneous exercise Q1–3.",
+   "key_points": [
+    "Ex 21: tan(x/2) = (3/√10)/(−1/√10) = −3.",
+    "Ex 22: use cos²A = (1 + cos 2A)/2 and cos(2x + 2π/3) + cos(2x − 2π/3) = 2cos 2x cos(2π/3) = −cos 2x.",
+    "LHS = ½[3 + cos 2x − cos 2x] = 3/2.",
+    "Misc Q1: 2cos(π/13)cos(9π/13) = cos(10π/13) + cos(8π/13) = −cos(3π/13) − cos(5π/13) ⇒ sum 0.",
+    "Misc Q2: = cos(3x − x) − cos 2x = 0.",
+    "Misc Q3: (cos x + cos y)² + (sin x − sin y)² = 2 + 2cos(x + y) = 4cos²((x + y)/2)."
+   ],
+   "flowchart": {
+    "title": "Example 22",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "cos²A = (1 + cos 2A)/2",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Add the three terms",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Pair the shifted cosines",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Result 3/2",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 71
+  },
+  {
+   "title": "Miscellaneous Exercise Q4–10; Summary",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous · Summary · p. 72",
+   "content_type": "text",
+   "summary": "Answers to the miscellaneous exercise, then the chapter summary: l = rθ, conversions and the basic identities.",
+   "key_points": [
+    "Q4: 2 − 2cos(x − y) = 4 sin²((x − y)/2). Q5: (sin x + sin 7x) + (sin 3x + sin 5x) = 2sin 4x(cos 3x + cos x) = 4cos x cos 2x sin 4x.",
+    "Q6: numerator 2sin 6x(cos x + cos 3x), denominator 2cos 6x(cos x + cos 3x) ⇒ tan 6x. Q7: use sum-to-product twice.",
+    "Q8: tan x = −4/3 (II): sin(x/2) = 2/√5, cos(x/2) = 1/√5, tan(x/2) = 2.",
+    "Q9: cos x = −1/3 (III): sin(x/2) = √6/3, cos(x/2) = −√3/3, tan(x/2) = −√2.",
+    "Q10: sin x = 1/4 (II): sin(x/2) = √(8 + 2√15)/4, cos(x/2) = √(8 − 2√15)/4, tan(x/2) = 4 + √15.",
+    "Summary: l = rθ; radian = (π/180) × degree; cos²x + sin²x = 1; 1 + tan²x = sec²x; 1 + cot²x = cosec²x."
+   ],
+   "flowchart": {
+    "title": "Misc Q8",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "tan x = −4/3, x in II ⇒ cos x = −3/5",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "x/2 in quadrant I",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "sin(x/2) = √((1 + 3/5)/2) = 2/√5",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "cos(x/2) = 1/√5, tan(x/2) = 2",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 72
+  },
+  {
+   "title": "Summary of identities",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Summary · p. 73",
+   "content_type": "text",
+   "summary": "Allied-angle results, tan(x ± y), cot(x ± y), and the double-angle formulas.",
+   "key_points": [
+    "sin(π/2 − x) = cos x; sin(x ± y) = sin x cos y ± cos x sin y.",
+    "cos(π/2 + x) = −sin x, sin(π/2 + x) = cos x; cos(π ± x) = −cos x; sin(π − x) = sin x, sin(π + x) = −sin x.",
+    "tan(x ± y) = (tan x ± tan y)/(1 ∓ tan x tan y).",
+    "cot(x ± y) = (cot x cot y ∓ 1)/(cot y ± cot x).",
+    "cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x = (1 − tan²x)/(1 + tan²x); sin 2x = 2sin x cos x; tan 2x = 2tan x/(1 − tan²x).",
+    "sin 3x = 3 sin x − 4 sin³x; cos 3x = 4cos³x − 3cos x."
+   ],
+   "flowchart": {
+    "title": "Identity families",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Pythagorean",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Allied angles",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Sum and difference",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Double and triple angles",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 73
+  },
+  {
+   "title": "Summary; historical note",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Summary · Historical Note · p. 74",
+   "content_type": "text",
+   "summary": "tan 3x and the sum-to-product and product-to-sum formulas. Trigonometry began in India: Aryabhata (476), Brahmagupta (598), Bhaskara I (600), Bhaskara II (1114). The sine function was the main contribution of the Siddhantas.",
+   "key_points": [
+    "tan 3x = (3tan x − tan³x)/(1 − 3tan²x).",
+    "cos x ± cos y, sin x ± sin y as products; 2cos x cos y, −2sin x sin y, 2sin x cos y, 2cos x sin y as sums.",
+    "Indian mathematicians first developed trigonometry; it travelled to the Middle East and Europe.",
+    "Bhaskara I (about 600) gave sine values for angles above 90°; Yuktibhasa (16th century) proves sin(A + B).",
+    "Bhaskara II gave exact sines and cosines of 18°, 36°, 54°, 72°."
+   ],
+   "flowchart": {
+    "title": "History",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Aryabhata 476",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Brahmagupta 598",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Bhaskara I 600",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Bhaskara II 1114",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "To the Middle East and Europe",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 74
+  },
+  {
+   "title": "Historical note (contd.)",
+   "subject": "Mathematics",
+   "chapter": "Chapter 3 Trigonometric Functions · Historical Note · p. 75",
+   "content_type": "text",
+   "summary": "Sir John Herschel (1813) suggested sin⁻¹x for arc sin x. Thales measured a pyramid's height using shadows: H/S = h/s = tan(sun's altitude).",
+   "key_points": [
+    "sin⁻¹x, cos⁻¹x notation: Sir John F. W. Herschel, 1813.",
+    "Thales (about 600 BC) is associated with height and distance problems.",
+    "Height of a pyramid: H/S = h/s = tan(sun's altitude), comparing with a staff (gnomon).",
+    "Similar-triangle height problems also appear in ancient Indian works."
+   ],
+   "flowchart": {
+    "title": "Thales' method",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Measure the pyramid's shadow S",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Measure a staff h and its shadow s",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "H/S = h/s",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "H = S h / s",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 75
+  }
+ ],
+ "fingerprint": {
+  "sha": "f56f55f3bce8c81fdc5aff851e7f3b518c2a926f6165bab071b256ab3096a37e",
+  "text": "mathematician knows solve problem solve milne introduction word trigonometry derived from greek words trigon metron means measuring sides triangle subject originally developed solve geometric problems involving triangles studied captains navigation surveyor lands engineers others currently trigonometry used many areas such science seismology designing electric circuits describing state atom predicting heights tides ocean analysing musical tone many other areas earlier classes have studied trigonometric ratios acute angles ratio sides right angled triangle have also studied trigonometric identities application trigonometric ratios solving problems related heights distances this chapter will generalise concept trigonometric ratios trigonometric functions study their properties angles angle measure rotation given about initial point original chapter trigonometric functions arya bhatt vertex reprint mathema tics called initial side final position after rotation called terminal side angle point rotation called vertex direction rotation anticlockwise angle said positive direction rotation clockwise then angle negative measure angle amount rotation performed terminal side from initial side there several units measuring angles definition angle suggests unit complete revolution from position initial side indicated this often convenient large angles example that rapidly spinning wheel making angle revolution second shall describe other units measurement angle which most commonly used degree measure radian measure degree measure rotation from initial side terminal side revolution angle said have measure degree written degree divided into minutes minute divided into seconds sixtieth degree called minute written sixtieth minute called second written thus some angles whose measures shown reprint trigonometric functions radian measure there another unit measurement angle called radian measure angle subtended centre length unit unit circle circle radius unit said have measure radian initial side terminal side figures show angles whose measures radian radian radian radian know that circumferen circle radius unit thus complete revolution initial side subtends angle radian more generally circle radius length will subtend angle radian well known that equal arcs circle subtend equal angle centre since circle radius length subtends angle whose measure radian length will subtend angle whose measure radian thus circle radius length subtends angle radian centre have reprint"
+ }
+}

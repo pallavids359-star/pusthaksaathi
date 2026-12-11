@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p28",
+ "name": "Trigonometric Functions p.70",
+ "fingerprint": {
+  "sha": "dd20812bd2b13950cf7caca6c972ef6527ac31c27a9e5e62e9d739b684547ae8",
+  "dhash": "00000000000000000000000008a44108098000000cad63510cad49d10001da000a3949150f290b170cc12e000c454e020c0540000d7564600d3665c10c0452d30c045b5a0d0448580c06a5e80c068ca80d056c0008066b00080667120c19a7540c30a9140d81a8000841cc800901cc8000000000000004000000000000000c80",
+  "aspect": 0.452
+ },
+ "image": "math11-ch3-trigonometry-p28.jpg",
+ "result": {
+  "title": "Examples 20–21",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · Miscellaneous Examples · p. 70",
+  "content_type": "text",
+  "summary": "tan(π/8) = √2 − 1 since π/8 is in quadrant I. Example 21: tan x = 3/4 with π < x < 3π/2: find sin, cos, tan of x/2.",
+  "key_points": [
+   "Ex 20: tan(π/8) = √2 − 1.",
+   "Ex 21: π < x < 3π/2 ⇒ cos x < 0, and π/2 < x/2 < 3π/4 ⇒ sin(x/2) > 0, cos(x/2) < 0.",
+   "sec²x = 1 + 9/16 = 25/16 ⇒ cos x = −4/5.",
+   "2sin²(x/2) = 1 − cos x = 9/5 ⇒ sin(x/2) = 3/√10.",
+   "2cos²(x/2) = 1 + cos x = 1/5 ⇒ cos(x/2) = −1/√10."
+  ],
+  "flowchart": {
+   "title": "Half angles",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Find cos x with its sign",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "2sin²(x/2) = 1 − cos x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "2cos²(x/2) = 1 + cos x",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Choose signs from the quadrant of x/2",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 70
+ }
+}

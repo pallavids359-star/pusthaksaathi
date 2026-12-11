@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p08-fig5",
+ "name": "Fig. 5.6(c) Toroid",
+ "fingerprint": {
+  "sha": "dc5df96538659cd11bd3d96dfa9dbf3442feac71fdadf8659915ba3f70da2700",
+  "dhash": "00633220019e899003726c600b816f3416011dca2ce9b5705a270cf274b871c9ec611fb46bcc0354559005bad12002aed30000c7834004d78b401257934018d7d1000cc3d1a01faa5c90e312cb679ec6a631bcadd5dda2495b219e302cf944650b26798805c31e3002e5900801e6c21000313880001c2200000dc00000018800",
+  "aspect": 0.837
+ },
+ "image": "phy12-ch5-magnetism-p08-fig5.jpg",
+ "result": {
+  "title": "Fig. 5.6(c) Toroid",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.3 · Example 5.3 · p. 143",
+  "content_type": "diagram",
+  "summary": "Right: B is completely confined within the toroid.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.6(c) Toroid",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "wrong-c",
+    "description": "Right: B is completely confined within the toroid.",
+    "labels": []
+   }
+  ]
+ }
+}

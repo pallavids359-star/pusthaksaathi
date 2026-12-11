@@ -1,0 +1,83 @@
+{
+ "id": "phy11-ch6-rotation-p11",
+ "name": "Systems of Particles and Rotational Motion p.102",
+ "fingerprint": {
+  "sha": "32b7dc6c876672be157e6f5214e0c62557f621d0a7d046abb2dac00702b3b6bc",
+  "dhash": "a4b672b0aaa4f2d51afce9000d18d22cb288c48569b6ca94d1c6d124e0cae696a9566998da92e321f71ad96cd534db9ac52ac6864b8cce444a3477430a70e5175861e31353336b76c3696aacc9e86d11c0c0e575c361e95ac9616686f0300cc06021ecd460a0608d5882ee433948ea447970e0c00000000009500000000d0000",
+  "aspect": 0.658
+ },
+ "image": "phy11-ch6-rotation-p11.jpg",
+ "result": {
+  "title": "Definition of the vector product",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5 · p. 102",
+  "content_type": "both",
+  "summary": "c = a × b has magnitude ab sin θ, is perpendicular to the plane of a and b, and points by the right-handed screw (or right-hand) rule. It is not commutative: a × b = −b × a.",
+  "key_points": [
+   "|c| = ab sin θ, θ the smaller angle (< 180°) between a and b.",
+   "c is perpendicular to the plane containing a and b.",
+   "Right-handed screw: turn from a to b, the tip advances along c (Fig. 6.15a); right hand: curl fingers a → b, thumb along c (Fig. 6.15b).",
+   "a · b = b · a, but a × b = −b × a.",
+   "Under reflection a → −a, b → −b, but a × b does not change sign.",
+   "Distributive: a × (b + c) = a × b + a × c; a × a = 0."
+  ],
+  "flowchart": {
+   "title": "Direction of a × b",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Place a and b tail to tail",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Curl right-hand fingers from a to b (smaller angle)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Thumb points along c",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Magnitude ab sin θ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.15 Right-handed screw and right-hand rules",
+    "box_2d": [
+     545,
+     160,
+     775,
+     475
+    ],
+    "model": "rotation",
+    "scene": "cross",
+    "description": "(a) screw advancing along c = a × b; (b) right hand with fingers curled from a to b.",
+    "labels": []
+   }
+  ],
+  "page_no": 102
+ }
+}

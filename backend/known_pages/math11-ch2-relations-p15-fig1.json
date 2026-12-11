@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p15-fig1",
+ "name": "Fig 2.16 f(x) = x + 10",
+ "fingerprint": {
+  "sha": "394837dae9c8d226fb0a8670332efcbefed2c98c7b8b5e857fca705b31c80772",
+  "dhash": "0000500000005a00000058000000580000005a000000592000005a000000580000009ac400017ae40002d90000099ac064163a00002c9a0064995a03646018009bc85a0b9b905a0bce001a023c80588019005a0200005a0008005a0000005800000058000005500000001a0000169564001d1564000000000002cb200002e520",
+  "aspect": 0.757
+ },
+ "image": "math11-ch2-relations-p15-fig1.jpg",
+ "result": {
+  "title": "Fig 2.16 f(x) = x + 10",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Exercise 2.3 · Miscellaneous · p. 38",
+  "content_type": "diagram",
+  "summary": "A linear function through (−10, 0) and (0, 10).",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.16 f(x) = x + 10",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-linear",
+    "description": "A linear function through (−10, 0) and (0, 10).",
+    "labels": []
+   }
+  ]
+ }
+}

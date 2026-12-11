@@ -1,0 +1,106 @@
+{
+ "id": "phy11-ch6-rotation-p29",
+ "name": "Systems of Particles and Rotational Motion p.120",
+ "fingerprint": {
+  "sha": "4615fea6fb2b63a81ee8ae7c3bf709ca985cdc96933d22088415dae97e98fc42",
+  "dhash": "988cc4208a94c300a91414e0854c0d20ec000e60c6100680c1340b30210803209d000030c9900370e800a300d3a8e300c0034b03c48c3224c4d86834c274e08091fa79c0c256f391a698e1313038ed494ac26d215b4864241d127d044c2a6a927132611072827d406d2639116602621956ca6c990000800000002000000d0000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p29.jpg",
+ "result": {
+  "title": "τ = Iα; Example 6.12 flywheel",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.11 · Example 6.12 · p. 120",
+  "content_type": "both",
+  "summary": "Equating the rate of work τω to the rate of increase of kinetic energy Iωα gives τ = Iα — Newton's second law for rotation. Example 6.12: a 25 N pull on a cord round a 20 kg, 0.20 m flywheel.",
+  "key_points": [
+   "d(½Iω²)/dt = Iωα (I constant); τω = Iωα → τ = Iα (Eq. 6.41).",
+   "Angular acceleration ∝ torque, ∝ 1/(moment of inertia).",
+   "Ex 6.12 (a): τ = FR = 25 × 0.20 = 5.0 N m; I = MR²/2 = 0.4 kg m²; α = 12.5 rad/s².",
+   "(b) Work done unwinding 2 m: 25 N × 2 m = 50 J.",
+   "(c) θ = 2/0.2 = 10 rad; ω² = 2αθ = 250 (rad/s)²; KE = ½ × 0.4 × 250 = 50 J.",
+   "(d) Work done = kinetic energy gained: no energy lost to friction."
+  ],
+  "flowchart": {
+   "title": "Example 6.12",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "τ = FR = 5.0 N m",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "I = MR²/2 = 0.4 kg m²",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "α = τ/I = 12.5 rad/s²",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "θ = 10 rad, ω² = 250",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "KE = 50 J = work done",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.31 Flywheel pulled by a cord",
+    "box_2d": [
+     150,
+     635,
+     390,
+     830
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "M = 20 kg, R = 20 cm, steady pull F = 25 N.",
+    "labels": []
+   },
+   {
+    "caption": "Example 6.12",
+    "box_2d": [
+     622,
+     165,
+     868,
+     512
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "Angular acceleration, work done, kinetic energy.",
+    "labels": []
+   }
+  ],
+  "page_no": 120
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "chem12-unit8-carbonyl-p13",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.239",
+ "fingerprint": {
+  "sha": "58f7832b0a6afcabb1e8b8b077cbcb2d7c0d85925a2f46b5b274e631146834b5",
+  "dhash": "007954b2066938020664dc700408200106656834062518d203c002d522e8ca2461e6acc6b0d2b45a9003b53801e2a59001dad34700cbc60600776e6800dd3d180018793800d0cc0900c6164e00e94d130069c5bb01f1e61b0390d8d307e492240e66de4608793ae601619a2300732583001937510001a2590000000000068000",
+  "aspect": 0.665
+ },
+ "image": "chem12-unit8-carbonyl-p13.jpg",
+ "result": {
+  "title": "Wolff–Kishner reduction and oxidation; Tollens' and Fehling's tests",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+  "content_type": "both",
+  "summary": "Clemmensen and Wolff–Kishner reductions turn >C=O into >CH₂. Aldehydes are easily oxidised to acids, even by Tollens' and Fehling's reagents; ketones need vigorous conditions and break C–C bonds.",
+  "key_points": [
+   "Clemmensen: >C=O + Zn–Hg/HCl → >CH₂ + H₂O. Wolff–Kishner: NH₂NH₂ (→ hydrazone), then KOH/ethylene glycol, heat → >CH₂ + N₂.",
+   "Aldehydes → carboxylic acids with HNO₃, KMnO₄, K₂Cr₂O₇, and also with mild agents (Tollens', Fehling's).",
+   "Ketones oxidise only vigorously, with C–C cleavage → mixture of acids with fewer carbons.",
+   "Tollens' test: warm with ammoniacal AgNO₃ → bright silver mirror; RCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → RCOO⁻ + 2Ag + 2H₂O + 4NH₃.",
+   "Fehling's test: A = aqueous CuSO₄, B = alkaline sodium potassium tartrate (Rochelle salt); aldehyde gives a red-brown Cu₂O precipitate.",
+   "RCHO + 2Cu²⁺ + 5OH⁻ → RCOO⁻ + Cu₂O + 3H₂O. Aromatic aldehydes do not respond to Fehling's test."
+  ],
+  "flowchart": {
+   "title": "Aldehyde or ketone?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Unknown carbonyl compound",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Silver mirror with Tollens'?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Aldehyde",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Ketone",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "Red ppt with Fehling's?",
+     "kind": "decision"
+    },
+    {
+     "id": "f",
+     "label": "Aliphatic aldehyde",
+     "kind": "end"
+    },
+    {
+     "id": "g",
+     "label": "Aromatic aldehyde",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": "Yes"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Clemmensen reduction",
+    "box_2d": [
+     142,
+     250,
+     190,
+     795
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-clemmensen",
+    "description": ">C=O + Zn–Hg/HCl → >CH₂.",
+    "labels": []
+   },
+   {
+    "caption": "Wolff–Kishner reduction",
+    "box_2d": [
+     207,
+     250,
+     263,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-wolff-kishner",
+    "description": ">C=O → hydrazone → >CH₂ + N₂.",
+    "labels": []
+   },
+   {
+    "caption": "Oxidation of an aldehyde",
+    "box_2d": [
+     367,
+     460,
+     404,
+     700
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-oxid-aldehyde",
+    "description": "R–CHO + [O] → R–COOH.",
+    "labels": []
+   },
+   {
+    "caption": "Oxidation of a ketone by C–C cleavage",
+    "box_2d": [
+     470,
+     330,
+     565,
+     870
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-oxid-ketone",
+    "description": "R–CH₂–CO–CH₂–R′ cleaves on either side of C=O.",
+    "labels": []
+   },
+   {
+    "caption": "Tollens' test",
+    "box_2d": [
+     835,
+     280,
+     875,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "tests-tollens",
+    "description": "Silver mirror from aldehydes.",
+    "labels": []
+   },
+   {
+    "caption": "Fehling's test",
+    "box_2d": [
+     692,
+     285,
+     715,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "tests-fehling",
+    "description": "Red-brown Cu₂O from aliphatic aldehydes.",
+    "labels": []
+   }
+  ],
+  "page_no": 239
+ }
+}

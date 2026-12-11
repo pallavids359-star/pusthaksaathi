@@ -1,0 +1,95 @@
+{
+ "id": "math11-ch3-trigonometry-p09",
+ "name": "Trigonometric Functions p.51",
+ "fingerprint": {
+  "sha": "629c852306bdba6b5bfb6b59c95dbd5ad373597226a5563fd3107ec7046ddb20",
+  "dhash": "00000005000000000000000000006040000068c02d920000a0d840008723108007230000e5b2b0a03966b56024b686e02b928a80ac964c80ada64880af3e6180acb2cc808fd70e004f124c806770180064a03a204b90ce002d569ca09cd49c903180ce0046057a0046101800531030001012100000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p09.jpg",
+ "result": {
+  "title": "Identities; values table; cos(−x)",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3–3.3.1 · p. 51",
+  "content_type": "both",
+  "summary": "1 + tan²x = sec²x and 1 + cot²x = cosec²x. Table of sin, cos, tan at 0, π/6, π/4, π/3, π/2, π, 3π/2, 2π. Q(a, −b) at −x gives cos(−x) = cos x, sin(−x) = −sin x (Fig 3.7).",
+  "key_points": [
+   "Divide cos²x + sin²x = 1 by cos²x: 1 + tan²x = sec²x; by sin²x: 1 + cot²x = cosec²x.",
+   "sin: 0, 1/2, 1/√2, √3/2, 1, 0, −1, 0.",
+   "cos: 1, √3/2, 1/√2, 1/2, 0, −1, 0, 1.",
+   "tan: 0, 1/√3, 1, √3, not defined, 0, not defined, 0.",
+   "cos(−x) = cos x; sin(−x) = −sin x."
+  ],
+  "flowchart": {
+   "title": "cos(−x) and sin(−x)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "P(a, b) at angle x",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Reflect in the x-axis",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Q(a, −b) at angle −x",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "cos(−x) = cos x, sin(−x) = −sin x",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table: sin, cos, tan of standard angles",
+    "box_2d": [
+     365,
+     140,
+     575,
+     860
+    ],
+    "model": "maths",
+    "scene": "unit-circle",
+    "description": "Read the values from the point on the unit circle.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.7 Angle −x: Q(a, −b)",
+    "box_2d": [
+     590,
+     465,
+     875,
+     875
+    ],
+    "model": "maths",
+    "scene": "unit-negative",
+    "description": "Reflection of P in the x-axis.",
+    "labels": []
+   }
+  ],
+  "page_no": 51
+ }
+}

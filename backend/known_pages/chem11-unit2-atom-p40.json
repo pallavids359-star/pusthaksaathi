@@ -1,0 +1,80 @@
+{
+ "id": "chem11-unit2-atom-p40",
+ "name": "Structure of Atom p.68",
+ "fingerprint": {
+  "sha": "0e2e577bf1aac391545166bdbcaed0af66bc9c755943fd98d639c8ecb7d9f4b0",
+  "dhash": "01501083000603fd86590dbb8a1b15b288a623dec622c25c525ada969951567288926f2f9282ddac8404acbaa1a4e1d19517d78d894b56adacab3aded4b0ea7ccc24c649814f9219d02e57ab90f9966c998c9cac9486b53bc41516f1f943316ea54599c626ae9346288b4aae000001dd00040000000000000006800000068000",
+  "aspect": 0.568
+ },
+ "image": "chem11-unit2-atom-p40.jpg",
+ "result": {
+  "title": "Summary (part 1)",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Summary · p. 68",
+  "content_type": "text",
+  "summary": "From Dalton's indivisible atom to Thomson, Rutherford and Bohr, and finally Schrödinger's quantum mechanical model with quantised energies and wave functions.",
+  "key_points": [
+   "Atoms are the smallest parts of an element that take part in chemical reactions; Dalton (1808) thought them indivisible.",
+   "Experiments showed atoms consist of electrons, protons and neutrons.",
+   "Thomson (1898): uniform sphere of positive charge with embedded electrons — disproved by Rutherford's α-scattering (1909).",
+   "Rutherford: tiny positive nucleus with electrons in circular orbits; could not explain stability or electron energies.",
+   "Bohr (1913): only certain orbits with fixed energies; explained hydrogen spectra but not multi-electron atoms.",
+   "Bohr's model ignores the wave nature of the electron and contradicts Heisenberg's uncertainty principle.",
+   "Schrödinger (1926): equation consistent with de Broglie and Heisenberg; solutions give quantised energies and wave functions labelled by n, l, mₗ."
+  ],
+  "flowchart": {
+   "title": "Models of the atom",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Dalton: indivisible atom",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Thomson: plum pudding",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Rutherford: nuclear model",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Bohr: fixed orbits",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Schrödinger: quantum mechanical model",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 68
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p06-fig2",
+ "name": "Fig 2.6 x is the square of y",
+ "fingerprint": {
+  "sha": "19ce8e149bfcdfc43c6acf393118ed5fbfc29ba06f57dffa4e5843cf8a4d8c37",
+  "dhash": "290000b0290000b228000050580000b0b4800168a24002cc690083b24d000df6da01019adb3fa31ad5813e539ae6d95b9ab0331380cce633bff70ec99b031a73addc4331a8d9b31998b12dab92c4e67b9191d71bdb02d36ad98269224dbf691ac50dabaaeb549094360ec6c938824972a91e0884c85f6868c1670800c8620000",
+  "aspect": 1.742
+ },
+ "image": "math11-ch2-relations-p06-fig2.jpg",
+ "result": {
+  "title": "Fig 2.6 x is the square of y",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.3 · Exercise 2.2 · p. 29",
+  "content_type": "diagram",
+  "summary": "9, 4 and 25 each have two images.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.6 x is the square of y",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "arrow-square",
+    "description": "9, 4 and 25 each have two images.",
+    "labels": []
+   }
+  ]
+ }
+}

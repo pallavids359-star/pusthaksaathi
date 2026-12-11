@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p12-fig3",
+ "name": "Fig. 6.16 Rotation about a fixed axis",
+ "fingerprint": {
+  "sha": "6fd3a050ed20e82a8e974f09f9b5558a87b6091c136fce61e15a05697cba1424",
+  "dhash": "002eb00060d6c0000066000080bd240061ce00408276a0107f36bf08f086b9c4c256a4f2a206bb909806f989a40e6561220eb9e40826ffdc0126bcfc0006fffc0006fffd0002fff90006f7f98006edd2800699a0800667408006ce80d0029f83ec066d27780e3d039e327a4323e6fe000cce3080031ee1001c4204005c860000",
+  "aspect": 0.739
+ },
+ "image": "phy11-ch6-rotation-p12-fig3.jpg",
+ "result": {
+  "title": "Fig. 6.16 Rotation about a fixed axis",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.5–6.6 · p. 103",
+  "content_type": "diagram",
+  "summary": "Particle P moves in a circle with centre C on the axis; angle Δθ in time Δt.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.16 Rotation about a fixed axis",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "axis-body",
+    "description": "Particle P moves in a circle with centre C on the axis; angle Δθ in time Δt.",
+    "labels": []
+   }
+  ]
+ }
+}

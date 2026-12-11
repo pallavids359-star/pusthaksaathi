@@ -1,0 +1,143 @@
+{
+ "id": "chem11-unit2-atom-p02",
+ "name": "Structure of Atom p.30",
+ "fingerprint": {
+  "sha": "a93e935ce825da802ef134d311e1b11267ed834acf9c28d071f83a298869f8d3",
+  "dhash": "4b32424e69b00380411af1bc1248d04d224c4caa14aa69302680692a520401d059b079d05b386838462e66d0356ae3e6c8649615e25e4c098e98e8b51eecb4452b28a50745cc2aa552dc64a5695426aacae434925288b0c69564a14d166ca0d648d432b656d439345234a95cb91caca500000020000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p02.jpg",
+ "result": {
+  "title": "Discovery of the electron: cathode rays",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.1–2.1.1 · p. 30",
+  "content_type": "both",
+  "summary": "Electrical discharge through gases at very low pressure and very high voltage produces cathode rays travelling from the cathode to the anode; they turn out to be negatively charged electrons.",
+  "key_points": [
+   "Basic rule: like charges repel, unlike charges attract.",
+   "Faraday (1830): electricity passed through an electrolyte causes reactions at the electrodes, suggesting electricity is particulate.",
+   "Cathode ray discharge tube: a glass tube with two metal electrodes, partly evacuated; discharge is seen only at very low pressure and very high voltage.",
+   "A stream of particles flows from the cathode (−) to the anode (+): cathode rays.",
+   "With a hole in the anode and a zinc sulphide coating behind it, a bright spot appears where the rays strike (Fig. 2.1b).",
+   "Cathode rays are invisible but make fluorescent/phosphorescent materials glow (TV picture tubes).",
+   "Without fields they travel in straight lines; in electric or magnetic fields they behave like negatively charged particles: electrons."
+  ],
+  "flowchart": {
+   "title": "How electrons were found",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "High voltage across gas at low pressure",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Particles stream from cathode to anode",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Pass through hole in anode",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Hit ZnS coating: bright spot",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Bend in fields like negative charges",
+     "kind": "step"
+    },
+    {
+     "id": "5",
+     "label": "Cathode rays are electrons",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.1(a) A cathode ray discharge tube",
+    "box_2d": [
+     130,
+     510,
+     285,
+     875
+    ],
+    "model": "atom",
+    "scene": "cathode",
+    "description": "Glass tube with a cathode and an anode connected to a high voltage and to a vacuum pump.",
+    "labels": [
+     {
+      "name": "Cathode",
+      "description": "Negative electrode"
+     },
+     {
+      "name": "Anode",
+      "description": "Positive electrode"
+     },
+     {
+      "name": "To vacuum pump",
+      "description": "Lowers the gas pressure"
+     },
+     {
+      "name": "High voltage",
+      "description": "Drives the discharge"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 2.1(b) Discharge tube with perforated anode",
+    "box_2d": [
+     305,
+     510,
+     465,
+     875
+    ],
+    "model": "atom",
+    "scene": "cathode",
+    "description": "The anode has a hole; rays passing through it strike a fluorescent coating and make a bright spot.",
+    "labels": [
+     {
+      "name": "Perforated anode",
+      "description": "Lets the rays through"
+     },
+     {
+      "name": "Fluorescent coating",
+      "description": "ZnS glows where rays strike"
+     }
+    ]
+   }
+  ],
+  "page_no": 30
+ }
+}

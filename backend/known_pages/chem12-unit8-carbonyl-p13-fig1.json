@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p13-fig1",
+ "name": "Clemmensen reduction",
+ "fingerprint": {
+  "sha": "30ca31646d7f9a3098454069589a119bc74190387aecfc75c006c924632d471a",
+  "dhash": "190004000900040008000000000000000000000000000000000000000000000008800000408000005a9000005ad000002ad000002cd000001cd0000018c000002a421819a263125ba363301cc1673c14ba633d53eb6d3d93c16f369bac633e5aac633e0b0cd130012cd31a0a2cc000002cd000004cd000004090000044800000",
+  "aspect": 10.468
+ },
+ "image": "chem12-unit8-carbonyl-p13-fig1.jpg",
+ "result": {
+  "title": "Clemmensen reduction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+  "content_type": "diagram",
+  "summary": ">C=O + Zn–Hg/HCl → >CH₂.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Clemmensen reduction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-clemmensen",
+    "description": ">C=O + Zn–Hg/HCl → >CH₂.",
+    "labels": []
+   }
+  ]
+ }
+}

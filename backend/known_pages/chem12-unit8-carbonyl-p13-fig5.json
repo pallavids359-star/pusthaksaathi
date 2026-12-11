@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p13-fig5",
+ "name": "Tollens' test",
+ "fingerprint": {
+  "sha": "c50f388aaa9476051fd20fa6564b0b814109e1af3b3bf98894c03c38a5b79132",
+  "dhash": "0c0600000c060000000000000402000000000000001004000000000000100d0045102d040100000044b121a54430b1a54670b1c4467aa9c63a52aa524e50eac44c70b1cf4c7821ce0000004a443821ce0000000000000042000004000000000000000d0800000d08000007580000169200000552000004d200000ea200000cb0",
+  "aspect": 10.364
+ },
+ "image": "chem12-unit8-carbonyl-p13-fig5.jpg",
+ "result": {
+  "title": "Tollens' test",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+  "content_type": "diagram",
+  "summary": "Silver mirror from aldehydes.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Tollens' test",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "tests-tollens",
+    "description": "Silver mirror from aldehydes.",
+    "labels": []
+   }
+  ]
+ }
+}

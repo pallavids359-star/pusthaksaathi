@@ -1,0 +1,69 @@
+{
+ "id": "phy12-ch3-current-electricity-p04",
+ "name": "Current Electricity p.84",
+ "fingerprint": {
+  "sha": "2e42bac67bc3235563581e41d65cd079bd0dd569b3c501eab65d91a69a04d6b0",
+  "dhash": "18080000990800001a3000005d0800041d8801503262592033c229603262c80032e38c183262d27833626260336240d8369352d036d252803653a64037231c7036b310c0125ee0180039809812661890006600180030c8180031981800e2821801b080180361a49802754980003c00180070d110186d2620186c643000060000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch3-current-electricity-p04.jpg",
+ "result": {
+  "title": "Resistance, resistivity and current density",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.4 · p. 84",
+  "content_type": "text",
+  "summary": "Doubling the length doubles the resistance; halving the area doubles it. So R = ρl/A, where ρ (resistivity) depends only on the material. Current per unit area is the current density j.",
+  "key_points": [
+   "Two identical slabs end to end: R_C = 2V/I = 2R, so R ∝ l (Eqs. 3.4, 3.5).",
+   "Slab cut lengthwise into two of area A/2: each has R₁ = V/(I/2) = 2R, so R ∝ 1/A (Eqs. 3.6, 3.7).",
+   "R = ρ l / A (Eq. 3.9); ρ is the resistivity, a property of the material.",
+   "Ohm's law becomes V = I ρ l / A (Eq. 3.10).",
+   "Current density j = I/A (A/m²); with V = El, Ohm's law becomes E = jρ.",
+   "Ohm was led to his law by analogy with heat conduction: field ↔ temperature gradient, current ↔ heat flow."
+  ],
+  "flowchart": {
+   "title": "Deriving R = ρl/A",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Double length → R doubles: R ∝ l",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Halve area → R doubles: R ∝ 1/A",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "R ∝ l/A",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "R = ρ l / A",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 84
+ }
+}

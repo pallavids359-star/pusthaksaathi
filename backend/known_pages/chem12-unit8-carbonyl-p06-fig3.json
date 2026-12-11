@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p06-fig3",
+ "name": "Nitrile → aldehyde with DIBAL-H",
+ "fingerprint": {
+  "sha": "78e800e5b398113d3d8e46dca536ee5893e696787fac3de1b63d95f903577dec",
+  "dhash": "059c0000049c0000165d20001a1d00001accb8001ac2380018da48001cda44001ec038001a5e38000a1e00000a3e0000083e4000083640000c3300000c3400000c3400000474000004780000047c0000046e0000406e3202406c00006aae92aa2aa032ab34b94353d47945552aa032bbab561ad4935708149037000090170000",
+  "aspect": 7.114
+ },
+ "image": "chem12-unit8-carbonyl-p06-fig3.jpg",
+ "result": {
+  "title": "Nitrile → aldehyde with DIBAL-H",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.1–8.2.2 · p. 232",
+  "content_type": "diagram",
+  "summary": "R–CN → R–CHO; CH₃CH=CHCH₂CH₂CN → CH₃CH=CHCH₂CH₂CHO.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Nitrile → aldehyde with DIBAL-H",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-dibal-nitrile",
+    "description": "R–CN → R–CHO; CH₃CH=CHCH₂CH₂CN → CH₃CH=CHCH₂CH₂CHO.",
+    "labels": []
+   }
+  ]
+ }
+}

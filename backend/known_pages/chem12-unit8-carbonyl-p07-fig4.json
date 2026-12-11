@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p07-fig4",
+ "name": "Gatterman–Koch reaction",
+ "fingerprint": {
+  "sha": "34cf95c88947fbe2390ab9340f44a24a8b379cc7369d8df2c1c2cb3bd4441020",
+  "dhash": "1000002d9800002d980000ce980002ce982602cde80005c868b64560e0b64365b0340364b2b64320b2b64320b0003320b3142720b350a720b00023309b2ca3249bc9c364934943609388c548b3ca61c8b44202d0e48002d060000000680000800000000020000000000004000000024000000cc522000c64b2000e6c52000d8c",
+  "aspect": 4.333
+ },
+ "image": "chem12-unit8-carbonyl-p07-fig4.jpg",
+ "result": {
+  "title": "Gatterman–Koch reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.2–8.2.3 · p. 233",
+  "content_type": "diagram",
+  "summary": "Benzene + CO, HCl → benzaldehyde.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Gatterman–Koch reaction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-gattermann-koch",
+    "description": "Benzene + CO, HCl → benzaldehyde.",
+    "labels": []
+   }
+  ]
+ }
+}

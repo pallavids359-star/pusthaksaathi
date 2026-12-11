@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p31-fig2",
+ "name": "Fig. 6.32(b) An acrobat using conservation of angular momentum",
+ "fingerprint": {
+  "sha": "b21596172ec13d66e2edbd7740a3937d618f24e1f4b357015e73aa227c135c67",
+  "dhash": "0024000080100000d05a0000402800006014000030060000526a000019d90000032020000a6c2000006c000002e0000005a7200007c620000262000001620084027282600372a1980272070602b20a7100b210b000b20e79017214e40152bb8602a9970f00109cb700042c460002698c0000132c000004da00000b1a0000038c",
+  "aspect": 0.634
+ },
+ "image": "phy11-ch6-rotation-p31-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.32(b) An acrobat using conservation of angular momentum",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.12–6.12.1 · p. 122",
+  "content_type": "diagram",
+  "summary": "Tucking in reduces I and increases the spin rate.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.32(b) An acrobat using conservation of angular momentum",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "skater",
+    "description": "Tucking in reduces I and increases the spin rate.",
+    "labels": []
+   }
+  ]
+ }
+}

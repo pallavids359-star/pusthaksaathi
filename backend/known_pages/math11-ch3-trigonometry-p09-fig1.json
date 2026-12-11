@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p09-fig1",
+ "name": "Table: sin, cos, tan of standard angles",
+ "fingerprint": {
+  "sha": "b1979c3f384d3211833d9d77977fe49fdbdb838f317fa4d5eec2434d9132fbe9",
+  "dhash": "2644c99a664489a9659529a96955aaa86a552aec651529ea6645a9a9664cc9a9664dc999675549e9674529898855b2aa89d59a2a6595499966558aa9664c8aa966c49d2967955da965060a298915aa2a899928aa65d11889665d99a9664cb9a96654c9a9654ca9a9666de1e989a9522a89ad5a4a6535d1e16755c9a926cd49a9",
+  "aspect": 2.423
+ },
+ "image": "math11-ch3-trigonometry-p09-fig1.jpg",
+ "result": {
+  "title": "Table: sin, cos, tan of standard angles",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3–3.3.1 · p. 51",
+  "content_type": "diagram",
+  "summary": "Read the values from the point on the unit circle.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Table: sin, cos, tan of standard angles",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "unit-circle",
+    "description": "Read the values from the point on the unit circle.",
+    "labels": []
+   }
+  ]
+ }
+}

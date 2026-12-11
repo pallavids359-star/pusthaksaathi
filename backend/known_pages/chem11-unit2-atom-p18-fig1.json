@@ -1,0 +1,60 @@
+{
+ "id": "chem11-unit2-atom-p18-fig1",
+ "name": "Fig. 2.11 Transitions of the electron in the hydrogen atom",
+ "fingerprint": {
+  "sha": "6f957d9c5059b4fe7d69dcbb7920012336fd28825f45522c867239b75a64796b",
+  "dhash": "000000000000000082108890ce8c6490d8b5aa99fae5a892b06e3380b06e2290b0654880e8690080c8710080c8b50080c8ca00906880009068800090e88010906a9260906b93649048c49090c8924090c8800090c8800090c8800090c8800090c8800090c2900080c8a48880c8244881a958b6ca8352682b03ac2491032426d1",
+  "aspect": 0.653
+ },
+ "image": "chem11-unit2-atom-p18-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.11 Transitions of the electron in the hydrogen atom",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.3–2.4 · p. 46",
+  "content_type": "diagram",
+  "summary": "Energy levels n = 1 to ∞ with downward arrows for the Lyman (ultraviolet), Balmer (visible) and Paschen (infrared) series.",
+  "key_points": [
+   "n = 1: Ground state",
+   "Lyman series: Ends on n = 1 (UV)",
+   "Balmer series: Ends on n = 2 (visible)",
+   "Paschen series: Ends on n = 3 (IR)"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.11 Transitions of the electron in the hydrogen atom",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "bohr",
+    "description": "Energy levels n = 1 to ∞ with downward arrows for the Lyman (ultraviolet), Balmer (visible) and Paschen (infrared) series.",
+    "labels": [
+     {
+      "name": "n = 1",
+      "description": "Ground state"
+     },
+     {
+      "name": "Lyman series",
+      "description": "Ends on n = 1 (UV)"
+     },
+     {
+      "name": "Balmer series",
+      "description": "Ends on n = 2 (visible)"
+     },
+     {
+      "name": "Paschen series",
+      "description": "Ends on n = 3 (IR)"
+     }
+    ]
+   }
+  ]
+ }
+}

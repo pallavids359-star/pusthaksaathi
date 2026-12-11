@@ -1,0 +1,82 @@
+{
+ "id": "chem11-unit2-atom-p43",
+ "name": "Structure of Atom p.71",
+ "fingerprint": {
+  "sha": "52a8e6ab62a6bfd0e6ffe8093a228291786f0d36d485ce754bcfafc41211af7f",
+  "dhash": "2441a6002c61a680482bb0904d05092a70d46d396c22a2a96522c0005516a4a46948d09b698c94366a6ca464590345476205960a7256cf16713268127570b1695075113b664e4ca97228958c6468172463c644906f18958e78aa2895751860b44295632d668c326860000000000000002005000000000000000d0000000d0000",
+  "aspect": 0.541
+ },
+ "image": "chem11-unit2-atom-p43.jpg",
+ "result": {
+  "title": "Exercises 2.30–2.47",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · Exercises · p. 71",
+  "content_type": "text",
+  "summary": "Exercises on counting electrons, Bohr theory for He⁺, atom sizes, Millikan charges, isotope symbols and photon energies. Short answers are below.",
+  "key_points": [
+   "2.31 (a) n = 4, mₛ = −½: 16 electrons (b) n = 3, l = 0: 2 electrons.",
+   "2.32 Bohr: mvr = nh/2π and λ = h/mv give 2πr = nλ — the orbit circumference holds a whole number of de Broglie wavelengths.",
+   "2.33 He⁺ (4 → 2) has the same wavelength as hydrogen 2 → 1 (Z² = 4). 2.34 He⁺ → He²⁺ needs 8.72 × 10⁻¹⁸ J.",
+   "2.35 1.33 × 10⁹ carbon atoms. 2.36 radius 6.0 × 10⁻¹¹ m (60 pm). 2.37 130 pm; 6.15 × 10⁷ atoms.",
+   "2.38 1560 electrons. 2.39 8 electrons.",
+   "2.40 Light nuclei (Al) have smaller positive charge, so fewer α-particles are deflected strongly or bounce back.",
+   "2.41 ⁷⁹₃₅Br and ⁷⁹Br are fine (the symbol fixes Z); ³⁵₇₉Br (Z > A) and ³⁵Br (no mass number) are not acceptable.",
+   "2.42 ⁸¹₃₅Br. 2.43 ³⁷₁₇Cl⁻. 2.44 ⁵⁶₂₆Fe³⁺. 2.45 FM radio < microwave < amber light < X-rays < cosmic rays.",
+   "2.46 Energy = 3.30 × 10⁶ J. 2.47 616 nm: ν = 4.87 × 10¹⁴ Hz, 9.0 × 10⁹ m in 30 s, E = 3.23 × 10⁻¹⁹ J, 6.2 × 10¹⁸ quanta in 2 J."
+  ],
+  "flowchart": {
+   "title": "Finding an ion's symbol (2.42–2.44)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Write n in terms of electrons or protons",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Use A = p + n",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Solve for p (= Z)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Charge = p − e",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Write ᴬ_Z X with charge",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 71
+ }
+}

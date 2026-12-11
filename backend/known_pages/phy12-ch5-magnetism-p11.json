@@ -1,0 +1,93 @@
+{
+ "id": "phy12-ch5-magnetism-p11",
+ "name": "Magnetism and Matter p.146",
+ "fingerprint": {
+  "sha": "c36852de33b3dc81ef2e47e81f8f69a6ffdcc40221e8413aafa28ace8055792f",
+  "dhash": "18080000990800001ab000005d0901241d88a85000764560056a07380068f9b00075a61000790210003000500072d040006c519800714b3000618eb000679080006b3018006848900079aad0016362d000644258003c00100070001800e75a1001f131300372400002326e4001e9329005b1d35819bddda819a4bb0800020000",
+  "aspect": 0.774
+ },
+ "image": "phy12-ch5-magnetism-p11.jpg",
+ "result": {
+  "title": "Magnetic intensity H and susceptibility χ",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.4 · p. 146",
+  "content_type": "both",
+  "summary": "B_m = μ0M. Magnetic intensity H = B/μ0 − M, so B = μ0(H + M). For linear materials M = χH, giving B = μ0(1 + χ)H = μ0μr H = μH. Only one of χ, μr, μ is independent.",
+  "key_points": [
+   "B_m = μ0M (5.10).",
+   "H = B/μ0 − M (5.11), unit A m⁻¹; B = μ0(H + M) (5.12).",
+   "H represents the external cause (solenoid current); M the response of the material.",
+   "M = χH (5.13): χ is the magnetic susceptibility (dimensionless).",
+   "χ small and positive: paramagnetic; small and negative: diamagnetic (M opposite to H).",
+   "B = μ0(1 + χ)H = μ0μr H = μH (5.14, 5.15); μr = 1 + χ, μ = μ0μr — the analogue of the dielectric constant."
+  ],
+  "flowchart": {
+   "title": "From current to B",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Current I in a solenoid",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "H = nI",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Material responds: M = χH",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "B = μ0(H + M)",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "B = μ0μr H",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.5 Solenoid with a core of μr = 400",
+    "box_2d": [
+     835,
+     310,
+     920,
+     900
+    ],
+    "model": "magnetism",
+    "scene": "magnetisation",
+    "description": "Find H, M, B and the magnetising current.",
+    "labels": []
+   }
+  ],
+  "page_no": 146
+ }
+}

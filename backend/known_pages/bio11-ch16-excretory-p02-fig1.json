@@ -1,0 +1,86 @@
+{
+ "id": "bio11-ch16-excretory-p02-fig1",
+ "name": "Figure 16.1 Human urinary system",
+ "fingerprint": {
+  "sha": "8c2b62ed6dbdc7e9b03b3f39c600b36b280067220b6b3a67583d9499a54ab52c",
+  "dhash": "1000065400429f3030068c02f2469d48723aa216007a894ab07284e33ceb840100cb843872c7b4c032ebb4a400ebb91800f3a2401e3793601e0f9584003f9348100f955a000f95e0001f91a4002d40000014d500001e3400000ea00000766320004ef3c001eee3400393c38002419bc0132a8b400180000012c824c05c4d34b0",
+  "aspect": 0.957
+ },
+ "image": "bio11-ch16-excretory-p02-fig1.jpg",
+ "result": {
+  "title": "Figure 16.1 Human urinary system",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.1 · p. 206",
+  "content_type": "diagram",
+  "summary": "The pair of kidneys with adrenal glands on top, connected to the dorsal aorta (renal artery) and inferior vena cava (renal vein); ureters lead to the urinary bladder and urethra.",
+  "key_points": [
+   "Kidney: Bean-shaped organ that filters blood",
+   "Adrenal gland: Sits on top of each kidney",
+   "Renal artery: Brings blood from the dorsal aorta",
+   "Renal vein: Returns blood to the inferior vena cava",
+   "Ureter: Carries urine to the bladder",
+   "Urinary bladder: Stores urine"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 16.1 Human urinary system",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "kidneys",
+    "scene": null,
+    "description": "The pair of kidneys with adrenal glands on top, connected to the dorsal aorta (renal artery) and inferior vena cava (renal vein); ureters lead to the urinary bladder and urethra.",
+    "labels": [
+     {
+      "name": "Kidney",
+      "description": "Bean-shaped organ that filters blood"
+     },
+     {
+      "name": "Adrenal gland",
+      "description": "Sits on top of each kidney"
+     },
+     {
+      "name": "Renal artery",
+      "description": "Brings blood from the dorsal aorta"
+     },
+     {
+      "name": "Renal vein",
+      "description": "Returns blood to the inferior vena cava"
+     },
+     {
+      "name": "Ureter",
+      "description": "Carries urine to the bladder"
+     },
+     {
+      "name": "Urinary bladder",
+      "description": "Stores urine"
+     },
+     {
+      "name": "Urethra",
+      "description": "Releases urine"
+     },
+     {
+      "name": "Dorsal aorta",
+      "description": "Main artery"
+     },
+     {
+      "name": "Inferior vena cava",
+      "description": "Main vein"
+     },
+     {
+      "name": "Cortex / Medulla / Pelvis",
+      "description": "Zones seen in the cut kidney"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "chem11-unit2-atom-p09",
+ "name": "Structure of Atom p.37",
+ "fingerprint": {
+  "sha": "24625f619972da42504a003c8a23a83bd4b3be7d3986768c4a45f0c198516829",
+  "dhash": "2932a8b388a4d9555a44c9541254e29a8ca6fcc42b2c90756648c9566ce6d8a90a54db24550ae9c46936ead14cd6c6c30db6d6a54d28c024c4b8f1554170c245c1b0a0c0b32431820d5cf34068d8b053b0c867f29244ca711a60cd57be4c0d119d188e084aa4c59452b8b4176498a4720a244000000024120006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p09.jpg",
+ "result": {
+  "title": "Towards Bohr's model; wave nature of radiation",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.5–2.3.1 · p. 37",
+  "content_type": "both",
+  "summary": "Rutherford's model also says nothing about the energies of electrons. Bohr used two developments — the dual nature of radiation and atomic spectra. Maxwell showed light is an electromagnetic wave.",
+  "key_points": [
+   "If electrons were stationary they would be pulled into the nucleus (a mini Thomson atom).",
+   "Rutherford's model says nothing about the distribution and energies of electrons.",
+   "Bohr improved on it using (i) the dual (wave and particle) character of radiation and (ii) atomic spectra.",
+   "Thermal radiation from heated objects consists of electromagnetic waves of many frequencies.",
+   "Maxwell (1870): an accelerating charged particle produces alternating electric and magnetic fields transmitted as electromagnetic waves; confirmed by Hertz.",
+   "Light was first thought to be particles (Newton); its wave nature was established in the 19th century.",
+   "Light waves have oscillating electric and magnetic components (Fig. 2.6)."
+  ],
+  "flowchart": {
+   "title": "What led to Bohr's model",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Rutherford model: unstable, no energies",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Dual nature of radiation",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Atomic (line) spectra",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Bohr's model (1913)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.6 Electric and magnetic components of an EM wave",
+    "box_2d": [
+     540,
+     505,
+     715,
+     880
+    ],
+    "model": "atom",
+    "scene": "emwave",
+    "description": "Electric and magnetic fields oscillate in two perpendicular planes, both perpendicular to the direction of propagation.",
+    "labels": [
+     {
+      "name": "Electric field component",
+      "description": "Oscillates in one plane"
+     },
+     {
+      "name": "Magnetic field component",
+      "description": "Oscillates in the perpendicular plane"
+     },
+     {
+      "name": "Direction of propagation",
+      "description": "Perpendicular to both"
+     }
+    ]
+   }
+  ],
+  "page_no": 37
+ }
+}

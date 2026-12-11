@@ -1,0 +1,80 @@
+{
+ "id": "chem11-unit2-atom-p22",
+ "name": "Structure of Atom p.50",
+ "fingerprint": {
+  "sha": "e422672c3dbc8bade5ef7aa760379cc3bd9da9131ee7168e4ad491024ed6c5d7",
+  "dhash": "4c46040cb0b0c200936cd3a6a96cec289134e640b334e441ab08d51ad5b0d3388db0d24c500cf330e02ef2d82690c38b9648d7200a6cec646a98e4a2a930d072b6d8d20719cce449ae94d5a89554d5443164e6444b80d1114a0c96ec4434d0241088f34f894ccba78698f8d98234e85900008000000000000006800000068000",
+  "aspect": 0.631
+ },
+ "image": "chem11-unit2-atom-p22.jpg",
+ "result": {
+  "title": "de Broglie relation and Heisenberg's principle",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.5.1–2.5.2 · p. 50",
+  "content_type": "text",
+  "summary": "de Broglie related a particle's wavelength to its momentum, λ = h/mv; electron diffraction confirmed it. Heisenberg stated that exact position and momentum cannot be known together.",
+  "key_points": [
+   "de Broglie relation: λ = h/mv = h/p (Eq. 2.22).",
+   "Electron beams show diffraction, a wave property; used in the electron microscope (magnification about 15 million).",
+   "Every moving object has a wave character, but for ordinary objects λ is too small to detect.",
+   "Problem 2.12: 0.1 kg ball at 10 m s⁻¹ → λ = 6.626 × 10⁻³⁴ m.",
+   "Problem 2.13: electron with KE 3.0 × 10⁻²⁵ J → v = 812 m s⁻¹, λ = 896.7 nm.",
+   "Problem 2.14: photon of 3.6 Å → mass = h/(λc) = 6.135 × 10⁻²⁹ kg.",
+   "Heisenberg (1927): it is impossible to determine simultaneously the exact position and exact momentum (velocity) of an electron."
+  ],
+  "flowchart": {
+   "title": "de Broglie wavelength",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Mass m and speed v",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Momentum p = mv",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "λ = h / p",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Tiny mass → measurable λ",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Large mass → negligible λ",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 50
+ }
+}

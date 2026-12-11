@@ -1,0 +1,55 @@
+{
+ "id": "chem11-unit2-atom-p09-fig1",
+ "name": "Fig. 2.6 Electric and magnetic components of an EM wave",
+ "fingerprint": {
+  "sha": "c57394489a7d7c947ae68fc25eaddb020856328dbbcdc851afdff68e95255887",
+  "dhash": "b000000050000000920160009085b000d815a0005805800019810000192120001a7b02005c2e80005d04b0005a44de005a6dc700b619570062cc450052786400d37a200033cbe2001e1268005cb06e195d9463285da1d76e0bc0511c68f87320623e12087407ca007490f80000023c002010470500000000231674edb39265a5",
+  "aspect": 1.589
+ },
+ "image": "chem11-unit2-atom-p09-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.6 Electric and magnetic components of an EM wave",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.5–2.3.1 · p. 37",
+  "content_type": "diagram",
+  "summary": "Electric and magnetic fields oscillate in two perpendicular planes, both perpendicular to the direction of propagation.",
+  "key_points": [
+   "Electric field component: Oscillates in one plane",
+   "Magnetic field component: Oscillates in the perpendicular plane",
+   "Direction of propagation: Perpendicular to both"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.6 Electric and magnetic components of an EM wave",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "emwave",
+    "description": "Electric and magnetic fields oscillate in two perpendicular planes, both perpendicular to the direction of propagation.",
+    "labels": [
+     {
+      "name": "Electric field component",
+      "description": "Oscillates in one plane"
+     },
+     {
+      "name": "Magnetic field component",
+      "description": "Oscillates in the perpendicular plane"
+     },
+     {
+      "name": "Direction of propagation",
+      "description": "Perpendicular to both"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2240 @@
+{
+ "id": "phy12-ch3-current-electricity",
+ "name": "Physics XII · Chapter 3 Current Electricity",
+ "title": "Current Electricity",
+ "subject": "Physics",
+ "class": "XII",
+ "chapter_no": 3,
+ "summary": "Current is the rate of flow of charge. In metals free electrons drift opposite to the field with v_d = eEτ/m, which leads to Ohm's law (j = σE, σ = ne²τ/m) and R = ρl/A. Resistivity depends on material and temperature. Electrical energy is dissipated at P = I²R, so power is transmitted at high voltage. Cells have emf and internal resistance (V = ε − Ir) and combine in series and parallel. Kirchhoff's junction and loop rules solve any network, including the Wheatstone bridge.",
+ "key_points": [
+  "I = dQ/dt; unit ampere. Drift velocity v_d = eEτ/m; I = neAv_d.",
+  "Ohm's law V = RI; R = ρl/A; j = σE with σ = ne²τ/m; mobility μ = eτ/m.",
+  "Ohm's law fails for diodes (sign-dependent) and GaAs (non-unique V–I).",
+  "ρ_T = ρ₀[1 + α(T − T₀)]: rises for metals, nearly constant for nichrome, falls for semiconductors.",
+  "P = VI = I²R = V²/R; transmission loss P_c = P²R_c/V².",
+  "V = ε − Ir; I = ε/(R + r); series ε_eq = Σε, r_eq = Σr; parallel 1/r_eq = Σ1/r.",
+  "Kirchhoff: junction rule (charge conservation) and loop rule (energy); Wheatstone balance R₂/R₁ = R₄/R₃."
+ ],
+ "flowchart": {
+  "title": "Chapter 3 at a glance",
+  "nodes": [
+   {
+    "id": "0",
+    "label": "Electric current",
+    "kind": "start"
+   },
+   {
+    "id": "1",
+    "label": "Drift of electrons",
+    "kind": "step"
+   },
+   {
+    "id": "2",
+    "label": "Ohm's law and resistivity",
+    "kind": "step"
+   },
+   {
+    "id": "3",
+    "label": "Temperature dependence",
+    "kind": "step"
+   },
+   {
+    "id": "4",
+    "label": "Power and transmission",
+    "kind": "step"
+   },
+   {
+    "id": "5",
+    "label": "Cells, emf, combinations",
+    "kind": "step"
+   },
+   {
+    "id": "6",
+    "label": "Kirchhoff's rules and Wheatstone bridge",
+    "kind": "end"
+   }
+  ],
+  "edges": [
+   {
+    "from": "0",
+    "to": "1",
+    "label": ""
+   },
+   {
+    "from": "1",
+    "to": "2",
+    "label": ""
+   },
+   {
+    "from": "2",
+    "to": "3",
+    "label": ""
+   },
+   {
+    "from": "3",
+    "to": "4",
+    "label": ""
+   },
+   {
+    "from": "4",
+    "to": "5",
+    "label": ""
+   },
+   {
+    "from": "5",
+    "to": "6",
+    "label": ""
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Current electricity: introduction",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.1–3.2 · p. 81",
+   "content_type": "text",
+   "summary": "Charges in motion make an electric current. Lightning is an unsteady current; torches and cell-driven clocks carry steady currents. The chapter studies the basic laws of steady currents.",
+   "key_points": [
+    "Chapter 1 treated charges at rest; moving charges constitute an electric current.",
+    "Lightning: charges flow from clouds to earth — not steady, sometimes disastrous.",
+    "Torches and cell-driven clocks carry steady currents, like water flowing smoothly in a river.",
+    "Across an area normal to the flow, both positive and negative charges may cross forward and backward.",
+    "Net forward charge in time t: q = q₊ − q₋, proportional to t for a steady current."
+   ],
+   "flowchart": {
+    "title": "From charges to current",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Charges at rest (electrostatics)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Charges start moving",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Net charge crosses an area",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Electric current",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 81
+  },
+  {
+   "title": "Electric current and currents in conductors",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.2–3.3 · p. 82",
+   "content_type": "text",
+   "summary": "Current is the net charge crossing an area per unit time, I = q/t, or I = dQ/dt in the limit. In metals some electrons are free to move; without a field their random thermal motion gives no net current.",
+   "key_points": [
+    "I = q/t (Eq. 3.1); a negative value means current in the backward direction.",
+    "For unsteady currents: I(t) = lim(ΔQ/Δt) as Δt → 0 (Eq. 3.2).",
+    "SI unit: ampere (A), defined through magnetic effects. Appliances ~1 A; lightning ~10⁴ A; nerves ~μA.",
+    "In atoms electrons are bound; in metals some electrons are practically free → conductors.",
+    "In solid conductors current is carried by electrons against a background of fixed positive ions; in electrolytes both ions move.",
+    "With no field, electrons collide with ions and move randomly: no preferred direction, so no net current."
+   ],
+   "flowchart": {
+    "title": "Current in a metal",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Free electrons in a metal",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Random thermal motion",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "No field: no net flow",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Apply a field: drift",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Net current",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 82
+  },
+  {
+   "title": "Charged discs on a cylinder; Ohm's law",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.3–3.4 · p. 83",
+   "content_type": "both",
+   "summary": "Charges ±Q at the ends of a metal cylinder drive electrons only until they are neutralised; a steady current needs a steady field maintained by cells. Ohm's law states V = RI.",
+   "key_points": [
+    "Fig. 3.1: +Q and −Q on discs at the ends set up E from + to −; electrons accelerate towards +Q and neutralise the charges.",
+    "The current lasts only a very short time unless the charges are continuously replenished.",
+    "Cells and batteries maintain a steady electric field → a steady current.",
+    "Ohm's law (G.S. Ohm, 1828): V ∝ I, or V = RI (Eq. 3.3); R is the resistance, unit ohm (Ω).",
+    "R depends on the material and on the dimensions of the conductor (Fig. 3.2)."
+   ],
+   "flowchart": {
+    "title": "Why a steady current needs a source",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Charges ±Q at the ends",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Field E inside",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Electrons drift and neutralise",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Current stops",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Cell replenishes charges: steady current",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.1 Charges +Q and −Q at the ends of a metallic cylinder",
+     "box_2d": [
+      195,
+      490,
+      350,
+      880
+     ],
+     "model": "physics",
+     "scene": "drift",
+     "description": "Electrons drift because of the field created between the end charges.",
+     "labels": [
+      {
+       "name": "+Q",
+       "description": "Positive end disc"
+      },
+      {
+       "name": "−Q",
+       "description": "Negative end disc"
+      },
+      {
+       "name": "E",
+       "description": "Field from + to −"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 3.2 Illustrating R = ρl/A",
+     "box_2d": [
+      500,
+      720,
+      900,
+      880
+     ],
+     "model": "physics",
+     "scene": "slab",
+     "description": "(a) slab of length l and area A; (b) two slabs end to end (2l); (c) slab cut lengthwise (A/2 each).",
+     "labels": [
+      {
+       "name": "(a)",
+       "description": "Length l, area A"
+      },
+      {
+       "name": "(b)",
+       "description": "Length 2l: resistance 2R"
+      },
+      {
+       "name": "(c)",
+       "description": "Area A/2: resistance 2R"
+      }
+     ]
+    }
+   ],
+   "page_no": 83
+  },
+  {
+   "title": "Resistance, resistivity and current density",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.4 · p. 84",
+   "content_type": "text",
+   "summary": "Doubling the length doubles the resistance; halving the area doubles it. So R = ρl/A, where ρ (resistivity) depends only on the material. Current per unit area is the current density j.",
+   "key_points": [
+    "Two identical slabs end to end: R_C = 2V/I = 2R, so R ∝ l (Eqs. 3.4, 3.5).",
+    "Slab cut lengthwise into two of area A/2: each has R₁ = V/(I/2) = 2R, so R ∝ 1/A (Eqs. 3.6, 3.7).",
+    "R = ρ l / A (Eq. 3.9); ρ is the resistivity, a property of the material.",
+    "Ohm's law becomes V = I ρ l / A (Eq. 3.10).",
+    "Current density j = I/A (A/m²); with V = El, Ohm's law becomes E = jρ.",
+    "Ohm was led to his law by analogy with heat conduction: field ↔ temperature gradient, current ↔ heat flow."
+   ],
+   "flowchart": {
+    "title": "Deriving R = ρl/A",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Double length → R doubles: R ∝ l",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Halve area → R doubles: R ∝ 1/A",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "R ∝ l/A",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "R = ρ l / A",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 84
+  },
+  {
+   "title": "Vector form of Ohm's law; drift of electrons",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.4–3.5 · p. 85",
+   "content_type": "both",
+   "summary": "In vector form E = ρj, or j = σE with conductivity σ = 1/ρ. Without a field the average electron velocity is zero; a field accelerates each electron between collisions (Fig. 3.3).",
+   "key_points": [
+    "E = jρ (3.12) and j = σE (3.13), σ = 1/ρ is the conductivity.",
+    "After each collision with an ion an electron leaves with the same speed in a random direction.",
+    "Average velocity of N electrons with no field: (1/N)Σvᵢ = 0 (Eq. 3.14).",
+    "In a field each electron accelerates: a = −eE/m (Eq. 3.15).",
+    "Velocity at time t: Vᵢ = vᵢ − (eE/m)tᵢ, where tᵢ is the time since its last collision (Eq. 3.16).",
+    "Fig. 3.3: with a field the zig-zag path from A ends at B′ instead of B — a slight drift opposite to E."
+   ],
+   "flowchart": {
+    "title": "Electron motion in a field",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Random velocity after a collision",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Field accelerates: a = −eE/m",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Next collision randomises again",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Net slow drift opposite to E",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.3 Electron moving from A to B through repeated collisions",
+     "box_2d": [
+      540,
+      575,
+      885,
+      880
+     ],
+     "model": "physics",
+     "scene": "drift",
+     "description": "Full lines: random path A → B; dotted: with a field the electron ends at B′, a slight drift opposite to E.",
+     "labels": [
+      {
+       "name": "A",
+       "description": "Start"
+      },
+      {
+       "name": "B",
+       "description": "End without field"
+      },
+      {
+       "name": "B′",
+       "description": "End with field"
+      },
+      {
+       "name": "E",
+       "description": "Applied field"
+      }
+     ]
+    }
+   ],
+   "page_no": 85
+  },
+  {
+   "title": "Drift velocity, relaxation time and current density",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.5 · p. 86",
+   "content_type": "both",
+   "summary": "Averaging over all electrons gives a constant drift velocity v_d = −eEτ/m, where τ is the relaxation time. Electrons in a cylinder of length |v_d|Δt cross area A in time Δt, so I = neAv_d and j = (ne²τ/m)E.",
+   "key_points": [
+    "Average of tᵢ is τ, the relaxation time (average time between collisions).",
+    "Drift velocity v_d = −eEτ/m (Eq. 3.17): constant in time even though electrons accelerate.",
+    "Fig. 3.4: in time Δt all electrons within |v_d|Δt of area A cross it: nAΔt|v_d| electrons.",
+    "I Δt = n e A |v_d| Δt (Eq. 3.18), so I = n e A v_d.",
+    "Substituting v_d: j = (ne²τ/m) E (Eqs. 3.21, 3.22) — exactly Ohm's law."
+   ],
+   "flowchart": {
+    "title": "From drift to Ohm's law",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "v_d = eEτ/m",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Charge crossing A in Δt: neAv_dΔt",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "I = neAv_d",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "j = (ne²τ/m)E",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "σ = ne²τ/m",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.4 Current in a metallic conductor",
+     "box_2d": [
+      335,
+      120,
+      510,
+      440
+     ],
+     "model": "physics",
+     "scene": "drift",
+     "description": "Charge in a cylinder of unit area and length v_d crosses the area each second.",
+     "labels": [
+      {
+       "name": "Δx = v_dΔt",
+       "description": "Distance drifted"
+      },
+      {
+       "name": "E",
+       "description": "Field direction"
+      },
+      {
+       "name": "A",
+       "description": "Area"
+      }
+     ]
+    }
+   ],
+   "page_no": 86
+  },
+  {
+   "title": "Conductivity; Example 3.1 drift speed in copper",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.5 · Example 3.1 · p. 87",
+   "content_type": "text",
+   "summary": "Comparing with j = σE gives σ = ne²τ/m. In a copper wire carrying 1.5 A the drift speed is only about 1 mm/s — tiny compared with thermal speeds and with the speed at which the field travels.",
+   "key_points": [
+    "σ = ne²τ/m (Eq. 3.23), assuming n and τ do not depend on E.",
+    "Ex 3.1: n = (6.0×10²³/63.5) × 9.0×10⁶ = 8.5×10²⁸ m⁻³ (one free electron per Cu atom).",
+    "v_d = I/(neA) = 1.5/(8.5×10²⁸ × 1.6×10⁻¹⁹ × 1.0×10⁻⁷) = 1.1×10⁻³ m/s = 1.1 mm/s.",
+    "Electrons drift towards increasing potential, opposite to E.",
+    "Thermal speed of Cu atoms at 300 K ~2×10² m/s: drift is ~10⁻⁵ times smaller.",
+    "The field travels along the wire at 3×10⁸ m/s: drift is smaller by a factor of 10⁻¹¹."
+   ],
+   "flowchart": {
+    "title": "Example 3.1",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "n from density and atomic mass",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "n = 8.5×10²⁸ m⁻³",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "v_d = I/(neA)",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "v_d = 1.1 mm/s",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 87
+  },
+  {
+   "title": "Example 3.2; mobility",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.5.1 · Example 3.2 · p. 88",
+   "content_type": "text",
+   "summary": "Current is set up almost instantly because the field spreads at the speed of light. Electrons gain a steady drift because collisions keep resetting them. Mobility is drift speed per unit field.",
+   "key_points": [
+    "(a) The field is established throughout the circuit almost at the speed of light, causing local drift everywhere.",
+    "(b) Each electron accelerates until it collides and loses its drift; on average only a steady drift speed results.",
+    "(c) Large currents are possible because n is enormous (~10²⁹ m⁻³).",
+    "(d) Free electrons do not all move the same way: drift is superposed on large random velocities.",
+    "(e) Paths are straight between collisions without a field, curved with a field.",
+    "Mobility μ = |v_d|/E (Eq. 3.24); SI unit m²/(V s) = 10⁴ cm²/(V s); always positive."
+   ],
+   "flowchart": {
+    "title": "Why the current starts instantly",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Switch closed",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Field spreads at ~3×10⁸ m/s",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Every electron drifts locally",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Current everywhere at once",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 88
+  },
+  {
+   "title": "Limitations of Ohm's law",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.5.1–3.7 · p. 89",
+   "content_type": "both",
+   "summary": "μ = eτ/m. Ohm's law fails when V is not proportional to I, when the V–I relation depends on the sign of V (diode), or when it is not unique (GaAs). Materials are classed by resistivity.",
+   "key_points": [
+    "Mobility μ = v_d/E = eτ/m (Eq. 3.25).",
+    "(a) V stops being proportional to I (Fig. 3.5: good conductor curve bends away from the dashed straight line).",
+    "(b) The relation depends on the sign of V — e.g. a diode (Fig. 3.6).",
+    "(c) The relation is not unique: more than one V for the same I — GaAs (Fig. 3.7, negative resistance region).",
+    "Non-ohmic devices are widely used in electronics.",
+    "Conductors, semiconductors and insulators in increasing order of resistivity."
+   ],
+   "flowchart": {
+    "title": "Does it obey Ohm's law?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Plot I against V",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Straight line through origin?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "Ohmic (resistor)",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Depends on the sign of V?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Diode",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Non-unique: GaAs-like",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.5 Linear Ohm's law and a real conductor",
+     "box_2d": [
+      145,
+      600,
+      385,
+      875
+     ],
+     "model": "physics",
+     "scene": "ohm",
+     "description": "Dashed line: linear Ohm's law; solid line: V against I for a good conductor.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 3.6 Characteristic curve of a diode",
+     "box_2d": [
+      465,
+      100,
+      725,
+      380
+     ],
+     "model": "physics",
+     "scene": "ohm",
+     "description": "Current flows easily only for one sign of V; note the different scales (mA and μA).",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 3.7 Current against voltage for GaAs",
+     "box_2d": [
+      505,
+      560,
+      700,
+      875
+     ],
+     "model": "physics",
+     "scene": "ohm",
+     "description": "Non-linear and negative-resistance regions: the same current at more than one voltage.",
+     "labels": []
+    }
+   ],
+   "page_no": 89
+  },
+  {
+   "title": "Resistivity and its temperature dependence",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.7–3.8 · p. 90",
+   "content_type": "both",
+   "summary": "Metals have ρ ~10⁻⁸–10⁻⁶ Ω m; insulators 10¹⁸ times more; semiconductors in between, falling with temperature. For metals ρ_T = ρ₀[1 + α(T − T₀)] over a limited range.",
+   "key_points": [
+    "Metals: 10⁻⁸ to 10⁻⁶ Ω m; ceramic, rubber, plastics: 10¹⁸ times greater or more.",
+    "Semiconductor resistivity decreases with temperature and drops when small impurities are added (used in devices).",
+    "ρ_T = ρ₀[1 + α(T − T₀)] (Eq. 3.26); α = temperature coefficient of resistivity, unit (temperature)⁻¹, positive for metals.",
+    "Fig. 3.8: copper — straight-line only over a limited range; deviates strongly well below 0 °C.",
+    "Fig. 3.9: nichrome (Ni, Fe, Cr alloy) — very weak dependence; manganin and constantan too → standard resistors.",
+    "Fig. 3.10: semiconductor — resistivity falls as temperature rises."
+   ],
+   "flowchart": {
+    "title": "How does ρ change on heating?",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Material heated",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Metal?",
+      "kind": "decision"
+     },
+     {
+      "id": "c",
+      "label": "ρ rises (α > 0)",
+      "kind": "end"
+     },
+     {
+      "id": "d",
+      "label": "Alloy like nichrome?",
+      "kind": "decision"
+     },
+     {
+      "id": "e",
+      "label": "Almost constant",
+      "kind": "end"
+     },
+     {
+      "id": "f",
+      "label": "Semiconductor: ρ falls",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "Yes"
+     },
+     {
+      "from": "b",
+      "to": "d",
+      "label": "No"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "Yes"
+     },
+     {
+      "from": "d",
+      "to": "f",
+      "label": "No"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.8 Resistivity of copper against temperature",
+     "box_2d": [
+      590,
+      125,
+      815,
+      320
+     ],
+     "model": "physics",
+     "scene": "slab",
+     "description": "Rises with T; curved at low temperatures.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 3.9 Resistivity of nichrome against temperature",
+     "box_2d": [
+      590,
+      390,
+      815,
+      595
+     ],
+     "model": "physics",
+     "scene": "slab",
+     "description": "Nearly flat straight line: weak temperature dependence.",
+     "labels": []
+    },
+    {
+     "caption": "Fig. 3.10 Temperature dependence for a semiconductor",
+     "box_2d": [
+      590,
+      680,
+      815,
+      910
+     ],
+     "model": "physics",
+     "scene": "slab",
+     "description": "Resistivity falls steeply as temperature rises.",
+     "labels": []
+    }
+   ],
+   "page_no": 90
+  },
+  {
+   "title": "Why resistivity depends on temperature; Example 3.3",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.8 · Example 3.3 · p. 91",
+   "content_type": "text",
+   "summary": "ρ = m/(ne²τ). In metals heating shortens τ, so ρ rises; in semiconductors and insulators n rises faster, so ρ falls. Example 3.3 finds a toaster element at 847 °C.",
+   "key_points": [
+    "ρ = 1/σ = m/(ne²τ) (Eq. 3.27): depends inversely on n and τ.",
+    "Hotter → electrons faster → more frequent collisions → τ decreases.",
+    "Metals: n almost constant, so ρ increases with temperature.",
+    "Semiconductors/insulators: n increases more than enough to offset τ, so ρ decreases.",
+    "Ex 3.3: R₁ = 75.3 Ω at 27 °C; at 230 V current settles at 2.68 A → R₂ = 85.8 Ω.",
+    "T₂ − T₁ = (85.8 − 75.3)/(75.3 × 1.70×10⁻⁴) = 820 °C → T₂ = 847 °C."
+   ],
+   "flowchart": {
+    "title": "Example 3.3",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "R₂ = 230/2.68 = 85.8 Ω",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "R₂ = R₁[1 + α(T₂ − T₁)]",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "ΔT = 820 °C",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "T₂ = 847 °C",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 91
+  },
+  {
+   "title": "Example 3.4; electrical energy and power",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.8–3.9 · p. 92",
+   "content_type": "text",
+   "summary": "A platinum resistance thermometer gives 345.65 °C. When charge moves through a conductor the energy it gains is shared with the ions in collisions, heating the conductor: power P = IV.",
+   "key_points": [
+    "Ex 3.4: t = (R_t − R₀)/(R₁₀₀ − R₀) × 100 = (5.795 − 5)/(5.23 − 5) × 100 = 345.65 °C.",
+    "Charge ΔQ = IΔt moves from A to B: ΔU_pot = −IVΔt (Eq. 3.28).",
+    "Without collisions the kinetic energy would grow by IVΔt (Eqs. 3.29–3.30).",
+    "With collisions the energy goes to the atoms, which vibrate more: the conductor heats up.",
+    "Heat produced ΔW = IVΔt (Eq. 3.31); power P = IV (Eq. 3.32)."
+   ],
+   "flowchart": {
+    "title": "Where the energy goes",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Charge falls through potential V",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Loses potential energy IVΔt",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Collisions pass energy to ions",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Conductor heats: P = IV",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 92
+  },
+  {
+   "title": "Ohmic loss and power transmission",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.9–3.10 · p. 93",
+   "content_type": "both",
+   "summary": "P = I²R = V²/R is the ohmic loss; the energy comes from the cell's chemical energy. Power lost in transmission cables P_c = P²R_c/V², so power is sent at very high voltage and stepped down by transformers.",
+   "key_points": [
+    "P = I²R = V²/R (Eq. 3.33) — heats a bulb filament to incandescence.",
+    "Fig. 3.11: the heat in R comes from the chemical energy of the electrolyte.",
+    "Power delivered P = VI (Eq. 3.34).",
+    "Loss in cables P_c = I²R_c = P²R_c/V² (Eq. 3.35): inversely proportional to V².",
+    "So transmission lines use enormous voltages (danger signs); transformers lower the voltage for use.",
+    "A cell (electrolytic) maintains a steady current: positive (P) and negative (N) electrodes."
+   ],
+   "flowchart": {
+    "title": "Why transmit at high voltage",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Same power P",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Raise V",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Current I = P/V falls",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Cable loss I²R_c falls as 1/V²",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Transformer lowers V for homes",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.11 Heat produced in a resistor connected to a cell",
+     "box_2d": [
+      255,
+      540,
+      470,
+      875
+     ],
+     "model": "physics",
+     "scene": "cell",
+     "description": "A resistor R across the terminals of an electrolytic cell; the cell's chemical energy is dissipated as heat in R.",
+     "labels": [
+      {
+       "name": "R",
+       "description": "Resistor"
+      },
+      {
+       "name": "Positive electrode",
+       "description": ""
+      },
+      {
+       "name": "Negative electrode",
+       "description": ""
+      },
+      {
+       "name": "Electrolyte",
+       "description": ""
+      }
+     ]
+    },
+    {
+     "caption": "Power transmission (Eqs. 3.34, 3.35)",
+     "box_2d": [
+      585,
+      100,
+      690,
+      900
+     ],
+     "model": "physics",
+     "scene": "transmission",
+     "description": "P = VI and P_c = P²R_c/V²: higher voltage, smaller cable loss.",
+     "labels": []
+    }
+   ],
+   "page_no": 93
+  },
+  {
+   "title": "Cells, emf and internal resistance",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.10 · p. 94",
+   "content_type": "both",
+   "summary": "A cell's emf ε = V₊ + V₋ is the potential difference between its terminals in open circuit. With current I flowing, the terminal voltage is V = ε − Ir, where r is the internal resistance.",
+   "key_points": [
+    "Fig. 3.12: electrodes P and N dipped in electrolyte; A and B are points in the electrolyte next to them.",
+    "P is at +V₊ relative to A; N at −V₋ relative to B: emf ε = V₊ + V₋ > 0 (Eq. 3.36).",
+    "emf is a potential difference, not a force (historical name).",
+    "Open circuit (R infinite, I = 0): V = ε (Eq. 3.37).",
+    "With current: V = ε − Ir (Eq. 3.38); r is the internal resistance of the electrolyte.",
+    "Inside the cell current flows N → P; outside through R it flows P → N. Dry cells have higher r."
+   ],
+   "flowchart": {
+    "title": "Terminal voltage",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "emf ε (open circuit)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Current I flows",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Drop Ir inside the cell",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "V = ε − Ir across R",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.12 (a) Electrolytic cell with resistor (b) symbol for a cell",
+     "box_2d": [
+      145,
+      115,
+      610,
+      350
+     ],
+     "model": "physics",
+     "scene": "cell",
+     "description": "Cell with terminals P and N connected to R; current I flows C → D through R.",
+     "labels": [
+      {
+       "name": "P",
+       "description": "Positive terminal"
+      },
+      {
+       "name": "N",
+       "description": "Negative terminal"
+      },
+      {
+       "name": "A, B",
+       "description": "Points in the electrolyte"
+      },
+      {
+       "name": "R",
+       "description": "External resistor"
+      }
+     ]
+    }
+   ],
+   "page_no": 94
+  },
+  {
+   "title": "Maximum current; cells in series",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.10–3.11 · p. 95",
+   "content_type": "both",
+   "summary": "Combining V = IR with V = ε − Ir gives I = ε/(R + r). Two cells in series add their emfs and internal resistances.",
+   "key_points": [
+    "IR = ε − Ir, so I = ε/(R + r) (Eq. 3.40).",
+    "Maximum current I_max = ε/r for R = 0; cells are usually limited to much less to avoid damage.",
+    "Fig. 3.13: cells ε₁, r₁ and ε₂, r₂ in series between A and C.",
+    "V_AB = ε₁ − Ir₁, V_BC = ε₂ − Ir₂, so V_AC = (ε₁ + ε₂) − I(r₁ + r₂) (Eq. 3.43).",
+    "Equivalent cell: ε_eq = ε₁ + ε₂ (3.45), r_eq = r₁ + r₂ (3.46)."
+   ],
+   "flowchart": {
+    "title": "Cells in series",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Join − of first to + of second",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "V_AC = (ε₁+ε₂) − I(r₁+r₂)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "ε_eq = ε₁ + ε₂",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "r_eq = r₁ + r₂",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.13 Two cells in series",
+     "box_2d": [
+      350,
+      105,
+      460,
+      690
+     ],
+     "model": "physics",
+     "scene": "cells",
+     "description": "Cells ε₁ (r₁) and ε₂ (r₂) between A and C replaced by one cell ε_eq, r_eq.",
+     "labels": [
+      {
+       "name": "ε₁, r₁",
+       "description": "First cell"
+      },
+      {
+       "name": "ε₂, r₂",
+       "description": "Second cell"
+      },
+      {
+       "name": "ε_eq, r_eq",
+       "description": "Equivalent cell"
+      }
+     ]
+    }
+   ],
+   "page_no": 95
+  },
+  {
+   "title": "Opposing cells; cells in parallel",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.11 · p. 96",
+   "content_type": "both",
+   "summary": "If two negatives are joined, ε_eq = ε₁ − ε₂. For cells in parallel, ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) and r_eq = r₁r₂/(r₁ + r₂).",
+   "key_points": [
+    "Negatives joined: V_BC = −ε₂ − Ir₂, so ε_eq = ε₁ − ε₂ (ε₁ > ε₂) (Eq. 3.47).",
+    "Series rule: ε_eq = sum of emfs, r_eq = sum of internal resistances; a cell whose current leaves from its negative enters with a minus sign.",
+    "Fig. 3.14: parallel cells; at B₁, I = I₁ + I₂ (Eq. 3.48).",
+    "V = ε₁ − I₁r₁ = ε₂ − I₂r₂ (Eqs. 3.49–3.50).",
+    "V = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) − I r₁r₂/(r₁ + r₂) (Eq. 3.52).",
+    "ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) (3.54); r_eq = r₁r₂/(r₁ + r₂) (3.55)."
+   ],
+   "flowchart": {
+    "title": "Cells in parallel",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "I = I₁ + I₂",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Same V across both cells",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Eliminate I₁, I₂",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "ε_eq = (ε₁r₂+ε₂r₁)/(r₁+r₂)",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "r_eq = r₁r₂/(r₁+r₂)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.14 Two cells in parallel",
+     "box_2d": [
+      290,
+      115,
+      405,
+      365
+     ],
+     "model": "physics",
+     "scene": "cells",
+     "description": "Cells between B₁ and B₂ with currents I₁ and I₂; replaced by one cell of emf ε_eq and internal resistance r_eq.",
+     "labels": [
+      {
+       "name": "B₁, B₂",
+       "description": "Junctions"
+      },
+      {
+       "name": "I₁, I₂",
+       "description": "Currents from each cell"
+      },
+      {
+       "name": "I",
+       "description": "Total current"
+      }
+     ]
+    }
+   ],
+   "page_no": 96
+  },
+  {
+   "title": "n cells in parallel; Kirchhoff's rules",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.11–3.12 · p. 97",
+   "content_type": "text",
+   "summary": "For n cells in parallel, 1/r_eq = Σ1/rᵢ and ε_eq/r_eq = Σεᵢ/rᵢ. Kirchhoff's rules handle circuits that series/parallel formulas cannot: label currents, then apply the junction and loop rules.",
+   "key_points": [
+    "1/r_eq = 1/r₁ + 1/r₂ (3.56); ε_eq/r_eq = ε₁/r₁ + ε₂/r₂ (3.57); extends to n cells (3.58–3.59).",
+    "If a cell is reversed, replace ε₂ by −ε₂.",
+    "Label each resistor current with a symbol and an arrow; a negative answer means the current flows opposite to the arrow.",
+    "For a cell, V = V(P) − V(N) = ε − Ir when I flows N → P inside it; going P → N, V = ε + Ir (Eq. 3.60).",
+    "Junction rule: at any junction, sum of currents in = sum of currents out (Fig. 3.15).",
+    "Gustav Kirchhoff (1824–1887): known for spectroscopy and his circuit rules."
+   ],
+   "flowchart": {
+    "title": "Solving a circuit with Kirchhoff",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Label branch currents with arrows",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Junction rule at nodes",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Loop rule around closed loops",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Solve the equations",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Negative answer = opposite direction",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 97
+  },
+  {
+   "title": "Loop rule; Example 3.5 cube of resistors",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.12 · Example 3.5 · p. 98",
+   "content_type": "both",
+   "summary": "The algebraic sum of potential changes around any closed loop is zero, because potential depends only on position. Example 3.5: a 10 V battery across diagonally opposite corners of a cube of twelve 1 Ω resistors.",
+   "key_points": [
+    "Junction rule follows from no accumulation of charge in steady state (also true at a point on a wire).",
+    "Loop rule: Σ(changes in potential) = 0 around a closed loop.",
+    "Fig. 3.15: at junction a, I₃ = I₁ + I₂; loops ahdcba and ahdefga give −30I₁ − 41I₃ + 45 = 0 and −30I₁ + 21I₂ − 80 = 0.",
+    "Ex 3.5: twelve 1 Ω resistors on cube edges, 10 V across A and C′ (Fig. 3.16).",
+    "By symmetry the three edges from A each carry I; currents split as I/2 at the next corners."
+   ],
+   "flowchart": {
+    "title": "Kirchhoff's two rules",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Junction: Σ I_in = Σ I_out (charge conservation)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Loop: Σ ΔV = 0 (potential depends on position)",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Write one equation per unknown",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Solve",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.15 Junction and loop rules",
+     "box_2d": [
+      145,
+      115,
+      310,
+      480
+     ],
+     "model": "physics",
+     "scene": "kirchhoff",
+     "description": "Circuit with 30 Ω, 40 Ω, 1 Ω, 20 Ω resistors and 45 V and 80 V cells; junction a and loops ahdcba, ahdefga.",
+     "labels": [
+      {
+       "name": "a",
+       "description": "Junction: I₃ = I₁ + I₂"
+      },
+      {
+       "name": "h",
+       "description": "Point: same current in and out"
+      },
+      {
+       "name": "45 V, 80 V",
+       "description": "Cells"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 3.16 Cube of twelve 1 Ω resistors",
+     "box_2d": [
+      550,
+      415,
+      855,
+      750
+     ],
+     "model": "physics",
+     "scene": "cube",
+     "description": "Battery E (10 V) across A and C′; currents I, I/2 and 3I marked on the edges.",
+     "labels": [
+      {
+       "name": "A",
+       "description": "Battery corner"
+      },
+      {
+       "name": "C′",
+       "description": "Opposite corner"
+      },
+      {
+       "name": "I",
+       "description": "Edges from A"
+      },
+      {
+       "name": "I/2",
+       "description": "Middle edges"
+      },
+      {
+       "name": "3I",
+       "description": "Total current"
+      }
+     ]
+    }
+   ],
+   "page_no": 98
+  },
+  {
+   "title": "Example 3.5 solution; Example 3.6 network",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Example 3.5–3.6 · p. 99",
+   "content_type": "both",
+   "summary": "Using symmetry and the loop ABCC′EA: ε = (5/2)IR, so R_eq = (5/6)R. With R = 1 Ω and 10 V, the total current is 12 A and I = 4 A. Example 3.6 needs Kirchhoff's rules for a general network.",
+   "key_points": [
+    "Paths AA′, AD and AB are symmetric, so each carries I; at A′, B, D the current splits equally (I/2).",
+    "Loop ABCC′EA: −IR − (1/2)IR − IR + ε = 0, so ε = (5/2)IR.",
+    "R_eq = ε/(3I) = (5/6)R = 5/6 Ω.",
+    "Total current 3I = 10/(5/6) = 12 A, so I = 4 A; middle edges carry 2 A.",
+    "Without symmetry, apply Kirchhoff's rules to enough junctions and loops — Example 3.6 (Fig. 3.17)."
+   ],
+   "flowchart": {
+    "title": "Example 3.5",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Symmetry: I in each edge from A",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "I/2 in middle edges",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Loop: ε = (5/2)IR",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "R_eq = 5R/6",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "3I = 12 A, I = 4 A",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.17 Network for Example 3.6",
+     "box_2d": [
+      685,
+      225,
+      890,
+      565
+     ],
+     "model": "physics",
+     "scene": "network",
+     "description": "Network with 4 Ω, 2 Ω, 1 Ω resistors, a 10 V cell and a 5 V cell between A, B, C, D.",
+     "labels": [
+      {
+       "name": "A, B, C, D",
+       "description": "Junctions"
+      },
+      {
+       "name": "10 V",
+       "description": "Main cell"
+      },
+      {
+       "name": "5 V",
+       "description": "Second cell"
+      },
+      {
+       "name": "I₁, I₂, I₃",
+       "description": "Unknown currents"
+      }
+     ]
+    }
+   ],
+   "page_no": 99
+  },
+  {
+   "title": "Example 3.6 solution; Wheatstone bridge",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Example 3.6 · §3.13 · p. 100",
+   "content_type": "text",
+   "summary": "Three loop equations give I₁ = 2.5 A, I₂ = 5/8 A, I₃ = 1⅞ A. The Wheatstone bridge has four resistors, a battery across A and C, and a galvanometer between B and D.",
+   "key_points": [
+    "Loop ADCA: 7I₁ − 6I₂ − 2I₃ = 10; loop ABCA: I₁ + 6I₂ + 2I₃ = 10; loop BCDEB: 2I₁ − 4I₂ − 4I₃ = −5.",
+    "Solution: I₁ = 2.5 A, I₂ = 5/8 A, I₃ = 1⅞ A.",
+    "Branches: AB 5/8 A, CA 2½ A, DEB 1⅞ A, AD 1⅞ A, CD 0 A, BC 2½ A.",
+    "Check loop BADEB: 5 V + (5/8)×4 V − (15/8)×4 V = 0.",
+    "Wheatstone bridge (Fig. 3.18): R₁, R₂, R₃, R₄; battery arm AC; galvanometer arm BD.",
+    "Balanced bridge: the galvanometer current I_g = 0."
+   ],
+   "flowchart": {
+    "title": "Example 3.6",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Assign I₁, I₂, I₃ using junction rule",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Three loop equations",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Solve simultaneously",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "I₁ = 2.5 A, I₂ = 5/8 A, I₃ = 15/8 A",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 100
+  },
+  {
+   "title": "Balance condition; meter bridge; Example 3.7",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · §3.13 · Example 3.7 · p. 101",
+   "content_type": "both",
+   "summary": "At balance I₁ = I₃ and I₂ = I₄, and the loop rule gives R₂/R₁ = R₄/R₃. An unknown resistance is R₄ = R₃R₂/R₁. Example 3.7 finds the galvanometer current in an unbalanced bridge.",
+   "key_points": [
+    "Junction rule at B and D with I_g = 0: I₁ = I₃, I₂ = I₄.",
+    "Loop ADBA: −I₁R₁ + I₂R₂ = 0; loop CBDC: I₂R₄ − I₁R₃ = 0.",
+    "Balance condition: R₂/R₁ = R₄/R₃ [Eq. 3.64(a)] — null deflection.",
+    "Unknown resistance: R₄ = R₃ R₂/R₁ [3.64(b)]: vary R₃ until null; the meter bridge uses this principle.",
+    "Ex 3.7: AB = 100 Ω, BC = 10 Ω, CD = 5 Ω, DA = 60 Ω, galvanometer 15 Ω across BD, 10 V across AC (Fig. 3.19)."
+   ],
+   "flowchart": {
+    "title": "Using the Wheatstone bridge",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Put unknown in arm R₄",
+      "kind": "start"
+     },
+     {
+      "id": "b",
+      "label": "Vary R₃",
+      "kind": "step"
+     },
+     {
+      "id": "c",
+      "label": "Galvanometer reads zero?",
+      "kind": "decision"
+     },
+     {
+      "id": "d",
+      "label": "R₄ = R₃ R₂/R₁",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "b",
+      "label": "No"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "Yes"
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.18 Wheatstone bridge",
+     "box_2d": [
+      145,
+      640,
+      385,
+      875
+     ],
+     "model": "physics",
+     "scene": "wheatstone",
+     "description": "Four arms R₁, R₂, R₃, R₄ with galvanometer G between B and D and cell ε across A and C.",
+     "labels": [
+      {
+       "name": "G",
+       "description": "Galvanometer arm BD"
+      },
+      {
+       "name": "ε",
+       "description": "Battery arm AC"
+      },
+      {
+       "name": "R₄",
+       "description": "Unknown"
+      },
+      {
+       "name": "R₃",
+       "description": "Standard arm"
+      }
+     ]
+    },
+    {
+     "caption": "Fig. 3.19 Bridge for Example 3.7",
+     "box_2d": [
+      680,
+      250,
+      885,
+      540
+     ],
+     "model": "physics",
+     "scene": "wheatstone",
+     "description": "AB 100 Ω, BC 10 Ω, CD 5 Ω, DA 60 Ω, 15 Ω galvanometer, 10 V source.",
+     "labels": []
+    }
+   ],
+   "page_no": 101
+  },
+  {
+   "title": "Example 3.7 solution; summary (1–3)",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Example 3.7 · Summary · p. 102",
+   "content_type": "text",
+   "summary": "Three mesh equations give I_g = 4.87 mA. The summary begins: current is net charge per unit time; a steady current needs a source of emf; Ohm's law V = RI.",
+   "key_points": [
+    "Mesh BADB: 20I₁ + 3I_g − 12I₂ = 0; mesh BCDB: 2I₁ − 6I_g − I₂ = 0; mesh ADCEA: 13I₂ + I_g = 2.",
+    "These give I₂ = 31.5 I_g, then 410.5 I_g = 2 → I_g = 4.87 mA.",
+    "Summary 1: current through an area = net charge passing per unit time.",
+    "Summary 2: a steady current needs a closed circuit and a source; emf = work done per unit charge by the source (a voltage, not a force).",
+    "Summary 3: Ohm's law V = RI; 1 Ω = 1 V A⁻¹."
+   ],
+   "flowchart": {
+    "title": "Example 3.7",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Mesh BADB",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Mesh BCDB",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Mesh ADCEA",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "I₂ = 31.5 I_g",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "I_g = 4.87 mA",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 102
+  },
+  {
+   "title": "Summary (4–11)",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Summary · p. 103",
+   "content_type": "text",
+   "summary": "Key results of the chapter: R = ρl/A, ranges of resistivity, charge carriers, j = nqv_d, ρ = m/(ne²τ), α, failures of Ohm's law and the terminal voltage of a source.",
+   "key_points": [
+    "4. R = ρl/A; ρ depends on material, temperature and pressure.",
+    "5. Metals 10⁻⁸–10⁻⁶ Ω m; insulators like glass and rubber 10²²–10²⁴ times greater; Si, Ge in the middle.",
+    "6. Carriers are usually electrons; in ionic crystals and electrolytes, ions.",
+    "7. j = nqv_d; I = nev_dA.",
+    "8. v_d = eEτ/m and ρ = m/(ne²τ).",
+    "9. α is the fractional increase in resistivity per unit rise in temperature.",
+    "10. Ohm's law fails for non-linear, sign-dependent (rectifier) or non-unique (GaAs) V–I relations.",
+    "11. V_ext = IR = εR/(R + r)."
+   ],
+   "flowchart": {
+    "title": "Big ideas",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Current = charge per time",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Drift: v_d = eEτ/m",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "Resistance R = ρl/A",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Sources: V = ε − Ir",
+      "kind": "step"
+     },
+     {
+      "id": "4",
+      "label": "Circuits: Kirchhoff's rules",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 103
+  },
+  {
+   "title": "Summary (12–13), quantities and points to ponder",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Summary · Points to Ponder · p. 104",
+   "content_type": "text",
+   "summary": "Kirchhoff's rules and the Wheatstone bridge null condition close the summary. A table lists symbols, dimensions and SI units. Current is a scalar even though drawn with an arrow.",
+   "key_points": [
+    "12. Junction rule: currents in = currents out; loop rule: Σ potential changes around a loop = 0.",
+    "13. Wheatstone bridge null point: R₁/R₂ = R₃/R₄.",
+    "Units: I in A (SI base unit); V and ε in V; R in Ω; ρ in Ω m; σ in S; E in V m⁻¹; v_d in m s⁻¹; τ in s; j in A m⁻²; μ in m² V⁻¹ s⁻¹.",
+    "Dimensions: R [M L² T⁻³ A⁻²], ρ [M L³ T⁻³ A⁻²], μ [M⁻¹ T² A].",
+    "Point 1: current is a scalar; I = j · ΔS (scalar product of two vectors)."
+   ],
+   "flowchart": {
+    "title": "Units check",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "V = IR → Ω = V/A",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "ρ = RA/l → Ω m",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "σ = 1/ρ → S/m",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "μ = v_d/E → m²/(V s)",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 104
+  },
+  {
+   "title": "Points to ponder (2–6); Exercises 3.1–3.3",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Points to Ponder · Exercises · p. 105",
+   "content_type": "text",
+   "summary": "V = IR defines resistance for any device; Ohm's law says the I–V plot is linear. Drift comes only from the applied field. Short answers to Exercises 3.1–3.3 are below.",
+   "key_points": [
+    "V = IR defines R for all devices; Ohm's law means R is independent of V (linear I–V plot).",
+    "Strong enough fields cause departures from Ohm's law in all materials.",
+    "Random motion averages to zero; v_d is due only to the applied field. Junction rule holds however wires are bent.",
+    "3.1 I_max = ε/r = 12/0.4 = 30 A.",
+    "3.2 R + r = 10/0.5 = 20 Ω → R = 17 Ω; terminal voltage V = IR = 8.5 V.",
+    "3.3 117 = 100[1 + 1.70×10⁻⁴ ΔT] → ΔT = 1000 °C → T = 1027 °C."
+   ],
+   "flowchart": {
+    "title": "Exercise 3.2",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "I = ε/(R + r)",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "R + r = 20 Ω",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "R = 17 Ω",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "V = ε − Ir = 8.5 V",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [],
+   "page_no": 105
+  },
+  {
+   "title": "Exercises 3.4–3.9",
+   "subject": "Physics",
+   "chapter": "Chapter 3 Current Electricity · Exercises · p. 106",
+   "content_type": "both",
+   "summary": "Exercises on resistivity, temperature coefficients, a Kirchhoff network (Fig. 3.20), battery charging and drift time. Short answers are below.",
+   "key_points": [
+    "3.4 ρ = RA/l = 5.0 × 6.0×10⁻⁷/15 = 2.0×10⁻⁷ Ω m.",
+    "3.5 α = (2.7 − 2.1)/(2.1 × 72.5) = 0.0039 °C⁻¹.",
+    "3.6 R₁ = 230/3.2 = 71.9 Ω, R₂ = 230/2.8 = 82.1 Ω → ΔT = 840 °C → T ≈ 867 °C.",
+    "3.7 (Fig. 3.20): AB 4/17 A, BC 6/17 A, CD 4/17 A, AD 6/17 A, BD 2/17 A; total 10/17 A.",
+    "3.8 I = (120 − 8)/(15.5 + 0.5) = 7 A; terminal voltage = 8 + 7 × 0.5 = 11.5 V; the series resistor limits the charging current.",
+    "3.9 v_d = I/(neA) = 3/(8.5×10²⁸ × 1.6×10⁻¹⁹ × 2×10⁻⁶) = 1.1×10⁻⁴ m/s → t = 3.0/v_d ≈ 2.7×10⁴ s ≈ 7.5 h."
+   ],
+   "flowchart": {
+    "title": "Exercise 3.8 (charging)",
+    "nodes": [
+     {
+      "id": "0",
+      "label": "Supply 120 V opposes battery 8 V",
+      "kind": "start"
+     },
+     {
+      "id": "1",
+      "label": "Net 112 V across 16 Ω",
+      "kind": "step"
+     },
+     {
+      "id": "2",
+      "label": "I = 7 A",
+      "kind": "step"
+     },
+     {
+      "id": "3",
+      "label": "Terminal V = ε + Ir = 11.5 V",
+      "kind": "end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "0",
+      "to": "1",
+      "label": ""
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": ""
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": ""
+     }
+    ]
+   },
+   "diagrams": [
+    {
+     "caption": "Fig. 3.20 Network for Exercise 3.7",
+     "box_2d": [
+      340,
+      490,
+      575,
+      710
+     ],
+     "model": "physics",
+     "scene": "ex37",
+     "description": "Bridge-like network A, B, C, D with 10 Ω, 5 Ω resistors and a 10 V cell with a 10 Ω resistor.",
+     "labels": [
+      {
+       "name": "A, B, C, D",
+       "description": "Junctions"
+      },
+      {
+       "name": "10 V",
+       "description": "Source"
+      },
+      {
+       "name": "BD",
+       "description": "5 Ω cross branch"
+      }
+     ]
+    }
+   ],
+   "page_no": 106
+  }
+ ],
+ "fingerprint": {
+  "sha": "a00ff04c376523c1e368ee80ef8338b615afceade4f5b293d5bb5849bb3cd894",
+  "text": "introduction chapter charges whether free bound were considered rest charges motion constitute electric current such currents occur naturally many situations lightning such phenomenon which charges flow from clouds earth through atmosphere sometimes with disastrous results flow charges lightning steady everyday life many devices where charges flow steady manner like water flowing smoothly river torch cell driven clock examples such devices present chapter shall study some basic laws concerning steady electric currents electric current imagine small area held normal direction flow charges both positive negative charges flow forward backward across area given time interval amount forward minus backward positive charge that flows forward direction across area similarly amount negative charge flowing across area forward direction amount charge flowing across area forward direction time interval then this proportional steady current chapter three current electricity reprint physics quotient defined current across area forward direction turn negative number implies current backward direction currents always steady hence more generally define current follows charge flowing across cross section conductor during time interval between times then current time across cross section conductor defined value ratio limit tending zero units unit current ampere ampere defined through magnetic effects currents that will study following chapter amper typically magnitude curr ents domestic appliances average lightning carries currents order tens thousands amperes other extreme currents nerves microamperes electric currents conductors electric charge will experience force electric field applied free move will thus move contributing current nature free charged particles exist like upper strata atmosphere called ionosphere however atoms molecules negatively char electrons positively charged nuclei bound each other thus free move bulk matter made many molecules gram water example contains approximately molecules these molecules closely packed that electrons longer attached individual nuclei some materials electrons will still bound they will accelerate even electric field applied other materials notably metals some electrons practically free move within bulk material these materials generally called conductors develop electric currents them when electric field applied consider solid conductors then course atoms tightly bound each other that current carried negatively charged electrons there however other types conductors like electrolytic solutions where positive negative charges both move discussions will focus only solid conductors that current carried negatively charged electrons background fixed positive ions consider first case when electric field present electrons will moving thermal motion during which they collide with fixed ions electron colliding with emerges with same speed before collision however direction velocity after collision completely random"
+ }
+}

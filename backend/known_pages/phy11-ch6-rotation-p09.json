@@ -1,0 +1,92 @@
+{
+ "id": "phy11-ch6-rotation-p09",
+ "name": "Systems of Particles and Rotational Motion p.100",
+ "fingerprint": {
+  "sha": "bfec0cbc5ecbda2105b2f4aef5d570195583503c4b7f4bcde6d5c51b7e08464c",
+  "dhash": "9332ca528250c8d1654cf5296a88cd6514f0d0502adcf465691cc5918000cb0088c06d92d98170e3a3a8f5e789e0d489a133c90055ac6a03366e684134606003c960ea4edaaae5464718d0312d78e6c658a06ac326c8e5123580c52a4838b6d57120a4b3a09cc529b66cc84aea6ce231e006ce650028000020004245000c0000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p09.jpg",
+ "result": {
+  "title": "Exploding projectile; linear momentum of a system",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.3–6.4 · p. 100",
+  "content_type": "both",
+  "summary": "A projectile exploding in mid-air: the explosion forces are internal, so the CM of the fragments keeps to the same parabola. Total momentum P = MV, and dP/dt = F_ext; if F_ext = 0, P is conserved.",
+  "key_points": [
+   "Fig. 6.12: only gravity acts externally, before and after the explosion → CM follows the original parabola.",
+   "Linear momentum of a particle p = mv; Newton's second law F = dp/dt.",
+   "System: P = Σpᵢ = Σmᵢvᵢ = MV (Eqs. 6.14, 6.15).",
+   "dP/dt = MA = F_ext (Eq. 6.17): Newton's second law for a system of particles.",
+   "If F_ext = 0, P = constant (6.18a): conservation of total linear momentum; the CM moves with constant velocity."
+  ],
+  "flowchart": {
+   "title": "Conservation of linear momentum",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "P = MV",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "dP/dt = F_ext",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "F_ext = 0",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "P constant",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "CM moves uniformly",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.12 The centre of mass of the fragments of an exploding projectile",
+    "box_2d": [
+     305,
+     165,
+     535,
+     510
+    ],
+    "model": "rotation",
+    "scene": "explosion",
+    "description": "After the explosion the CM of the fragments continues along the same parabolic path.",
+    "labels": []
+   }
+  ],
+  "page_no": 100
+ }
+}

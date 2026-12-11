@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p07-fig2",
+ "name": "Fig. 6.11 Uniform L-shaped lamina",
+ "fingerprint": {
+  "sha": "76675125c01a4239cde1c73f9b1407edec5c48731e2b0109a9bd5f630de7a02e",
+  "dhash": "0c480000366454000b665480b60e0200b696a0006603200032260000da060000ae6600003262010036120000b6662300c203230862162600a6169700020202000206060002666600026263800212320002060701020203000a32032336b2069336000681220006200a000001020000000204a00000000000000ca000002ea400",
+  "aspect": 1.205
+ },
+ "image": "phy11-ch6-rotation-p07-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.11 Uniform L-shaped lamina",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Examples 6.1–6.3 · p. 98",
+  "content_type": "diagram",
+  "summary": "Three unit squares with centres C₁, C₂, C₃; CM at (5/6, 5/6) m on OD.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.11 Uniform L-shaped lamina",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "com-lshape",
+    "description": "Three unit squares with centres C₁, C₂, C₃; CM at (5/6, 5/6) m on OD.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p15-fig1",
+ "name": "Example 8.4 reactions",
+ "fingerprint": {
+  "sha": "723d574cae7cff9e3b3c74355ee4f5c6d2ede1e31d15be9053d7eab9b5d71f2f",
+  "dhash": "0000000b3018060b7218060bf218060bb218060b8018060b8018060b90280a2350689a03546e1bb34e76ddb34e549593d45e95b38c53c40b8c55c493a0d2940b84d5950b00f4dd0b0164590b0168180ba060180ba000000ba020080b0008000b0018000b0018000b0018000b9018000b9000000b9008000b9000000b0000000b",
+  "aspect": 5.549
+ },
+ "image": "chem12-unit8-carbonyl-p15-fig1.jpg",
+ "result": {
+  "title": "Example 8.4 reactions",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 241",
+  "content_type": "diagram",
+  "summary": "Acetophenone → benzoic acid (H₂CrO₄) and → sodium benzoate + CHI₃ (NaOH/I₂).",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 8.4 reactions",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex84-iodoform",
+    "description": "Acetophenone → benzoic acid (H₂CrO₄) and → sodium benzoate + CHI₃ (NaOH/I₂).",
+    "labels": []
+   }
+  ]
+ }
+}

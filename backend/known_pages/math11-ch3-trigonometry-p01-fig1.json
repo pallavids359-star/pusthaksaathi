@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p01-fig1",
+ "name": "Fig 3.1(i) Positive angle",
+ "fingerprint": {
+  "sha": "7745d1180c256e32c9a2e540f2e484d80fe0ecb2e9e025d7680fd26e34249a2b",
+  "dhash": "00739000016d80d00044001a014683d8006486c80b248980169816181cc18c802c67990014e72200065ac8000b1990000572200008e48000039900002f3200002c44000015900000132000002d00000919a00002b08000096daa280d9a44932d200b2c08611d5c05d51cdc000110000010a4000005a61a0005ca1120058c5400",
+  "aspect": 1.358
+ },
+ "image": "math11-ch3-trigonometry-p01-fig1.jpg",
+ "result": {
+  "title": "Fig 3.1(i) Positive angle",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.1–3.2 · p. 43",
+  "content_type": "diagram",
+  "summary": "Anticlockwise rotation from the initial side.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.1(i) Positive angle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "angle-positive",
+    "description": "Anticlockwise rotation from the initial side.",
+    "labels": []
+   }
+  ]
+ }
+}

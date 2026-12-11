@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p11-fig1",
+ "name": "Example 5.5 Solenoid with a core of μr = 400",
+ "fingerprint": {
+  "sha": "b8f3d39dafe1d3a7ff8c717a9924b056f3ac854bdf2e0865554c6744ffdcd95e",
+  "dhash": "000000050000000528100005874d1a9528b2652968a9ae4de1a9ac49c9a9ad496ad09229253648b5b5325ab594a9655b54a9555b52a9719959488925b63a16f92dc9321b29c5b19a6b89a3132d89a115546918a5b1d6c505946546193563549931494cd3c348c4c7209621250000000500000005000000050000000500000005",
+  "aspect": 5.058
+ },
+ "image": "phy12-ch5-magnetism-p11-fig1.jpg",
+ "result": {
+  "title": "Example 5.5 Solenoid with a core of μr = 400",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.4 · p. 146",
+  "content_type": "diagram",
+  "summary": "Find H, M, B and the magnetising current.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 5.5 Solenoid with a core of μr = 400",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "magnetisation",
+    "description": "Find H, M, B and the magnetising current.",
+    "labels": []
+   }
+  ]
+ }
+}

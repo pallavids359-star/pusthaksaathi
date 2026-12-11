@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p08-fig2",
+ "name": "Friedel–Crafts acylation",
+ "fingerprint": {
+  "sha": "058f927b8c02c531d612ec610cf1353c4d3d03ad687f3ea9f26ec42051711e7b",
+  "dhash": "00000056000000520000001300000053000000510000001900000051004000510000005100c0005102c0001582c0009202c0003280c001b290c025b290d005a8d0d6738948d622cd48d7a2d562c722556f5332646d518a64653669406552b8506c520a5062a002584d500a4048000b4050000380900005a0900005a0800801a0",
+  "aspect": 5.302
+ },
+ "image": "chem12-unit8-carbonyl-p08-fig2.jpg",
+ "result": {
+  "title": "Friedel–Crafts acylation",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.3 · p. 234",
+  "content_type": "diagram",
+  "summary": "Benzene + acyl chloride, anhyd. AlCl₃ → aryl ketone.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Friedel–Crafts acylation",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-friedel-crafts",
+    "description": "Benzene + acyl chloride, anhyd. AlCl₃ → aryl ketone.",
+    "labels": []
+   }
+  ]
+ }
+}

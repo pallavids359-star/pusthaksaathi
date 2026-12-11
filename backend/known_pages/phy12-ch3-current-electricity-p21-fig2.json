@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p21-fig2",
+ "name": "Fig. 3.19 Bridge for Example 3.7",
+ "fingerprint": {
+  "sha": "8da04000a6e165e663dda64ce86a9eb8004c18f220576fdbcddce3ee14054218",
+  "dhash": "01b4400001b440001062800028d8a000689494007136200078373900ec358100d254c600d944a500203432014a72da80d4722c86e0662901a2341201923464019935c0019c3598018e376401b1536401b0c448018ac9900389722007c8b6900780b0c00190320001900c0001902180019027200190262001c048800120290000",
+  "aspect": 1.044
+ },
+ "image": "phy12-ch3-current-electricity-p21-fig2.jpg",
+ "result": {
+  "title": "Fig. 3.19 Bridge for Example 3.7",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.13 · Example 3.7 · p. 101",
+  "content_type": "diagram",
+  "summary": "AB 100 Ω, BC 10 Ω, CD 5 Ω, DA 60 Ω, 15 Ω galvanometer, 10 V source.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.19 Bridge for Example 3.7",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "description": "AB 100 Ω, BC 10 Ω, CD 5 Ω, DA 60 Ω, 15 Ω galvanometer, 10 V source.",
+    "labels": []
+   }
+  ]
+ }
+}

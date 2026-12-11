@@ -1,0 +1,131 @@
+{
+ "title": "Human skeleton",
+ "chapter": "Locomotion and Movement",
+ "intro": "The adult skeleton has 206 bones. It supports the body, protects organs and works with muscles for movement.",
+ "tour": [
+  "skull",
+  "spine",
+  "ribs",
+  "shoulder",
+  "arm",
+  "forearm",
+  "hand",
+  "pelvis",
+  "thigh",
+  "knee",
+  "leg",
+  "foot"
+ ],
+ "id": "skeleton",
+ "parts": [
+  {
+   "id": "skull",
+   "name": "Skull",
+   "info": "Made of 22 bones (cranium and face). The cranium protects the brain.",
+   "color": "#ece2c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 25000
+  },
+  {
+   "id": "spine",
+   "name": "Vertebral column (spine)",
+   "info": "33 vertebrae stacked to protect the spinal cord and support the body: 7 cervical, 12 thoracic, 5 lumbar, plus the sacrum and coccyx.",
+   "color": "#e8dcc0",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 25000
+  },
+  {
+   "id": "ribs",
+   "name": "Rib cage",
+   "info": "12 pairs of ribs and the sternum form a cage that protects the heart and lungs.",
+   "color": "#ece0c6",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 25000
+  },
+  {
+   "id": "shoulder",
+   "name": "Clavicle and scapula",
+   "info": "The collarbone and shoulder blade form the shoulder (pectoral) girdle that holds the arms.",
+   "color": "#e6dabe",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 25000
+  },
+  {
+   "id": "arm",
+   "name": "Humerus",
+   "info": "The long bone of the upper arm.",
+   "color": "#ece2c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 7628
+  },
+  {
+   "id": "forearm",
+   "name": "Radius and ulna",
+   "info": "The two bones of the forearm. They let the forearm rotate so the palm can face up or down.",
+   "color": "#e6dabe",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 2962
+  },
+  {
+   "id": "hand",
+   "name": "Bones of the hand",
+   "info": "27 bones in each hand: 8 carpals (wrist), 5 metacarpals (palm) and 14 phalanges (fingers).",
+   "color": "#ece2c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 19948
+  },
+  {
+   "id": "pelvis",
+   "name": "Pelvis and sacrum",
+   "info": "The hip bones and sacrum form the pelvic girdle, which carries the weight of the upper body to the legs.",
+   "color": "#e6dabe",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 4706
+  },
+  {
+   "id": "thigh",
+   "name": "Femur",
+   "info": "The thigh bone: the longest and strongest bone in the body.",
+   "color": "#ece2c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 6306
+  },
+  {
+   "id": "knee",
+   "name": "Patella (knee cap)",
+   "info": "A small bone that protects the front of the knee joint.",
+   "color": "#e2d2b4",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 616
+  },
+  {
+   "id": "leg",
+   "name": "Tibia and fibula",
+   "info": "The shin bone (tibia) carries most of the weight; the thinner fibula supports muscles.",
+   "color": "#e6dabe",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 5622
+  },
+  {
+   "id": "foot",
+   "name": "Bones of the foot",
+   "info": "26 bones in each foot: 7 tarsals (ankle and heel), 5 metatarsals and 14 phalanges.",
+   "color": "#ece2c8",
+   "opacity": 1,
+   "xray": 1,
+   "faces": 25000
+  }
+ ],
+ "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "chem11-unit2-atom-p06-fig2",
+ "name": "Fig. 2.5 B. Schematic molecular view of the gold foil",
+ "fingerprint": {
+  "sha": "49ea04eb392614d1f933314634a0fcc53d89e1c0aecf50d66294f53469d55e8b",
+  "dhash": "a8001060e801a900be45db00a800f6004d83ed062c2cd92d000c380a040c990c000183360024892a002c594c001cd92c00138331000182d20002d53d084d4939633c1910002c59a80015cd20c0038240c00cd120023c3910008cd942233282e4233380ec000e82b20b92e0b40b932400400b0414006c00005891266cd99b654c",
+  "aspect": 1.242
+ },
+ "image": "chem11-unit2-atom-p06-fig2.jpg",
+ "result": {
+  "title": "Fig. 2.5 B. Schematic molecular view of the gold foil",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.2 · p. 34",
+  "content_type": "diagram",
+  "summary": "A beam of α-particles passing gold atoms: most go straight, a few are deflected by the tiny nuclei.",
+  "key_points": [
+   "Thin gold foil: Rows of gold atoms",
+   "Deflected α-particle: Repelled by a nucleus"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.5 B. Schematic molecular view of the gold foil",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "rutherford",
+    "description": "A beam of α-particles passing gold atoms: most go straight, a few are deflected by the tiny nuclei.",
+    "labels": [
+     {
+      "name": "Thin gold foil",
+      "description": "Rows of gold atoms"
+     },
+     {
+      "name": "Deflected α-particle",
+      "description": "Repelled by a nucleus"
+     }
+    ]
+   }
+  ]
+ }
+}

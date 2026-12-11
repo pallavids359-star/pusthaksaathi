@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p02-fig2",
+ "name": "Fig 2.3 A × B as points",
+ "fingerprint": {
+  "sha": "775b51009bf04a3a7209b264d04137642872956c07e3c180aae3e0a06ca6c30b",
+  "dhash": "57200058d3400059db4000094b4000090b40000957200058d7200059db4000090b400009cb4000091720005957200058d34000098b4000090b4000091720005957200058d3400009db4000090b400009cb4000090320005917200058004000002f0000b92c4000ab02c000060509184a0000020002d998c802cd994802cf1a88",
+  "aspect": 0.469
+ },
+ "image": "math11-ch2-relations-p02-fig2.jpg",
+ "result": {
+  "title": "Fig 2.3 A × B as points",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.2 · p. 25",
+  "content_type": "diagram",
+  "summary": "2 × 4 = 8 ordered pairs.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.3 A × B as points",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "cart-points",
+    "description": "2 × 4 = 8 ordered pairs.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "chem12-unit8-carbonyl-p14",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.240",
+ "fingerprint": {
+  "sha": "4c921a44e1499fa10b5e89a782791d84d0920a4ee2ff1cce144594e57e4d1f3a",
+  "dhash": "01e29947006ac974b3594b66589b435233130b99ab18994530320b37108f43a003c3549903c39278084545a121c8db04239ca646234d262e236f3aaa33906188317932842345b2302b0d2c942bb44c9c23d2c3562b4aca20270624b80e16000038106c6036e92c5222cc9cda28f7492018f44740d000080010104000000d0000",
+  "aspect": 0.666
+ },
+ "image": "chem12-unit8-carbonyl-p14.jpg",
+ "result": {
+  "title": "Haloform reaction; Example 8.4",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 240",
+  "content_type": "both",
+  "summary": "Methyl ketones are oxidised by sodium hypohalite to the salt of an acid with one carbon fewer, plus haloform. The iodoform test detects CH₃CO– or CH₃CH(OH)– groups. Example 8.4 identifies acetophenone.",
+  "key_points": [
+   "R–CO–CH₃ + NaOX → R–COONa + CHX₃ (X = Cl, Br, I); the CH₃ group becomes the haloform.",
+   "The haloform reaction does not affect a C=C double bond in the molecule.",
+   "Iodoform test (NaOI): yellow CHI₃ for CH₃CO– groups, and CH₃CH(OH)– groups (oxidised to CH₃CO– first).",
+   "Ex 8.4: A (C₈H₈O) forms an orange-red 2,4-DNP derivative → aldehyde or ketone.",
+   "No Tollens'/Fehling's → ketone; positive iodoform → methyl ketone; no reaction with Br₂ water/Baeyer's → unsaturation is an aromatic ring.",
+   "Drastic oxidation gives B = C₇H₆O₂ = benzoic acid, so A = acetophenone (phenyl methyl ketone)."
+  ],
+  "flowchart": {
+   "title": "Example 8.4 reasoning",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "2,4-DNP positive: C=O present",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "No Tollens'/Fehling's: ketone",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Iodoform positive: CH₃CO–",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Aromatic, oxidises to benzoic acid",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "A = acetophenone",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Haloform reaction",
+    "box_2d": [
+     158,
+     90,
+     305,
+     700
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-haloform",
+    "description": "R–COCH₃ + NaOX → R–COONa + CHX₃; e.g. 4-methylpent-3-en-2-one + NaOCl.",
+    "labels": []
+   },
+   {
+    "caption": "Example 8.4: acetophenone with 2,4-DNPH",
+    "box_2d": [
+     740,
+     180,
+     860,
+     960
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex84",
+    "description": "Acetophenone + 2,4-dinitrophenylhydrazine → 2,4-DNP derivative.",
+    "labels": []
+   }
+  ],
+  "page_no": 240
+ }
+}

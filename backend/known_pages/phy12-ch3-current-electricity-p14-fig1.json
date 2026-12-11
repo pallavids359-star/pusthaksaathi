@@ -1,0 +1,60 @@
+{
+ "id": "phy12-ch3-current-electricity-p14-fig1",
+ "name": "Fig. 3.12 (a) Electrolytic cell with resistor (b) symbol for a cell",
+ "fingerprint": {
+  "sha": "7daf98f61490700426c6af6335ca6700fa7d7a64420cdc38b9111d29d799413e",
+  "dhash": "366d6a00a498ea00b3032200b34b22001b1760009a4622001a8ca400189ca0001a82a6690958c62d001c000008000008033488000a4c68000a2568000364880000688211005888008ab54653633656d9635ad964d95b4930c9dd8c1c2e8d466379335131d96b3992a59519a5bcb5d25daacd26601dc8c621d899b1ede4ecb08d",
+  "aspect": 0.352
+ },
+ "image": "phy12-ch3-current-electricity-p14-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.12 (a) Electrolytic cell with resistor (b) symbol for a cell",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.10 · p. 94",
+  "content_type": "diagram",
+  "summary": "Cell with terminals P and N connected to R; current I flows C → D through R.",
+  "key_points": [
+   "P: Positive terminal",
+   "N: Negative terminal",
+   "A, B: Points in the electrolyte",
+   "R: External resistor"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.12 (a) Electrolytic cell with resistor (b) symbol for a cell",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cell",
+    "description": "Cell with terminals P and N connected to R; current I flows C → D through R.",
+    "labels": [
+     {
+      "name": "P",
+      "description": "Positive terminal"
+     },
+     {
+      "name": "N",
+      "description": "Negative terminal"
+     },
+     {
+      "name": "A, B",
+      "description": "Points in the electrolyte"
+     },
+     {
+      "name": "R",
+      "description": "External resistor"
+     }
+    ]
+   }
+  ]
+ }
+}

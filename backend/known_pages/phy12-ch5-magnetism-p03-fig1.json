@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p03-fig1",
+ "name": "Fig. 5.2(a) Field lines of a bar magnet",
+ "fingerprint": {
+  "sha": "2770e169e2b4eba7428ff11419c12672e67941d0c6fb5f350107d05add4ee27e",
+  "dhash": "00062000000621000016201006c9b7000669b51021b5a960bc95aa88066ab480f1aab568b754aa8b01e1364086d1aa443ad89271cdcc86189a459a662646b6d96cc696693643b6999d5da2a6e4ddb26c38d9925103d312041cd58800362facb5594a943439169240eb25abc4766dad9070c9b4480229929020434000000b9000",
+  "aspect": 0.571
+ },
+ "image": "phy12-ch5-magnetism-p03-fig1.jpg",
+ "result": {
+  "title": "Fig. 5.2(a) Field lines of a bar magnet",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.2.1–5.2.2 · p. 138",
+  "content_type": "diagram",
+  "summary": "Closed loops: out of N, into S outside the magnet; S to N inside.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.2(a) Field lines of a bar magnet",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "lines-magnet",
+    "description": "Closed loops: out of N, into S outside the magnet; S to N inside.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p16-fig1",
+ "name": "Fig 3.14 Points P₁–P₄ for the cos(x + y) proof",
+ "fingerprint": {
+  "sha": "4190f67d9d9476f968d4c4d7193a70651fce91304812b8bc6a8a2aab6d1edf9c",
+  "dhash": "0000d0000102d0000001c0000108c4000348c20000aec100005c5c0000b2c645007253210166459e00c7529d02c694d402d685d40086d0643996d1c43997c3660096d84002c6c3c802cf0ec0007b5d9002725b004a4ad600a0de5c405a6bc8801c63c1000601c2000c80d0000c2cc000060cc0000254c000006920000029a400",
+  "aspect": 1.111
+ },
+ "image": "math11-ch3-trigonometry-p16-fig1.jpg",
+ "result": {
+  "title": "Fig 3.14 Points P₁–P₄ for the cos(x + y) proof",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 58",
+  "content_type": "diagram",
+  "summary": "Move x and y: the two chords stay equal.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.14 Points P₁–P₄ for the cos(x + y) proof",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "sum",
+    "description": "Move x and y: the two chords stay equal.",
+    "labels": []
+   }
+  ]
+ }
+}

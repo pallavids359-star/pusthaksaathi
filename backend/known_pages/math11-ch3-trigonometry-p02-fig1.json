@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p02-fig1",
+ "name": "Fig 3.2 One complete revolution",
+ "fingerprint": {
+  "sha": "03fc91ef39c9acc1cd1fca6231d8c81d63b49f4cd0d2a29e25fe10dec7b739fc",
+  "dhash": "00000003000a500b0000000b405a500b105a580b605cb900605cb103d45db904900da804d0024616f4080004ca000016c8000004da0a81149a35288092a12806d0bc9e4064ba4a4a60b6cc4b10b2040b6000000b0032000b0000000a0000000000024002000080000002700000063200000ba200000720000007b20000058000",
+  "aspect": 3.286
+ },
+ "image": "math11-ch3-trigonometry-p02-fig1.jpg",
+ "result": {
+  "title": "Fig 3.2 One complete revolution",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2–3.2.1 · p. 44",
+  "content_type": "diagram",
+  "summary": "Terminal side returns to the initial side.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.2 One complete revolution",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "angle-units",
+    "description": "Terminal side returns to the initial side.",
+    "labels": []
+   }
+  ]
+ }
+}

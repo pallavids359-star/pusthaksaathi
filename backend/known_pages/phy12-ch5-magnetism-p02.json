@@ -1,0 +1,94 @@
+{
+ "id": "phy12-ch5-magnetism-p02",
+ "name": "Magnetism and Matter p.137",
+ "fingerprint": {
+  "sha": "779aa0d6a6ffef6d4fd16c15c41bb330f8a3f98fe7064e77b52aad715c11bb54",
+  "dhash": "0000600300006422000078c008817e102228663073168800312698007859a8003ad928007cadc8007cc6c040751988606a8714c06e665c8069622c0079466c807dd66480652e24807172cc8079626480714a3c80749e1c806f233000722a480076dad000735aa0007c9990007d5a280039212c0076d34830b489103030020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch5-magnetism-p02.jpg",
+ "result": {
+  "title": "The bar magnet and iron filings",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.1–5.2.1 · p. 137",
+  "content_type": "both",
+  "summary": "Like poles repel and unlike poles attract. A magnet cannot be split into an isolated pole: no magnetic monopoles. Iron filings around a bar magnet show a pattern like an electric dipole, and the same pattern appears around a solenoid.",
+  "key_points": [
+   "Like poles repel; a north pole attracts a south pole.",
+   "Breaking a bar magnet gives two weaker bar magnets: isolated poles (monopoles) do not exist.",
+   "Magnets can be made from iron and its alloys.",
+   "Iron filings on glass over a bar magnet (Fig. 5.1): the pattern suggests the magnet is a magnetic dipole.",
+   "A similar filing pattern forms around a current-carrying solenoid.",
+   "Field lines are not called 'lines of force': they do not give the direction of the force on a moving charge.",
+   "(i) Magnetic field lines form continuous closed loops — unlike electric dipole lines, which start on + and end on −."
+  ],
+  "flowchart": {
+   "title": "Seeing the field",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Sprinkle iron filings over a magnet",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Tap the glass",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Filings line up along B",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Pattern = magnetic dipole",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Plot field lines",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.1 Iron filings around a bar magnet",
+    "box_2d": [
+     380,
+     445,
+     735,
+     705
+    ],
+    "model": "magnetism",
+    "scene": "filings",
+    "description": "Filings align along the field; the pattern shows the bar magnet is a magnetic dipole.",
+    "labels": []
+   }
+  ],
+  "page_no": 137
+ }
+}

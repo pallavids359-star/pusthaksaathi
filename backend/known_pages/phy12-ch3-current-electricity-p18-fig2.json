@@ -1,0 +1,65 @@
+{
+ "id": "phy12-ch3-current-electricity-p18-fig2",
+ "name": "Fig. 3.16 Cube of twelve 1 Ω resistors",
+ "fingerprint": {
+  "sha": "1bcb993cb239fd0c2a6f372cb891e73b14aa76d494bdc9ff0f7592ecf6f94326",
+  "dhash": "0cd2492b0cc12a97234a266cc9ca1569b9012aad7a4800cd944802a5484505ad324c8b4d35c8964dea620d8f8a554e8d45e82c8d4a42290d48792ccd485d0d2d48620bad48480c0d49484d4d094ba90d4853298c45a5c9ba4d26e9614c1889494ca08999490069b152022b45c3512e51c48e298594368ce9cb340d294c0c0326",
+  "aspect": 0.753
+ },
+ "image": "phy12-ch3-current-electricity-p18-fig2.jpg",
+ "result": {
+  "title": "Fig. 3.16 Cube of twelve 1 Ω resistors",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.12 · Example 3.5 · p. 98",
+  "content_type": "diagram",
+  "summary": "Battery E (10 V) across A and C′; currents I, I/2 and 3I marked on the edges.",
+  "key_points": [
+   "A: Battery corner",
+   "C′: Opposite corner",
+   "I: Edges from A",
+   "I/2: Middle edges",
+   "3I: Total current"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.16 Cube of twelve 1 Ω resistors",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cube",
+    "description": "Battery E (10 V) across A and C′; currents I, I/2 and 3I marked on the edges.",
+    "labels": [
+     {
+      "name": "A",
+      "description": "Battery corner"
+     },
+     {
+      "name": "C′",
+      "description": "Opposite corner"
+     },
+     {
+      "name": "I",
+      "description": "Edges from A"
+     },
+     {
+      "name": "I/2",
+      "description": "Middle edges"
+     },
+     {
+      "name": "3I",
+      "description": "Total current"
+     }
+    ]
+   }
+  ]
+ }
+}

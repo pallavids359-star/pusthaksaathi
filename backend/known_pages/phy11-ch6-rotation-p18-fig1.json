@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p18-fig1",
+ "name": "Fig. 6.19 Angular momentum of a particle moving in a straight line",
+ "fingerprint": {
+  "sha": "fe3b1657bfa8606b677b536d4193024ba081f7cb8b7dc4c936b5187b6bfc1039",
+  "dhash": "000000b000000060000001c0200002903200052810000390b00016b2b2005c70000018181000b480100164001001c8001002900010052000500a400010168000e02d0000c058000010b400001164000012c80000139000001120000012400000148000001d00000072000000100000002008200064000000200da000002c2400",
+  "aspect": 1.487
+ },
+ "image": "phy11-ch6-rotation-p18-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.19 Angular momentum of a particle moving in a straight line",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.6 · §6.8 · p. 109",
+  "content_type": "diagram",
+  "summary": "OM = r sin θ is constant, so l = r × mv is constant.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.19 Angular momentum of a particle moving in a straight line",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "angmom",
+    "description": "OM = r sin θ is constant, so l = r × mv is constant.",
+    "labels": []
+   }
+  ]
+ }
+}

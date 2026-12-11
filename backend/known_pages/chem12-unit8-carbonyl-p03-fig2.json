@@ -1,0 +1,60 @@
+{
+ "id": "chem12-unit8-carbonyl-p03-fig2",
+ "name": "IUPAC names of aldehydes and ketones",
+ "fingerprint": {
+  "sha": "6538dc1adebb2b28edc851f2e67d2ef3e1479110ae7721fd8d66004f711e406a",
+  "dhash": "004000600300006007000060068000680e8201646b2b32d0692b329a6c4a329a260a129a96a5489a925548d2225040d884cb200ce0e5402ce8e6810cf0000000d0240304c0000b8ba00003da80004000400149004092410020004060836d2522b32d2720f1a50aeaa04a0ada00148b9b005b0700701b010238000d0828092f48",
+  "aspect": 2.598
+ },
+ "image": "chem12-unit8-carbonyl-p03-fig2.jpg",
+ "result": {
+  "title": "IUPAC names of aldehydes and ketones",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.1.1 · p. 229",
+  "content_type": "diagram",
+  "summary": "Ethanal, 4-bromo-3-methylheptanal, 3-methylcyclopentanone, cyclohexanecarbaldehyde, pent-2-enal and 1-phenylpropan-1-one.",
+  "key_points": [
+   "Ethanal: CH₃CHO",
+   "4-Bromo-3-methylheptanal: Numbered from CHO",
+   "3-Methylcyclopentanone: C=O carbon is C1",
+   "Cyclohexanecarbaldehyde: CHO on a ring"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "IUPAC names of aldehydes and ketones",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-iupac",
+    "description": "Ethanal, 4-bromo-3-methylheptanal, 3-methylcyclopentanone, cyclohexanecarbaldehyde, pent-2-enal and 1-phenylpropan-1-one.",
+    "labels": [
+     {
+      "name": "Ethanal",
+      "description": "CH₃CHO"
+     },
+     {
+      "name": "4-Bromo-3-methylheptanal",
+      "description": "Numbered from CHO"
+     },
+     {
+      "name": "3-Methylcyclopentanone",
+      "description": "C=O carbon is C1"
+     },
+     {
+      "name": "Cyclohexanecarbaldehyde",
+      "description": "CHO on a ring"
+     }
+    ]
+   }
+  ]
+ }
+}

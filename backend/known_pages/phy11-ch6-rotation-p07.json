@@ -1,0 +1,105 @@
+{
+ "id": "phy11-ch6-rotation-p07",
+ "name": "Systems of Particles and Rotational Motion p.98",
+ "fingerprint": {
+  "sha": "2f804be090398f4046dd042361c37b07c723b83e2a026231147aaeee58cca48c",
+  "dhash": "93b4c59a5232c91e34f4a428991af494d0019246f050ce93d910cb697208c9477240d9596948ca212e50cee4c901d71bcb14c21a88d619602812710040725018b9621b30d08218500109f3720718f2b21b600b007b404312861c60100e027352f60c7ac2b1887949ac926b4a295ac7692b50d5490000000002405449000d0000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p07.jpg",
+ "result": {
+  "title": "Examples 6.1–6.3: triangle, lamina, L-shape",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Examples 6.1–6.3 · p. 98",
+  "content_type": "both",
+  "summary": "Example 6.1 gives the CM at (5/18 m, 1/(3√3) m), not the geometric centre since the masses differ. A triangular lamina's CM is at the centroid. A uniform L-shaped lamina of three 1 m squares has its CM at (5/6 m, 5/6 m).",
+  "key_points": [
+   "Ex 6.1: O(0,0), A(0.5,0), B(0.25, 0.25√3); X = (150×0.5 + 200×0.25)/450 = 125/450 = 5/18 m.",
+   "Y = 200×0.25√3/450 = 1/(3√3) m ≈ 0.192 m. Not the geometric centre because the masses are unequal.",
+   "Ex 6.2: strips parallel to MN each balance at their midpoint → CM on median LP; likewise on MQ and NR → centroid G (Fig. 6.10).",
+   "Ex 6.3: three 1 kg squares with centres (1/2,1/2), (3/2,1/2), (1/2,3/2) (Fig. 6.11).",
+   "X = (1/2 + 3/2 + 1/2)/3 = 5/6 m; Y = 5/6 m — on the line OD (by symmetry)."
+  ],
+  "flowchart": {
+   "title": "Example 6.3",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Split L into 3 squares",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Mass 1 kg at each square's centre",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "X = Σmx/M = 5/6 m",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Y = Σmy/M = 5/6 m",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "CM on line OD",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.10 Centre of mass of a triangular lamina",
+    "box_2d": [
+     600,
+     170,
+     755,
+     505
+    ],
+    "model": "rotation",
+    "scene": "com-lamina",
+    "description": "Strips parallel to MN, medians LP, MQ, NR meet at the centroid G.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.11 Uniform L-shaped lamina",
+    "box_2d": [
+     460,
+     540,
+     670,
+     870
+    ],
+    "model": "rotation",
+    "scene": "com-lshape",
+    "description": "Three unit squares with centres C₁, C₂, C₃; CM at (5/6, 5/6) m on OD.",
+    "labels": []
+   }
+  ],
+  "page_no": 98
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "chem11-unit2-atom-p12-fig2",
+ "name": "Fig. 2.8(a) Black body",
+ "fingerprint": {
+  "sha": "e5f340332dddf77f62d6ab7844241b5f6cd42366fcf34ba6386eb7f2b09cbbca",
+  "dhash": "04e269430b85880c061328f408ac0d005119e808a433088040c00900df808900820429008c00094033f588006001bd5a4ad6ad582a560800400029000402290000002900a0002900a0002900900029004800290464002903b2002926588029582c202932130828c401c0698306700b3e008f0cc00604c420144cd4700dcce85e",
+  "aspect": 0.725
+ },
+ "image": "chem11-unit2-atom-p12-fig2.jpg",
+ "result": {
+  "title": "Fig. 2.8(a) Black body",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.2 · p. 40",
+  "content_type": "diagram",
+  "summary": "A cavity with a tiny hole: a ray entering it is reflected again and again and finally absorbed.",
+  "key_points": [
+   "Cavity: Inside walls absorb",
+   "Tiny hole: Ray enters and cannot escape"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.8(a) Black body",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "blackbody",
+    "description": "A cavity with a tiny hole: a ray entering it is reflected again and again and finally absorbed.",
+    "labels": [
+     {
+      "name": "Cavity",
+      "description": "Inside walls absorb"
+     },
+     {
+      "name": "Tiny hole",
+      "description": "Ray enters and cannot escape"
+     }
+    ]
+   }
+  ]
+ }
+}

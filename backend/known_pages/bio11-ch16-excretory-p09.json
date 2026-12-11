@@ -1,0 +1,91 @@
+{
+ "id": "bio11-ch16-excretory-p09",
+ "name": "Excretory Products and their Elimination p.213",
+ "fingerprint": {
+  "sha": "1f84d82dfecc7552c4ea3d43b77fbc7cb84e6b79de78339313cc251a3b00c15d",
+  "dhash": "d2150646c92499b9cb9321a9224ae272d996a25549496b242d51294c28db92ed8c526d8d1462d000329ac8582e30ab59db2456065cad6d2b2e30ad4dd2952957c52d23221eda9283164491978d32e09362cac8a9231a0d471444520011845c0c8d9b3a268b891062b094b0ac1855652bcd336533000000000000008000003220",
+  "aspect": 0.492
+ },
+ "image": "bio11-ch16-excretory-p09.jpg",
+ "result": {
+  "title": "Micturition, urine, other excretory organs and uremia",
+  "subject": "Biology",
+  "chapter": "Ch. 16 Excretory Products and their Elimination · §16.6–16.8 · p. 213",
+  "content_type": "text",
+  "summary": "Release of urine is a reflex controlled by the CNS. Lungs, liver and skin also help excretion, and kidney failure leads to uremia, treated by haemodialysis.",
+  "key_points": [
+   "Micturition: the CNS sends motor messages that contract the bladder's smooth muscles and relax the urethral sphincter; the neural mechanism is the micturition reflex.",
+   "An adult excretes 1–1.5 litres of urine per day: light yellow, watery, slightly acidic (pH 6.0), with a characteristic odour.",
+   "25–30 g of urea is excreted per day on average.",
+   "Urine analysis helps diagnose disorders: glucose (glycosuria) and ketone bodies (ketonuria) indicate diabetes mellitus.",
+   "Lungs remove about 200 ml CO₂ per minute and significant amounts of water.",
+   "Liver secretes bile containing bilirubin, biliverdin, cholesterol, degraded steroid hormones, vitamins and drugs, which leave with digestive wastes.",
+   "Sweat (NaCl, small amounts of urea, lactic acid) mainly cools the body; sebum (sterols, hydrocarbons, waxes) forms a protective oily covering. Saliva can remove small amounts of nitrogenous waste.",
+   "Uremia: urea accumulates in blood due to kidney malfunction; can lead to kidney failure. Urea is removed by haemodialysis."
+  ],
+  "flowchart": {
+   "title": "Micturition reflex",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Bladder fills with urine",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Bladder wall stretches",
+     "kind": "step"
+    },
+    {
+     "id": "c",
+     "label": "Stretch receptors signal the CNS",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "CNS sends motor messages",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Bladder muscles contract, sphincter relaxes",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Urine released (micturition)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": ""
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 213
+ }
+}

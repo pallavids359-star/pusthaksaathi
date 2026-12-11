@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p04-fig1",
+ "name": "Fig 3.5 The real line wrapped on the unit circle",
+ "fingerprint": {
+  "sha": "004bc5750dc6d5fcb8499d0b96b7e117ab4db18d4de81d2667d007548e723f6e",
+  "dhash": "0000003800000160000000e40000006c00000060002000600200206410f004602787c164180078e470620664c40033a0900004e0a0201b60000019a0006959e20060046020000168902006e1c40019a460c0866198003cad4703e1ac10f01ee806003662004531a400331b21005ce46d0026316729c3816008d2907c66760008",
+  "aspect": 0.581
+ },
+ "image": "math11-ch3-trigonometry-p04-fig1.jpg",
+ "result": {
+  "title": "Fig 3.5 The real line wrapped on the unit circle",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.3–3.2.4 · p. 46",
+  "content_type": "diagram",
+  "summary": "Each real number lands at the point with that arc length.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.5 The real line wrapped on the unit circle",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "radian-wrap",
+    "description": "Each real number lands at the point with that arc length.",
+    "labels": []
+   }
+  ]
+ }
+}

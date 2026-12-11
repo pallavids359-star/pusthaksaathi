@@ -1,0 +1,103 @@
+{
+ "id": "chem11-unit2-atom-p05",
+ "name": "Structure of Atom p.33",
+ "fingerprint": {
+  "sha": "b8897717406532d71a5f1ee83eb69b664c5ba9e1e7c3d9f08016c21bc7f00947",
+  "dhash": "691123019714d10298c718cc42c548a495d558e2166558e2c52cc192cd2cec648494e5bc3298d65024c0d54a6344c6883364cb129192cc4a5248ea62b36ce242d310c554dcc6c9dc2ce4fc848c48f65a6780c2a2e1c4c1844c0cd71634bad2e85484e2d2cc94ed162166cca44942e24400000000000020000006800000068000",
+  "aspect": 0.631
+ },
+ "image": "chem11-unit2-atom-p05.jpg",
+ "result": {
+  "title": "Fundamental particles and the Thomson model",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.1 · p. 33",
+  "content_type": "both",
+  "summary": "Table 2.1 lists the charges and masses of the electron, proton and neutron. Thomson's plum pudding model pictured the atom as a sphere of positive charge with electrons embedded in it.",
+  "key_points": [
+   "Electron: charge −1.602176 × 10⁻¹⁹ C, mass 9.109382 × 10⁻³¹ kg (0.00054 u).",
+   "Proton: charge +1.602176 × 10⁻¹⁹ C, mass 1.6726216 × 10⁻²⁷ kg (1.00727 u). Neutron: no charge, 1.674927 × 10⁻²⁷ kg (1.00867 u).",
+   "Thomson (1898): a spherical atom (radius ≈ 10⁻¹⁰ m) with uniformly distributed positive charge and electrons embedded for the most stable arrangement.",
+   "Also called plum pudding, raisin pudding or watermelon model; mass is spread uniformly over the atom.",
+   "It explained the neutrality of the atom but not later experiments.",
+   "Röntgen (1895) discovered X-rays: produced when electrons strike a dense metal target, not deflected by fields, highly penetrating, wavelength ≈ 0.1 nm.",
+   "Becquerel discovered radioactivity; α-particles are helium nuclei (charge +2, mass 4 u), β-rays are like electrons."
+  ],
+  "flowchart": {
+   "title": "Thomson model",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Sphere of positive charge (≈10⁻¹⁰ m)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Electrons embedded in it",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Mass spread uniformly",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Explains neutrality",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Fails Rutherford's test",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.4 Thomson model of atom",
+    "box_2d": [
+     555,
+     140,
+     700,
+     480
+    ],
+    "model": "atom",
+    "scene": "thomson",
+    "description": "A positively charged sphere with electrons embedded in it like plums in a pudding.",
+    "labels": [
+     {
+      "name": "Positive sphere",
+      "description": "Uniform positive charge"
+     },
+     {
+      "name": "Electron",
+      "description": "Embedded negative particle"
+     }
+    ]
+   }
+  ],
+  "page_no": 33
+ }
+}

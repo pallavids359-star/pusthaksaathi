@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p10-fig1",
+ "name": "Example 13 table of f(x) = x²",
+ "fingerprint": {
+  "sha": "fccd5fe289c99a1fd5a6c499804f47e7ef4ee71c0792f99b5af3bdadde9c0435",
+  "dhash": "11000805a2d25a4c46da5a4a46965a5227a7726c27a5515806d2594906da644506da564964da524be0da526926da5a4946da4341b6d2b3600805b5a21161d0a0d23783a85a378140b34ea556a2da4b8902da4ac902da4ac9a2b6b52aa2a6b52aa2dada49a2db1a492adf5a49e632ec6ab5b2b4a6269e744a82da5a49a129b2a6",
+  "aspect": 3.067
+ },
+ "image": "math11-ch2-relations-p10-fig1.jpg",
+ "result": {
+  "title": "Example 13 table of f(x) = x²",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 33",
+  "content_type": "diagram",
+  "summary": "x and x² for x = −4 … 4.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 13 table of f(x) = x²",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-square",
+    "description": "x and x² for x = −4 … 4.",
+    "labels": []
+   }
+  ]
+ }
+}

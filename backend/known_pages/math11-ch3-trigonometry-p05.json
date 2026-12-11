@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch3-trigonometry-p05",
+ "name": "Trigonometric Functions p.47",
+ "fingerprint": {
+  "sha": "e4cb625fee0f0f2a79adaebc6d0a323e9bf77e617d4e9c60dae7f5e6f36d59e5",
+  "dhash": "000000050000000000000000004064c0000061c86e494c606e98ad30dd323690a68296b0134cd430c9b40060cdb610e0cca40380c9ab1e009aba3800193d69001de5c90046690000db2a1000934980000e4180000f89d0900de934b03cd501b031d427801e56c2c0d9636aa065a0000024100a0000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p05.jpg",
+ "result": {
+  "title": "Notation; Examples 1–3",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.2.4 · p. 47",
+  "content_type": "text",
+  "summary": "θ° means degree measure; a bare β means radians. Radian = π/180 × degree; degree = 180/π × radian. Example 1: 40°20′ = 121π/540 rad. Example 2: 6 rad ≈ 343°38′11″.",
+  "key_points": [
+   "Convention: θ° is in degrees; β without a symbol is in radians; π = 180°, π/4 = 45°.",
+   "Radian measure = (π/180) × degree measure; degree measure = (180/π) × radian measure.",
+   "Ex 1: 40°20′ = 40⅓° = (π/180)(121/3) = 121π/540 rad.",
+   "Ex 2: 6 rad = (180/π) × 6 = 1080 × 7/22 = 343 7/11° = 343°38′11″ approximately.",
+   "Ex 3 asks the radius when 60° intercepts an arc of 37.4 cm."
+  ],
+  "flowchart": {
+   "title": "Example 2",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "6 × 180/π",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "= 343 7/11°",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "7/11° = 38 2/11′",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "2/11′ ≈ 10.9″ → 343°38′11″",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 47
+ }
+}

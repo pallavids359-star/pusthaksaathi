@@ -1,0 +1,78 @@
+{
+ "id": "phy11-ch6-rotation-p28",
+ "name": "Systems of Particles and Rotational Motion p.119",
+ "fingerprint": {
+  "sha": "e6055b124c2c574abeab3d9d18362821cd043eeff3c6c1721fe1775dbdd0613c",
+  "dhash": "8f63888631724c88b6079029b6639309b61b98c9b6479129b6a91249b649920836859428d0aa6698c8b6ef282914f663854ce110091863215a9cca21255cc8599a58f545ca94c486564a695310d6ea5d8314e209aab8e9484bc47452bb98740155286a9754caf2568a54e30491d4f7269000d534089100000000000000034000",
+  "aspect": 0.663
+ },
+ "image": "phy11-ch6-rotation-p28.jpg",
+ "result": {
+  "title": "Work, power and Table 6.2",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.11 · Table 6.2 · p. 119",
+  "content_type": "text",
+  "summary": "dW₁ = F₁ r₁ sin α₁ dθ = τ₁ dθ; for all forces dW = τ dθ (6.39) and power P = τω (6.40). Table 6.2 pairs linear and rotational quantities.",
+  "key_points": [
+   "dW₁ = F₁ · ds₁ = F₁ r₁ dθ sin α₁ = τ₁ dθ, with τ₁ = r₁F₁ sin α₁ along the axis.",
+   "Total: dW = (τ₁ + τ₂ + …)dθ = τ dθ (6.39), like dW = F ds.",
+   "Power P = dW/dt = τω (6.40), like P = Fv.",
+   "Table 6.2: x ↔ θ, v ↔ ω, a ↔ α, M ↔ I, F = Ma ↔ τ = Iα, F ds ↔ τ dθ, ½Mv² ↔ ½Iω², Fv ↔ τω, p = Mv ↔ L = Iω.",
+   "In a perfectly rigid body there is no internal motion, so the work done all goes into kinetic energy."
+  ],
+  "flowchart": {
+   "title": "Linear → rotational",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "M → I",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "F = Ma → τ = Iα",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "W = F ds → W = τ dθ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "P = Fv → P = τω",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "p = Mv → L = Iω",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 119
+ }
+}

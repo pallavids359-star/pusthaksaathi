@@ -1,0 +1,105 @@
+{
+ "id": "chem11-unit2-atom-p33",
+ "name": "Structure of Atom p.61",
+ "fingerprint": {
+  "sha": "79121622cf037e3a0469f8795cc0cd8c39c2a0cec1226fb78ba9a0f3de69abab",
+  "dhash": "18088419266ccd3ba54c9d89dc4cd9616c88b6299348d6e9ed68d6c95328b68c2654b68d5670d6f966a0d6c92644b68c176296892d92d46934a4b48c86d4b68d95e8c6f9a594b2cac994eaa31448ca761360e9935a24edb085b2a3541cb4ad5848dcd3bb55a8c2228acccc96992ca96500000000000000000006800000068000",
+  "aspect": 0.635
+ },
+ "image": "chem11-unit2-atom-p33.jpg",
+ "result": {
+  "title": "(n + l) rule and filling of orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.3–2.6.4 · p. 61",
+  "content_type": "both",
+  "summary": "For a given shell, Z_eff decreases as l increases, so s is lower than p and p lower than d. The (n + l) rule gives the order of orbital energies.",
+  "key_points": [
+   "Orbital energy decreases (becomes more negative) as atomic number Z increases.",
+   "s electrons shield outer electrons more effectively than p, and p more than d.",
+   "Within a shell, s electrons spend more time near the nucleus than p, and p more than d, so Z_eff: s > p > d.",
+   "(n + l) rule: the lower the value of (n + l), the lower the energy; for equal (n + l), lower n has lower energy (Table 2.5).",
+   "Example: 4s (4 + 0 = 4) is lower than 3d (3 + 2 = 5); 3d (5) is lower than 4p (4 + 1 = 5) because n is smaller.",
+   "Energy of the same orbital falls with Z: E₂ₛ(H) > E₂ₛ(Li) > E₂ₛ(Na) > E₂ₛ(K).",
+   "Filling follows the aufbau principle, Pauli's exclusion principle, Hund's rule and relative orbital energies."
+  ],
+  "flowchart": {
+   "title": "(n + l) rule",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Compare two orbitals",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Different n + l?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Lower n + l is lower in energy",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Lower n is lower in energy",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No (equal)"
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 2.5 Arrangement of orbitals with increasing energy ((n + l) rule)",
+    "box_2d": [
+     72,
+     513,
+     640,
+     940
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "Values of n, l and n + l for 1s, 2s, 2p, 3s, 3p, 4s, 3d and 4p, showing which has lower energy.",
+    "labels": [
+     {
+      "name": "1s",
+      "description": "n + l = 1"
+     },
+     {
+      "name": "2s",
+      "description": "n + l = 2"
+     },
+     {
+      "name": "2p, 3s",
+      "description": "n + l = 3"
+     },
+     {
+      "name": "3p, 4s",
+      "description": "n + l = 4"
+     },
+     {
+      "name": "3d, 4p",
+      "description": "n + l = 5"
+     }
+    ]
+   }
+  ],
+  "page_no": 61
+ }
+}

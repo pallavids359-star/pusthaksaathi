@@ -1,0 +1,69 @@
+{
+ "id": "phy11-ch6-rotation-p33",
+ "name": "Systems of Particles and Rotational Motion p.124",
+ "fingerprint": {
+  "sha": "3e197db92744410c495408a8c0199f654ea4dbb5156e11439af68ebe69999b1d",
+  "dhash": "88000000d4008002d388208da66184a5a720ac92ed196aaad6504aa4db29d0a5c99834a4c908041c0dd35b706e4295e02e52c1a02e12d1a02e60d1c00de0e1a09a87240cca560cb2dc322da8daf06898c72449cdce2c1624f66c3026f1444cc2d04a1812d1d410add564a550d42e908ac292a8000000000000000000001a0000",
+  "aspect": 0.56
+ },
+ "image": "phy11-ch6-rotation-p33.jpg",
+ "result": {
+  "title": "Summary (11–13) and points to ponder",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Summary · Points to Ponder · p. 124",
+  "content_type": "text",
+  "summary": "Equilibrium needs both ΣF = 0 and Στ = 0; CG = point of zero gravitational torque; I = Σmᵢrᵢ² and K = ½Iω². Internal forces do not affect the CM; force and torque conditions are independent.",
+  "key_points": [
+   "11. Mechanical equilibrium: ΣFᵢ = 0 and Σrᵢ × Fᵢ = 0.",
+   "12. Centre of gravity: total gravitational torque about it is zero.",
+   "13. I = Σmᵢrᵢ²; K = ½Iω².",
+   "Ponder: K = K′ + ½MV² (motion about the CM + motion of the CM).",
+   "Zero external force and zero external torque are independent: a couple has ΣF = 0 but τ ≠ 0.",
+   "Total torque is independent of origin if ΣF = 0. CG = CM only if g is uniform. L and ω need not be parallel; L = Iω for a symmetry axis."
+  ],
+  "flowchart": {
+   "title": "Equilibrium checklist",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "ΣF = 0 (translation)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Στ = 0 (rotation)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Choose a convenient point for torques",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Solve for unknown forces",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 124
+ }
+}

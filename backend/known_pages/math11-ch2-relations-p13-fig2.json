@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p13-fig2",
+ "name": "Fig 2.15 Greatest integer function f(x) = [x]",
+ "fingerprint": {
+  "sha": "c716189b163cdcde086a71725222346698b3ed89f5ab6a2cca3a9bc2cdf05981",
+  "dhash": "02c51b2041a52a000325b60016919a800e85a8001b6791c8358b29c03985a80049179f40140903080835180058f1b95821a5a9588db5295ec151895e032b80000487095016818000033d8800715d88007001200068e5c800b0e58000400500006805a0008005a0008005200000010000000c6400000c64000002a00000164800",
+  "aspect": 1.11
+ },
+ "image": "math11-ch2-relations-p13-fig2.jpg",
+ "result": {
+  "title": "Fig 2.15 Greatest integer function f(x) = [x]",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1–2.4.2 · p. 36",
+  "content_type": "diagram",
+  "summary": "A step function.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.15 Greatest integer function f(x) = [x]",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-floor",
+    "description": "A step function.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "chem11-unit2-atom-p07",
+ "name": "Structure of Atom p.35",
+ "fingerprint": {
+  "sha": "bee3785517bab01add63b104e3ba497f4550a385262d71438df6cf066d381392",
+  "dhash": "6930a555f694d8e6d252d0808f580383561892c3c52cd152c82cd65354e4c8a9d694e28cca98ee69c8a0cd69454ae346c24ac25424acc65c8c98aace88b0d22ab238ea9235e4aa92b5b4e9564a5cca293364ca96d322cd12b594e5273e48e6a49690c92699accb4525b2c916a898c4a200040000000000000006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p07.jpg",
+ "result": {
+  "title": "Nuclear model, atomic number, mass number, isotopes",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.2.2–2.2.4 · p. 35",
+  "content_type": "text",
+  "summary": "Rutherford's nuclear model places the positive charge and most of the mass in a tiny nucleus with electrons orbiting it. Atomic number counts protons; mass number counts protons plus neutrons.",
+  "key_points": [
+   "Radius of atom ≈ 10⁻¹⁰ m, nucleus ≈ 10⁻¹⁵ m: if the nucleus were a cricket ball, the atom would be about 5 km in radius.",
+   "Nuclear model: positive charge and most mass in the nucleus; electrons move round it at high speed in circular orbits (like a solar system); held by electrostatic attraction.",
+   "Atomic number Z = number of protons = number of electrons in a neutral atom (H: 1, Na: 11).",
+   "Mass number A = protons + neutrons (nucleons).",
+   "Isobars: same A, different Z (e.g. ¹⁴C and ¹⁴N). Isotopes: same Z, different A (different number of neutrons).",
+   "Hydrogen isotopes: protium ¹H (99.985%), deuterium ²D (0.015%), tritium ³T (trace). Carbon: ¹²C, ¹³C, ¹⁴C; chlorine: ³⁵Cl, ³⁷Cl.",
+   "Chemical properties depend on electrons (set by protons), so all isotopes of an element behave the same chemically."
+  ],
+  "flowchart": {
+   "title": "Isotopes or isobars?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Compare two atoms",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Same atomic number Z?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Isotopes: differ in neutrons",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Same mass number A?",
+     "kind": "decision"
+    },
+    {
+     "id": "e",
+     "label": "Isobars",
+     "kind": "end"
+    },
+    {
+     "id": "f",
+     "label": "Different elements",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 35
+ }
+}

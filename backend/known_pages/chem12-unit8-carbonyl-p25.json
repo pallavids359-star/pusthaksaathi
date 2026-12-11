@@ -1,0 +1,145 @@
+{
+ "id": "chem12-unit8-carbonyl-p25",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.251",
+ "fingerprint": {
+  "sha": "24149da077e8b7c5ae0bcd992efcccf3752b8591e8ea3b94df76b04281fa1bba",
+  "dhash": "039552240f50525b0d592aaa0da92a8a0eb497220f3a52400e2252200f5628950d94e5b404d0531a0366ba700368c9800f7662cb2d26a9840da79d1400c3160005c3265402c306000386590001a69b0067d106db43d6421be7a240c00da772a970b669586a6201100f132c86038c848605cc9cc00202463900800800000d0000",
+  "aspect": 0.615
+ },
+ "image": "chem12-unit8-carbonyl-p25.jpg",
+ "result": {
+  "title": "Order of acidity; anhydride and ester formation",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1–8.9.2 · p. 251",
+  "content_type": "both",
+  "summary": "The acid-strengthening effect increases Ph < I < Br < Cl < F < CN < NO₂ < CF₃. A phenyl or vinyl group directly on –COOH increases acidity. Acids form anhydrides on heating with H₂SO₄ or P₂O₅, and esters with alcohols.",
+  "key_points": [
+   "Group effect: Ph < I < Br < Cl < F < CN < NO₂ < CF₃.",
+   "CF₃COOH > CCl₃COOH > CHCl₂COOH > NO₂CH₂COOH > NC–CH₂COOH > FCH₂COOH > ClCH₂COOH > BrCH₂COOH > HCOOH > ClCH₂CH₂COOH > C₆H₅COOH > C₆H₅CH₂COOH > CH₃COOH > CH₃CH₂COOH.",
+   "Phenyl or vinyl directly on –COOH increases acidity: the sp² carbon is more electronegative (despite resonance).",
+   "4-Methoxybenzoic (pKₐ 4.46) < benzoic (4.19) < 4-nitrobenzoic (3.41): EDG weakens, EWG strengthens.",
+   "2 CH₃COOH → (H⁺, Δ or P₂O₅, Δ) → ethanoic anhydride + H₂O.",
+   "Esterification: RCOOH + R′OH ⇌ (H⁺: conc. H₂SO₄ or HCl gas) RCOOR′ + H₂O."
+  ],
+  "flowchart": {
+   "title": "Effect of substituents on acidity",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Substituent near –COOH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "EWG pulls electron density",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Carboxylate charge spread out",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Conjugate base more stable",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Stronger acid (lower pKₐ)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Order of acidity of carboxylic acids",
+    "box_2d": [
+     170,
+     175,
+     295,
+     885
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "Acids arranged by increasing pKₐ.",
+    "labels": []
+   },
+   {
+    "caption": "Resonance of vinyl/phenyl acids",
+    "box_2d": [
+     335,
+     300,
+     415,
+     705
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "Direct attachment of sp² carbon increases acidity.",
+    "labels": []
+   },
+   {
+    "caption": "4-Methoxybenzoic, benzoic and 4-nitrobenzoic acids",
+    "box_2d": [
+     495,
+     330,
+     630,
+     720
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "pKₐ 4.46, 4.19, 3.41.",
+    "labels": []
+   },
+   {
+    "caption": "Formation of anhydride",
+    "box_2d": [
+     695,
+     320,
+     780,
+     830
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-anhydride",
+    "description": "2 CH₃COOH → (CH₃CO)₂O + H₂O.",
+    "labels": []
+   },
+   {
+    "caption": "Esterification",
+    "box_2d": [
+     845,
+     320,
+     870,
+     770
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-esterification",
+    "description": "RCOOH + R′OH ⇌ RCOOR′ + H₂O.",
+    "labels": []
+   }
+  ],
+  "page_no": 251
+ }
+}

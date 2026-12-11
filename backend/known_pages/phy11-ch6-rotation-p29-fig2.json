@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p29-fig2",
+ "name": "Example 6.12",
+ "fingerprint": {
+  "sha": "ae8f190eb46147982fa10fd5311f7edec4210e0de098c06c708a5331d62722eb",
+  "dhash": "400006682050032446a149ad5aab5ec44ce6b0a05b56b4544126649a5262d5b0595538a4550592b44aca65486ac92d5a556989a15a6da8994872452a6f4b2d746d49a8404da052885ed24a436ecd2dd0661195144d0c62634d494a42694925b86ecd24ac4d1397c84c5a926c4d5464934c63224061a4dd116e581924671030a4",
+  "aspect": 1.112
+ },
+ "image": "phy11-ch6-rotation-p29-fig2.jpg",
+ "result": {
+  "title": "Example 6.12",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.11 · Example 6.12 · p. 120",
+  "content_type": "diagram",
+  "summary": "Angular acceleration, work done, kinetic energy.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.12",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "Angular acceleration, work done, kinetic energy.",
+    "labels": []
+   }
+  ]
+ }
+}

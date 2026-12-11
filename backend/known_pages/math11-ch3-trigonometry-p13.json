@@ -1,0 +1,94 @@
+{
+ "id": "math11-ch3-trigonometry-p13",
+ "name": "Trigonometric Functions p.55",
+ "fingerprint": {
+  "sha": "50539de00692e1b69762ac114d7aa07f7d7726475036ba7d4b6c19f1cde65eb3",
+  "dhash": "00000005000000000000000000006048100069c83ac1324038c13640b843f580ca4363207ac5b2506a91a2403ac536c03800738030c76a502b5e1850063c210012e48240d9e712502a0e000035b092401a6180001ba100001d200000185940002309c000930000000308800019a00000198a000000000000001a0000001a0005",
+  "aspect": 0.584
+ },
+ "image": "math11-ch3-trigonometry-p13.jpg",
+ "result": {
+  "title": "Graphs of sec, cosec; Example 6",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 55",
+  "content_type": "both",
+  "summary": "tan(π + x) = tan x, so tan and cot repeat after π. Graphs of sec x and cosec x (Fig 3.12, 3.13). Example 6: cos x = −3/5 in quadrant III gives sec x = −5/3, sin x = −4/5, cosec x = −5/4.",
+  "key_points": [
+   "Values of tan and cot repeat after π.",
+   "sec x (Fig 3.12): branches |y| ≥ 1, asymptotes at (2n + 1)π/2.",
+   "cosec x (Fig 3.13): branches |y| ≥ 1, asymptotes at nπ.",
+   "Ex 6: cos x = −3/5 ⇒ sec x = −5/3; sin²x = 16/25; in III sin x = −4/5, cosec x = −5/4."
+  ],
+  "flowchart": {
+   "title": "Example 6",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "cos x = −3/5",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "sin²x = 1 − 9/25 = 16/25",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Quadrant III ⇒ sin x < 0",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "sin x = −4/5, tan x = 4/3",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.12 y = sec x",
+    "box_2d": [
+     155,
+     125,
+     415,
+     495
+    ],
+    "model": "maths",
+    "scene": "trig-sec",
+    "description": "sec x = 1/cos x.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.13 y = cosec x",
+    "box_2d": [
+     155,
+     500,
+     415,
+     875
+    ],
+    "model": "maths",
+    "scene": "trig-cosec",
+    "description": "cosec x = 1/sin x.",
+    "labels": []
+   }
+  ],
+  "page_no": 55
+ }
+}

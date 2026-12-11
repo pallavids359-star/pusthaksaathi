@@ -1,0 +1,55 @@
+{
+ "id": "chem11-unit2-atom-p34-fig1",
+ "name": "Fig. 2.17 Order of filling of orbitals",
+ "fingerprint": {
+  "sha": "32a5b65717392b8ae7b77010bfbb8dbba6f0f53cea0da7666b27e22dc5b09d71",
+  "dhash": "36c4000079300000e84c4000999300042664c406796924636868c8709993324c3664ec82f9796924e868d8c89b13333234e4ece8b1696962ece8c8d89b133333b4e4ece0b5396971ccc8d8c29b1b3700b4f4ec40b1b96900ccccc2009b320000b4f44000bc388000ccc80000b3000000cc20000030800000c2000000dc91e095",
+  "aspect": 0.447
+ },
+ "image": "chem11-unit2-atom-p34-fig1.jpg",
+ "result": {
+  "title": "Fig. 2.17 Order of filling of orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.4 · p. 62",
+  "content_type": "diagram",
+  "summary": "Orbitals written in rows (1s; 2s 2p; 3s 3p 3d …) with diagonal arrows giving the filling order.",
+  "key_points": [
+   "1s → 2s → 2p → 3s: First orbitals",
+   "3p → 4s → 3d → 4p: 4s before 3d",
+   "5s → 4d → 5p → 6s → 4f: Later orbitals"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.17 Order of filling of orbitals",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "atom",
+    "scene": "aufbau-26",
+    "description": "Orbitals written in rows (1s; 2s 2p; 3s 3p 3d …) with diagonal arrows giving the filling order.",
+    "labels": [
+     {
+      "name": "1s → 2s → 2p → 3s",
+      "description": "First orbitals"
+     },
+     {
+      "name": "3p → 4s → 3d → 4p",
+      "description": "4s before 3d"
+     },
+     {
+      "name": "5s → 4d → 5p → 6s → 4f",
+      "description": "Later orbitals"
+     }
+    ]
+   }
+  ]
+ }
+}

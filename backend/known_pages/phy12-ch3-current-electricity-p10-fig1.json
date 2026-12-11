@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p10-fig1",
+ "name": "Fig. 3.8 Resistivity of copper against temperature",
+ "fingerprint": {
+  "sha": "99b230424083b259b1bc66d1fc259acd2844abe3f3f4e5c47c49246a2cbb88e5",
+  "dhash": "980000209a9000009a900060980001481a8002d09a0003809a00052098000a409a8016809a902d009a805800980130009a84c0009a2390009a0e280998780000998b281d1818293c1818161a181c183b0c0b46ca0fe2568e00600186048030cc034b4b300353cb004cade4c80e4548c0d15c9468da5895681d27666059a84860",
+  "aspect": 0.623
+ },
+ "image": "phy12-ch3-current-electricity-p10-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.8 Resistivity of copper against temperature",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.7–3.8 · p. 90",
+  "content_type": "diagram",
+  "summary": "Rises with T; curved at low temperatures.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.8 Resistivity of copper against temperature",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Rises with T; curved at low temperatures.",
+    "labels": []
+   }
+  ]
+ }
+}

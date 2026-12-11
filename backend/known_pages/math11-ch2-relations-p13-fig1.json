@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p13-fig1",
+ "name": "Fig 2.14 Signum function",
+ "fingerprint": {
+  "sha": "0422981c61d13ef25fa9450004b48499fc56ba6aacf76335610d12d622376533",
+  "dhash": "000b20000001000000052000000b20000007210800052000000703280006852800072348580520150001000060c5262920c50629800180025245100405012000c9036000d927200080010000510b2000000b20000001000000070000000520004a4210040b90a128d30b1e06c513542ea5b7c72a810000004859a408011ea400",
+  "aspect": 1.0
+ },
+ "image": "math11-ch2-relations-p13-fig1.jpg",
+ "result": {
+  "title": "Fig 2.14 Signum function",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1–2.4.2 · p. 36",
+  "content_type": "diagram",
+  "summary": "y = 1 for x > 0, −1 for x < 0, 0 at 0.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.14 Signum function",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-signum",
+    "description": "y = 1 for x > 0, −1 for x < 0, 0 at 0.",
+    "labels": []
+   }
+  ]
+ }
+}

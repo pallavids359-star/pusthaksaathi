@@ -1,0 +1,79 @@
+{
+ "id": "chem11-unit2-atom-p19",
+ "name": "Structure of Atom p.47",
+ "fingerprint": {
+  "sha": "db8da1c8620166b19ba5fb92c4953d565ebebd3d35ca1689a0ded8942cee3f06",
+  "dhash": "c8c684b18724cb88a514c91491b4d9b4928cc9622ac8eb261448d9a40662c354a410c44c94a489783524cde75130d093c6e0e72454c2ce21f00cf4d9c6acd362c8b4caa9d5b2e894d294d29ed058c25cd4e2ca92d2c6eca2734cc2da1ab2e9a658d0ea6666c6c95abca4d92a5130d6c800000000000000000006800000068000",
+  "aspect": 0.624
+ },
+ "image": "chem11-unit2-atom-p19.jpg",
+ "result": {
+  "title": "Bohr orbits: radius and energy",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.4 · p. 47",
+  "content_type": "text",
+  "summary": "Only orbits whose angular momentum is a multiple of h/2π are allowed. Bohr's theory gives orbit radii rₙ = n²a₀ and energies Eₙ = −R_H/n².",
+  "key_points": [
+   "Only orbits with angular momentum an integral multiple of h/2π are allowed.",
+   "Stationary states are numbered n = 1, 2, 3 … — the principal quantum number.",
+   "rₙ = n² a₀ with a₀ = 52.9 pm (Eq. 2.12); the first orbit (52.9 pm) is the Bohr orbit.",
+   "Eₙ = −R_H (1/n²), R_H = 2.18 × 10⁻¹⁸ J (Eq. 2.13). E₁ = −2.18 × 10⁻¹⁸ J; E₂ = −0.545 × 10⁻¹⁸ J.",
+   "A free electron (n = ∞) has zero energy; the ionised hydrogen atom.",
+   "The negative sign means the bound electron has lower energy than a free electron; n = 1 is the most stable (ground) state."
+  ],
+  "flowchart": {
+   "title": "Energy of the electron",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Free electron at rest: E = 0 (n = ∞)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Attracted into an orbit",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Energy released",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Eₙ = −2.18 × 10⁻¹⁸/n² J",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "n = 1 most negative: ground state",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 47
+ }
+}

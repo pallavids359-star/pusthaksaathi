@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch3-current-electricity-p10-fig2",
+ "name": "Fig. 3.9 Resistivity of nichrome against temperature",
+ "fingerprint": {
+  "sha": "9b275a18425dd844bd37ee0789514e880109e20d7919a7cdf248a81d30ac9c7d",
+  "dhash": "994e0000b7700000a3000010a9000082a900043c990021e08d420e029350f010834781002938080029404000810400008b40208481000000a908618c2ca92da42036d34a00b2d34b020000000b54a9670bf121578000000000124000850d216ca54db2248a860226332a25d8b9234998a4dbba903adb36680684c98036d1b480",
+  "aspect": 0.722
+ },
+ "image": "phy12-ch3-current-electricity-p10-fig2.jpg",
+ "result": {
+  "title": "Fig. 3.9 Resistivity of nichrome against temperature",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.7–3.8 · p. 90",
+  "content_type": "diagram",
+  "summary": "Nearly flat straight line: weak temperature dependence.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.9 Resistivity of nichrome against temperature",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "Nearly flat straight line: weak temperature dependence.",
+    "labels": []
+   }
+  ]
+ }
+}

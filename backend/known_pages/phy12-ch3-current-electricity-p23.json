@@ -1,0 +1,81 @@
+{
+ "id": "phy12-ch3-current-electricity-p23",
+ "name": "Current Electricity p.103",
+ "fingerprint": {
+  "sha": "48516e7f93cba63159c3280fdb92b25d70569ad55e9a92a00425f4ed84008a84",
+  "dhash": "00006003000060020000664000006f3000006d207a346b0079348b00794b23007900b30079b6d3007c96d30079308b007920b3007824db0078948a00791e9a0078351b007a5c63007b59d3007b2113007a6c0b007d9c0b007c50a30078eba3007a806b007e112b007e12630078a9630078814b007d240b107b204a3000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p23.jpg",
+ "result": {
+  "title": "Summary (4–11)",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · Summary · p. 103",
+  "content_type": "text",
+  "summary": "Key results of the chapter: R = ρl/A, ranges of resistivity, charge carriers, j = nqv_d, ρ = m/(ne²τ), α, failures of Ohm's law and the terminal voltage of a source.",
+  "key_points": [
+   "4. R = ρl/A; ρ depends on material, temperature and pressure.",
+   "5. Metals 10⁻⁸–10⁻⁶ Ω m; insulators like glass and rubber 10²²–10²⁴ times greater; Si, Ge in the middle.",
+   "6. Carriers are usually electrons; in ionic crystals and electrolytes, ions.",
+   "7. j = nqv_d; I = nev_dA.",
+   "8. v_d = eEτ/m and ρ = m/(ne²τ).",
+   "9. α is the fractional increase in resistivity per unit rise in temperature.",
+   "10. Ohm's law fails for non-linear, sign-dependent (rectifier) or non-unique (GaAs) V–I relations.",
+   "11. V_ext = IR = εR/(R + r)."
+  ],
+  "flowchart": {
+   "title": "Big ideas",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Current = charge per time",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Drift: v_d = eEτ/m",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Resistance R = ρl/A",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Sources: V = ε − Ir",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Circuits: Kirchhoff's rules",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 103
+ }
+}

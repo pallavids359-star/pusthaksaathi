@@ -1,0 +1,95 @@
+{
+ "id": "electric-current-page",
+ "name": "electric-current-page",
+ "fingerprint": {
+  "sha": "d4f9fe0498a646ca029f66b832782fc6e058e829d08bf1bbb58381b9a3149d93",
+  "dhash": "18080000990800001ab000005d0800001dc80000006000180575265800625b5000724b500064c450006c96e000604ac800382598006b4b10006dca20006a98b000751900007ce520006d91b000658990006644c0007926d000752ad000e2574001ea9250036564500264d5300068906000798c5018669cf01865526000020000",
+  "aspect": 0.774
+ },
+ "image": "electric-current-page.jpg",
+ "result": {
+  "title": "Electric current and currents in conductors",
+  "subject": "Physics",
+  "chapter": "Ch. 3 Current Electricity · §3.2–3.3 (p. 82)",
+  "content_type": "text",
+  "summary": "Current is the rate at which net charge flows across an area. In solid conductors (metals) the current is carried by free electrons moving among fixed positive ions; without an electric field their random thermal motion gives no net current.",
+  "key_points": [
+   "Steady current: I = q/t, the net charge crossing an area per unit time (Eq. 3.1).",
+   "General definition: I(t) = lim ΔQ/Δt as Δt → 0 (Eq. 3.2); a negative value means current in the backward direction.",
+   "SI unit is the ampere (A). Household appliances ≈ 1 A, lightning ≈ tens of thousands of A, nerves ≈ microamperes.",
+   "A charge feels a force in an electric field; if it is free to move, it moves and makes a current.",
+   "In metals some electrons are practically free; such materials are conductors. In electrolytes both positive and negative ions can move.",
+   "In solid conductors the current is carried by negatively charged electrons among fixed positive ions.",
+   "With no electric field, electrons move randomly (thermal motion) and collide with ions, so on average there is no net current."
+  ],
+  "flowchart": {
+   "title": "How a current arises in a conductor",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Conductor with free electrons",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Is an electric field applied?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Random thermal motion and collisions",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "No net current",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "Field exerts force on free electrons",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Net charge flows across an area",
+     "kind": "step"
+    },
+    {
+     "id": "g",
+     "label": "Current I = ΔQ/Δt (ampere)",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "No"
+    },
+    {
+     "from": "c",
+     "to": "d"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "from": "e",
+     "to": "f"
+    },
+    {
+     "from": "f",
+     "to": "g"
+    }
+   ]
+  },
+  "diagrams": []
+ }
+}

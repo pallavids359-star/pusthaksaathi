@@ -1,0 +1,103 @@
+{
+ "id": "chem11-unit2-atom-p32",
+ "name": "Structure of Atom p.60",
+ "fingerprint": {
+  "sha": "cd782e68ba3a62d437e5ffa6da570dc5970f25ee624f121e02b0cf90307b4b8b",
+  "dhash": "214864ce9760eb56556ad89d22b8d49c1948d91ab972ccc95a90ca4b4308e32926a8c59ccbc0c65581b0ccc7a08ccdeeb3a28223ac8cca35a48cd4959ba0f219a490c8d5a5a4aab5b89ccb29a1b8c9d490c4b55282c4dad15a12d373b82ad51a392accd83b74c51536a4d9ae3260c92a00000000100000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p32.jpg",
+ "result": {
+  "title": "Energies of orbitals",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.6.3 · p. 60",
+  "content_type": "both",
+  "summary": "In hydrogen, orbital energy depends only on n, so orbitals of the same shell are degenerate. In multi-electron atoms energy depends on n and l because inner electrons shield the nucleus.",
+  "key_points": [
+   "Hydrogen: 1s < 2s = 2p < 3s = 3p = 3d < 4s = 4p = 4d = 4f (Fig. 2.16a).",
+   "Orbitals with the same energy are degenerate; 1s is the ground state, higher orbitals are excited states.",
+   "Multi-electron atoms: energy depends on n and l; within a shell s < p < d < f.",
+   "Subshell energies can overlap: 4s < 3d, 6s < 5d, 4f < 6p.",
+   "Cause: repulsion between electrons in addition to attraction to the nucleus.",
+   "Inner electrons shield outer ones; the net positive charge felt is the effective nuclear charge Z_eff.",
+   "Attraction to outer electrons still increases with nuclear charge."
+  ],
+  "flowchart": {
+   "title": "Does energy depend on l?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Orbital energy",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Only one electron (H, He⁺)?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Depends only on n (degenerate shell)",
+     "kind": "end"
+    },
+    {
+     "id": "d",
+     "label": "Shielding by inner electrons",
+     "kind": "step"
+    },
+    {
+     "id": "e",
+     "label": "Depends on n and l: s < p < d < f",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 2.16 Energy level diagrams: (a) hydrogen (b) multi-electron atoms",
+    "box_2d": [
+     391,
+     107,
+     710,
+     502
+    ],
+    "model": "atom",
+    "scene": "aufbau-10",
+    "description": "(a) In hydrogen, all subshells of a shell have the same energy. (b) In multi-electron atoms they split: s < p < d, and 4s lies below 3d.",
+    "labels": [
+     {
+      "name": "(a) Hydrogen atom",
+      "description": "Energy depends on n only"
+     },
+     {
+      "name": "(b) Multi-electron atom",
+      "description": "Energy depends on n and l"
+     }
+    ]
+   }
+  ],
+  "page_no": 60
+ }
+}

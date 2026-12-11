@@ -1,0 +1,109 @@
+{
+ "id": "chem12-unit8-carbonyl-p19",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.245",
+ "fingerprint": {
+  "sha": "f37ea21514ff718a167526bc4ea532bf1f27f221160c47617e6615dac9edc879",
+  "dhash": "c80e4f2548094f25c40e1745480f1745480e0cb3480f0f3452183c4129cc94d3617895d573522cb400ceca9800ca80818060c3c0410b6d80aad769802e9d3980081869806b4ced806947698018cb1980862c85804176422671c0aa22e4c9b3ac66cb6d4c08d991080019a801005c2990000725910001a259000000800002c000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p19.jpg",
+ "result": {
+  "title": "Structure of the carboxyl group; preparation of acids",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.6.2–8.7 · p. 245",
+  "content_type": "both",
+  "summary": "The bonds to the carboxyl carbon lie in one plane at about 120°. The carboxyl carbon is less electrophilic than a carbonyl carbon because of resonance with the –OH lone pair. Primary alcohols are oxidised to acids.",
+  "key_points": [
+   "Aromatic acids in Table 8.3: benzoic (benzenecarboxylic), phenylacetic (2-phenylethanoic), phthalic (benzene-1,2-dicarboxylic) acids.",
+   "Carboxyl group: planar, bond angles ≈ 120°.",
+   "Resonance delocalises the –OH lone pair onto C=O, so the carboxyl carbon is less electrophilic than in aldehydes and ketones.",
+   "Intext 8.6: (i) 3-phenylpropanoic acid (ii) 3-methylbut-2-enoic acid (iii) 2-methylcyclopentanecarboxylic acid (iv) 2,4,6-trinitrobenzoic acid.",
+   "Primary alcohols → acids with KMnO₄ (neutral, acidic or alkaline), K₂Cr₂O₇ or CrO₃ in acid (Jones reagent).",
+   "RCH₂OH → (1. alkaline KMnO₄ 2. H₃O⁺) → RCOOH; decan-1-ol → (CrO₃–H₂SO₄) → decanoic acid."
+  ],
+  "flowchart": {
+   "title": "Primary alcohol → acid",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "R–CH₂OH",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Oxidise: KMnO₄ or Jones reagent",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "R–CHO (not isolated)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "R–COOH",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Aromatic acids (Table 8.3 continued)",
+    "box_2d": [
+     97,
+     100,
+     290,
+     865
+    ],
+    "model": "carbonyl",
+    "scene": "molecules-table83",
+    "description": "Benzoic, phenylacetic and phthalic acids.",
+    "labels": []
+   },
+   {
+    "caption": "Resonance in the carboxyl group",
+    "box_2d": [
+     370,
+     300,
+     435,
+     745
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-carboxyl",
+    "description": "Three structures showing why the carboxyl carbon is less electrophilic.",
+    "labels": []
+   },
+   {
+    "caption": "Oxidation of primary alcohols to acids",
+    "box_2d": [
+     780,
+     380,
+     865,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-jones",
+    "description": "Alkaline KMnO₄ or Jones reagent.",
+    "labels": []
+   }
+  ],
+  "page_no": 245
+ }
+}

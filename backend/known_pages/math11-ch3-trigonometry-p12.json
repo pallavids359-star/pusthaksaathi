@@ -1,0 +1,121 @@
+{
+ "id": "math11-ch3-trigonometry-p12",
+ "name": "Trigonometric Functions p.54",
+ "fingerprint": {
+  "sha": "8297602e541bd86b62706452b3e96721a85092974f3068b38bbbffd85f2c6b54",
+  "dhash": "400000000000000000000000370000003600000039291563332935653209a5a4320924b63a2134a53cc149a63d97652630b2c43c0e1cd1b01d92d14805e3c710020e4f04000e59800f52c4340ef3c2880256c2c0058e49841288a924028809243bac354c3e853d2c03ac092c0bad09240398031003988290000000000001a000",
+  "aspect": 0.6
+ },
+ "image": "math11-ch3-trigonometry-p12.jpg",
+ "result": {
+  "title": "Graphs of sin, cos, tan, cot",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+  "content_type": "both",
+  "summary": "∞ and −∞ describe behaviour, not numbers. sin and cos repeat after 2π (Fig 3.8, 3.9); tan and cot repeat after π (Fig 3.10, 3.11).",
+  "key_points": [
+   "'tan x increases from 0 to ∞ in (0, π/2)' means it grows without bound as x → π/2.",
+   "Values of sin x, cos x, cosec x, sec x repeat after 2π.",
+   "Graph of sin x: wave between −1 and 1, zeros at nπ (Fig 3.8).",
+   "Graph of cos x: the sine wave shifted by π/2, zeros at (2n + 1)π/2 (Fig 3.9).",
+   "tan x (Fig 3.10) and cot x (Fig 3.11): period π, vertical asymptotes."
+  ],
+  "flowchart": {
+   "title": "Sketching a trig graph",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Use the unit circle",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Values in each quadrant",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Mark zeros and asymptotes",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Repeat with the period",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.8 y = sin x",
+    "box_2d": [
+     360,
+     150,
+     525,
+     825
+    ],
+    "model": "maths",
+    "scene": "trig-sin",
+    "description": "Period 2π, range [−1, 1].",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.9 y = cos x",
+    "box_2d": [
+     505,
+     175,
+     660,
+     830
+    ],
+    "model": "maths",
+    "scene": "trig-cos",
+    "description": "Period 2π, range [−1, 1].",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.10 y = tan x",
+    "box_2d": [
+     645,
+     120,
+     880,
+     495
+    ],
+    "model": "maths",
+    "scene": "trig-tan",
+    "description": "Period π; asymptotes at odd multiples of π/2.",
+    "labels": []
+   },
+   {
+    "caption": "Fig 3.11 y = cot x",
+    "box_2d": [
+     645,
+     505,
+     880,
+     870
+    ],
+    "model": "maths",
+    "scene": "trig-cot",
+    "description": "Period π; asymptotes at multiples of π.",
+    "labels": []
+   }
+  ],
+  "page_no": 54
+ }
+}

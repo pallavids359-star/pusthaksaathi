@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p29-fig1",
+ "name": "Fig. 6.31 Flywheel pulled by a cord",
+ "fingerprint": {
+  "sha": "66e35ed1ccf639daed1ff8e680fc680cd449b9021046ec422c816ff768250463",
+  "dhash": "4f0e0800b803c40060403200c4008d0090302680244002004134aa4056e4aa4036800240a6242640d8408c4060803240b803c2404f0e0a4010e0224004008a4007280a40066e4a4016464a40064e0a4000000a4002420a0000000a4000000a4000000a7000000a5c00000a0600000acb02093a5900006710061b6cc3169b1180",
+  "aspect": 0.591
+ },
+ "image": "phy11-ch6-rotation-p29-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.31 Flywheel pulled by a cord",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.11 · Example 6.12 · p. 120",
+  "content_type": "diagram",
+  "summary": "M = 20 kg, R = 20 cm, steady pull F = 25 N.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.31 Flywheel pulled by a cord",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "flywheel",
+    "description": "M = 20 kg, R = 20 cm, steady pull F = 25 N.",
+    "labels": []
+   }
+  ]
+ }
+}

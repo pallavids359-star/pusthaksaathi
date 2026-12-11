@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p16-fig1",
+ "name": "Fig 2.17 Piecewise function (Example 22)",
+ "fingerprint": {
+  "sha": "789b1e36f177bfe276a6a7d30ee97e07c265281c6ad585a94b782e5f244a99d0",
+  "dhash": "0005800002018020000590000601a160032182c80f1185a00f05824001a38c8002719a2000a58c40005aad20a025800400119260a6c99265a649b364b6cd83650ec9a0009001a405048980000005a4000001a4000001b0000005a4000001a0000001a0000001a000000580000005800040058000000080000004b000000e6400",
+  "aspect": 0.8
+ },
+ "image": "math11-ch2-relations-p16-fig1.jpg",
+ "result": {
+  "title": "Fig 2.17 Piecewise function (Example 22)",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Miscellaneous Examples · p. 39",
+  "content_type": "diagram",
+  "summary": "V-shaped graph with vertex (0, 1).",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.17 Piecewise function (Example 22)",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-piecewise",
+    "description": "V-shaped graph with vertex (0, 1).",
+    "labels": []
+   }
+  ]
+ }
+}

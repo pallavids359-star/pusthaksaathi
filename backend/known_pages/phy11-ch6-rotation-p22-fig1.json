@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p22-fig1",
+ "name": "Fig. 6.26 Example 6.8: bar on knife-edges",
+ "fingerprint": {
+  "sha": "2d01f802e6decee5b6fa08ab65bdc7707fe344195da0457fa510c33d4f3f0b72",
+  "dhash": "90000024000000266900006969000069d80000648800006e890d016d080d0025c80d00662803006b2901006fc88501e008050160d80501601a050168000501100a050b20000418a000052da0000d2cc0000d2c0000000680000d2280001d0300002d2100002ca000000cc0000008c00000004000000de400002ce800002e8800",
+  "aspect": 2.313
+ },
+ "image": "phy11-ch6-rotation-p22-fig1.jpg",
+ "result": {
+  "title": "Fig. 6.26 Example 6.8: bar on knife-edges",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · Examples 6.8–6.9 · p. 113",
+  "content_type": "diagram",
+  "summary": "Bar AB on knife-edges K₁, K₂; weight W at G; load W₁ at P.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.26 Example 6.8: bar on knife-edges",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "lever-knife",
+    "description": "Bar AB on knife-edges K₁, K₂; weight W at G; load W₁ at P.",
+    "labels": []
+   }
+  ]
+ }
+}

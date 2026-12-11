@@ -1,0 +1,67 @@
+{
+ "id": "math11-ch3-trigonometry-p20",
+ "name": "Trigonometric Functions p.62",
+ "fingerprint": {
+  "sha": "55494c7d01bb9ca260c3e55a26da9260ff9c9e12c0b495feff3995912971f2a7",
+  "dhash": "000000000000000000000000198000001989000002965c0001671000007304001b38d59b1ac8149b0a4590000065d900030ba7001b3985821a18838701992d2e0a396560003cc1c01a39c3801a0c190001b8b0200a38e4a0003c99880b3305241b3235a61ace8080014189c40003c9e4000149f8000002000000000000001b00",
+  "aspect": 0.48
+ },
+ "image": "math11-ch3-trigonometry-p20.jpg",
+ "result": {
+  "title": "tan 2x; triple angles",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.4 · p. 62",
+  "content_type": "text",
+  "summary": "tan 2x = 2tan x/(1 − tan²x). sin 3x = 3 sin x − 4 sin³x, cos 3x = 4 cos³x − 3 cos x, derived from 3x = 2x + x.",
+  "key_points": [
+   "tan 2x = 2 tan x/(1 − tan²x).",
+   "sin 3x = sin(2x + x) = 3 sin x − 4 sin³x (Identity 17).",
+   "cos 3x = cos(2x + x) = 4 cos³x − 3 cos x (Identity 18).",
+   "tan 3x = (3 tan x − tan³x)/(1 − 3 tan²x) (Identity 19)."
+  ],
+  "flowchart": {
+   "title": "sin 3x",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "sin(2x + x)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "sin 2x cos x + cos 2x sin x",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "2 sin x cos²x + (1 − 2sin²x) sin x",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "3 sin x − 4 sin³x",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 62
+ }
+}

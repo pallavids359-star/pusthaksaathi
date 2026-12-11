@@ -1,0 +1,60 @@
+{
+ "id": "phy12-ch3-current-electricity-p21-fig1",
+ "name": "Fig. 3.18 Wheatstone bridge",
+ "fingerprint": {
+  "sha": "fa999e5fd1f6216d499bb332518cf54d7199849bb5e58c8c0224af40c2a6d7a7",
+  "dhash": "0016080000164400000e4a000032990000a66c40038ea7000b16a98024c6b2e1dcc6b2a0d00688cb604e1063902c2099804c1031c00600c198c6b389aac6ba658a068cc1a3869185a0a67725a032cc95a01b8f05a026d305a0164485a0060105a0000405a0048705a0148785a0152cc580153c630004c660801493010005b000",
+  "aspect": 0.727
+ },
+ "image": "phy12-ch3-current-electricity-p21-fig1.jpg",
+ "result": {
+  "title": "Fig. 3.18 Wheatstone bridge",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.13 · Example 3.7 · p. 101",
+  "content_type": "diagram",
+  "summary": "Four arms R₁, R₂, R₃, R₄ with galvanometer G between B and D and cell ε across A and C.",
+  "key_points": [
+   "G: Galvanometer arm BD",
+   "ε: Battery arm AC",
+   "R₄: Unknown",
+   "R₃: Standard arm"
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.18 Wheatstone bridge",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "wheatstone",
+    "description": "Four arms R₁, R₂, R₃, R₄ with galvanometer G between B and D and cell ε across A and C.",
+    "labels": [
+     {
+      "name": "G",
+      "description": "Galvanometer arm BD"
+     },
+     {
+      "name": "ε",
+      "description": "Battery arm AC"
+     },
+     {
+      "name": "R₄",
+      "description": "Unknown"
+     },
+     {
+      "name": "R₃",
+      "description": "Standard arm"
+     }
+    ]
+   }
+  ]
+ }
+}

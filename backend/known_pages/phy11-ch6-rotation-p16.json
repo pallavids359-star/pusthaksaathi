@@ -1,0 +1,93 @@
+{
+ "id": "phy11-ch6-rotation-p16",
+ "name": "Systems of Particles and Rotational Motion p.107",
+ "fingerprint": {
+  "sha": "8641647c3104656929a69d0e1d70a67a5fccfcb8e8e6374077b7a7f1a49044a9",
+  "dhash": "e644a805eac8b991962caa9b0934a65da901a69baae5f699c4a4f3d5a881f39ba984b59ba641a1bdee219879b1a4b763c901e185d001a71bd4078e11c11cb089dcdca9070ac8c5295a4482adc92c9291a914a911d4d2aa11d598c4a59711c2a3b70ce006844c6c2825accca35ca4e68800000002000104800000000000034000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p16.jpg",
+ "result": {
+  "title": "dl/dt = τ; bicycle rim experiment",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.7.2 · p. 107",
+  "content_type": "both",
+  "summary": "Differentiating l = r × p: dl/dt = v × mv + r × F = τ — the rotational analogue of F = dp/dt. For a system, L = Σlᵢ. A spinning bicycle rim held by one string precesses about it instead of falling.",
+  "key_points": [
+   "d(r × p)/dt = (dr/dt) × p + r × (dp/dt); v × mv = 0 (parallel vectors).",
+   "So dl/dt = r × F = τ (Eq. 6.27).",
+   "System of particles: L = l₁ + l₂ + … = Σrᵢ × pᵢ (6.25b).",
+   "Bicycle rim experiment: held by both strings it hangs vertically; spun fast and released from string B, it keeps rotating in a vertical plane.",
+   "The plane of rotation turns around string A: the angular momentum precesses about the string.",
+   "The torque turns L about an axis perpendicular to both L and the torque."
+  ],
+  "flowchart": {
+   "title": "Bicycle rim experiment",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Spin the rim fast (large L)",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Release string B",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Gravity gives a torque about A",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "L turns sideways",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Rim precesses about string A",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "An experiment with the bicycle rim",
+    "box_2d": [
+     130,
+     485,
+     680,
+     830
+    ],
+    "model": "rotation",
+    "scene": "top-rim",
+    "description": "A spinning rim held by one string precesses about the string instead of tilting.",
+    "labels": []
+   }
+  ],
+  "page_no": 107
+ }
+}

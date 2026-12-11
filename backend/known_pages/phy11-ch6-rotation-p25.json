@@ -1,0 +1,83 @@
+{
+ "id": "phy11-ch6-rotation-p25",
+ "name": "Systems of Particles and Rotational Motion p.116",
+ "fingerprint": {
+  "sha": "6747bc86d90550ea87c89c2013faabc230223c5427b8b12a25872cf462cb5bfb",
+  "dhash": "f665ac40b4d321c2b0e213bec5340e78b5330e7ac5b81d3885381d38927106fac634069892753c39916919fac6b4169892330c38b1651c3bc6bc30b8c2301c38c1f30e39c3363d1983391d38c7303918b273193bc7b805b8c7381838907118b9b0e81c1a6508ea895430eea391e2da433192da1a0001000088805008000d0000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p25.jpg",
+ "result": {
+  "title": "Table 6.1 Moments of inertia of regular bodies",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.9 · Table 6.1 · p. 116",
+  "content_type": "both",
+  "summary": "Moments of inertia of eight regular bodies about specific axes.",
+  "key_points": [
+   "(1) Thin ring, axis ⊥ plane at centre: MR². (2) Thin ring, diameter: MR²/2.",
+   "(3) Thin rod, axis ⊥ rod at midpoint: ML²/12.",
+   "(4) Circular disc, axis ⊥ disc at centre: MR²/2. (5) Disc, diameter: MR²/4.",
+   "(6) Hollow cylinder, its axis: MR². (7) Solid cylinder, its axis: MR²/2.",
+   "(8) Solid sphere, diameter: 2MR²/5.",
+   "Same mass and radius: the farther the mass from the axis, the larger I."
+  ],
+  "flowchart": {
+   "title": "Order of I (same M, R)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Disc about diameter: MR²/4",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Solid sphere: 2MR²/5",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Disc / solid cylinder: MR²/2",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Ring / hollow cylinder: MR²",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Table 6.1 Moments of inertia of some regular shaped bodies",
+    "box_2d": [
+     145,
+     160,
+     755,
+     885
+    ],
+    "model": "rotation",
+    "scene": "inertia-table",
+    "description": "Ring, rod, disc, cylinders and sphere about specific axes.",
+    "labels": []
+   }
+  ],
+  "page_no": 116
+ }
+}

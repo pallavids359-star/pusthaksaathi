@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p14-fig2",
+ "name": "Example 8.4: acetophenone with 2,4-DNPH",
+ "fingerprint": {
+  "sha": "46e5aeddcf6030b917547ad93399f817fea1e3322b310102098ac7ef16d0c222",
+  "dhash": "60400020680000006840006468680164e0400964c0400060c0205930c8a01834a0b2585084b2c95890aac4701028c434518ae6475bca17e543aa5ad59329583180aa3930a0b23d5880303458000034000010341020002d002000390020005a0000005a0000000000000010000041004000000000c3d40f10c3ca9f52cb558d60",
+  "aspect": 4.465
+ },
+ "image": "chem12-unit8-carbonyl-p14-fig2.jpg",
+ "result": {
+  "title": "Example 8.4: acetophenone with 2,4-DNPH",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 240",
+  "content_type": "diagram",
+  "summary": "Acetophenone + 2,4-dinitrophenylhydrazine → 2,4-DNP derivative.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 8.4: acetophenone with 2,4-DNPH",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-ex84",
+    "description": "Acetophenone + 2,4-dinitrophenylhydrazine → 2,4-DNP derivative.",
+    "labels": []
+   }
+  ]
+ }
+}

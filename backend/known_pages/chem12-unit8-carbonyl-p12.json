@@ -1,0 +1,123 @@
+{
+ "id": "chem12-unit8-carbonyl-p12",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.238",
+ "fingerprint": {
+  "sha": "488499ace19a33858fa34b6eb6de19acb9c13704777c4e870de4ad5d8d594857",
+  "dhash": "00b64d13007a4d51007ab16b003329d5004800d81b8992cb084c92c303d648a3c5c16a18c4363198b30705e301a1c0c0a1c38ef2c1818664c19ba0e1d1a3e4e9d9a1ace8719318c9710c3896d8e1ac68111308c1f189a8ecd949a4cc864494c418e32a9c306519a601eb636801e34a6510758d599200000010202840000d0000",
+  "aspect": 0.669
+ },
+ "image": "chem12-unit8-carbonyl-p12.jpg",
+ "result": {
+  "title": "Addition of ammonia derivatives; reduction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · Table 8.2 · p. 238",
+  "content_type": "both",
+  "summary": "Ammonia and its derivatives H₂N–Z add to C=O and lose water to give >C=N–Z (imines, oximes, hydrazones, semicarbazones, 2,4-DNP derivatives). Aldehydes and ketones are reduced to alcohols or to hydrocarbons.",
+  "key_points": [
+   "Acetals and ketals are hydrolysed by aqueous mineral acids back to aldehydes and ketones.",
+   ">C=O + H₂N–Z ⇌ >C=N–Z + H₂O: reversible, acid-catalysed; rapid dehydration favours the product.",
+   "Table 8.2: NH₃ → imine; R–NH₂ → Schiff's base; NH₂OH → oxime; NH₂NH₂ → hydrazone; C₆H₅NHNH₂ → phenylhydrazone; 2,4-DNPH → 2,4-DNP derivative; semicarbazide → semicarbazone.",
+   "2,4-DNP derivatives are yellow, orange or red solids used to characterise aldehydes and ketones.",
+   "Reduction to alcohols: NaBH₄, LiAlH₄ or H₂/catalyst — aldehydes → 1° alcohols, ketones → 2° alcohols.",
+   "Reduction to hydrocarbons: >C=O → >CH₂ by Clemmensen (Zn–Hg, conc. HCl) or Wolff–Kishner (next page)."
+  ],
+  "flowchart": {
+   "title": "Forming >C=N–Z",
+   "nodes": [
+    {
+     "id": "0",
+     "label": ">C=O + H₂N–Z",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Nucleophilic addition (H⁺)",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Carbinolamine >C(OH)NHZ",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Loses H₂O",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": ">C=N–Z",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Addition of ammonia derivatives",
+    "box_2d": [
+     212,
+     110,
+     280,
+     690
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-oxime",
+    "description": ">C=O + H₂N–Z ⇌ intermediate → >C=N–Z + H₂O.",
+    "labels": []
+   },
+   {
+    "caption": "Table 8.2 N-substituted derivatives of aldehydes and ketones",
+    "box_2d": [
+     330,
+     115,
+     710,
+     960
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-dnp",
+    "description": "Reagent, derivative and product name for seven H₂N–Z reagents.",
+    "labels": [
+     {
+      "name": "Oxime",
+      "description": "From NH₂OH"
+     },
+     {
+      "name": "Hydrazone",
+      "description": "From NH₂NH₂"
+     },
+     {
+      "name": "2,4-DNP derivative",
+      "description": "Coloured solid"
+     },
+     {
+      "name": "Semicarbazone",
+      "description": "From semicarbazide"
+     }
+    ]
+   }
+  ],
+  "page_no": 238
+ }
+}

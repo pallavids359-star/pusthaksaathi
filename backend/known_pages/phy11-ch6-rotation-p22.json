@@ -1,0 +1,96 @@
+{
+ "id": "phy11-ch6-rotation-p22",
+ "name": "Systems of Particles and Rotational Motion p.113",
+ "fingerprint": {
+  "sha": "8b626fc82dacde34c80422e0df14d49bb8933381057085823cbd1959e56648ce",
+  "dhash": "52acd5544922b5d54a8ccaa11a28dc8a5988e46bd694cc18a3b0f2393228cb0cd464f3436798e6cb7084cc28695465a6aadae60b8284664d0114ea65ca1c74b18cb8a105d464c1d410c6a456823da4014618c1c0465801c00620408007000380da0c07402928060089621640a84616002d4a0300000140002940010000034000",
+  "aspect": 0.666
+ },
+ "image": "phy11-ch6-rotation-p22.jpg",
+ "result": {
+  "title": "CG vs CM; Examples 6.8 and 6.9",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.8.2 · Examples 6.8–6.9 · p. 113",
+  "content_type": "both",
+  "summary": "CG and CM coincide only when g is uniform over the body. Example 6.8: a 4 kg, 70 cm bar on knife-edges with a 6 kg load — reactions 54.88 N and 43.12 N. Example 6.9 sets up a ladder against a frictionless wall.",
+  "key_points": [
+   "If g varies over a very large body, CG and CM differ; the CM depends only on the mass distribution.",
+   "Ex 6.8: knife-edges 10 cm from each end; load at 30 cm from A; AG = 35 cm, PG = 5 cm, K₁G = K₂G = 25 cm.",
+   "Translational: R₁ + R₂ = 10.00g = 98.00 N.",
+   "Moments about G: −0.25R₁ + 0.05W₁ + 0.25R₂ = 0 → R₁ − R₂ = 1.2g = 11.76 N.",
+   "R₁ = 54.88 N (≈ 55 N at K₁), R₂ = 43.12 N (≈ 43 N at K₂).",
+   "Ex 6.9: 3 m, 20 kg ladder, foot 1 m from a frictionless wall (Fig. 6.27)."
+  ],
+  "flowchart": {
+   "title": "Example 6.8",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "ΣF: R₁ + R₂ = 98.00 N",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Στ about G: R₁ − R₂ = 11.76 N",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Solve",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "R₁ = 54.88 N, R₂ = 43.12 N",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.26 Example 6.8: bar on knife-edges",
+    "box_2d": [
+     618,
+     110,
+     735,
+     460
+    ],
+    "model": "rotation",
+    "scene": "lever-knife",
+    "description": "Bar AB on knife-edges K₁, K₂; weight W at G; load W₁ at P.",
+    "labels": []
+   },
+   {
+    "caption": "Fig. 6.27 Example 6.9: ladder against a wall",
+    "box_2d": [
+     638,
+     590,
+     860,
+     700
+    ],
+    "model": "rotation",
+    "scene": "lever-ladder",
+    "description": "Ladder AB, wall reaction F₁, floor reaction F₂ (N and friction F), weight W at D.",
+    "labels": []
+   }
+  ],
+  "page_no": 113
+ }
+}

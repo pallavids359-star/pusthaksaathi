@@ -1,0 +1,55 @@
+{
+ "id": "cube-diagram",
+ "name": "cube-diagram",
+ "fingerprint": {
+  "sha": "13c9aae9666084a59506cb039822ddd07b582acd6053db641eb7ec3a0fb2401d",
+  "dhash": "0cd2492b0cc5a893334a226cc9ca556d39092abd5a48006d944802a5484505ad334c8b4d35c8964dea634c8f82552e0d45e82c8d4a62290d48782c4d485c0d0d48620f8d48480c0d49480d4d0943298d4a53088c4da4c93a4d26e9614e1889494c208999490029b1522a2b49c5552c51c48e898584b604e94bb40521440a2326",
+  "aspect": 0.748
+ },
+ "image": "cube-diagram.jpg",
+ "result": {
+  "title": "Cube of resistors (Fig. 3.16)",
+  "subject": "Physics",
+  "chapter": "Ch. 3 Current Electricity · Example 3.5",
+  "content_type": "diagram",
+  "summary": "Twelve equal resistors on the edges of a cube with a battery across opposite corners A and C′.",
+  "key_points": [
+   "Current 3I leaves A and splits equally into AA′, AB and AD (I each).",
+   "At the next corners each I splits into two branches of I/2.",
+   "Equivalent resistance R_eq = (5/6) R = 5/6 Ω; total current 12 A for 10 V."
+  ],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Figure 3.16 Cube of resistors",
+    "description": "Battery of 10 V across diagonally opposite corners A and C′ of a cube of 1 Ω resistors.",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "physics",
+    "scene": "cube",
+    "labels": [
+     {
+      "name": "A",
+      "description": "Corner joined to the + terminal; 3I enters here"
+     },
+     {
+      "name": "C′",
+      "description": "Opposite corner joined to the − terminal; 3I leaves here"
+     },
+     {
+      "name": "10 V",
+      "description": "Battery of negligible internal resistance"
+     }
+    ]
+   }
+  ]
+ }
+}

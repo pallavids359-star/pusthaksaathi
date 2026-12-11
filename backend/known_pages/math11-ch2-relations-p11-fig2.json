@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch2-relations-p11-fig2",
+ "name": "Example 15 table of 1/x",
+ "fingerprint": {
+  "sha": "8d3aadbf004d331a79d4b9a97a97985b484b08c675a924c4ab14aca4bacd7a9d",
+  "dhash": "a1a090940696d4b446d694b616d544c296b548d24696d4b60296d4b42516d4b62e96d4b66a96d4b60a96d4923496d4b63296d4b62a96d4b6b496d4b432c30000966c08809a290000a6ca4949665adb0d1376b6b41762d32d66ca494946ca494916ca494926ca4949264a5949669ac93947b2a9b22692c93826ca594926ca4949",
+  "aspect": 2.547
+ },
+ "image": "math11-ch2-relations-p11-fig2.jpg",
+ "result": {
+  "title": "Example 15 table of 1/x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4.1 · p. 34",
+  "content_type": "diagram",
+  "summary": "Values of 1/x.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 15 table of 1/x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "fn-reciprocal",
+    "description": "Values of 1/x.",
+    "labels": []
+   }
+  ]
+ }
+}

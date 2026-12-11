@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p25-fig3",
+ "name": "4-Methoxybenzoic, benzoic and 4-nitrobenzoic acids",
+ "fingerprint": {
+  "sha": "087eba2a116a47306c1cc5d45d459b349f72cb710cdaa4cc08d38a43a413332d",
+  "dhash": "6d2eccbc750d4cfc6d1686a4411c12a04d16bb204d94ad64449e64d0e6cb6492b25924d8931b34d8b11998c8921b4a9ab31b49d2a0ae5d64c416a4a04c0520a0660da0a0620cc072780c00b2680601786d26200024030395c0b36393c4f2c3d458f6c00005900b9046224b10846a000002c88bb49edb4b28bc734b141ab1c000",
+  "aspect": 2.12
+ },
+ "image": "chem12-unit8-carbonyl-p25-fig3.jpg",
+ "result": {
+  "title": "4-Methoxybenzoic, benzoic and 4-nitrobenzoic acids",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1–8.9.2 · p. 251",
+  "content_type": "diagram",
+  "summary": "pKₐ 4.46, 4.19, 3.41.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "4-Methoxybenzoic, benzoic and 4-nitrobenzoic acids",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "pKₐ 4.46, 4.19, 3.41.",
+    "labels": []
+   }
+  ]
+ }
+}

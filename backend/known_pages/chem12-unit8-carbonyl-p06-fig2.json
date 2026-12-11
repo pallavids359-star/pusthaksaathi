@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p06-fig2",
+ "name": "Stephen reaction",
+ "fingerprint": {
+  "sha": "ad898af67415741619f3a5702ef108e19b31996da5a7b9dc0a5753ea4ae4760d",
+  "dhash": "000600c8000602c8000602c0000602c4000602c4000602e4000602c0000e02c0000e02c0000e02e0000c02c0000d02c0108d46c0022d00c014c9564a14c9464a94c9665d94c9665994c1e65998c9865b58d916d258d81a8269d91ad26941d61b6941c61b58cdca1b98c9ea1998c9e63d98c9e63c98c9e63c021984b01a59a4b0",
+  "aspect": 17.667
+ },
+ "image": "chem12-unit8-carbonyl-p06-fig2.jpg",
+ "result": {
+  "title": "Stephen reaction",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.1–8.2.2 · p. 232",
+  "content_type": "diagram",
+  "summary": "RCN + SnCl₂ + HCl → RCH=NH → RCHO.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Stephen reaction",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-stephen",
+    "description": "RCN + SnCl₂ + HCl → RCH=NH → RCHO.",
+    "labels": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy12-ch5-magnetism-p14-fig1",
+ "name": "Fig. 5.8(a) Randomly oriented domains",
+ "fingerprint": {
+  "sha": "c59be57d49f576560516236a9ca8f7296d7062078006faff17832e6959786651",
+  "dhash": "bc5a47d53873c59b78d9cf9d248b165e92e1b39e8e6182a5ce66e645dc4ce34dd83c92c6169cd9172199d8a3b9cb9cb999cb9e5d95db89c91cb99f9d2cf25b9639368ebe93868d315f8d8b931e8c59451e64f9e5f2b5696df314372d271cee3e4f21e6ae6d654667e266266366464643c6ce5a539830a4a80006c00000164000",
+  "aspect": 1.138
+ },
+ "image": "phy12-ch5-magnetism-p14-fig1.jpg",
+ "result": {
+  "title": "Fig. 5.8(a) Randomly oriented domains",
+  "subject": "Physics",
+  "chapter": "Chapter 5 Magnetism and Matter · §5.5.3 · p. 149",
+  "content_type": "diagram",
+  "summary": "Each domain is magnetised, but in random directions.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 5.8(a) Randomly oriented domains",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "magnetism",
+    "scene": "domains",
+    "description": "Each domain is magnetised, but in random directions.",
+    "labels": []
+   }
+  ]
+ }
+}

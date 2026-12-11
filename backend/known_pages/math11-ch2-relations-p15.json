@@ -1,0 +1,73 @@
+{
+ "id": "math11-ch2-relations-p15",
+ "name": "Relations and Functions p.38",
+ "fingerprint": {
+  "sha": "c013fb37b851ddcf4336e72dd808abd544b0fa165f6f9bc0e7b0b7ed7d54633d",
+  "dhash": "400000000000000000000000160000003603000004a3a09434aa22960d5630000d68a084344146001764ac46352a914e3532cdb8048cb0e2354af5913753c11105160c000d1e30080035a00038e3a01a39ab00181df800983251a0383dc6d64b1f4a53193a080018395b42aa3d67303034000008014000000001a0004001a000",
+  "aspect": 0.583
+ },
+ "image": "math11-ch2-relations-p15.jpg",
+ "result": {
+  "title": "Exercise 2.3; Example 18",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · Exercise 2.3 · Miscellaneous · p. 38",
+  "content_type": "both",
+  "summary": "Exercise 2.3 answers. Example 18: f(x) = x + 10 is a linear function; its graph cuts the axes at (0, 10) and (−10, 0) (Fig 2.16).",
+  "key_points": [
+   "Q1: (i) function, domain {2, 5, 8, 11, 14, 17}, range {1}; (ii) function, domain {2, 4, …, 14}, range {1, …, 7}; (iii) not a function.",
+   "Q2: (i) f(x) = −|x|: domain R, range (−∞, 0]; (ii) √(9 − x²): domain [−3, 3], range [0, 3].",
+   "Q3: f(0) = −5, f(7) = 9, f(−3) = −11.",
+   "Q4: t(0) = 32, t(28) = 82.4, t(−10) = 14; t(C) = 212 ⇒ C = 100.",
+   "Q5: (i) (−∞, 2); (ii) [2, ∞); (iii) R.",
+   "Ex 18: f(x) = x + 10: f(0) = 10, f(−10) = 0; linear function f(x) = mx + c."
+  ],
+  "flowchart": {
+   "title": "Exercise 2.3 Q4(iv)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "9C/5 + 32 = 212",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "9C/5 = 180",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "C = 100",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 2.16 f(x) = x + 10",
+    "box_2d": [
+     610,
+     585,
+     870,
+     870
+    ],
+    "model": "maths",
+    "scene": "fn-linear",
+    "description": "A linear function through (−10, 0) and (0, 10).",
+    "labels": []
+   }
+  ],
+  "page_no": 38
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "chem12-unit8-carbonyl-p24",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.250",
+ "fingerprint": {
+  "sha": "954a229dc98ff77023d40d4737f48d574ccf4ba09e90e25aef9572f87561a81b",
+  "dhash": "5e8351884d4379d0cac22252c4549295524516d1f30ca165ce6a7525f5746a44d5692b52adb0aadbe9128dc4a75b66779853358b1cd2a9ae2c99462a57a54b137a3225318de16a4da7236ad62c29ae5bced522162396127ac5ab851d0948d55d4b741c8c30a00c48b8b46e0cedac3296e62832ca000000002800128203200000",
+  "aspect": 0.51
+ },
+ "image": "chem12-unit8-carbonyl-p24.jpg",
+ "result": {
+  "title": "pKₐ and acid strength; effect of substituents",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1 · p. 250",
+  "content_type": "both",
+  "summary": "Acid strength is given by pKₐ = −log Kₐ; a smaller pKₐ means a stronger acid. Carboxylic acids are stronger than alcohols and phenols because the carboxylate ion is better stabilised by resonance.",
+  "key_points": [
+   "Kₐ = Keq[H₂O] = [H₃O⁺][RCOO⁻]/[RCOOH]; pKₐ = −log Kₐ.",
+   "pKₐ: HCl −7.0, CF₃COOH 0.23 (strongest carboxylic acid), benzoic acid 4.19, acetic acid 4.76; ethanol ≈ 16, phenol 10.",
+   "Strong acids pKₐ < 1; moderately strong 1–5; weak 5–15; extremely weak > 15.",
+   "Carboxylate: two equivalent resonance structures with the negative charge on two electronegative O atoms.",
+   "Phenoxide: non-equivalent structures put charge on less electronegative carbons → less stabilised → phenols are weaker acids.",
+   "Electron-withdrawing groups (EWG) stabilise the carboxylate (inductive/resonance) and increase acidity; electron-donating groups (EDG) decrease it."
+  ],
+  "flowchart": {
+   "title": "Why RCOOH > phenol > alcohol in acidity",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Lose H⁺",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Carboxylate: charge on 2 O, equivalent forms",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Phenoxide: charge partly on C",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Alkoxide: no resonance",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Acidity: acid > phenol > alcohol",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Effect of electron-withdrawing and donating groups",
+    "box_2d": [
+     755,
+     330,
+     870,
+     935
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "EWG stabilises the carboxylate and strengthens the acid; EDG destabilises it and weakens the acid.",
+    "labels": [
+     {
+      "name": "EWG",
+      "description": "Stronger acid"
+     },
+     {
+      "name": "EDG",
+      "description": "Weaker acid"
+     }
+    ]
+   }
+  ],
+  "page_no": 250
+ }
+}

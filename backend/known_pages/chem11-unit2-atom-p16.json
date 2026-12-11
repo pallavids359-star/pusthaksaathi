@@ -1,0 +1,90 @@
+{
+ "id": "chem11-unit2-atom-p16",
+ "name": "Structure of Atom p.44",
+ "fingerprint": {
+  "sha": "030e37243cf543c4c3b129f81364e3e3c2e49d35748a8f6fa78a6181ed082d83",
+  "dhash": "02d0c6566294ed646324cca56a90d62734eae94d39c4cd6d1954c29cb552e2a4b748ea565b94d0a846d6d1d04ad4eec32aaecac6b622ce56a1a4e8b53334e012a570c92b64848843658ced851560eaa55324cb35cad4e523720ad1011918dd795098caccc948c9b5e64ad10ba642404000049000000000000006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p16.jpg",
+ "result": {
+  "title": "Atomic spectra: emission and absorption",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.3.3 · p. 44",
+  "content_type": "text",
+  "summary": "A prism spreads white light into a continuous spectrum. Excited atoms emit, and cold atoms absorb, only specific wavelengths, giving line spectra that identify each element like a fingerprint.",
+  "key_points": [
+   "Light bends (refracts) on passing between media; shorter wavelengths bend more — violet most, red least.",
+   "White light gives a continuous spectrum from violet (7.50 × 10¹⁴ Hz) to red (4 × 10¹⁴ Hz), like a rainbow.",
+   "Emission spectrum: radiation given out by a substance that has absorbed energy (excited atoms).",
+   "Absorption spectrum: a continuum passed through a sample shows dark lines where wavelengths are absorbed — the photographic negative of the emission spectrum.",
+   "Atoms in the gas phase give line (atomic) spectra: bright lines at specific wavelengths with dark spaces between.",
+   "Each element has a unique line spectrum, used like fingerprints; Bunsen pioneered this. Rb, Cs, Tl, In, Ga and Sc were discovered this way; helium was found in the sun.",
+   "Electric discharge through H₂ gives excited H atoms that emit discrete frequencies."
+  ],
+  "flowchart": {
+   "title": "Emission or absorption spectrum?",
+   "nodes": [
+    {
+     "id": "a",
+     "label": "Atoms and light",
+     "kind": "start"
+    },
+    {
+     "id": "b",
+     "label": "Are the atoms excited (heated/discharge)?",
+     "kind": "decision"
+    },
+    {
+     "id": "c",
+     "label": "Emit specific wavelengths",
+     "kind": "step"
+    },
+    {
+     "id": "d",
+     "label": "Bright lines: emission spectrum",
+     "kind": "end"
+    },
+    {
+     "id": "e",
+     "label": "White light passes through atoms",
+     "kind": "step"
+    },
+    {
+     "id": "f",
+     "label": "Dark lines: absorption spectrum",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "a",
+     "to": "b",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "label": ""
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 44
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p03-fig2",
+ "name": "Fig. 6.5(a) A spinning top",
+ "fingerprint": {
+  "sha": "466b44c110058bf2016ab77cec111fbd18de5a46afcb8b35f4123d5561030bbe",
+  "dhash": "0168001202c820d002c881a0016971a4016acf54016993a401692380406345400ee21ac0e46e86c08466f4c00c6c0940026df248b26d12488e4d2448424c6a406b584840a35a90925158a0a0197d2180297a27101d7a9e4006fc48800a7da1000379c20001b7040100b400000360c0030be60005032000030b64000a0a400002",
+  "aspect": 1.601
+ },
+ "image": "phy11-ch6-rotation-p03-fig2.jpg",
+ "result": {
+  "title": "Fig. 6.5(a) A spinning top",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · §6.1.1 · p. 94",
+  "content_type": "diagram",
+  "summary": "The tip O is fixed; the axis precesses, sweeping a cone.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 6.5(a) A spinning top",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "top-top",
+    "description": "The tip O is fixed; the axis precesses, sweeping a cone.",
+    "labels": []
+   }
+  ]
+ }
+}

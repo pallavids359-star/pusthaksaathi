@@ -1,0 +1,144 @@
+{
+ "id": "chem12-unit8-carbonyl-p07",
+ "name": "Aldehydes, Ketones and Carboxylic Acids p.233",
+ "fingerprint": {
+  "sha": "5a803f122d51be8efecf91b3bdcc321d932627300932c19da40e91d9bd716b50",
+  "dhash": "596d964d18e598f8194b9838006ca6432076426b00b2e7a1a034d209995cc3dd994ac0fc0095283c81d588d1006a226301e0d1cb038cc919038ccf38030d903401d8b10101e982d500e648cc007c01a0001de18000ddab80014897002f6d18b069d5151578e4d45001b4ce600891ceac00b0c2800001a2590000000000068000",
+  "aspect": 0.665
+ },
+ "image": "chem12-unit8-carbonyl-p07.jpg",
+ "result": {
+  "title": "Aromatic aldehydes and preparation of ketones",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.2.2–8.2.3 · p. 233",
+  "content_type": "both",
+  "summary": "Toluene can be oxidised to benzaldehyde if the oxidation is stopped at the aldehyde stage (Etard reaction, CrO₃/acetic anhydride), or via benzal chloride. The Gatterman–Koch reaction formylates benzene. Ketones are made from acyl chlorides with dialkylcadmium.",
+  "key_points": [
+   "Etard reaction: toluene + CrO₂Cl₂ (in CS₂) → chromium complex → H₃O⁺ → benzaldehyde.",
+   "Toluene + CrO₃ in acetic anhydride (273–283 K) → benzylidene diacetate → aqueous acid → benzaldehyde.",
+   "Side-chain chlorination: toluene + Cl₂/hν → benzal chloride → H₂O, 373 K → benzaldehyde (commercial method).",
+   "Gatterman–Koch: benzene + CO + HCl (anhydrous AlCl₃ or CuCl) → benzaldehyde.",
+   "Ketones: 2 R–Mg–X + CdCl₂ → R₂Cd + 2 Mg(X)Cl, then 2 R′–COCl + R₂Cd → 2 R′–CO–R + CdCl₂."
+  ],
+  "flowchart": {
+   "title": "Toluene → benzaldehyde (Etard)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Toluene C₆H₅CH₃",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "CrO₂Cl₂ in CS₂",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Chromium complex (hard to oxidise further)",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Hydrolysis H₃O⁺",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Benzaldehyde",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Etard reaction",
+    "box_2d": [
+     96,
+     190,
+     169,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-etard",
+    "description": "Toluene + CrO₂Cl₂ → chromium complex → benzaldehyde.",
+    "labels": []
+   },
+   {
+    "caption": "Toluene + CrO₃ in acetic anhydride",
+    "box_2d": [
+     275,
+     85,
+     352,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-cro3-acetic",
+    "description": "Via benzylidene diacetate to benzaldehyde.",
+    "labels": []
+   },
+   {
+    "caption": "Side chain chlorination followed by hydrolysis",
+    "box_2d": [
+     448,
+     260,
+     516,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-side-chain",
+    "description": "Toluene → benzal chloride → benzaldehyde.",
+    "labels": []
+   },
+   {
+    "caption": "Gatterman–Koch reaction",
+    "box_2d": [
+     624,
+     360,
+     699,
+     780
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-gattermann-koch",
+    "description": "Benzene + CO, HCl → benzaldehyde.",
+    "labels": []
+   },
+   {
+    "caption": "Ketones from acyl chlorides and dialkylcadmium",
+    "box_2d": [
+     800,
+     300,
+     868,
+     880
+    ],
+    "model": "carbonyl",
+    "scene": "reaction-dialkylcadmium",
+    "description": "R₂Cd from a Grignard reagent and CdCl₂, then reaction with an acyl chloride.",
+    "labels": []
+   }
+  ],
+  "page_no": 233
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "math11-ch2-relations-p08",
+ "name": "Relations and Functions p.31",
+ "fingerprint": {
+  "sha": "cc993e93232c772e1652ce3b8e4d4308c5652a0aca1cd2127390518f9de12445",
+  "dhash": "0000000500000000000000000000d0900000d49049432c40c0cb2cc04ee59190136cc4d0947a4850c45c2940ec4ea940594c8bc0cac90f001d371c306b3d38902b34c200acf18da02ee10a202f1a0a402c7158d08cb13330aa9ca340dc364a80b8eacc40aaaaa892ec888c90aaaaa8926a889d922888440000000000005a0000",
+  "aspect": 0.607
+ },
+ "image": "math11-ch2-relations-p08.jpg",
+ "result": {
+  "title": "Examples 10–12: function or not?",
+  "subject": "Mathematics",
+  "chapter": "Chapter 2 Relations and Functions · §2.4 · p. 31",
+  "content_type": "text",
+  "summary": "Relations in Examples 7, 8, 9 are not functions. y = 2x on N is a function with range the even numbers. Example 11 tests three relations. A real function has real domain and range.",
+  "key_points": [
+   "Ex 7 is not a function (6 has no image); Ex 8 is not (elements have two images).",
+   "Ex 10: R = {(x, 2x)} on N: domain N, codomain N, range = even natural numbers; a function.",
+   "Ex 11: (i) {(2,1), (3,1), (4,2)} — function; (ii) {(2,2), (2,4), (3,3), (4,4)} — not (2 has two images); (iii) {(1,2), …, (6,7)} — function.",
+   "Definition 6: real valued function — range ⊂ R; real function — domain and range ⊂ R.",
+   "Ex 12: f(x) = 2x + 1: f(1) = 3, f(2) = 5, …, f(7) = 15."
+  ],
+  "flowchart": {
+   "title": "Example 11 (ii)",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "List first elements: 2, 2, 3, 4",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "2 appears twice with images 2 and 4",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Two images for one element",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Not a function",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 31
+ }
+}

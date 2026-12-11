@@ -1,0 +1,80 @@
+{
+ "id": "chem11-unit2-atom-p20",
+ "name": "Structure of Atom p.48",
+ "fingerprint": {
+  "sha": "b27bb4ec0769e8728a311904d4dff5902c1cef2eb532b4cab3890670f2712b4f",
+  "dhash": "224c000c332469a251a0e9a84518d4a8c494b48ac55068d7ca16e925d98cf546f100744cf00e74232a6a75e3a9b266c7a344e70864224c83566c7c83ea78f020e198d322c58c7323619ce54969b8c42d74c4f6128ac4c859ee6adad3148ceba45894e936992ec939c254cce4c420ca4000020000000028400006800000068000",
+  "aspect": 0.627
+ },
+ "image": "chem11-unit2-atom-p20.jpg",
+ "result": {
+  "title": "Hydrogen-like ions and explaining the line spectrum",
+  "subject": "Chemistry",
+  "chapter": "Unit 2 Structure of Atom · §2.4–2.4.1 · p. 48",
+  "content_type": "text",
+  "summary": "Bohr's theory also applies to one-electron ions. The energy difference between two orbits gives the frequency and wavenumber of each spectral line, matching Rydberg's formula.",
+  "key_points": [
+   "Hydrogen-like species (He⁺, Li²⁺, Be³⁺): Eₙ = −2.18 × 10⁻¹⁸ (Z²/n²) J (Eq. 2.14), rₙ = 52.9 (n²/Z) pm (Eq. 2.15).",
+   "Higher Z: energy more negative and radius smaller → electron more tightly bound.",
+   "Electron velocity increases with nuclear charge and decreases with n.",
+   "Absorption: electron moves to a higher n; emission: to a lower n. ΔE = E_f − E_i (Eq. 2.16).",
+   "ΔE = 2.18 × 10⁻¹⁸ (1/nᵢ² − 1/n_f²) J; ν = 3.29 × 10¹⁵ (1/nᵢ² − 1/n_f²) Hz; ν̄ = 1.09677 × 10⁷ (1/nᵢ² − 1/n_f²) m⁻¹.",
+   "Absorption: n_f > nᵢ, energy absorbed; emission: nᵢ > n_f, ΔE negative, energy released.",
+   "Line brightness depends on how many photons of that wavelength are emitted or absorbed."
+  ],
+  "flowchart": {
+   "title": "Predicting a spectral line",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Choose nᵢ and n_f",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "ΔE = 2.18×10⁻¹⁸ (1/nᵢ² − 1/n_f²) J",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "ν = |ΔE| / h",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "λ = c / ν",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Name the series from the lower n",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [],
+  "page_no": 48
+ }
+}

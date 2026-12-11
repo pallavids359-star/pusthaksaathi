@@ -1,0 +1,38 @@
+{
+ "id": "phy11-ch6-rotation-p27-fig1",
+ "name": "Example 6.11 solution",
+ "fingerprint": {
+  "sha": "7361953a902c7655af900d1f325b6ed9f4aa231cd37c0584bfeb2fb2bd1e1454",
+  "dhash": "0a75aa8003748b600b76a360080270000259cc00005b1800007300006a73028c685db48800139c0000521800006660000072400002798000000480006e9484402e12400000691cc0506e0ec00c92d14edcc2d54ce8929ab361d29ab91000006c0db480c70b30034c7994cd8079b4ccc034f3030b7cc311837c81b0382233f189",
+  "aspect": 0.548
+ },
+ "image": "phy11-ch6-rotation-p27-fig1.jpg",
+ "result": {
+  "title": "Example 6.11 solution",
+  "subject": "Physics",
+  "chapter": "Chapter 6 Systems of Particles and Rotational Motion · Example 6.11 · §6.11 · p. 118",
+  "content_type": "diagram",
+  "summary": "α = 4π rad/s² and 576 revolutions.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Example 6.11 solution",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "rotation",
+    "scene": "kinematics",
+    "description": "α = 4π rad/s² and 576 revolutions.",
+    "labels": []
+   }
+  ]
+ }
+}

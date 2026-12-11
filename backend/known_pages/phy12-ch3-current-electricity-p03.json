@@ -1,0 +1,131 @@
+{
+ "id": "phy12-ch3-current-electricity-p03",
+ "name": "Current Electricity p.83",
+ "fingerprint": {
+  "sha": "76d0f069db29d898e183dc8f4729ccd694e7633a5d1714e4ff19c5df333842b2",
+  "dhash": "0000600300006002000066400100ef3034c96d00745000007424e8406c4c4e487348c240712493206944cc4076dccac07554698076a6a50074698000751598806a1738206d58e1e472b88d80692280406d3608f0752c49c06b10990018a0046074832de477230980722b81c07b32a18075556180635669a0668c583000020000",
+  "aspect": 0.763
+ },
+ "image": "phy12-ch3-current-electricity-p03.jpg",
+ "result": {
+  "title": "Charged discs on a cylinder; Ohm's law",
+  "subject": "Physics",
+  "chapter": "Chapter 3 Current Electricity · §3.3–3.4 · p. 83",
+  "content_type": "both",
+  "summary": "Charges ±Q at the ends of a metal cylinder drive electrons only until they are neutralised; a steady current needs a steady field maintained by cells. Ohm's law states V = RI.",
+  "key_points": [
+   "Fig. 3.1: +Q and −Q on discs at the ends set up E from + to −; electrons accelerate towards +Q and neutralise the charges.",
+   "The current lasts only a very short time unless the charges are continuously replenished.",
+   "Cells and batteries maintain a steady electric field → a steady current.",
+   "Ohm's law (G.S. Ohm, 1828): V ∝ I, or V = RI (Eq. 3.3); R is the resistance, unit ohm (Ω).",
+   "R depends on the material and on the dimensions of the conductor (Fig. 3.2)."
+  ],
+  "flowchart": {
+   "title": "Why a steady current needs a source",
+   "nodes": [
+    {
+     "id": "0",
+     "label": "Charges ±Q at the ends",
+     "kind": "start"
+    },
+    {
+     "id": "1",
+     "label": "Field E inside",
+     "kind": "step"
+    },
+    {
+     "id": "2",
+     "label": "Electrons drift and neutralise",
+     "kind": "step"
+    },
+    {
+     "id": "3",
+     "label": "Current stops",
+     "kind": "step"
+    },
+    {
+     "id": "4",
+     "label": "Cell replenishes charges: steady current",
+     "kind": "end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "0",
+     "to": "1",
+     "label": ""
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "label": ""
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "label": ""
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "label": ""
+    }
+   ]
+  },
+  "diagrams": [
+   {
+    "caption": "Fig. 3.1 Charges +Q and −Q at the ends of a metallic cylinder",
+    "box_2d": [
+     195,
+     490,
+     350,
+     880
+    ],
+    "model": "physics",
+    "scene": "drift",
+    "description": "Electrons drift because of the field created between the end charges.",
+    "labels": [
+     {
+      "name": "+Q",
+      "description": "Positive end disc"
+     },
+     {
+      "name": "−Q",
+      "description": "Negative end disc"
+     },
+     {
+      "name": "E",
+      "description": "Field from + to −"
+     }
+    ]
+   },
+   {
+    "caption": "Fig. 3.2 Illustrating R = ρl/A",
+    "box_2d": [
+     500,
+     720,
+     900,
+     880
+    ],
+    "model": "physics",
+    "scene": "slab",
+    "description": "(a) slab of length l and area A; (b) two slabs end to end (2l); (c) slab cut lengthwise (A/2 each).",
+    "labels": [
+     {
+      "name": "(a)",
+      "description": "Length l, area A"
+     },
+     {
+      "name": "(b)",
+      "description": "Length 2l: resistance 2R"
+     },
+     {
+      "name": "(c)",
+      "description": "Area A/2: resistance 2R"
+     }
+    ]
+   }
+  ],
+  "page_no": 83
+ }
+}

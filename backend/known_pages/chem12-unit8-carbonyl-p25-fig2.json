@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p25-fig2",
+ "name": "Resonance of vinyl/phenyl acids",
+ "fingerprint": {
+  "sha": "a997193c2f97e9040b8ac1c8eb7158efed961404c9e6fd599547230adac5d945",
+  "dhash": "5dd25a3349925e3300800000518048220000000400000000002000140040002c0160002a0144002a02c4002a02a4002a02e0002a01e800cc06c80029164800c82d480acd69480aa9098401a863830d886c842c606c96a5b26454a6e0634c2e49a4e916ad4b6800cd2b6002cc0b6002c50b310ad6033808c700b8180700301846",
+  "aspect": 4.032
+ },
+ "image": "chem12-unit8-carbonyl-p25-fig2.jpg",
+ "result": {
+  "title": "Resonance of vinyl/phenyl acids",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.9.1–8.9.2 · p. 251",
+  "content_type": "diagram",
+  "summary": "Direct attachment of sp² carbon increases acidity.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Resonance of vinyl/phenyl acids",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "acidity-series",
+    "description": "Direct attachment of sp² carbon increases acidity.",
+    "labels": []
+   }
+  ]
+ }
+}

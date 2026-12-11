@@ -1,0 +1,38 @@
+{
+ "id": "chem12-unit8-carbonyl-p13-fig6",
+ "name": "Fehling's test",
+ "fingerprint": {
+  "sha": "cd1a8cfea14597efb9336894d09714f35d053a4530749be2f918e8118ab80691",
+  "dhash": "c8000000c8185000401a52004a18524240000000404000004a98d2624a9cd6664a18c6665a18c6664a19c6664a19e6664a19d6464e19d6464e18d2664e38d2664e1d92664e3f13666c6b1aaa6468da8a6c28d3465e38d2665a39c6665bb9c6631939c6671939c6461d38c6663c98c767248001002c8003253590432535800325",
+  "aspect": 28.368
+ },
+ "image": "chem12-unit8-carbonyl-p13-fig6.jpg",
+ "result": {
+  "title": "Fehling's test",
+  "subject": "Chemistry",
+  "chapter": "Unit 8 Aldehydes, Ketones and Carboxylic Acids · §8.4 · p. 239",
+  "content_type": "diagram",
+  "summary": "Red-brown Cu₂O from aliphatic aldehydes.",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fehling's test",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "carbonyl",
+    "scene": "tests-fehling",
+    "description": "Red-brown Cu₂O from aliphatic aldehydes.",
+    "labels": []
+   }
+  ]
+ }
+}

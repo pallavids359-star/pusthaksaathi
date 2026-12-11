@@ -1,0 +1,38 @@
+{
+ "id": "math11-ch3-trigonometry-p12-fig2",
+ "name": "Fig 3.9 y = cos x",
+ "fingerprint": {
+  "sha": "820f109f5d3cc4732427d8d57564e21713e7b0c31142aa93e7cb8a1fc33653b5",
+  "dhash": "00922b40001a354000aa318000aa28800034684000522880004a500001725000015a5008006b1800c1a38458c1b32c9269174a9269766a942a562b328a96ad5a9a92552a9669952dd5ac952cd9aa15a449b624c0033700d0480b000001560080006a4140006a400000aa4140003245480072058800d2408000d24300b4820b00",
+  "aspect": 2.882
+ },
+ "image": "math11-ch3-trigonometry-p12-fig2.jpg",
+ "result": {
+  "title": "Fig 3.9 y = cos x",
+  "subject": "Mathematics",
+  "chapter": "Chapter 3 Trigonometric Functions · §3.3.2 · p. 54",
+  "content_type": "diagram",
+  "summary": "Period 2π, range [−1, 1].",
+  "key_points": [],
+  "flowchart": {
+   "title": "",
+   "nodes": [],
+   "edges": []
+  },
+  "diagrams": [
+   {
+    "caption": "Fig 3.9 y = cos x",
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "model": "maths",
+    "scene": "trig-cos",
+    "description": "Period 2π, range [−1, 1].",
+    "labels": []
+   }
+  ]
+ }
+}
