@@ -92,7 +92,7 @@ function Workspace({ user, onLogout }: { user: User; onLogout: () => void }) {
   return (
     <div className="app">
       <aside>
-        <div className="brand" onClick={() => setTab('home')}><img src="/logo-mark.jpg" alt="" /><div><b>Pustak <em>Sathi</em></b><small>Read · Visualize · Learn</small></div></div>
+        <div className="brand" onClick={() => setTab('home')}><img src="/logo-mark.jpg" alt="" /><div><b>Pusthak<em>Saathi</em></b><small>Read · Visualize · Learn</small></div></div>
         <nav>
           {TABS.map(t => (
             <button key={t.id} className={tab === t.id ? 'active' : ''} onClick={() => { if (t.id === 'explore' && tab !== 'explore') setBack(tab); if (t.id === 'quiz') { setTopic(''); setFocus('') } setTab(t.id) }}>

@@ -1,4 +1,4 @@
-# 📖 Pustak Sathi — AI learning companion (hackathon MVP)
+# 📖 PusthakSaathi — AI learning companion (hackathon MVP)
 
 Turn a textbook page into an interactive lesson: **upload → understand → visualise (3D) → practise → improve**.
 
@@ -73,7 +73,7 @@ The base already works. Spend your hours on **making the one heart journey flawl
 4. **3D (40 s):** Click **Explore in 3D**. Rotate the realistic heart and click the coronary arteries. Then press **View slice** and **Follow a drop of blood**. Show blue turning red at the lungs.
 5. **Practise (40 s):** Answer one question **wrong on purpose**. Show the specific feedback, the learning gap and **Replay the blood-flow animation**. Retry and get it right.
 6. **Improve (20 s):** On **My progress**, show mastery per concept and the "revise next" recommendation.
-7. **Close (10 s):** "Pustak Sathi doesn't replace the textbook. It makes it understandable."
+7. **Close (10 s):** "PusthakSaathi doesn't replace the textbook. It makes it understandable."
 
 ---
 
@@ -103,7 +103,7 @@ frontend/src/
 Put this on your final slide:
 
 > 3D anatomy: **BodyParts3D**, © The Database Center for Life Science, licensed under **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/).
-> Heart structures were selected, trimmed and coloured for Pustak Sathi.
+> Heart structures were selected, trimmed and coloured for PusthakSaathi.
 
 `tools/build_heart_glb.py` rebuilds `heart.glb` from the BodyParts3D download (`partof_BP3D_4.0_obj_99.zip` + `partof_element_parts.txt`).
 
@@ -122,7 +122,7 @@ Note: BodyParts3D has no lung tissue, so the see-through lung lobes are generate
 ## Page structure and DocLayNet
 
 **DocLayNet** (IBM, CDLA-Permissive 1.0) has 80,863 human-labelled pages with 11 layout classes.
-Pustak Sathi uses its label set and maps it to what students need:
+PusthakSaathi uses its label set and maps it to what students need:
 
 | DocLayNet class | Shown as |
 |---|---|

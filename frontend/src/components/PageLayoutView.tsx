@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { api, LayoutResult } from '../api'
 
-// one colour per Pustak Sathi category (DocLayNet classes are mapped on the server)
+// one colour per PusthakSaathi category (DocLayNet classes are mapped on the server)
 export const KIND_COLOR: Record<string, string> = {
   chapter_heading: '#f5b301', subheading: '#fb923c', paragraph: '#60a5fa', table: '#a78bfa', equation: '#f472b6',
   figure: '#34d399', caption: '#2dd4bf', page_number: '#f87171', page_furniture: '#94a3b8', footnote: '#cbd5e1',

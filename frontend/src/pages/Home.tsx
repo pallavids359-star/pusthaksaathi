@@ -57,7 +57,7 @@ export default function Home({ onLogin }: { onLogin: (u: User) => void }) {
   return (
     <div className="welcome">
       <div className="welcome-col in">
-        <h1 className="welcome-name">Pustak <em>Sathi</em></h1>
+        <h1 className="welcome-name">Pusthak<em>Saathi</em></h1>
         <AuthCard mode={mode} setMode={setMode} onLogin={onLogin} />
         <p className="welcome-foot">AI textbook companion for Class 11 &amp; 12 · Made by Joel Joyson N</p>
       </div>

@@ -3,7 +3,8 @@ export type User = { name: string; email: string; grade: string; joined: string 
 type Stored = User & { hash: string }
 
 const USERS = 'ps_users', SESSION = 'ps_session'
-const DEMO_EMAIL = 'demo@pustaksathi.in', DEMO_PASS = 'demo123'
+const DEMO_EMAIL = 'demo@pusthaksaathi.in', DEMO_PASS = 'demo123'
+const OLD_DEMO = 'demo@pustaksathi.in'   // earlier spelling still accepted
 
 const read = (): Record<string, Stored> => { try { return JSON.parse(localStorage.getItem(USERS) || '{}') } catch { return {} } }
 const write = (u: Record<string, Stored>) => { try { localStorage.setItem(USERS, JSON.stringify(u)) } catch { /* private mode */ } }
@@ -36,7 +37,7 @@ export async function signUp(name: string, email: string, password: string, grad
 
 export async function logIn(email: string, password: string): Promise<User> {
   email = email.trim().toLowerCase()
-  if (email === DEMO_EMAIL && password === DEMO_PASS) return demoLogin()   // demo works in any browser
+  if ((email === DEMO_EMAIL || email === OLD_DEMO) && password === DEMO_PASS) return demoLogin()   // demo works in any browser
   const u = read()[email]
   if (!u) throw new Error('No account found for this email. Create one first.')
   if (u.hash !== await hash(password)) throw new Error('Wrong password. Please try again.')

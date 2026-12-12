@@ -1,4 +1,4 @@
-"""Pustak Sathi API — run with:  uvicorn main:app --reload --port 8000"""
+"""PusthakSaathi API — run with:  uvicorn main:app --reload --port 8000"""
 import io
 import logging
 
@@ -14,8 +14,8 @@ import mock
 import store
 
 logging.basicConfig(level=logging.INFO)
-log = logging.getLogger("pustak")
-app = FastAPI(title="Pustak Sathi API")
+log = logging.getLogger("pusthaksaathi")
+app = FastAPI(title="PusthakSaathi API")
 
 
 @app.on_event("startup")
@@ -201,7 +201,7 @@ def ask(body: AskIn):
     context = "\n\n".join(f"[PAGE {h['page']}]\n{doc['pages'][h['page'] - 1][:4000]}" for h in hits) or "(no matching pages)"
     try:
         out = llm.generate_json(
-            "You are Pustak Sathi, a friendly tutor for school students. Answer ONLY using the textbook pages below. "
+            "You are PusthakSaathi, a friendly tutor for school students. Answer ONLY using the textbook pages below. "
             "If the pages don't contain the answer, say so honestly and give a short general hint. "
             "Explain simply, in 3-6 sentences, and mention page numbers like (p. 82).\n\n"
             f"TEXTBOOK PAGES:\n{context}\n\nSTUDENT QUESTION: {body.question}\n\n"

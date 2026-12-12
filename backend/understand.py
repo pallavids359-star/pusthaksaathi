@@ -19,7 +19,7 @@ import re
 
 import llm
 
-log = logging.getLogger("pustak.understand")
+log = logging.getLogger("pusthaksaathi.understand")
 KNOWN = pathlib.Path(__file__).parent / "known_pages"
 
 # 3D models the app can show, and the physics scenes inside "physics"

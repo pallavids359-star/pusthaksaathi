@@ -28,8 +28,8 @@ export default function Scan({ nav }: { nav: Nav }) {
   return (
     <div className="page">
       <header><h1>Image-to-Intelligence</h1><p>{mode === 'diagram'
-        ? 'Scan a diagram or a photo of a page. Pustak Sathi looks only at the pictures: it finds every figure, cuts it out, explains how to read it and opens it in 3D. (For the page’s text — key points and flowchart — use Textbook.)'
-        : 'Upload a whole textbook page. Pustak Sathi finds its structure using the DocLayNet layout classes.'}</p></header>
+        ? 'Scan a diagram or a photo of a page. PusthakSaathi looks only at the pictures: it finds every figure, cuts it out, explains how to read it and opens it in 3D. (For the page’s text — key points and flowchart — use Textbook.)'
+        : 'Upload a whole textbook page. PusthakSaathi finds its structure using the DocLayNet layout classes.'}</p></header>
       <div className="topics">
         <button className={mode === 'diagram' ? 'on' : ''} onClick={() => setMode('diagram')}>🔍 Describe an image</button>
         <button className={mode === 'page' ? 'on' : ''} onClick={() => setMode('page')}>📄 Page structure</button>

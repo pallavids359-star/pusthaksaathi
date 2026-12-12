@@ -52,7 +52,7 @@ def _call(prompt: str, parts: list | None, temperature: float, as_json: bool, re
                         continue
                     try:
                         resp = client().models.generate_content(model=alt, contents=[*(parts or []), prompt], config=cfg)
-                        print(f"[pustak] model '{MODEL}' unavailable, switched to '{alt}'")
+                        print(f"[pusthaksaathi] model '{MODEL}' unavailable, switched to '{alt}'")
                         MODEL = alt
                         break
                     except Exception as e2:

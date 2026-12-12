@@ -1,6 +1,6 @@
 """Page layout understanding with the DocLayNet label set.
 
-DocLayNet (CDLA-Permissive 1.0) defines 11 classes. Pustak Sathi maps them to the
+DocLayNet (CDLA-Permissive 1.0) defines 11 classes. PusthakSaathi maps them to the
 8 things a student cares about on a textbook page.
 
 Engines (picked automatically):
@@ -19,7 +19,7 @@ import llm
 DOCLAYNET = ["Caption", "Footnote", "Formula", "List-item", "Page-footer", "Page-header",
              "Picture", "Section-header", "Table", "Text", "Title"]
 
-# DocLayNet label -> what Pustak Sathi shows
+# DocLayNet label -> what PusthakSaathi shows
 KIND = {
     "Title": "chapter_heading", "Section-header": "subheading", "Text": "paragraph", "List-item": "paragraph",
     "Table": "table", "Formula": "equation", "Picture": "figure", "Caption": "caption",
@@ -340,7 +340,7 @@ def analyse(data: bytes, mime: str) -> dict:
     elif llm.enabled():
         regions = gemini_layout(data, mime); engine = "gemini"
     else:
-        regions, known = offline_layout(data); engine = "pustak-offline (XY-cut)"
+        regions, known = offline_layout(data); engine = "pusthaksaathi-offline (XY-cut)"
         notes.append("Offline layout: blocks found from the page image. " + ("Figure boxes and captions come from the prepared page. " if known else "")
                      + "Reading the text inside each block needs a Gemini key.")
 
