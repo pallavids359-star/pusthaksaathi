@@ -1,5 +1,9 @@
 // In dev, Vite proxies /api to FastAPI. In production set VITE_API_URL to your backend URL.
-const BASE = String((import.meta as any).env?.VITE_API_URL ?? '').replace(/\/+$/, '')
+// Live site (Vercel) talks to the Render backend; localhost uses the Vite proxy.
+const LIVE_API = 'https://pusthaksaathi.onrender.com'
+const ENV_API = String((import.meta as any).env?.VITE_API_URL ?? '').trim()
+const onLocal = typeof location !== 'undefined' && /^(localhost|127\.0\.0\.1|\d+\.\d+\.\d+\.\d+)$/.test(location.hostname)
+const BASE = (ENV_API || (onLocal ? '' : LIVE_API)).replace(/\/+$/, '')
 
 /** Full URL for a backend path (works locally through the Vite proxy and on Vercel → Render). */
 export const apiUrl = (p: string) => (p.startsWith('/api/') ? BASE + p : p)

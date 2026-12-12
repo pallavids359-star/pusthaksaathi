@@ -7,7 +7,7 @@ import Scan from './pages/Scan'
 import Explore from './pages/Explore'
 import Quiz from './pages/Quiz'
 import ProgressPage from './pages/Progress'
-import Home from './pages/Home'
+import Home, { Splash } from './pages/Home'
 import { User, currentUser, logOut } from './pages/auth'
 
 export type Tab = 'home' | 'library' | 'scan' | 'explore' | 'quiz' | 'progress'
@@ -30,8 +30,12 @@ const TABS: { id: Tab; icon: string; label: string; step: string }[] = [
 
 export default function App() {
   const [user, setUser] = useState<User | null>(() => currentUser())
-  if (!user) return <Home onLogin={u => { setUser(u); window.scrollTo(0, 0) }} />
-  return <Workspace user={user} onLogout={() => { logOut(); setUser(null); window.scrollTo(0, 0) }} />
+  const [splash, setSplash] = useState(true)          // the logo loader plays every time the website opens
+  return <>
+    {splash && <Splash onDone={() => setSplash(false)} />}
+    {!user ? <Home onLogin={u => { setUser(u); window.scrollTo(0, 0) }} />
+      : <Workspace user={user} onLogout={() => { logOut(); setUser(null); window.scrollTo(0, 0) }} />}
+  </>
 }
 
 function Workspace({ user, onLogout }: { user: User; onLogout: () => void }) {
@@ -64,7 +68,13 @@ function Workspace({ user, onLogout }: { user: User; onLogout: () => void }) {
     const m = location.hash.match(/#3d=([\w-]+)(?::([\w-]+))?/)
     if (m) { setModel(m[1]); setPart(m[2]); setTab('explore') }
   }, [])
-  useEffect(() => { api.health().then(h => setGemini(h.gemini)).catch(() => setGemini(null)) }, [])
+  useEffect(() => {                                   // keep checking: a sleeping Render server takes ~50 s to wake
+    let stop = false, t: ReturnType<typeof setTimeout>
+    const check = () => api.health().then(h => { if (!stop) setGemini(h.gemini) })
+      .catch(() => { if (!stop) { setGemini(null); t = setTimeout(check, 5000) } })
+    check()
+    return () => { stop = true; clearTimeout(t) }
+  }, [])
 
   const nav: Nav = {
     doc, setDoc, topic, back,
@@ -95,7 +105,7 @@ function Workspace({ user, onLogout }: { user: User; onLogout: () => void }) {
           <div className="me"><span className="av">{user.name.split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase()}</span>
             <div><b>{user.name}</b><small>{user.grade}</small></div>
             <button className="logout" title="Log out" onClick={onLogout}><Icon name="logout" size={14} /> Log out</button></div>
-          {gemini === null && <div className="pill red">⚠ Backend offline — restart it</div>}
+          {gemini === null && <div className="pill red">⚠ Connecting to server… (waking up, up to 1 min)</div>}
         </div>
       </aside>
       <main>

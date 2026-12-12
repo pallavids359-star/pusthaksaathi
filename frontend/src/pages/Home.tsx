@@ -35,13 +35,13 @@ function AuthCard({ mode, setMode, onLogin }: { mode: 'login' | 'signup'; setMod
   )
 }
 
-function Splash({ onDone }: { onDone: () => void }) {
+export function Splash({ onDone }: { onDone: () => void }) {
   const v = useRef<HTMLVideoElement>(null)
   const [fade, setFade] = useState(false)
   const finish = () => { if (fade) return; setFade(true); setTimeout(onDone, 600) }
   useEffect(() => {
     const t = setTimeout(finish, 9000)                       // safety: never get stuck on the splash
-    v.current?.play().catch(() => finish())                   // autoplay blocked → go straight to login
+    v.current?.play().catch(() => setTimeout(finish, 2500))  // autoplay blocked → show the still frame briefly
     return () => clearTimeout(t)
   }, [])
   return (
@@ -53,13 +53,10 @@ function Splash({ onDone }: { onDone: () => void }) {
 }
 
 export default function Home({ onLogin }: { onLogin: (u: User) => void }) {
-  const [splash, setSplash] = useState(() => { try { return !sessionStorage.getItem('ps_splash') } catch { return true } })
   const [mode, setMode] = useState<'login' | 'signup'>('login')
-  const done = () => { try { sessionStorage.setItem('ps_splash', '1') } catch { /* ignore */ } setSplash(false) }
   return (
     <div className="welcome">
-      {splash && <Splash onDone={done} />}
-      <div className={`welcome-col ${splash ? '' : 'in'}`}>
+      <div className="welcome-col in">
         <h1 className="welcome-name">Pustak <em>Sathi</em></h1>
         <AuthCard mode={mode} setMode={setMode} onLogin={onLogin} />
         <p className="welcome-foot">AI textbook companion for Class 11 &amp; 12 · Made by Joel Joyson N</p>
