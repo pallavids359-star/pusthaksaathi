@@ -148,15 +148,22 @@ def _distance(a: str, b: str) -> float:
     return bin(int(a, 16) ^ int(b, 16)).count("1") / 1024
 
 
+_KP: dict = {}
+
+
 def known_pages() -> list[dict]:
     if not KNOWN.exists():
         return []
+    n = sum(1 for _ in KNOWN.glob("*.json"))
+    if _KP.get("n") == n:                      # already loaded: don't re-read 479 files per request
+        return _KP["pages"]
     pages = []
     for f in sorted(KNOWN.glob("*.json")):
         try:
             pages.append(json.loads(f.read_text(encoding="utf-8")))
         except Exception as e:
             log.warning("bad known page %s: %s", f.name, e)
+    _KP.update(n=n, pages=pages)
     return pages
 
 
@@ -198,9 +205,13 @@ def _vis_cache():
     """Grayscale, trimmed thumbnails of every prepared page and figure crop (built once, ~5 s)."""
     from PIL import Image, ImageOps  # pyrefly: ignore
     files = sorted(KNOWN.glob("*.json"))
-    key = (len(files), max((f.stat().st_mtime for f in files), default=0))
+    key = len(files)
     if _VIS.get("key") == key:
         return _VIS["items"]
+    pre = _load_prebuilt(key)                  # ships with the code: loads in <1 s instead of building (~1 min on Render free)
+    if pre is not None:
+        _VIS.update(key=key, items=pre)
+        return pre
     items = []
     for f in files:
         try:
@@ -217,6 +228,50 @@ def _vis_cache():
             log.info("visual cache skip %s: %s", f.name, e)
     _VIS.update(key=key, items=items)
     return items
+
+
+VIS_FILE = pathlib.Path(__file__).parent / "vis_cache.npz"
+
+
+def _load_prebuilt(n_files: int):
+    try:
+        import numpy as np  # pyrefly: ignore
+        if not VIS_FILE.is_file():
+            return None
+        z = np.load(VIS_FILE, allow_pickle=False)
+        meta = json.loads(str(z["meta"]))
+        if meta.get("n_files") != n_files:
+            return None
+        items = []
+        for i, m in enumerate(meta["items"]):
+            a0 = z[f"a{i}"].astype(np.float32) / 255.0
+            items.append({"id": m["id"], "fig": m["fig"], "aspect": m["aspect"], "arr0": a0, "fine8": z[f"f{i}"], "arr": _pad(a0, 0.08)})
+        return items
+    except Exception as e:
+        log.info("prebuilt visual cache not used: %s", e)
+        return None
+
+
+def _vis_cache_build():
+    global VIS_FILE
+    keep, VIS_FILE = VIS_FILE, pathlib.Path("/nonexistent")
+    try:
+        return _vis_cache()
+    finally:
+        VIS_FILE = keep
+
+
+def save_prebuilt():
+    """Build the visual index once and save it next to the code (run: python -c "import understand; understand.save_prebuilt()")."""
+    import numpy as np  # pyrefly: ignore
+    _VIS.clear()
+    items = _vis_cache_build()
+    d = {}
+    for i, it in enumerate(items):
+        d[f"a{i}"] = (it["arr0"] * 255 + 0.5).astype("uint8"); d[f"f{i}"] = it["fine8"]
+    meta = {"n_files": len(list(KNOWN.glob("*.json"))), "items": [{"id": it["id"], "fig": it["fig"], "aspect": it["aspect"]} for it in items]}
+    np.savez_compressed(VIS_FILE, meta=np.array(json.dumps(meta)), **d)
+    return len(items)
 
 
 def warm_visual_cache():
